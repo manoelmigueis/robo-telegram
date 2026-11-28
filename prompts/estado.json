@@ -397,7 +397,8 @@
     "pp:modern-streetwear-male-photography-prompt",
     "pp:moody-man-flower-field-portrait",
     "pp:noir-man-suit-red-background",
-    "pp:stylish-couple-matching-outfits-spring-prompt"
+    "pp:stylish-couple-matching-outfits-spring-prompt",
+    "pp:high-angle-male-fashion-portrait-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -413,7 +414,7 @@
     "inicio": "2026-11-28T19:07:41+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 8,
+    "feitos": 9,
     "meta": 12,
     "achados": 59,
     "msg": ""
