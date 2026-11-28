@@ -393,7 +393,8 @@
     "pp:side-profile-man-warm-spotlight-prompt",
     "pp:summer-menswear-wooden-wall-portrait-prompt",
     "pp:casual-mens-fashion-portrait",
-    "pp:man-adjusting-luxury-watch-suit-monochrome-portrait"
+    "pp:man-adjusting-luxury-watch-suit-monochrome-portrait",
+    "pp:modern-streetwear-male-photography-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -409,7 +410,7 @@
     "inicio": "2026-11-28T19:07:41+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 59,
     "msg": ""
