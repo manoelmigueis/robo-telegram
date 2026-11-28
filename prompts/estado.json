@@ -400,7 +400,8 @@
     "pp:stylish-couple-matching-outfits-spring-prompt",
     "pp:high-angle-male-fashion-portrait-prompt",
     "pp:summer-lifestyle-male-portrait-prompt",
-    "pp:man-suit-sunglasses-smoke-portrait"
+    "pp:man-suit-sunglasses-smoke-portrait",
+    "lk:cd38b1413b1031"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -416,7 +417,7 @@
     "inicio": "2026-11-28T19:07:41+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 59,
     "msg": ""
