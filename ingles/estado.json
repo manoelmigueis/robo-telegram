@@ -50,10 +50,11 @@
     "048-technology-vocabulario-celular",
     "049-the-beach-vocabulario",
     "050-mini-aula-para",
-    "051-public-transportation-vocabulario"
+    "051-public-transportation-vocabulario",
+    "052-the-park-vocabulario"
   ],
-  "contador": 51,
-  "ultimo": "2026-11-28T17:00:47+00:00",
+  "contador": 52,
+  "ultimo": "2026-11-28T23:00:48+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -108,7 +109,8 @@
     "048-technology-vocabulario-celular": "2026-11-27T17:00:51+00:00",
     "049-the-beach-vocabulario": "2026-11-27T23:00:49+00:00",
     "050-mini-aula-para": "2026-11-28T13:01:02+00:00",
-    "051-public-transportation-vocabulario": "2026-11-28T17:00:47+00:00"
+    "051-public-transportation-vocabulario": "2026-11-28T17:00:47+00:00",
+    "052-the-park-vocabulario": "2026-11-28T23:00:48+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -257,6 +259,9 @@
     ],
     "051-public-transportation-vocabulario": [
       8512
+    ],
+    "052-the-park-vocabulario": [
+      8516
     ]
   }
 }
