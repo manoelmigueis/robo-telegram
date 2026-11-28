@@ -872,5 +872,20 @@
     "imagens": [
       "img/056.png"
     ]
+  },
+  {
+    "id": "057-clothes-vocabulario-roupas",
+    "tipo": "lista",
+    "titulo": "👕 Clothes: vocabulário de roupas em inglês",
+    "corpo": "<p>Quer falar sobre roupas e peças do dia a dia em inglês? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Shirt</td><td>Camisa</td></tr><tr><td>T-shirt</td><td>Camiseta</td></tr><tr><td>Pants</td><td>Calças</td></tr><tr><td>Jeans</td><td>Calça jeans</td></tr><tr><td>Shorts</td><td>Bermuda / shorts</td></tr><tr><td>Dress</td><td>Vestido</td></tr><tr><td>Skirt</td><td>Saia</td></tr><tr><td>Jacket</td><td>Jaqueta</td></tr><tr><td>Shoes</td><td>Sapatos</td></tr><tr><td>Socks</td><td>Meias</td></tr></table><details><summary>👀 Como dizer \"estou vestindo\"?</summary><p>Para falar sobre a roupa que está usando, os americanos dizem <b>I am wearing</b> de forma bem simples e natural.</p></details><p>🔁 Mande para aquele amigo que gosta de moda e inglês.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "roupas"
+    ],
+    "imagens": [
+      "img/057.png"
+    ]
   }
 ]
