@@ -391,7 +391,8 @@
     "pp:monochrome-couple-studio-portrait-ai-prompt",
     "pp:facebook-page-hologram-boy-girl-portrait",
     "pp:side-profile-man-warm-spotlight-prompt",
-    "pp:summer-menswear-wooden-wall-portrait-prompt"
+    "pp:summer-menswear-wooden-wall-portrait-prompt",
+    "pp:casual-mens-fashion-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -407,7 +408,7 @@
     "inicio": "2026-11-28T19:07:41+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 59,
     "msg": ""
