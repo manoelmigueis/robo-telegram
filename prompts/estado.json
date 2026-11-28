@@ -396,7 +396,8 @@
     "pp:man-adjusting-luxury-watch-suit-monochrome-portrait",
     "pp:modern-streetwear-male-photography-prompt",
     "pp:moody-man-flower-field-portrait",
-    "pp:noir-man-suit-red-background"
+    "pp:noir-man-suit-red-background",
+    "pp:stylish-couple-matching-outfits-spring-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -412,7 +413,7 @@
     "inicio": "2026-11-28T19:07:41+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 59,
     "msg": ""
