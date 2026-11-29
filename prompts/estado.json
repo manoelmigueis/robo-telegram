@@ -411,7 +411,8 @@
     "pp:mens-fashion-black-denim-fashion-photography",
     "pp:3d-chibi-girl-fashion-quote-poster",
     "pp:formal-gentleman-white-horse-red-background",
-    "pp:male-beach-lifestyle-portrait-ai-prompt"
+    "pp:male-beach-lifestyle-portrait-ai-prompt",
+    "pc:cmx1o3t800005kz07ki0rrswy"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -427,7 +428,7 @@
     "inicio": "2026-11-29T11:40:25+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 60,
     "msg": ""
