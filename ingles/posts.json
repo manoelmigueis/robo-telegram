@@ -916,5 +916,20 @@
     "imagens": [
       "img/059.png"
     ]
+  },
+  {
+    "id": "060-the-airport-frases",
+    "tipo": "lista",
+    "titulo": "✈️ At the airport: frases para o aeroporto em inglês",
+    "corpo": "<p>Vai viajar e precisa passar pelo aeroporto? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Boarding pass</td><td>Cartão de embarque</td></tr><tr><td>Passport</td><td>Passaporte</td></tr><tr><td>Gate</td><td>Portão de embarque</td></tr><tr><td>Luggage / Baggage</td><td>Bagagem / Malas</td></tr><tr><td>Flight</td><td>Voo</td></tr><tr><td>Delayed</td><td>Atrasado</td></tr><tr><td>Security check</td><td>Controle de segurança</td></tr><tr><td>Customs</td><td>Alfândega</td></tr></table><details><summary>👀 Como perguntar onde fica o portão?</summary><p>Para saber a direção certa, os americanos dizem <b>Where is the boarding gate?</b> de forma bem direta.</p></details><p>🔁 Mande para aquele amigo que ama viajar.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "viagem",
+      "vocabulario"
+    ],
+    "imagens": [
+      "img/060.png"
+    ]
   }
 ]
