@@ -2365,5 +2365,26 @@
   "imagens": [
    "img/073.jpg"
   ]
+ },
+ {
+  "id": "074-cursos-gratis-python",
+  "tipo": "lista",
+  "titulo": "🐍 Cursos grátis de Python com certificado",
+  "corpo": "Aprender a programar é um grande diferencial para organizar dados e automatizar tarefas no trabalho.<br/><br/><b>1.</b> MEC oferece Python Fundamental 1 e 2 pelo IFSC com 20h cada na plataforma Aprenda Mais.<br/><b>2.</b> Enap disponibiliza o curso Aprendendo com Python da Universidade Columbia com 20h e certificado.<br/><b>3.</b> Fundação Bradesco tem curso básico de 18h com foco em raciocínio lógico e uso do PyCharm.<br/><b>4.</b> Todas as formações oferecem certificado gratuito após aprovação nas avaliações finais.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Aproveite os cursos para criar um projeto próprio simples, como uma calculadora de despesas ou um organizador de arquivos no seu computador.</p></details><br/>Salve esta dica ou mande para quem quer aprender a programar de graça!",
+  "tags": [
+   "rendaextra",
+   "cursosgratuitos",
+   "python",
+   "tecnologia"
+  ],
+  "arte": {
+   "titulo": "4 cursos de Python grátis"
+  },
+  "fonte": "Portal G",
+  "link": "https://www.portalg.com.br/2026/11/python-cursos-gratuitos-mec-enap-fundacao-bradesco.html",
+  "materia": "Python do zero: MEC, Enap e Fundação Bradesco oferecem cursos grátis com certificado",
+  "imagens": [
+   "img/074.jpg"
+  ]
  }
 ]
