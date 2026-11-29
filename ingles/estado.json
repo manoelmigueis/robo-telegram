@@ -52,10 +52,11 @@
     "050-mini-aula-para",
     "051-public-transportation-vocabulario",
     "052-the-park-vocabulario",
-    "053-school-vocabulario-escola"
+    "053-school-vocabulario-escola",
+    "054-mini-aula-much"
   ],
-  "contador": 53,
-  "ultimo": "2026-11-29T13:00:55+00:00",
+  "contador": 54,
+  "ultimo": "2026-11-29T17:00:54+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -112,7 +113,8 @@
     "050-mini-aula-para": "2026-11-28T13:01:02+00:00",
     "051-public-transportation-vocabulario": "2026-11-28T17:00:47+00:00",
     "052-the-park-vocabulario": "2026-11-28T23:00:48+00:00",
-    "053-school-vocabulario-escola": "2026-11-29T13:00:55+00:00"
+    "053-school-vocabulario-escola": "2026-11-29T13:00:55+00:00",
+    "054-mini-aula-much": "2026-11-29T17:00:54+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -267,6 +269,9 @@
     ],
     "053-school-vocabulario-escola": [
       8519
+    ],
+    "054-mini-aula-much": [
+      8520
     ]
   }
 }
