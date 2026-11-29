@@ -426,7 +426,8 @@
     "pp:sad-man-holding-burning-flowers-prompt",
     "pp:baby-torn-paper-expression-collage",
     "pp:vintage-illustration-male-portrait-ai-prompt",
-    "pp:girl-in-black-hoodie-studio-portrait-prompt"
+    "pp:girl-in-black-hoodie-studio-portrait-prompt",
+    "pp:elegant-winter-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -442,7 +443,7 @@
     "inicio": "2026-11-29T19:33:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 56,
     "msg": ""
