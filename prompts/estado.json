@@ -431,7 +431,8 @@
     "pp:confident-man-in-suit-and-shadows",
     "pp:man-listening-music-cozy-room-portrait",
     "pp:red-thread-art-boy-girl",
-    "pp:intense-man-black-suit-sunglasses-dark-background"
+    "pp:intense-man-black-suit-sunglasses-dark-background",
+    "pp:woman-futuristic-holographic-office-photo"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -447,7 +448,7 @@
     "inicio": "2026-11-29T19:33:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 56,
     "msg": ""
