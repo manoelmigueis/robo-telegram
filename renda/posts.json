@@ -2322,5 +2322,27 @@
   "imagens": [
    "img/071.jpg"
   ]
+ },
+ {
+  "id": "072-caminhos-sebrae-para",
+  "tipo": "lista",
+  "titulo": "📈 4 caminhos do Sebrae para criar seu negócio",
+  "corpo": "Quer começar a empreender mas não sabe por onde dar o primeiro passo? O Sebrae bateu recorde com milhões de atendimentos e oferece programas gratuitos para desenvolver suas habilidades práticas.<br/><br/><b>1.</b> Participe de desafios práticos para testar ideias de negócios e inovações.<br/><b>2.</b> Acesse programas voltados a estudantes técnicos e superiores para criar novos projetos.<br/><b>3.</b> Use plataformas gamificadas para aprender conceitos de empreendedorismo do zero.<br/><b>4.</b> Busque cursos técnicos em parceria com institutos federais e redes estaduais.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Entre em contato com a unidade do Sebrae no seu estado ou acesse o site oficial para descobrir quais capacitações gratuitas estão com inscrições abertas na sua região.</p></details><br/>Salve este post e compartilhe com quem quer abrir o próprio negócio este ano!",
+  "tags": [
+   "rendaextra",
+   "empreendedorismo",
+   "cursos",
+   "sebrae",
+   "negocios"
+  ],
+  "arte": {
+   "titulo": "4 caminhos do Sebrae para empreender"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/cultura-empreendedora/sebrae-avanca-com-o-programa-de-educacao-empreendedora-pelo-pais/",
+  "materia": "Sebrae avança com o Programa de Educação Empreendedora pelo país",
+  "imagens": [
+   "img/072.jpg"
+  ]
  }
 ]
