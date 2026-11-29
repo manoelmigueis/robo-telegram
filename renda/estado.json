@@ -60,7 +60,8 @@
     "064-banco-itau-abre",
     "065-fiocruz-abre-mil",
     "066-perdao-dividas-mei",
-    "067-cursos-gratis-python"
+    "067-cursos-gratis-python",
+    "068-passos-sebrae-para"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -100,8 +101,8 @@
     "sebrae avança com o programa de educação empreendedora pelo país",
     "cursos gratuitos do avamec saiba como fazer inscrição e emitir certificado do me"
   ],
-  "contador": 61,
-  "ultimo": "2026-11-29T12:00:52+00:00",
+  "contador": 62,
+  "ultimo": "2026-11-29T16:00:52+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -166,7 +167,8 @@
     "064-banco-itau-abre": "2026-11-28T12:00:47+00:00",
     "065-fiocruz-abre-mil": "2026-11-28T16:01:08+00:00",
     "066-perdao-dividas-mei": "2026-11-28T23:00:42+00:00",
-    "067-cursos-gratis-python": "2026-11-29T12:00:52+00:00"
+    "067-cursos-gratis-python": "2026-11-29T12:00:52+00:00",
+    "068-passos-sebrae-para": "2026-11-29T16:00:52+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -327,6 +329,9 @@
     ],
     "067-cursos-gratis-python": [
       8940
+    ],
+    "068-passos-sebrae-para": [
+      8943
     ]
   },
   "reais": [
