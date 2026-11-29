@@ -428,7 +428,8 @@
     "pp:vintage-illustration-male-portrait-ai-prompt",
     "pp:girl-in-black-hoodie-studio-portrait-prompt",
     "pp:elegant-winter-portrait",
-    "pp:confident-man-in-suit-and-shadows"
+    "pp:confident-man-in-suit-and-shadows",
+    "pp:man-listening-music-cozy-room-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -444,7 +445,7 @@
     "inicio": "2026-11-29T19:33:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 56,
     "msg": ""
