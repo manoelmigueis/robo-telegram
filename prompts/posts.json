@@ -3577,5 +3577,30 @@
   "autor": "",
   "chave": "pp:red-thread-art-boy-girl",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Transform my photo into a portrait made only with red threads, preserving my features and hairstyle. The threads draw the face and hair in relief on beige linen, leaving the background visible between the strokes. Connect the portrait with a wooden coil below right. Realistic fibers, soft light, 3:4 format, no text. Pose slightly in profile, three-quarter angle, close-up, chest up, rule of thirds.</pre><p>💡 Mande sua foto junto com o prompt para a IA usar o seu rosto e manter o seu cabelo</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
+ },
+ {
+  "id": "261129-7-crie-um-retrato-de-moda-luxuos",
+  "tipo": "prompt",
+  "titulo": "🕶️ Crie um retrato de moda luxuoso com terno e óculos",
+  "prompt": "A high-contrast, cinematic studio portrait of the uploaded person standing with his arms crossed, facing directly toward the camera. He is wearing a sharp tailored all-black suit with peak lapels over an unbuttoned black dress shirt, revealing a subtle thin gold chain on his chest. He wears dark aviator sunglasses with thin metallic frames and a luxury black-and-gold wristwatch on his left wrist. He has a well-groomed appearance and an intense, stoic expression. Dramatic invisible overhead rim lighting and soft key lighting highlight the contours of his face and suit against a pitch-black background, shot in an 8k ultra-realistic luxury men's fashion editorial style. 4:5 aspect ratio. No blue or charcoal color tones; no visible light or smoke effects on the background.",
+  "prompt_en": "A high-contrast, cinematic studio portrait of the uploaded person standing with his arms crossed, facing directly toward the camera. He is wearing a sharp tailored all-black suit with peak lapels over an unbuttoned black dress shirt, revealing a subtle thin gold chain on his chest. He wears dark aviator sunglasses with thin metallic frames and a luxury black-and-gold wristwatch on his left wrist. He has a well-groomed appearance and an intense, stoic expression. Dramatic invisible overhead rim lighting and soft key lighting highlight the contours of his face and suit against a pitch-black background, shot in an 8k ultra-realistic luxury men's fashion editorial style. 4:5 aspect ratio. No blue or charcoal color tones; no visible light or smoke effects on the background.",
+  "dica": "Mande sua foto junto com o prompt e troque \"black suit\" por outra roupa se quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "moda",
+   "cinematografico",
+   "estiloso"
+  ],
+  "imagens": [
+   "img/261129-7-crie-um-retrato-de-moda-luxuos.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/edbac933-a3a0-4d52-8e98-c5c2a73f45eb.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/intense-man-black-suit-sunglasses-dark-background/",
+  "autor": "",
+  "chave": "pp:intense-man-black-suit-sunglasses-dark-background",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A high-contrast, cinematic studio portrait of the uploaded person standing with his arms crossed, facing directly toward the camera. He is wearing a sharp tailored all-black suit with peak lapels over an unbuttoned black dress shirt, revealing a subtle thin gold chain on his chest. He wears dark aviator sunglasses with thin metallic frames and a luxury black-and-gold wristwatch on his left wrist. He has a well-groomed appearance and an intense, stoic expression. Dramatic invisible overhead rim lighting and soft key lighting highlight the contours of his face and suit against a pitch-black background, shot in an 8k ultra-realistic luxury men&#x27;s fashion editorial style. 4:5 aspect ratio. No blue or charcoal color tones; no visible light or smoke effects on the background.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;black suit&quot; por outra roupa se quiser.</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
  }
 ]
