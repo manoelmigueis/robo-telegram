@@ -435,7 +435,8 @@
     "pp:woman-futuristic-holographic-office-photo",
     "pp:girl-coffee-mural-street-art",
     "pp:handsome-boy-hoodie-pencil-sketch",
-    "pp:summer-fashion-portrait-blue-yellow-wall-portrait"
+    "pp:summer-fashion-portrait-blue-yellow-wall-portrait",
+    "pp:dark-moody-subway-train-photography"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -451,7 +452,7 @@
     "inicio": "2026-11-29T19:33:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 56,
     "msg": ""
