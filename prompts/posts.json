@@ -3552,5 +3552,30 @@
   "autor": "",
   "chave": "pp:man-listening-music-cozy-room-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create an ultra-realistic cinematic portrait of a man sitting comfortably in a dimly lit, cozy room, wearing a textured beige knitted sweater and premium black over-ear headphones. He has naturally styled, slightly tousled hair, well-defined eyebrows. His head is turned slightly to the right, gazing thoughtfully into the distance with a calm, introspective expression. His posture is relaxed, with his arms resting naturally in front of him.\n\n**Composition:** Vertical 4:5 portrait, medium close-up framing from the chest upward, subject positioned slightly right of center. Capture the scene through a softly blurred dark foreground, creating a natural, candid, cinematic feeling with layered depth.\n\n**Lighting:** Warm amber tungsten lighting illuminating the right side of his face, highlighting his skin texture, and sweater fibers. Soft golden rim light outlines his hair and shoulders, while the opposite side falls into gentle, rich shadows. Subtle practical lighting in the background creates a beautiful warm glow.\n\n**Background:** Dark, cozy interior with indistinct wooden furniture, shelves, and a softly glowing amber table lamp. Deep shadows, blurred architectural details, and a shallow depth of field create an intimate, atmospheric environment.\n\n**Camera and Quality:** Shot on an 85mm portrait lens at f/1.8, eye-level angle, shallow depth of field, natural skin pores, realistic facial hair, finely detailed knitted fabric, soft cinematic bokeh, rich blacks, warm brown and golden color grading, subtle film grain, professional photography, HDR, 8K detail, photorealistic, premium cinematic aesthetic.</pre><p>💡 Troque &quot;beige knitted sweater&quot; por outra roupa e cor se preferir.</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
+ },
+ {
+  "id": "261129-6-transforme-sua-foto-em-um-retr",
+  "tipo": "prompt",
+  "titulo": "🧵 Transforme sua foto em um retrato feito de fios vermelhos",
+  "prompt": "Transform my photo into a portrait made only with red threads, preserving my features and hairstyle. The threads draw the face and hair in relief on beige linen, leaving the background visible between the strokes. Connect the portrait with a wooden coil below right. Realistic fibers, soft light, 3:4 format, no text. Pose slightly in profile, three-quarter angle, close-up, chest up, rule of thirds.",
+  "prompt_en": "Transform my photo into a portrait made only with red threads, preserving my features and hairstyle. The threads draw the face and hair in relief on beige linen, leaving the background visible between the strokes. Connect the portrait with a wooden coil below right. Realistic fibers, soft light, 3:4 format, no text. Pose slightly in profile, three-quarter angle, close-up, chest up, rule of thirds.",
+  "dica": "Mande sua foto junto com o prompt para a IA usar o seu rosto e manter o seu cabelo",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "arte",
+   "fios",
+   "tecido"
+  ],
+  "imagens": [
+   "img/261129-6-transforme-sua-foto-em-um-retr.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/e8dd8b41-5413-4269-80ae-467609cd970f.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/red-thread-art-boy-girl/",
+  "autor": "",
+  "chave": "pp:red-thread-art-boy-girl",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Transform my photo into a portrait made only with red threads, preserving my features and hairstyle. The threads draw the face and hair in relief on beige linen, leaving the background visible between the strokes. Connect the portrait with a wooden coil below right. Realistic fibers, soft light, 3:4 format, no text. Pose slightly in profile, three-quarter angle, close-up, chest up, rule of thirds.</pre><p>💡 Mande sua foto junto com o prompt para a IA usar o seu rosto e manter o seu cabelo</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
  }
 ]

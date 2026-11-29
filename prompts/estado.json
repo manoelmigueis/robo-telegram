@@ -429,7 +429,8 @@
     "pp:girl-in-black-hoodie-studio-portrait-prompt",
     "pp:elegant-winter-portrait",
     "pp:confident-man-in-suit-and-shadows",
-    "pp:man-listening-music-cozy-room-portrait"
+    "pp:man-listening-music-cozy-room-portrait",
+    "pp:red-thread-art-boy-girl"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -445,7 +446,7 @@
     "inicio": "2026-11-29T19:33:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 56,
     "msg": ""
