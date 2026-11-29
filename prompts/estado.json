@@ -432,7 +432,8 @@
     "pp:man-listening-music-cozy-room-portrait",
     "pp:red-thread-art-boy-girl",
     "pp:intense-man-black-suit-sunglasses-dark-background",
-    "pp:woman-futuristic-holographic-office-photo"
+    "pp:woman-futuristic-holographic-office-photo",
+    "pp:girl-coffee-mural-street-art"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -448,7 +449,7 @@
     "inicio": "2026-11-29T19:33:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 8,
+    "feitos": 9,
     "meta": 12,
     "achados": 56,
     "msg": ""
