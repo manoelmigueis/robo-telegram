@@ -2344,5 +2344,26 @@
   "imagens": [
    "img/072.jpg"
   ]
+ },
+ {
+  "id": "073-mec-oferece-cursos",
+  "tipo": "lista",
+  "titulo": "📚 MEC oferece cursos grátis com certificado pelo Avamec",
+  "corpo": "Quer melhorar o currículo com capacitação gratuita do governo? O Ambiente Virtual de Aprendizagem do MEC reúne formações a distância abertas ao público.<br/><br/><b>1.</b> Cursos gratuitos online criados pelo Ministério da Educação e parceiros.<br/><b>2.</b> Áreas como inteligência artificial, educação inclusiva e tecnologias.<br/><b>3.</b> Inscrições e acesso aos conteúdos feitos direto pela internet.<br/><b>4.</b> Certificado de conclusão disponível para os participantes aprovados.<br/><b>5.</b> Suporte e atendimento pelo canal Fale Conosco na própria plataforma.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse o Avamec na internet, crie sua conta com o CPF, busque o curso desejado e verifique as regras de certificado antes de se inscrever.</p></details><br/>Salve este post ou compartilhe com quem quer aprender de graça!",
+  "tags": [
+   "rendaextra",
+   "cursosgratuitos",
+   "capacitacao",
+   "estudo"
+  ],
+  "arte": {
+   "titulo": "Cursos grátis do MEC no Avamec"
+  },
+  "fonte": "Hora Brasil",
+  "link": "https://www.horabrasil.com.br/2026/11/29/cursos-gratuitos-do-avamec-saiba-como-fazer-inscricao-e-emitir-certificado-do-mec/",
+  "materia": "Cursos gratuitos do Avamec: saiba como fazer inscrição e emitir certificado do MEC",
+  "imagens": [
+   "img/073.jpg"
+  ]
  }
 ]
