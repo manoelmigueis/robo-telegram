@@ -61,7 +61,8 @@
     "065-fiocruz-abre-mil",
     "066-perdao-dividas-mei",
     "067-cursos-gratis-python",
-    "068-passos-sebrae-para"
+    "068-passos-sebrae-para",
+    "069-google-tem-vagas"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -103,8 +104,8 @@
     "python do zero mec enap e fundação bradesco oferecem cursos grátis com certifica",
     "ifs oferece 140 vagas em cursos gratuitos ead e semipresenciais"
   ],
-  "contador": 62,
-  "ultimo": "2026-11-29T19:00:49+00:00",
+  "contador": 63,
+  "ultimo": "2026-11-29T23:00:59+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -170,7 +171,8 @@
     "065-fiocruz-abre-mil": "2026-11-28T16:01:08+00:00",
     "066-perdao-dividas-mei": "2026-11-28T23:00:42+00:00",
     "067-cursos-gratis-python": "2026-11-29T12:00:52+00:00",
-    "068-passos-sebrae-para": "2026-11-29T16:00:52+00:00"
+    "068-passos-sebrae-para": "2026-11-29T16:00:52+00:00",
+    "069-google-tem-vagas": "2026-11-29T23:00:59+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -334,6 +336,9 @@
     ],
     "068-passos-sebrae-para": [
       8943
+    ],
+    "069-google-tem-vagas": [
+      8950
     ]
   },
   "reais": [
