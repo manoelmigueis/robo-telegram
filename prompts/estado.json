@@ -415,7 +415,8 @@
     "pc:cmx1o3t800005kz07ki0rrswy",
     "pc:cmx1inwqp0005l40859uq0cxt",
     "pp:stylish-man-tinted-glasses-cardigan-prompt",
-    "pc:cmx1imxde0001l408439gshci"
+    "pc:cmx1imxde0001l408439gshci",
+    "pp:black-and-white-businessman-portrait-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -431,7 +432,7 @@
     "inicio": "2026-11-29T11:40:25+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 60,
     "msg": ""
