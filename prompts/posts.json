@@ -3302,5 +3302,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmx1il9bv0009js08dbgkks7v",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic high-angle photograph looking down onto a spice stall in an old covered bazaar. Rows of tall, perfectly shaped cone mounds of ground spices stand in shallow wooden trays and rolled-down burlap sacks, each cone a different color: deep brick-red paprika, bright saffron-yellow turmeric, warm ochre cumin, dusty green dried mint, dark cinnamon brown, rust-red chili flakes with visible texture and a small cone of glossy black nigella seeds.\n\nBetween the cones, small heaps of whole spices add texture: star anise, bundled cinnamon sticks, dried pink rosebuds, green cardamom pods and dried orange slices. Small wooden scoops rest in two of the mounds, and a few plain, blank slate tags stand on little sticks (no writing). At the top edge, out of focus, strings of dried red chilies and eggplants hang from a wooden beam.\n\nSoft daylight falls from a high skylight, giving gentle shadows that show the fine powder texture and the crisp ridges of each cone, with a slight dusty glow in the air. 50 mm lens, f/5.6, most of the stall sharp, the far rows softly blurred. Rich, saturated but natural colors, a warm and inviting market mood, composition like a colorful grid of shapes. No people, no hands, no animals, no readable text, prices or logos. Portrait 3:4.</pre><p>💡 Troque &quot;spice stall&quot; no prompt para mudar o tipo de barraca ou mercado.</p><p>🖼 Imagem de exemplo: prompts.chat</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
+ },
+ {
+  "id": "261129-8-crie-um-retrato-de-moda-segura",
+  "tipo": "prompt",
+  "titulo": "🌹 Crie um retrato de moda segurando uma rosa com seu rosto",
+  "prompt": "Use the uploaded photo only as facial identity reference. Create an ultra-photorealistic 4:5 portrait of the person seated on gray stone pavement against a seamless, fine-textured deep burgundy plaster wall. Tight, centered seated full-body framing, subject filling around 80 to 85% of frame height, both sneakers near the bottom edge. One knee raised on image-right, opposite leg folded across the floor. One forearm rests on the raised knee, the other hand holds a single large, fully bloomed red rose upright at chest level. Deep burgundy open-collar shirt with rolled sleeves, matching tailored trousers, white sneakers, silver wristwatch, thin chain. Relaxed confident expression, direct gaze. Warm directional sunlight from upper-right, broad dramatic silhouette shadow cast leftward across the wall. Rich cinematic contrast, natural skin texture, razor-sharp facial details. No wall seams, excessive empty space, or wide framing. 4k resolution.",
+  "prompt_en": "Use the uploaded photo only as facial identity reference. Create an ultra-photorealistic 4:5 portrait of the person seated on gray stone pavement against a seamless, fine-textured deep burgundy plaster wall. Tight, centered seated full-body framing, subject filling around 80 to 85% of frame height, both sneakers near the bottom edge. One knee raised on image-right, opposite leg folded across the floor. One forearm rests on the raised knee, the other hand holds a single large, fully bloomed red rose upright at chest level. Deep burgundy open-collar shirt with rolled sleeves, matching tailored trousers, white sneakers, silver wristwatch, thin chain. Relaxed confident expression, direct gaze. Warm directional sunlight from upper-right, broad dramatic silhouette shadow cast leftward across the wall. Rich cinematic contrast, natural skin texture, razor-sharp facial details. No wall seams, excessive empty space, or wide framing. 4k resolution.",
+  "dica": "Mande sua foto junto com o prompt e troque \"red rose\" por outra flor se quiser",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "moda",
+   "fotorrealista",
+   "cinematografico"
+  ],
+  "imagens": [
+   "img/261129-8-crie-um-retrato-de-moda-segura.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/da79f54f-8133-4f5c-a1f5-8f70483aa83e.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/solid-deep-wine-colored-wall-portrait/",
+  "autor": "",
+  "chave": "pp:solid-deep-wine-colored-wall-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Use the uploaded photo only as facial identity reference. Create an ultra-photorealistic 4:5 portrait of the person seated on gray stone pavement against a seamless, fine-textured deep burgundy plaster wall. Tight, centered seated full-body framing, subject filling around 80 to 85% of frame height, both sneakers near the bottom edge. One knee raised on image-right, opposite leg folded across the floor. One forearm rests on the raised knee, the other hand holds a single large, fully bloomed red rose upright at chest level. Deep burgundy open-collar shirt with rolled sleeves, matching tailored trousers, white sneakers, silver wristwatch, thin chain. Relaxed confident expression, direct gaze. Warm directional sunlight from upper-right, broad dramatic silhouette shadow cast leftward across the wall. Rich cinematic contrast, natural skin texture, razor-sharp facial details. No wall seams, excessive empty space, or wide framing. 4k resolution.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;red rose&quot; por outra flor se quiser</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
  }
 ]
