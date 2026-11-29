@@ -420,7 +420,8 @@
     "pc:cmx1il9bv0009js08dbgkks7v",
     "pp:solid-deep-wine-colored-wall-portrait",
     "pp:casual-menswear-outdoor-portrait",
-    "pp:cinematic-men-fashion-photography-portrait"
+    "pp:cinematic-men-fashion-photography-portrait",
+    "pp:top-down-man-bicycle-crosswalk"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -436,7 +437,7 @@
     "inicio": "2026-11-29T11:40:25+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 10,
+    "feitos": 11,
     "meta": 12,
     "achados": 60,
     "msg": ""

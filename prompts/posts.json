@@ -3377,5 +3377,30 @@
   "autor": "",
   "chave": "pp:cinematic-men-fashion-photography-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create an ultra-realistic, high-fashion editorial portrait of a stylish man standing confidently against a rich, textured dark-gray studio backdrop.\nSubject &amp; Identity: Use the uploaded reference image as the exact facial identity reference. Preserve the original facial structure, and natural proportions with accurate face matching and no identity change.\nOutfit &amp; Styling: He wears a sophisticated black tailored three-piece-inspired suit with a fitted black blazer, matching high-waisted black trousers paired with black belt, and a crisp white dress shirt with the top buttons casually undone, and polished black leather Oxford shoes. The outfit should look refined, modern, and effortlessly stylish.\nPose &amp; Expression: Full-body standing pose with one hand resting casually inside his trouser pocket while the other is positioned naturally near his waist. His legs are crossed naturally at the ankles, creating a relaxed yet sophisticated fashion pose. His shoulders are relaxed, his head slightly tilted, and his gaze directed straight toward the camera with a calm, confident, serious expression.\nBackground &amp; Composition: A seamless, dark-gray, textured studio infinity-wall background that extends continuously across the floor, creating a clean, monochromatic environment. Position the subject centrally, with his entire body visible from head to shoes. Include a dramatic, clearly defined shadow cast onto the left side of the background and floor. Maintain balanced negative space around the subject.\nLighting: Professional, cool-toned fashion studio lighting with a directional key light illuminating the face and suit from the front-left, creating sculpted facial features, subtle highlights on the black fabric, and rich, defined shadows. Maintain a striking contrast between the dark outfit and the dark-gray backdrop while preserving realistic skin tones, refined fabric textures, and a premium editorial aesthetic.\nCamera &amp; Technical Details: Full-length portrait photography, eye-level camera angle, vertical 4:5 composition, realistic body proportions, 85mm portrait lens, sharp focus, detailed fabric texture, natural skin pores, realistic leather reflections, cinematic color grading, deep blacks, rich tones, premium luxury fashion campaign aesthetic, photorealistic, 8K detail.</pre><p>💡 Mande sua foto junto com o prompt e troque a cor do terno se quiser mudar o visual</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
+ },
+ {
+  "id": "261129-11-crie-uma-foto-sua-de-rua-vista",
+  "tipo": "prompt",
+  "titulo": "🚲 Crie uma foto sua de rua vista de cima com bicicleta",
+  "prompt": "Use the uploaded image as a reference to create a top-down aerial street photography of a stylish me standing on an urban road crossing, holding a black bicycle handle beside me. The person is wearing a white oversized t-shirt, loose blue jeans, white sneakers, a white cap, and reflective sunglasses, looking up confidently toward the camera. Minimalist street fashion vibe. Road markings with bold white lines and textured asphalt create strong geometric patterns, teal bike lane contrast, cinematic composition. Moody urban color grading, sharp focus, high detail, natural daylight, editorial fashion photography style, ultra-realistic, 4K resolution, clean shadows, high contrast, modern street aesthetic.",
+  "prompt_en": "Use the uploaded image as a reference to create a top-down aerial street photography of a stylish me standing on an urban road crossing, holding a black bicycle handle beside me. The person is wearing a white oversized t-shirt, loose blue jeans, white sneakers, a white cap, and reflective sunglasses, looking up confidently toward the camera. Minimalist street fashion vibe. Road markings with bold white lines and textured asphalt create strong geometric patterns, teal bike lane contrast, cinematic composition. Moody urban color grading, sharp focus, high detail, natural daylight, editorial fashion photography style, ultra-realistic, 4K resolution, clean shadows, high contrast, modern street aesthetic.",
+  "dica": "Mande sua foto junto com o prompt e troque \"white oversized t-shirt\" pela roupa que você quiser",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "streetwear",
+   "fotografia",
+   "urbano",
+   "moda"
+  ],
+  "imagens": [
+   "img/261129-11-crie-uma-foto-sua-de-rua-vista.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/da273f68-0ab6-40c5-a8dd-c739e5eb8dc7.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/top-down-man-bicycle-crosswalk/",
+  "autor": "",
+  "chave": "pp:top-down-man-bicycle-crosswalk",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Use the uploaded image as a reference to create a top-down aerial street photography of a stylish me standing on an urban road crossing, holding a black bicycle handle beside me. The person is wearing a white oversized t-shirt, loose blue jeans, white sneakers, a white cap, and reflective sunglasses, looking up confidently toward the camera. Minimalist street fashion vibe. Road markings with bold white lines and textured asphalt create strong geometric patterns, teal bike lane contrast, cinematic composition. Moody urban color grading, sharp focus, high detail, natural daylight, editorial fashion photography style, ultra-realistic, 4K resolution, clean shadows, high contrast, modern street aesthetic.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;white oversized t-shirt&quot; pela roupa que você quiser</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
  }
 ]
