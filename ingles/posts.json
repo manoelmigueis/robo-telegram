@@ -901,5 +901,20 @@
     "imagens": [
       "img/058.png"
     ]
+  },
+  {
+    "id": "059-airport-vocabulario-para",
+    "tipo": "palavra",
+    "titulo": "✈️ Airport: vocabulário para viajar de avião",
+    "corpo": "<p>Vai viajar para o exterior e quer se virar bem no aeroporto? Veja termos essenciais para o seu dia a dia:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Boarding pass.</td><td>Cartão de embarque.</td></tr><tr><td>✅ Gate change.</td><td>Mudança de portão.</td></tr><tr><td>✅ Baggage claim.</td><td>Retirada de bagagem.</td></tr><tr><td>✅ Carry-on bag.</td><td>Bagagem de mão.</td></tr><tr><td>✅ Passport control.</td><td>Controle de passaportes.</td></tr><tr><td>✅ Connecting flight.</td><td>Voo com conexão.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que vai viajar em breve!</p>",
+    "tags": [
+      "ingles",
+      "viagem",
+      "vocabulario",
+      "aprenderingles"
+    ],
+    "imagens": [
+      "img/059.png"
+    ]
   }
 ]
