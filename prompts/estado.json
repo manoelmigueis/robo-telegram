@@ -421,7 +421,8 @@
     "pp:solid-deep-wine-colored-wall-portrait",
     "pp:casual-menswear-outdoor-portrait",
     "pp:cinematic-men-fashion-photography-portrait",
-    "pp:top-down-man-bicycle-crosswalk"
+    "pp:top-down-man-bicycle-crosswalk",
+    "pp:1920s-style-menswear-photo-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -437,7 +438,7 @@
     "inicio": "2026-11-29T11:40:25+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 60,
     "msg": ""
