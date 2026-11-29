@@ -434,7 +434,8 @@
     "pp:intense-man-black-suit-sunglasses-dark-background",
     "pp:woman-futuristic-holographic-office-photo",
     "pp:girl-coffee-mural-street-art",
-    "pp:handsome-boy-hoodie-pencil-sketch"
+    "pp:handsome-boy-hoodie-pencil-sketch",
+    "pp:summer-fashion-portrait-blue-yellow-wall-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -450,7 +451,7 @@
     "inicio": "2026-11-29T19:33:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 10,
+    "feitos": 11,
     "meta": 12,
     "achados": 56,
     "msg": ""
