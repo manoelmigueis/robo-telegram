@@ -931,5 +931,20 @@
     "imagens": [
       "img/060.png"
     ]
+  },
+  {
+    "id": "061-the-restaurant-frases",
+    "tipo": "lista",
+    "titulo": "🍕 At the restaurant: frases e vocabulário para o restaurante em inglês",
+    "corpo": "<p>Vai jantar fora e quer pedir comida em inglês sem travar? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Menu</td><td>Cardápio</td></tr><tr><td>Waiter / Waitress</td><td>Garçom / Garçonete</td></tr><tr><td>Table for two</td><td>Mesa para dois</td></tr><tr><td>Order</td><td>Pedido</td></tr><tr><td>Check / Bill</td><td>Conta</td></tr><tr><td>Tip</td><td>Gorjeta</td></tr><tr><td>Delicious</td><td>Delicioso</td></tr><tr><td>Allergy</td><td>Alergia</td></tr></table><details><summary>👀 Como pedir a conta em inglês?</summary><p>Para pedir a conta de forma natural, os americanos dizem <b>Can I have the check, please?</b></p></details><p>🔁 Mande para aquele amigo que ama comer fora e quer aprender inglês.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "viagem"
+    ],
+    "imagens": [
+      "img/061.png"
+    ]
   }
 ]
