@@ -54,10 +54,11 @@
     "052-the-park-vocabulario",
     "053-school-vocabulario-escola",
     "054-mini-aula-much",
-    "055-gardening-vocabulario-para"
+    "055-gardening-vocabulario-para",
+    "056-the-office-vocabulario"
   ],
-  "contador": 55,
-  "ultimo": "2026-11-29T23:00:53+00:00",
+  "contador": 56,
+  "ultimo": "2026-11-30T13:00:52+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -116,7 +117,8 @@
     "052-the-park-vocabulario": "2026-11-28T23:00:48+00:00",
     "053-school-vocabulario-escola": "2026-11-29T13:00:55+00:00",
     "054-mini-aula-much": "2026-11-29T17:00:54+00:00",
-    "055-gardening-vocabulario-para": "2026-11-29T23:00:53+00:00"
+    "055-gardening-vocabulario-para": "2026-11-29T23:00:53+00:00",
+    "056-the-office-vocabulario": "2026-11-30T13:00:52+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -277,6 +279,9 @@
     ],
     "055-gardening-vocabulario-para": [
       8524
+    ],
+    "056-the-office-vocabulario": [
+      8527
     ]
   }
 }
