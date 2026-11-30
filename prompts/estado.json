@@ -447,7 +447,8 @@
     "pp:comic-style-male-portrait-illustration",
     "pp:anime-man-listening-music-grass",
     "pp:business-summit-speaker-candid-ai-prompt",
-    "pc:cmx33q6n40009l207muzr6hrb"
+    "pc:cmx33q6n40009l207muzr6hrb",
+    "pc:cmx2yepdu000xl80719zt9wlp"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -463,7 +464,7 @@
     "inicio": "2026-11-30T11:40:27+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 56,
     "msg": ""
