@@ -455,7 +455,8 @@
     "pc:cmx2ybmy7000pl80782tk5gu9",
     "pp:woman-side-profile-golden-hour-beach",
     "pp:woman-double-exposure-fashion-photography",
-    "pp:romantic-couple-park-golden-hour-portrait"
+    "pp:romantic-couple-park-golden-hour-portrait",
+    "pp:smiling-happy-man-cartoon-caricature"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -471,7 +472,7 @@
     "inicio": "2026-11-30T11:40:27+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 10,
+    "feitos": 11,
     "meta": 12,
     "achados": 56,
     "msg": ""
