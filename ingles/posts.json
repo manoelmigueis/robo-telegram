@@ -946,5 +946,19 @@
     "imagens": [
       "img/061.png"
     ]
+  },
+  {
+    "id": "062-mini-aula-say",
+    "tipo": "aula",
+    "titulo": "📘 Mini-aula: SAY ou TELL?",
+    "corpo": "<p>Esses dois verbos significam dizer ou falar em português, mas usamos cada um de um jeito diferente em inglês.</p><table><tr><th>💬 SAY: para a fala (sem pessoa específica)</th><th>🗣️ TELL: para contar algo a alguém</th></tr><tr><td>say hello (dizer olá)</td><td>tell a story (contar uma história)</td></tr><tr><td>say something (dizer algo)</td><td>tell me the truth (me diga a verdade)</td></tr><tr><td>say goodbye (dizer adeus)</td><td>tell a secret (contar um segredo)</td></tr></table><p>💡 <b>Regra prática:</b> use <b>say</b> quando você apenas profere palavras. Use <b>tell</b> quando há alguém ouvindo diretamente o que você está contando.</p><details><summary>🧠 Desafio: \"Can you ___ me the time?\" É say ou tell?</summary><p><b>Tell</b>. Estamos falando diretamente com uma pessoa para ela dar a resposta. Salve este post e mande para um amigo!</p></details>",
+    "tags": [
+      "ingles",
+      "gramaticainglesa",
+      "aprenderingles"
+    ],
+    "imagens": [
+      "img/062.png"
+    ]
   }
 ]
