@@ -2386,5 +2386,26 @@
   "imagens": [
    "img/074.jpg"
   ]
+ },
+ {
+  "id": "075-atento-abre-vagas",
+  "tipo": "lista",
+  "titulo": "📞 Atento abre vagas de emprego com chance de home office",
+  "corpo": "Quer começar a trabalhar em atendimento e vendas mesmo sem ter experiência?<br/><br/><b>1.</b> A Atento está com inscrições abertas para vagas de Especialista de Atendimento SAC Receptivo com Vendas.<br/><b>2.</b> As oportunidades são para atuação em Salvador, na unidade Cabula, e também em Feira de Santana.<br/><b>3.</b> Para participar, é preciso ter ensino médio completo, idade mínima de 18 anos e conhecimentos básicos em informática e digitação.<br/><b>4.</b> A empresa aceita candidatos sem experiência profissional anterior e oferece contratação efetiva.<br/><b>5.</b> A jornada é de 180 horas mensais em escala 5x2, com salário de R$ 1.621,00 mais remuneração variável.<br/><b>6.</b> Há possibilidade de home office após o período de experiência, conforme os anúncios da empresa.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse a plataforma Gupy oficial da Atento para verificar os prazos de inscrição de cada unidade e mantenha seus dados atualizados.</p></details><br/>Salve esta dica ou mande para quem busca uma vaga de emprego.",
+  "tags": [
+   "rendaextra",
+   "vagas",
+   "emprego",
+   "homeoffice"
+  ],
+  "arte": {
+   "titulo": "6 detalhes das vagas da Atento"
+  },
+  "fonte": "Empregos na Bahia",
+  "link": "https://empregosnabahia.com.br/vagas-atento-salvador-feira-de-santana/",
+  "materia": "Atento abre vagas de emprego em Salvador e Feira de Santana; oportunidades aceitam candidatos sem experiência e oferecem possibilidade de home office",
+  "imagens": [
+   "img/075.jpg"
+  ]
  }
 ]
