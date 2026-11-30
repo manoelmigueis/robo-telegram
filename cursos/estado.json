@@ -65,9 +65,10 @@
     "owasp-learnit-es",
     "diploma-in-office-management",
     "como-crear-una-tienda-online-gratis-paso-a-paso-desde-cero",
-    "claude-para-gestao-de-produto-dos-requisitos-a-estrategia"
+    "claude-para-gestao-de-produto-dos-requisitos-a-estrategia",
+    "iso-190112026-auditoria-de-sistemas-de-gestao-passo-a-passo"
   ],
-  "ultimo": "2026-11-30T13:01:49+00:00",
+  "ultimo": "2026-11-30T16:01:07+00:00",
   "idiomas": [
     "Inglês",
     "Espanhol",
@@ -89,6 +90,7 @@
     "Espanhol",
     "Inglês",
     "Espanhol",
+    "Português",
     "Português"
   ]
 }
