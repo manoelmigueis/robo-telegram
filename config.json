@@ -6,6 +6,8 @@
   ],
   "nota_minima": 4.0,
   "conferir_ate": 120,
+  "pagos_por_garimpo": 8,
+  "gratis_por_pago": 4,
   "top_do_dia": 60,
   "horarios": [
     "08:00",

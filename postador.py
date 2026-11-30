@@ -401,6 +401,9 @@ def publicar(pid, conferir=True, so_canais=None, so_gratis=False, forcar=False):
                 except Exception as e:
                     erros.append(f"{canal['nome']}: {e}")
     banco.mudar_post(pid, status="postado" if enviados else "erro", erro="; ".join(erros) or None)
+    if enviados and p["origem"] == "livro":  # conta os grátis desde o último pago (regra 80/20)
+        pago = (p["dados"].get("preco") or 0) > 0
+        mudar_estado(gratis_desde_pago=0 if pago else estado().get("gratis_desde_pago", 0) + 1)
     print(f"[postado] #{pid} em {enviados} canal(is) {p['titulo'][:50]}")
     return enviados
 
@@ -422,6 +425,11 @@ def proximo_automatico(canais_lista=None):
         fila = [p for p in fila if alvos_do_post(p, canais_lista)]
     livros = [p for p in fila if p["origem"] in ("livro", "manual")]
     livros.sort(key=lambda p: 0 if p["origem"] == "manual" or gratis_nos_dados(p) else 1)  # grátis primeiro
+    # a cada N livros grátis, um best-seller pago (o pago é o que dá comissão): 80% grátis, 20% pago
+    pagos = [p for p in livros if p["origem"] == "livro" and not gratis_nos_dados(p)]
+    if pagos and livros[0]["origem"] != "manual" and \
+            estado().get("gratis_desde_pago", 0) >= CONFIG.get("gratis_por_pago", 4):
+        livros = pagos + [p for p in livros if p not in pagos]
     ofertas = [p for p in fila if p["origem"] == "oferta"] if CONFIG.get("tag_afiliado_br") else []
     if not livros:  # sem livro na fila: oferta mesmo que a última tenha sido oferta
         return ofertas[0] if ofertas else None

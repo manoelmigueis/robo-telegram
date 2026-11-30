@@ -289,6 +289,8 @@ def legenda_livro(l):
     linhas.append("")
     pago = (l.get("preco") or 0) > 0  # saiu da promoção grátis: mostra o preço de agora
     if pago:
+        if l.get("best_seller") and (l.get("idioma") or "").startswith("portugu"):
+            linhas.append("🏆 <b>Entre os mais vendidos da Loja Kindle</b>")  # a posição muda; o fato não
         linhas.append(t["por"].format(p=_preco(l["preco"], t)))
         if l.get("kindle_unlimited"):
             ku = CONFIG.get("link_kindle_unlimited")  # link de afiliado do Manoel para o KU

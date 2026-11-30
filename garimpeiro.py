@@ -28,6 +28,8 @@ HISTORICO = PASTA / "historico_postados.json"
 SAIDA = PASTA / "garimpo"
 
 TOP_GRATIS = "https://www.amazon.com.br/gp/bestsellers/digital-text/?ie=UTF8&tf=1&pg={pg}"
+# Top pagos da Loja Kindle: os best-sellers que dão comissão (1 a cada N livros grátis)
+TOP_PAGOS = "https://www.amazon.com.br/gp/bestsellers/digital-text/?ie=UTF8&pg={pg}"
 # Top grátis de uma categoria (Romance, Autoajuda...): os ids ficam em config.json -> categorias_gratis
 TOP_GRATIS_CATEGORIA = "https://www.amazon.com.br/gp/bestsellers/digital-text/{cat}/?ie=UTF8&tf=1&pg={pg}"
 LIXO = re.compile(
@@ -207,7 +209,9 @@ def salvar(top, total_lista, total_conferidos):
               f"Li o Top 100 grátis ({total_lista} livros), conferi {total_conferidos} um por um.",
               f"Top {len(top)} do dia, sendo {promos} promoções de verdade.", ""]
     for i, l in enumerate(top, 1):
-        if l["promocao"]:
+        if l.get("best_seller"):
+            selo = f"💰 best-seller pago: R$ {l['preco']:.2f}".replace(".", ",")
+        elif l["promocao"]:
             selo = f"🔥 PROMOÇÃO: era R$ {l['preco_sugerido']:.2f}".replace(".", ",")
         else:
             selo = "grátis fixo"
@@ -430,7 +434,8 @@ def garimpar_livros(pagina):
             aprovados.append(livro)
         pausa()
 
-    for l in aprovados:
+    pagos = best_sellers_pagos(pagina, postados | {l["asin"] for l in aprovados})
+    for l in aprovados + pagos:
         if not l.get("idioma") and l.get("idioma_busca"):
             l["idioma"] = l["idioma_busca"]
         marcar_portugal(l)
@@ -439,8 +444,37 @@ def garimpar_livros(pagina):
         l["pontos"] = pontuar(l)
         l["link"] = link_afiliado(l["asin"])
     aprovados.sort(key=lambda l: l["pontos"], reverse=True)
-    arquivo = salvar(misturar_idiomas(aprovados), len(lista), len(candidatos))
+    arquivo = salvar(misturar_idiomas(aprovados) + pagos, len(lista), len(candidatos))
     print(f"Livros salvos: {arquivo}")
+
+
+def best_sellers_pagos(pagina, conhecidos):
+    """Os mais vendidos pagos da Loja Kindle, conferidos um por um. Livro pago dá comissão; o grátis não."""
+    try:
+        top = ler_top_gratis(pagina, TOP_PAGOS, (1,), "Top pagos")
+    except Exception as e:
+        print(f"[aviso] não li o Top pagos: {e}")
+        return []
+    candidatos = [l for l in sorted(top, key=lambda l: l["posicao"])
+                  if l["asin"] not in conhecidos
+                  and not LIXO.search(unicodedata.normalize("NFC", l["titulo"]))
+                  and (l["avaliacoes"] < 5 or l["nota"] >= CONFIG["nota_minima"])][:CONFIG.get("pagos_por_garimpo", 8)]
+    pagos = []
+    for livro in candidatos:
+        try:
+            gratis = conferir_livro(pagina, livro)
+        except RuntimeError as e:  # captcha: fica com os que já conferiu
+            print(f"[aviso] {e}")
+            break
+        except Exception as e:
+            print(f"[pulei] {livro['asin']}: {e}")
+            continue
+        if not gratis and (livro.get("preco") or 0) > 0:
+            livro["best_seller"] = True
+            pagos.append(livro)
+            print(f"PAGO #{livro['posicao']} R$ {livro['preco']:.2f} {livro['titulo'][:60]}")
+        pausa()
+    return pagos
 
 
 # ---------------- um produto só (pelo link, para o painel) ----------------
