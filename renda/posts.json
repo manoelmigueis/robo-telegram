@@ -2407,5 +2407,26 @@
   "imagens": [
    "img/075.jpg"
   ]
+ },
+ {
+  "id": "076-ifrs-abre-cursos",
+  "tipo": "lista",
+  "titulo": "🏫 IFRS abre 4 cursos grátis EAD na área de educação",
+  "corpo": "Quer melhorar seu currículo na área de educação? O Instituto Federal do Rio Grande do Sul está com inscrições abertas para quatro capacitações a distância.<br/><br/><b>1.</b> EJA Integrada à EPT: 100 horas para docentes que lecionam para jovens e adultos.<br/><b>2.</b> Gestão de Documentos: 140 horas com foco na rotina de secretarias e arquivos escolares.<br/><b>3.</b> Gestor Escolar: 200 horas voltado exclusivamente para gestores da educação.<br/><b>4.</b> Organização Escolar: 110 horas para profissionais de apoio, portaria e secretarias.<br/><b>5.</b> Formação 100% online: sem tutoria, para você avançar no próprio ritmo até 31 de janeiro.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Como os cursos exigem um prazo mínimo de 14 a 28 dias para a emissão do certificado, faça sua inscrição o quanto antes na Plataforma Moodle do IFRS para garantir a conclusão até 31 de janeiro de 2027.</p></details><br/>Salve para consultar depois e mande para quem quer trabalhar em escolas!",
+  "tags": [
+   "rendaextra",
+   "cursosgratuitos",
+   "educacao",
+   "capacitacao"
+  ],
+  "arte": {
+   "titulo": "4 cursos grátis no IFRS"
+  },
+  "fonte": "PEBSP",
+  "link": "https://www.pebsp.com/ifrs-abre-4-cursos-gratuitos-e-100-a-distancia-na-area-de-educacao-dcs/",
+  "materia": "IFRS abre 4 cursos gratuitos e 100% a distância na área de educação",
+  "imagens": [
+   "img/076.jpg"
+  ]
  }
 ]
