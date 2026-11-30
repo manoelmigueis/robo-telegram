@@ -2428,5 +2428,26 @@
   "imagens": [
    "img/076.jpg"
   ]
+ },
+ {
+  "id": "077-vagas-home-office",
+  "tipo": "lista",
+  "titulo": "💻 Vagas home office e novos cargos abertos",
+  "corpo": "<p>Trabalhar de casa ou garantir um novo cargo pode estar mais perto do que você imagina.</p><br/><b>1.</b> Vagas home office para a área administrativa.<br/><b>2.</b> Oportunidade remota para assistente administrativo.<br/><b>3.</b> Vaga comercial para atuar de qualquer lugar.<br/><b>4.</b> Oportunidades presenciais na área de logística.<br/><b>5.</b> Cargos voltados para comercialização de drones agrícolas.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Atualize seu currículo e destaque suas experiências antes de enviar para as vagas.</p></details><br/><p>Salve este post ou envie para quem busca uma vaga.</p>",
+  "tags": [
+   "rendaextra",
+   "vagas",
+   "homeoffice",
+   "emprego"
+  ],
+  "arte": {
+   "titulo": "Vagas home office abertas"
+  },
+  "fonte": "Tribuna de Jundiaí",
+  "link": "https://tribunadejundiai.com.br/economia/empregos/vagas-emprego-jundiai-regiao-3/",
+  "materia": "Vagas de emprego em Jundiaí e região oferecem salário de R$ 2,1 mil e home office",
+  "imagens": [
+   "img/077.jpg"
+  ]
  }
 ]
