@@ -960,5 +960,19 @@
     "imagens": [
       "img/062.png"
     ]
+  },
+  {
+    "id": "063-supermarket-vocabulario-para",
+    "tipo": "palavra",
+    "titulo": "🛒 Supermarket: vocabulário para fazer compras no mercado",
+    "corpo": "<p>Vai fazer compras no supermercado e quer saber o nome das coisas em inglês? Veja termos essenciais para o seu dia a dia:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Grocery cart.</td><td>Carrinho de compras.</td></tr><tr><td>✅ Shopping basket.</td><td>Cesta de compras.</td></tr><tr><td>✅ Checkout lane.</td><td>Caixa do supermercado.</td></tr><tr><td>✅ Receipt.</td><td>Recibo ou comprovante.</td></tr><tr><td>✅ Aisle.</td><td>Corredor do mercado.</td></tr><tr><td>✅ Scale.</td><td>Balança.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que vai morar fora!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles"
+    ],
+    "imagens": [
+      "img/063.png"
+    ]
   }
 ]
