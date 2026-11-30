@@ -451,7 +451,8 @@
     "pc:cmx2yepdu000xl80719zt9wlp",
     "pp:handsome-man-luxury-suite-ai-portrait-prompt",
     "pc:cmx2yd0d2000tl807njrmava4",
-    "pp:golden-hour-alpine-valley-travel-portrait"
+    "pp:golden-hour-alpine-valley-travel-portrait",
+    "pc:cmx2ybmy7000pl80782tk5gu9"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -467,7 +468,7 @@
     "inicio": "2026-11-30T11:40:27+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 56,
     "msg": ""
