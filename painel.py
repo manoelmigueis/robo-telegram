@@ -377,10 +377,11 @@ def postar_agora(pid: int):
     p = banco.post(pid) or erro("Post não existe.", 404)
     if p["status"] in ("postado", "publicando"):
         return {"ok": True, "msg": "Esse post já foi para o canal."}
-    n = postador.publicar_seguro(pid, conferir=p["origem"] != "manual")
+    # você mandou postar: vai mesmo que a promoção tenha acabado (o link continua com a tag)
+    n = postador.publicar_seguro(pid, conferir=p["origem"] != "manual", forcar=True)
     if not n:
         p = banco.post(pid)
-        erro("Não foi: " + ("a promoção acabou na Amazon." if p["status"] == "expirou" else (p.get("erro") or "")))
+        erro("Não foi: " + (p.get("erro") or "nenhum canal recebeu."))
     return {"ok": True, "msg": f"Postado em {n} canal(is)."}
 
 

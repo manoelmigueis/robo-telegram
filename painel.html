@@ -1054,10 +1054,17 @@ function itemPost(p, botoes) {
   const [st, cor] = STATUS[p.status] || [p.status, ""];
   return `<div class="item">${capa(p)}<div class="corpo">
     <div class="tit">${esc(p.titulo || "(sem título)")}</div>${resumoLivro(p)}
-    <div class="meta"><span class="badge">${tipo}</span><span class="badge ${cor}">${esc(st)}</span>${p.agendado_para ? `<span>🕐 ${dataBR(p.agendado_para)}</span>` : ""}${p.expira_horas ? `<span>apaga em ${p.expira_horas}h</span>` : ""}</div>
+    <div class="meta"><span class="badge">${tipo}</span><span class="badge ${cor}">${esc(st)}</span>${linkAmazon(p)}${p.agendado_para ? `<span>🕐 ${dataBR(p.agendado_para)}</span>` : ""}${p.expira_horas ? `<span>apaga em ${p.expira_horas}h</span>` : ""}</div>
     ${p.status === "revisar" && p.dados && p.dados.motivo_revisao ? `<div class="erro">🔎 Segurado: ${esc(p.dados.motivo_revisao)}</div>` : ""}
     ${p.erro ? `<div class="erro">${esc(p.erro)}</div>` : ""}
     ${botoes ? `<div class="botoes">${botoes}</div>` : ""}</div></div>`;
+}
+// página do livro/oferta na Amazon (com a tag de afiliado)
+function linkAmazon(p) {
+  const d = p.dados || {}, asin = d.asin || p.asin;
+  if (!asin || p.origem === "manual") return "";
+  const url = d.link && d.link.includes("amazon.") ? d.link : `https://www.amazon.com.br/dp/${asin}?tag=manoeljuniorm-20`;
+  return `<a class="badge azul" href="${esc(url)}" target="_blank" rel="noopener">🔗 ver na Amazon</a>`;
 }
 const vazio = (t) => `<div class="vazio">${t}</div>`;
 const acoesPost = (p) => `<button class="btn peq" onclick="agora(${p.id})">${ico("foguete")}Postar agora</button><button class="btn peq perigo" onclick="cancelar(${p.id})">Cancelar</button>`;
@@ -1097,7 +1104,8 @@ function render() {
   const rev = d.revisar || [];
   $("card_revisar").classList.toggle("oculto", !rev.length); $("c_revisar").textContent = rev.length || "";
   $("lista_revisar").innerHTML = rev.map(p => itemPost(p, `<button class="btn pri peq" onclick="aprovar(${p.id})">Aprovar</button><button class="btn peq perigo" onclick="cancelar(${p.id})">Recusar</button>`)).join("");
-  $("lista_historico").innerHTML = d.historico.map(p => itemPost(p)).join("") || vazio("Nada ainda.");
+  $("lista_historico").innerHTML = d.historico.map(p => itemPost(p, ["expirou", "erro"].includes(p.status) && p.origem !== "manual"
+    ? `<button class="btn peq" onclick="agora(${p.id})">${ico("foguete")}Postar mesmo assim</button>` : "")).join("") || vazio("Nada ainda.");
 
   renderLotes(); renderDesempenho(d.desempenho);
   $("c_noar").textContent = d.no_ar.length || ""; $("c_noar_mais").textContent = d.no_ar.length || "";

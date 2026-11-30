@@ -295,9 +295,10 @@ def proxima_hora():
     return next((h for h in todos if h > hora), todos[0] if todos else "")
 
 
-def publicar(pid, conferir=True, so_canais=None, so_gratis=False):
+def publicar(pid, conferir=True, so_canais=None, so_gratis=False, forcar=False):
     """Publica o post nos canais dele (ou só em so_canais). Devolve quantos receberam.
-    so_gratis: livro que saiu do grátis volta para o fim da fila em vez de ser postado."""
+    so_gratis: livro que saiu do grátis volta para o fim da fila em vez de ser postado.
+    forcar: você mandou postar pelo painel: posta mesmo se a conferência na Amazon falhar."""
     p = banco.post(pid)
     if not p or p["status"] in ("postado", "cancelado"):
         return 0
@@ -312,7 +313,7 @@ def publicar(pid, conferir=True, so_canais=None, so_gratis=False):
             p["legenda"] = escritor.legenda(p["dados"])
             p["botoes"] = [escritor.botao(p["dados"])]
             banco.mudar_post(pid, legenda=p["legenda"], botoes=p["botoes"], dados=p["dados"])
-        elif not ok:
+        elif not ok and not forcar:
             banco.mudar_post(pid, status="expirou")
             return 0
         if p["origem"] == "oferta":
@@ -538,9 +539,9 @@ def garimpar_em_segundo_plano():
 _publicando = threading.Lock()  # nunca dois "publicar" ao mesmo tempo (evita post duplicado)
 
 
-def publicar_seguro(pid, conferir=True, so_canais=None, so_gratis=False):
+def publicar_seguro(pid, conferir=True, so_canais=None, so_gratis=False, forcar=False):
     with _publicando:
-        return publicar(pid, conferir, so_canais, so_gratis)
+        return publicar(pid, conferir, so_canais, so_gratis, forcar)
 
 
 def em_paralelo(funcao, *args):
