@@ -460,10 +460,10 @@
   "garimpo": {
     "inicio": "2026-11-30T11:40:27+00:00",
     "fim": null,
-    "fase": "buscando",
+    "fase": "escrevendo",
     "feitos": 0,
-    "meta": 0,
-    "achados": 0,
+    "meta": 12,
+    "achados": 56,
     "msg": ""
   }
 }
