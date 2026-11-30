@@ -198,7 +198,7 @@ def resumo():
         "postados": banco.sql("SELECT COUNT(*) n FROM posts WHERE status='postado'", um=True)["n"],
         "canais": canais_com_tipo(),
         "agendados": banco.posts(status=("agendado",)),
-        "fila": banco.posts(status=("fila",)),
+        "fila": banco.posts(status=("fila",), limite=200),
         "revisar": banco.posts(status=("revisar",)),
         "historico": [p for p in banco.posts(limite=60) if p["status"] not in ("fila", "agendado", "revisar")],
         "no_ar": banco.envios_no_ar(),

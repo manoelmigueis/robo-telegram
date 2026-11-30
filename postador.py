@@ -414,12 +414,10 @@ def proximo_automatico(canais_lista=None):
     """Escolhe o próximo da fila: livro, ou às vezes uma oferta (nunca duas seguidas).
     Com canais_lista, só vale post que vai para algum desses canais."""
     segurar_sensiveis()
+    # livro antigo não é descartado: continua na fila e é conferido na Amazon na hora de postar
     fila = banco.posts(status=("fila",))
-    vencimento = (datetime.now(banco.FUSO) - timedelta(days=2)).strftime("%Y-%m-%d")
-    for p in fila:
-        if p["criado"] < vencimento and p["origem"] != "manual":
-            banco.mudar_post(p["id"], status="expirou")
-    fila = [p for p in fila if p["criado"] >= vencimento or p["origem"] == "manual"]
+    # escrito por você vem na ordem em que entrou; livro e oferta do garimpo, o mais novo primeiro
+    fila.sort(key=lambda p: (0, p["id"]) if p["origem"] == "manual" else (1, -p["id"]))
     if canais_lista is not None:
         fila = [p for p in fila if alvos_do_post(p, canais_lista)]
     livros = [p for p in fila if p["origem"] in ("livro", "manual")]

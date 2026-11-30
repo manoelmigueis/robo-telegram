@@ -125,13 +125,14 @@ def _abrir(p):
     return p
 
 
-def posts(status=None, limite=200):
+def posts(status=None, limite=None):
     if status:
+        limite = limite or 5000  # a fila inteira: livro antigo não some mais sozinho
         marcas = ",".join("?" * len(status))
         linhas = sql(f"SELECT * FROM posts WHERE status IN ({marcas}) ORDER BY "
                      "COALESCE(agendado_para, criado), id LIMIT ?", (*status, limite))
     else:
-        linhas = sql("SELECT * FROM posts ORDER BY id DESC LIMIT ?", (limite,))
+        linhas = sql("SELECT * FROM posts ORDER BY id DESC LIMIT ?", (limite or 200,))
     return [_abrir(p) for p in linhas]
 
 
