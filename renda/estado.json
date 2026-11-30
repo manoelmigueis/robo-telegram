@@ -63,7 +63,8 @@
     "067-cursos-gratis-python",
     "068-passos-sebrae-para",
     "069-google-tem-vagas",
-    "070-usp-abre-mil"
+    "070-usp-abre-mil",
+    "071-ifsc-abre-vagas"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -107,8 +108,8 @@
     "atento abre vagas de emprego em salvador e feira de santana oportunidades aceita",
     "ifrs abre 4 cursos gratuitos e 100 a distância na área de educação"
   ],
-  "contador": 64,
-  "ultimo": "2026-11-30T12:00:50+00:00",
+  "contador": 65,
+  "ultimo": "2026-11-30T16:00:59+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -176,7 +177,8 @@
     "067-cursos-gratis-python": "2026-11-29T12:00:52+00:00",
     "068-passos-sebrae-para": "2026-11-29T16:00:52+00:00",
     "069-google-tem-vagas": "2026-11-29T23:00:59+00:00",
-    "070-usp-abre-mil": "2026-11-30T12:00:50+00:00"
+    "070-usp-abre-mil": "2026-11-30T12:00:50+00:00",
+    "071-ifsc-abre-vagas": "2026-11-30T16:00:59+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -346,6 +348,9 @@
     ],
     "070-usp-abre-mil": [
       8953
+    ],
+    "071-ifsc-abre-vagas": [
+      8956
     ]
   },
   "reais": [
