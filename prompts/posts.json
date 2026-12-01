@@ -4377,5 +4377,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmx4j5ir00005i8085o2plv8h",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A detailed character study of [character], illustrated in the style of 19th-century scientific journals, [outfit], [pose], full-body anatomical proportions, delicate ink linework, hand-painted watercolor, natural pigments, detailed costume studies, magnified accessory sketches, fine leader lines, handwritten annotations in sepia ink, elegant scientific plate composition, antique scholarly aesthetic, clean white background</pre><p>💡 Troque a palavra [character] pelo que você quer desenhar, e [outfit] e [pose] pelas roupas e posição.</p><p>🖼 Imagem de exemplo: prompts.chat</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
+ },
+ {
+  "id": "261201-3-crie-uma-colagem-romntica-esti",
+  "tipo": "prompt",
+  "titulo": "💖 Crie uma colagem romântica estilo revista",
+  "prompt": "A creative romantic digital photo collage featuring a woman in a peacock green frock. The main subject is a full-body cutout placed slightly left, turned back and smiling over her shoulder, wearing a peacock green embellished rich frock. Behind and around her is a semi-circular collage of multiple black-and-white portrait shots of the same woman, each in different expressions and poses, arranged in curved segments. The background is a soft light grey textured surface with a minimal aesthetic. Decorative elements include pink butterflies, a floral daisy near the center, red heart balloons, and cute love-themed stickers Handwritten-style text elements like ‚Queen of Beauty,‛ ‚I Love you,‛ and ‚Capture the moment‛ are scattered around. A small heartbeat line with a heart icon is included. Soft shadows, smooth cutout blending, high-end Photoshop manipulation, romantic mood, pastel tones. No anatomy errors.",
+  "prompt_en": "A creative romantic digital photo collage featuring a woman in a peacock green frock. The main subject is a full-body cutout placed slightly left, turned back and smiling over her shoulder, wearing a peacock green embellished rich frock. Behind and around her is a semi-circular collage of multiple black-and-white portrait shots of the same woman, each in different expressions and poses, arranged in curved segments. The background is a soft light grey textured surface with a minimal aesthetic. Decorative elements include pink butterflies, a floral daisy near the center, red heart balloons, and cute love-themed stickers Handwritten-style text elements like ‚Queen of Beauty,‛ ‚I Love you,‛ and ‚Capture the moment‛ are scattered around. A small heartbeat line with a heart icon is included. Soft shadows, smooth cutout blending, high-end Photoshop manipulation, romantic mood, pastel tones. No anatomy errors.",
+  "dica": "Troque \"peacock green frock\" pela cor e roupa que você quiser na foto.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "colagem",
+   "romantico",
+   "retrato",
+   "pastel"
+  ],
+  "imagens": [
+   "img/261201-3-crie-uma-colagem-romntica-esti.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/def22f7b-9bc1-4162-99d7-86012b5d2feb.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/green-gown-woman-scrapbook-collage-photo/",
+  "autor": "",
+  "chave": "pp:green-gown-woman-scrapbook-collage-photo",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A creative romantic digital photo collage featuring a woman in a peacock green frock. The main subject is a full-body cutout placed slightly left, turned back and smiling over her shoulder, wearing a peacock green embellished rich frock. Behind and around her is a semi-circular collage of multiple black-and-white portrait shots of the same woman, each in different expressions and poses, arranged in curved segments. The background is a soft light grey textured surface with a minimal aesthetic. Decorative elements include pink butterflies, a floral daisy near the center, red heart balloons, and cute love-themed stickers Handwritten-style text elements like ‚Queen of Beauty,‛ ‚I Love you,‛ and ‚Capture the moment‛ are scattered around. A small heartbeat line with a heart icon is included. Soft shadows, smooth cutout blending, high-end Photoshop manipulation, romantic mood, pastel tones. No anatomy errors.</pre><p>💡 Troque &quot;peacock green frock&quot; pela cor e roupa que você quiser na foto.</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
  }
 ]
