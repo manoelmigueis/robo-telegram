@@ -484,7 +484,8 @@
     "pp:green-gown-woman-scrapbook-collage-photo",
     "pc:cmx4eab870009l308yg9z2qtj",
     "pp:cute-doodle-hug-woman-portrait",
-    "pp:splash-frame-mountain-explorer-portrait"
+    "pp:splash-frame-mountain-explorer-portrait",
+    "pp:man-with-futuristic-sunglasses-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -500,7 +501,7 @@
     "inicio": "2026-12-01T11:40:27+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 53,
     "msg": ""
