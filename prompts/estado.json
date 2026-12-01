@@ -469,7 +469,8 @@
     "pp:all-black-formal-wear-male-portrait",
     "pp:cute-3d-boy-guitar-illustration",
     "pp:thoughtful-man-pencil-sketch",
-    "pp:man-closed-eyes-red-lighting-portrait"
+    "pp:man-closed-eyes-red-lighting-portrait",
+    "pp:red-tee-white-cap-girl-image-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -485,7 +486,7 @@
     "inicio": "2026-12-01T00:21:14+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 52,
     "msg": ""
