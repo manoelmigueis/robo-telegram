@@ -470,7 +470,8 @@
     "pp:cute-3d-boy-guitar-illustration",
     "pp:thoughtful-man-pencil-sketch",
     "pp:man-closed-eyes-red-lighting-portrait",
-    "pp:red-tee-white-cap-girl-image-prompt"
+    "pp:red-tee-white-cap-girl-image-prompt",
+    "pp:streetwear-woman-manga-background"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -486,7 +487,7 @@
     "inicio": "2026-12-01T00:21:14+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 52,
     "msg": ""
