@@ -974,5 +974,20 @@
     "imagens": [
       "img/063.png"
     ]
+  },
+  {
+    "id": "064-sports-and-hobbies",
+    "tipo": "lista",
+    "titulo": "⚽ Sports and hobbies: esportes e passatempos em inglês",
+    "corpo": "<p>Gosta de praticar esportes ou falar sobre seus hobbies favoritos em inglês? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Soccer</td><td>Futebol</td></tr><tr><td>Basketball</td><td>Basquete</td></tr><tr><td>Swimming</td><td>Natação</td></tr><tr><td>Running</td><td>Corrida</td></tr><tr><td>Cycling</td><td>Ciclismo</td></tr><tr><td>Tennis</td><td>Tênis</td></tr><tr><td>Yoga</td><td>Ioga</td></tr><tr><td>Reading</td><td>Leitura</td></tr></table><details><summary>👀 Como dizer que você gosta de um esporte?</summary><p>Para falar o que você pratica, os americanos dizem <b>I like to play soccer</b> ou <b>I go running</b> de forma bem natural.</p></details><p>🔁 Mande para aquele amigo que ama esportes.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "esportes"
+    ],
+    "imagens": [
+      "img/064.png"
+    ]
   }
 ]
