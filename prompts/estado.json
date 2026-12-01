@@ -479,7 +479,8 @@
     "pp:premium-gray-suit-man-portrait",
     "pp:stylish-man-riding-dark-horse-portrait",
     "pp:3d-chibi-boy-quote-photo",
-    "pp:confident-man-walking-rooftop-portrait"
+    "pp:confident-man-walking-rooftop-portrait",
+    "pc:cmx4j5ir00005i8085o2plv8h"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -495,7 +496,7 @@
     "inicio": "2026-12-01T11:40:27+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 53,
     "msg": ""
