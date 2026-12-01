@@ -989,5 +989,20 @@
     "imagens": [
       "img/064.png"
     ]
+  },
+  {
+    "id": "065-coffee-shop-frases",
+    "tipo": "lista",
+    "titulo": "☕ Coffee shop: frases e vocabulário para a cafeteria em inglês",
+    "corpo": "<p>Vai pedir um café fora e quer garantir a bebida certa em inglês sem travar? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Coffee shop</td><td>Cafeteria</td></tr><tr><td>Barista</td><td>Atendente de cafeteria</td></tr><tr><td>Iced coffee</td><td>Café gelado</td></tr><tr><td>Milk</td><td>Leite</td></tr><tr><td>Sugar</td><td>Açúcar</td></tr><tr><td>Cup</td><td>Xícara / Copo</td></tr><tr><td>To go</td><td>Para viagem</td></tr><tr><td>Pastry</td><td>Folhado / Doce</td></tr></table><details><summary>👀 Como pedir um café para viagem?</summary><p>Para pedir um café para levar, os americanos dizem <b>Can I get a large coffee to go, please?</b> de forma bem natural.</p></details><p>🔁 Mande para aquele amigo que ama café e quer aprender inglês.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "viagem"
+    ],
+    "imagens": [
+      "img/065.png"
+    ]
   }
 ]
