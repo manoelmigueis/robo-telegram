@@ -475,7 +475,8 @@
     "pp:3-panel-vintage-cowboy-fashion",
     "pp:side-profile-handsome-man-portrait",
     "lk:45f966108f76f0",
-    "pp:bw-palm-shadow-man-portrait"
+    "pp:bw-palm-shadow-man-portrait",
+    "pp:premium-gray-suit-man-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -491,7 +492,7 @@
     "inicio": "2026-12-01T00:21:14+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 52,
     "msg": ""
