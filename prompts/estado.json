@@ -483,7 +483,8 @@
     "pc:cmx4j5ir00005i8085o2plv8h",
     "pp:green-gown-woman-scrapbook-collage-photo",
     "pc:cmx4eab870009l308yg9z2qtj",
-    "pp:cute-doodle-hug-woman-portrait"
+    "pp:cute-doodle-hug-woman-portrait",
+    "pp:splash-frame-mountain-explorer-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -499,7 +500,7 @@
     "inicio": "2026-12-01T11:40:27+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 53,
     "msg": ""
