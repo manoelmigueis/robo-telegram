@@ -489,7 +489,8 @@
     "pp:man-reading-book-botanical-garden-portrait",
     "pp:dramatic-sunset-rooftop-contemplative-portrait",
     "pp:dramatic-blue-smoke-background-man-portrait",
-    "pp:happy-woman-birthday-celebration-portrait"
+    "pp:happy-woman-birthday-celebration-portrait",
+    "pp:magazine-cover-couple-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -505,7 +506,7 @@
     "inicio": "2026-12-01T11:40:27+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 53,
     "msg": ""
