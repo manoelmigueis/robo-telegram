@@ -486,7 +486,8 @@
     "pp:cute-doodle-hug-woman-portrait",
     "pp:splash-frame-mountain-explorer-portrait",
     "pp:man-with-futuristic-sunglasses-portrait",
-    "pp:man-reading-book-botanical-garden-portrait"
+    "pp:man-reading-book-botanical-garden-portrait",
+    "pp:dramatic-sunset-rooftop-contemplative-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -502,7 +503,7 @@
     "inicio": "2026-12-01T11:40:27+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 8,
+    "feitos": 9,
     "meta": 12,
     "achados": 53,
     "msg": ""
