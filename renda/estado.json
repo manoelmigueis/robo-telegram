@@ -67,7 +67,8 @@
     "071-ifsc-abre-vagas",
     "072-caminhos-sebrae-para",
     "073-mec-oferece-cursos",
-    "074-cursos-gratis-python"
+    "074-cursos-gratis-python",
+    "075-atento-abre-vagas"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -117,8 +118,8 @@
     "pbh oferece cursos gratuitos e online para empreendedores ampliarem vendas",
     "instituto federal tem mais de 40 cursos de extensão ead gratuitos"
   ],
-  "contador": 68,
-  "ultimo": "2026-12-01T19:01:11+00:00",
+  "contador": 69,
+  "ultimo": "2026-12-01T23:00:46+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -190,7 +191,8 @@
     "071-ifsc-abre-vagas": "2026-11-30T16:00:59+00:00",
     "072-caminhos-sebrae-para": "2026-11-30T23:00:51+00:00",
     "073-mec-oferece-cursos": "2026-12-01T12:01:02+00:00",
-    "074-cursos-gratis-python": "2026-12-01T16:00:57+00:00"
+    "074-cursos-gratis-python": "2026-12-01T16:00:57+00:00",
+    "075-atento-abre-vagas": "2026-12-01T23:00:46+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -372,6 +374,9 @@
     ],
     "074-cursos-gratis-python": [
       8970
+    ],
+    "075-atento-abre-vagas": [
+      8982
     ]
   },
   "reais": [
