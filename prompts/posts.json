@@ -4427,5 +4427,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmx4eab870009l308yg9z2qtj",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic food photograph of a steaming bowl of smooth red lentil soup on a rustic wooden kitchen table on a winter afternoon, seen from a 45-degree angle. The soup is a velvety warm orange, finished with a swirl of melted butter infused with red pepper flakes, a pinch of dried mint and a few drops of olive oil glistening on the surface. Thin wisps of steam rise from the bowl. The bowl is a hand-thrown ceramic bowl with a matte cream glaze and a slightly uneven rim, standing on a folded linen napkin in faded blue.\n\nAround it: two lemon wedges on a small plate, a wooden board with a torn round of crusty bread with a golden, sesame-sprinkled crust and a soft open crumb, a vintage spoon resting beside the bowl, a small glass of black tea in a tulip-shaped glass on a saucer, and a few red lentils scattered loosely on the table.\n\nSoft cool daylight comes from a window on the left and meets the warm color of the soup; gentle shadows fall to the right. In the softly blurred background, a frosted window pane and the hint of a bare winter branch outside.\n\n50 mm lens, f/2.8, the soup surface and the butter swirl tack-sharp, the bread and tea glass slightly soft. Natural colors, cozy and nourishing winter mood, editorial cookbook style. No people, no hands, no faces, no readable text, labels or logos. Landscape 4:3.</pre><p>💡 Troque &quot;red lentil soup&quot; pelo prato que quiser, como &quot;pumpkin soup&quot; ou &quot;onion soup&quot;.</p><p>🖼 Imagem de exemplo: prompts.chat</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
+ },
+ {
+  "id": "261201-5-crie-uma-foto-com-um-monstrinh",
+  "tipo": "prompt",
+  "titulo": "🤍 Crie uma foto com um monstrinho fofo te abraçando",
+  "prompt": "A cute minimalist portrait of a uploaded beautiful woman sitting casually on the floor in a clean studio setting with a light grey background. She wears an oversized dark charcoal hoodie, cream straight-leg pants, white socks, and chunky white sneakers. Relaxed seated pose with crossed legs, one eye slightly closed in a playful wink and a soft natural smile. Behind her, a large black-and-white doodle character hugs her from behind, wrapping its cartoon arms around her shoulders and gently squeezing her cheek.",
+  "prompt_en": "A cute minimalist portrait of a uploaded beautiful woman sitting casually on the floor in a clean studio setting with a light grey background. She wears an oversized dark charcoal hoodie, cream straight-leg pants, white socks, and chunky white sneakers. Relaxed seated pose with crossed legs, one eye slightly closed in a playful wink and a soft natural smile. Behind her, a large black-and-white doodle character hugs her from behind, wrapping its cartoon arms around her shoulders and gently squeezing her cheek.",
+  "dica": "Mande sua foto junto com o prompt e troque \"woman\" por \"man\" se quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "minimalista",
+   "monstro",
+   "estudio"
+  ],
+  "imagens": [
+   "img/261201-5-crie-uma-foto-com-um-monstrinh.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/f99d5839-ea52-4392-9909-f0402c351271.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/cute-doodle-hug-woman-portrait/",
+  "autor": "",
+  "chave": "pp:cute-doodle-hug-woman-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A cute minimalist portrait of a uploaded beautiful woman sitting casually on the floor in a clean studio setting with a light grey background. She wears an oversized dark charcoal hoodie, cream straight-leg pants, white socks, and chunky white sneakers. Relaxed seated pose with crossed legs, one eye slightly closed in a playful wink and a soft natural smile. Behind her, a large black-and-white doodle character hugs her from behind, wrapping its cartoon arms around her shoulders and gently squeezing her cheek.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;woman&quot; por &quot;man&quot; se quiser.</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
  }
 ]
