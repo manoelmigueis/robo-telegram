@@ -4277,5 +4277,30 @@
   "autor": "",
   "chave": "lk:45f966108f76f0",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>red race car, in the style of sam spratt, historical illustrations, old masters, genndy tartakovsky, soggy, masaccio, monochromatic realism --ar 63:128 --stylize 750 --v 6</pre><p>💡 Troque &quot;red race car&quot; pelo veículo ou objeto que você quiser.</p><p>🖼 Imagem de exemplo: prompthero.com</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
+ },
+ {
+  "id": "261130-11-crie-um-retrato-de-moda-em-pre",
+  "tipo": "prompt",
+  "titulo": "🖤 Crie um retrato de moda em preto e branco com seu rosto",
+  "prompt": "Black and white editorial fashion photograph of a uploaded man, standing leaning against a rough textured concrete wall with small square windows, wearing a dark oversized linen button-up shirt with rolled sleeves, loose wide-leg dark pants, white chunky sneakers, holding round sunglasses in one hand, other hand in pocket, relaxed confident pose, strong natural sunlight casting sharp diagonal shadows and palm tree shadows on the wall, cinematic moody aesthetic, high contrast monochrome, full body shot, shot on Leica M11, 35mm lens, shallow depth of field, ultra-detailed, sharp facial details, grainy film texture.",
+  "prompt_en": "Black and white editorial fashion photograph of a uploaded man, standing leaning against a rough textured concrete wall with small square windows, wearing a dark oversized linen button-up shirt with rolled sleeves, loose wide-leg dark pants, white chunky sneakers, holding round sunglasses in one hand, other hand in pocket, relaxed confident pose, strong natural sunlight casting sharp diagonal shadows and palm tree shadows on the wall, cinematic moody aesthetic, high contrast monochrome, full body shot, shot on Leica M11, 35mm lens, shallow depth of field, ultra-detailed, sharp facial details, grainy film texture.",
+  "dica": "Mande sua foto junto com o prompt e troque \"dark oversized linen button-up shirt\" pela roupa que quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "moda",
+   "editorial",
+   "monocromatico",
+   "estilo"
+  ],
+  "imagens": [
+   "img/261130-11-crie-um-retrato-de-moda-em-pre.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/c08be200-c725-451c-8f67-82024af05faa.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/bw-palm-shadow-man-portrait/",
+  "autor": "",
+  "chave": "pp:bw-palm-shadow-man-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Black and white editorial fashion photograph of a uploaded man, standing leaning against a rough textured concrete wall with small square windows, wearing a dark oversized linen button-up shirt with rolled sleeves, loose wide-leg dark pants, white chunky sneakers, holding round sunglasses in one hand, other hand in pocket, relaxed confident pose, strong natural sunlight casting sharp diagonal shadows and palm tree shadows on the wall, cinematic moody aesthetic, high contrast monochrome, full body shot, shot on Leica M11, 35mm lens, shallow depth of field, ultra-detailed, sharp facial details, grainy film texture.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;dark oversized linen button-up shirt&quot; pela roupa que quiser.</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
  }
 ]
