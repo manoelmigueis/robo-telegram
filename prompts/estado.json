@@ -465,7 +465,8 @@
     "pp:peaceful-man-sleeping-yellow-flowers-portrait",
     "pp:classic-gentleman-wood-panel-background",
     "pp:miniature-crying-woman-cutting-onion",
-    "pp:boss-lady-black-suit-walking-prompt"
+    "pp:boss-lady-black-suit-walking-prompt",
+    "pp:all-black-formal-wear-male-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -481,7 +482,7 @@
     "inicio": "2026-12-01T00:21:14+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 52,
     "msg": ""
