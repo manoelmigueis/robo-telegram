@@ -4552,5 +4552,30 @@
   "autor": "",
   "chave": "pp:dramatic-sunset-rooftop-contemplative-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Generate a photorealistic image of the person from the attached photo. Preserve exact facial likeness.\nThe person stands calmly on a rooftop edge overlooking a city, head bowed down with eyes cast downward in quiet contemplation, both hands tucked into trousers pockets. Wearing a loose white button-up shirt unbuttoned at the chest with sleeves rolled to the forearms, fabric appearing slightly damp with fine glistening droplets, paired with dark loose trousers. Natural length wavy tousled hair falling over forehead and face. Background is a sprawling modern cityscape under a dramatic sunset sky filled with vivid fiery orange and deep red clouds, brilliant glowing sun low behind the figure casting intense warm golden-orange rim light outlining hair, shoulders and clothing edges. Soft diffused warm light gently illuminates the front of the figure, subtle luminous particles floating in the air. Atmosphere of serene solitude and quiet melancholy. Shot on Sony A7 IV, 85mm f/1.4 GM lens, cinematic warm color grading, high contrast, hyper-realistic fine detail, 8K resolution, natural skin texture, realistic fabric texture and dampness, photorealistic quality.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;white button-up shirt&quot; pela roupa que você quiser</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
+ },
+ {
+  "id": "261201-10-crie-um-retrato-de-moda-dramti",
+  "tipo": "prompt",
+  "titulo": "🖤 Crie um retrato de moda dramático com luz azul e fumaça",
+  "prompt": "Cinematic low-angle portrait of uploaded man, seated on a [dark wooden vintage chair] with legs crossed, one ankle resting on his knee, hands relaxed on the armrests, [confident, intense gaze to the right side]. He wears a [black textured wool overcoat over a black ribbed turtleneck, black wide-leg trousers, and polished black leather lace-up boots].\nA single narrow beam of [cool blue] spotlight falls from above, cutting through thick, swirling volumetric [blue-tinted smoke] that billows around the chair and across the floor. Background is [deep pitch black]. Floor is [dark reflective stone / checkered tile] with a faint sheen and low-lying fog.\nMoody, dramatic, high-contrast chiaroscuro lighting, [monochrome black outfit against electric blue tones], sharp focus on the subject, shallow depth of field, fine fabric and leather texture detail, ultra-realistic, shot on [85mm lens, f/2.0], editorial fashion photography, 8K.\nNegative Prompt: blurry, overexposed, flat lighting, bright background, cartoon, illustration, extra fingers, distorted hands, deformed face, text, watermark, low resolution",
+  "prompt_en": "Cinematic low-angle portrait of uploaded man, seated on a [dark wooden vintage chair] with legs crossed, one ankle resting on his knee, hands relaxed on the armrests, [confident, intense gaze to the right side]. He wears a [black textured wool overcoat over a black ribbed turtleneck, black wide-leg trousers, and polished black leather lace-up boots].\nA single narrow beam of [cool blue] spotlight falls from above, cutting through thick, swirling volumetric [blue-tinted smoke] that billows around the chair and across the floor. Background is [deep pitch black]. Floor is [dark reflective stone / checkered tile] with a faint sheen and low-lying fog.\nMoody, dramatic, high-contrast chiaroscuro lighting, [monochrome black outfit against electric blue tones], sharp focus on the subject, shallow depth of field, fine fabric and leather texture detail, ultra-realistic, shot on [85mm lens, f/2.0], editorial fashion photography, 8K.\nNegative Prompt: blurry, overexposed, flat lighting, bright background, cartoon, illustration, extra fingers, distorted hands, deformed face, text, watermark, low resolution",
+  "dica": "Mande sua foto junto com o prompt e troque cool blue pela cor de luz que você quiser",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "moda",
+   "fotorrealista",
+   "estudio"
+  ],
+  "imagens": [
+   "img/261201-10-crie-um-retrato-de-moda-dramti.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/c5e43578-57bc-4cfa-9559-dca9eb82884b.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/dramatic-blue-smoke-background-man-portrait/",
+  "autor": "",
+  "chave": "pp:dramatic-blue-smoke-background-man-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Cinematic low-angle portrait of uploaded man, seated on a [dark wooden vintage chair] with legs crossed, one ankle resting on his knee, hands relaxed on the armrests, [confident, intense gaze to the right side]. He wears a [black textured wool overcoat over a black ribbed turtleneck, black wide-leg trousers, and polished black leather lace-up boots].\nA single narrow beam of [cool blue] spotlight falls from above, cutting through thick, swirling volumetric [blue-tinted smoke] that billows around the chair and across the floor. Background is [deep pitch black]. Floor is [dark reflective stone / checkered tile] with a faint sheen and low-lying fog.\nMoody, dramatic, high-contrast chiaroscuro lighting, [monochrome black outfit against electric blue tones], sharp focus on the subject, shallow depth of field, fine fabric and leather texture detail, ultra-realistic, shot on [85mm lens, f/2.0], editorial fashion photography, 8K.\nNegative Prompt: blurry, overexposed, flat lighting, bright background, cartoon, illustration, extra fingers, distorted hands, deformed face, text, watermark, low resolution</pre><p>💡 Mande sua foto junto com o prompt e troque cool blue pela cor de luz que você quiser</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
  }
 ]
