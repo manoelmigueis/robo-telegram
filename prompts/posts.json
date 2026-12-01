@@ -4252,5 +4252,30 @@
   "autor": "",
   "chave": "pp:side-profile-handsome-man-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create an ultra-realistic, high-detail cinematic studio portrait of a handsome man in a left-facing side profile, with a strong, well-defined face, natural skin texture, and natural hair with neatly styled. He wears a plain black crew-neck T-shirt. His expression is calm, serious, and confident, with his eyes looking straight ahead toward the left side of the frame.\nComposition &amp; Pose: Tight side-profile portrait, framed from the upper chest to the top of the head. The subject is positioned slightly to the right of center, facing left, with his head held naturally upright. Preserve realistic facial proportions, fine skin pores, and individual hair strands.\nBackground: A seamless studio backdrop featuring a dramatic vertical deep-blue-to-light-blue gradient, transitioning from deep, vivid blue at the top to a glowing, fiery electric blue in the middle and soft, luminous light blue near the bottom. The background is smooth, clean, and minimal, with no visible objects or distractions.\nLighting: Dramatic cinematic studio lighting with warm orange illumination from the front-left, softly illuminating the face and highlighting the nose, cheekbone. A powerful red-orange rim light from behind outlines the hair, ear, neck, and shoulder, creating a glowing separation from the background. Deep shadows on the far side of the face add contrast and dimension while preserving natural skin detail.\nPhotography &amp; Technical Details: Professional editorial portrait photography, eye-level camera angle, 85mm portrait lens, f/1.8 aperture, shallow depth of field, razor-sharp facial details, realistic skin pores, rich blacks, vibrant color tones, high dynamic range, cinematic color grading, dramatic contrast, 8K resolution, photorealistic quality, vertical 4:5 aspect ratio.\nNegative Prompt: No identity change, no distorted facial features, no asymmetrical eyes, no unnatural skin smoothing, no plastic skin, no blurry details, no anatomy errors, no extra accessories, no background objects, no text, no logo, no watermark.</pre><p>💡 Troque &quot;handsome man&quot; por outra descrição para mudar a pessoa.</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
+ },
+ {
+  "id": "261130-10-crie-uma-ilustrao-artstica-de-",
+  "tipo": "prompt",
+  "titulo": "🏎️ Crie uma ilustração artística de carro de corrida",
+  "prompt": "red race car, in the style of sam spratt, historical illustrations, old masters, genndy tartakovsky, soggy, masaccio, monochromatic realism --ar 63:128 --stylize 750 --v 6",
+  "prompt_en": "red race car, in the style of sam spratt, historical illustrations, old masters, genndy tartakovsky, soggy, masaccio, monochromatic realism --ar 63:128 --stylize 750 --v 6",
+  "dica": "Troque \"red race car\" pelo veículo ou objeto que você quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "carro",
+   "ilustracao",
+   "retro",
+   "monocromatico"
+  ],
+  "imagens": [
+   "img/261130-10-crie-uma-ilustrao-artstica-de-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.prompthero.com/luqvns7twvdbtnmwlaesatvjuqmr/1080.webp",
+  "fonte": "prompthero.com",
+  "url": "https://prompthero.com/prompt/01b47dfdc90-midjourney-6-red-race-car-in-the-style-of-sam-spratt-historical-illustrations-old-masters-genndy-tartakovsky-soggy-masaccio-monochromatic-realism-ar",
+  "autor": "",
+  "chave": "lk:45f966108f76f0",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>red race car, in the style of sam spratt, historical illustrations, old masters, genndy tartakovsky, soggy, masaccio, monochromatic realism --ar 63:128 --stylize 750 --v 6</pre><p>💡 Troque &quot;red race car&quot; pelo veículo ou objeto que você quiser.</p><p>🖼 Imagem de exemplo: prompthero.com</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
  }
 ]

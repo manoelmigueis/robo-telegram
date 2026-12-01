@@ -473,7 +473,8 @@
     "pp:red-tee-white-cap-girl-image-prompt",
     "pp:streetwear-woman-manga-background",
     "pp:3-panel-vintage-cowboy-fashion",
-    "pp:side-profile-handsome-man-portrait"
+    "pp:side-profile-handsome-man-portrait",
+    "lk:45f966108f76f0"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -489,7 +490,7 @@
     "inicio": "2026-12-01T00:21:14+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 9,
+    "feitos": 10,
     "meta": 12,
     "achados": 52,
     "msg": ""
