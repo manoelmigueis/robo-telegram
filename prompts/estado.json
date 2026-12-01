@@ -468,7 +468,8 @@
     "pp:boss-lady-black-suit-walking-prompt",
     "pp:all-black-formal-wear-male-portrait",
     "pp:cute-3d-boy-guitar-illustration",
-    "pp:thoughtful-man-pencil-sketch"
+    "pp:thoughtful-man-pencil-sketch",
+    "pp:man-closed-eyes-red-lighting-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -484,7 +485,7 @@
     "inicio": "2026-12-01T00:21:14+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 52,
     "msg": ""
