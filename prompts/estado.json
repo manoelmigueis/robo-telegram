@@ -478,7 +478,8 @@
     "pp:bw-palm-shadow-man-portrait",
     "pp:premium-gray-suit-man-portrait",
     "pp:stylish-man-riding-dark-horse-portrait",
-    "pp:3d-chibi-boy-quote-photo"
+    "pp:3d-chibi-boy-quote-photo",
+    "pp:confident-man-walking-rooftop-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -494,7 +495,7 @@
     "inicio": "2026-12-01T11:40:27+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 53,
     "msg": ""
