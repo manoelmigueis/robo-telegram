@@ -492,7 +492,8 @@
     "pp:happy-woman-birthday-celebration-portrait",
     "pp:magazine-cover-couple-portrait",
     "pp:neon-line-art-woman-portrait",
-    "pc:cmx5sa3p90005js07lnz4lmf6"
+    "pc:cmx5sa3p90005js07lnz4lmf6",
+    "pp:sci-fi-astronaut-portrait-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -508,7 +509,7 @@
     "inicio": "2026-12-02T09:25:31+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 52,
     "msg": ""
