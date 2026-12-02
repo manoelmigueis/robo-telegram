@@ -2514,5 +2514,26 @@
   "imagens": [
    "img/080.jpg"
   ]
+ },
+ {
+  "id": "081-mais-100-vagas",
+  "tipo": "lista",
+  "titulo": "💻 Mais de 100 vagas abertas para trabalho remoto",
+  "corpo": "<p>Trabalhar de casa sem enfrentar trânsito é o objetivo de muita gente, e uma nova seleção reuniu mais de cem oportunidades abertas em várias áreas.</p><p><b>1.</b> <b>Diversidade de setores:</b> há vagas em programação, ciência de dados, QA, design, financeiro, vendas e administrativo.<br/><b>2.</b> <b>Tecnologia e design:</b> a lista conta com 58 oportunidades na área técnica e 8 posições em design, UX e UI.<br/><b>3.</b> <b>Vendas e relacionamento:</b> empresas como Caju e Sonnenschein buscam profissionais para atendimento comercial e sucesso do cliente.<br/><b>4.</b> <b>Área jurídica:</b> chances em empresas como Jusbrasil e ROIT, além de vaga de estágio em Direito.<br/><b>5.</b> <b>Oportunidades inclusivas:</b> existem posições abertas voltadas para pessoas com deficiência (PCD), como na LWSA e Flash.<br/><b>6.</b> <b>Diferentes níveis:</b> as oportunidades vão desde estágio e cargos juniores até liderança e gestão de operações.</p><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse o site da Remotar para conferir a lista completa de empresas contratando e enviar seu currículo diretamente para a área desejada.</p></details><p>Salve esta dica e compartilhe com quem está buscando trabalho home office!</p>",
+  "tags": [
+   "rendaextra",
+   "homeoffice",
+   "vagas",
+   "emprego"
+  ],
+  "arte": {
+   "titulo": "Mais de 100 vagas de trabalho remoto"
+  },
+  "fonte": "SpaceMoney",
+  "link": "https://www.spacemoney.com.br/carreiras/vagas-trabalho-remoto-remotar/",
+  "materia": "Mais de cem vagas de trabalho remoto nesta terça",
+  "imagens": [
+   "img/081.jpg"
+  ]
  }
 ]
