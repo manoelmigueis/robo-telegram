@@ -2535,5 +2535,26 @@
   "imagens": [
    "img/081.jpg"
   ]
+ },
+ {
+  "id": "082-dicas-sebrae-para",
+  "tipo": "lista",
+  "titulo": "📈 5 dicas do Sebrae para lucrar com as trocas de Natal",
+  "corpo": "Aproveite a temporada de trocas nas lojas para movimentar o seu negócio e conquistar novos clientes.<br/><br/><b>1.</b> Capacite sua equipe para atender bem quem chega para trocar presentes.<br/><b>2.</b> Torne a troca uma experiência rápida e sem burocracia.<br/><b>3.</b> Aposte em vendas cruzadas oferecendo itens complementares.<br/><b>4.</b> Prepare o estoque e organize as vitrines de forma estratégica.<br/><b>5.</b> Faça o cadastro do cliente para ações de vendas futuras.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>O Sebrae oferece cursos gratuitos como 'Qualidade no atendimento ao cliente' e 'Customer Success' para melhorar suas vendas.</p></details><br/>Salve este post ou mande para um amigo empreendedor.",
+  "tags": [
+   "rendaextra",
+   "sebrae",
+   "vendas",
+   "negocios"
+  ],
+  "arte": {
+   "titulo": "5 dicas para lucrar com trocas"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/cultura-empreendedora/trocas-de-natal-5-dicas-para-transformar-o-pos-venda-em-uma-mina-de-ouro/",
+  "materia": "Trocas de Natal: 5 dicas para transformar o pós-venda em uma mina de ouro",
+  "imagens": [
+   "img/082.jpg"
+  ]
  }
 ]
