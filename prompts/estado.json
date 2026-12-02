@@ -510,7 +510,8 @@
     "pp:double-exposure-woman-sunglasses-prompt",
     "pp:girl-drawing-pencil-sketch-prompt",
     "pp:low-angle-flower-field-boy-photo",
-    "pp:men-blue-overcoat-fashion-editorial-photo"
+    "pp:men-blue-overcoat-fashion-editorial-photo",
+    "pp:photorealistic-embroidered-thread-art-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -526,7 +527,7 @@
     "inicio": "2026-12-02T11:40:33+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 49,
     "msg": ""

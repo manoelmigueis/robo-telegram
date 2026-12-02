@@ -4977,5 +4977,30 @@
   "autor": "",
   "chave": "pp:men-blue-overcoat-fashion-editorial-photo",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a premium cinematic fashion campaign featuring the same male model with consistent facial identity, defined eyebrows, natural skin texture and recognizable facial features. Full-body vertical composition. He wears a striking cobalt-blue long double-breasted overcoat over a crisp white crew-neck T-shirt, paired with relaxed black tailored trousers and clean white sneakers.\nHe walks directly toward the camera with one foot forward while both hands naturally hold the lapels of his coat, head down, looking off camera. The coat flows naturally behind him, creating movement and dramatic silhouette.\nBackground is a seamless saturated cobalt-blue studio with a subtle gradient and reflective blue floor. Add oversized elegant typography behind him reading “BORN” in white and “DIFFERENT” in vibrant cyan-blue. Modern luxury fashion campaign design.\nStrong controlled studio lighting, realistic skin texture, precise garment construction, cinematic shadows, premium editorial photography, 85mm lens, subtle motion in fabric, ultra-realistic, vertical 3:4.</pre><p>💡 Troque a cor do casaco &quot;cobalt-blue&quot; ou o texto &quot;BORN DIFFERENT&quot; para personalizar.</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
+ },
+ {
+  "id": "261202-3-transforme-sua-foto-em-um-bord",
+  "tipo": "prompt",
+  "titulo": "🧵 Transforme sua foto em um bordado realista",
+  "prompt": "Create a highly detailed photorealistic 4:5 vertical macro-art portrait of a man recreated entirely as an intricate embroidery and thread artwork on soft off-white fabric. Preserve his recognizable facial identity, hairstyle, facial structure and natural expression. **Use a very tight chest-up crop with the face filling most of the frame. Angle his shoulders, tilt his head slightly toward viewer-left while turning his face distinctly toward viewer-right; his eyes look farther off-camera to viewer-right, not toward the lens. Keep a calm, composed, subtly thoughtful expression with relaxed lips.** The embroidered portrait shows him lying/printed on the fabric, wearing a white shirt with blue, green and red thread detailing around the collar and buttons.",
+  "prompt_en": "Create a highly detailed photorealistic 4:5 vertical macro-art portrait of a man recreated entirely as an intricate embroidery and thread artwork on soft off-white fabric. Preserve his recognizable facial identity, hairstyle, facial structure and natural expression. **Use a very tight chest-up crop with the face filling most of the frame. Angle his shoulders, tilt his head slightly toward viewer-left while turning his face distinctly toward viewer-right; his eyes look farther off-camera to viewer-right, not toward the lens. Keep a calm, composed, subtly thoughtful expression with relaxed lips.** The embroidered portrait shows him lying/printed on the fabric, wearing a white shirt with blue, green and red thread detailing around the collar and buttons.",
+  "dica": "Mande sua foto junto com o prompt e troque \"a man\" por \"a woman\" para versão feminina.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "bordado",
+   "retrato",
+   "tecido",
+   "artesanato"
+  ],
+  "imagens": [
+   "img/261202-3-transforme-sua-foto-em-um-bord.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/24ef4f78-5f96-429c-a399-7eb6af8ae242.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/photorealistic-embroidered-thread-art-portrait/",
+  "autor": "",
+  "chave": "pp:photorealistic-embroidered-thread-art-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a highly detailed photorealistic 4:5 vertical macro-art portrait of a man recreated entirely as an intricate embroidery and thread artwork on soft off-white fabric. Preserve his recognizable facial identity, hairstyle, facial structure and natural expression. **Use a very tight chest-up crop with the face filling most of the frame. Angle his shoulders, tilt his head slightly toward viewer-left while turning his face distinctly toward viewer-right; his eyes look farther off-camera to viewer-right, not toward the lens. Keep a calm, composed, subtly thoughtful expression with relaxed lips.** The embroidered portrait shows him lying/printed on the fabric, wearing a white shirt with blue, green and red thread detailing around the collar and buttons.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;a man&quot; por &quot;a woman&quot; para versão feminina.</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
  }
 ]
