@@ -513,7 +513,8 @@
     "pp:men-blue-overcoat-fashion-editorial-photo",
     "pp:photorealistic-embroidered-thread-art-portrait",
     "pp:low-angle-streetwear-girl-smoke-portrait",
-    "pp:red-gown-manhattan-street-fashion-photo"
+    "pp:red-gown-manhattan-street-fashion-photo",
+    "pp:elegant-couple-night-walk-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -529,7 +530,7 @@
     "inicio": "2026-12-02T11:40:33+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 49,
     "msg": ""
