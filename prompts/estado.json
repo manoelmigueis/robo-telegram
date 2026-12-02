@@ -518,7 +518,8 @@
     "pp:professional-male-dark-suit-portrait",
     "pp:close-up-beauty-portrait-woman-prompt",
     "pp:casual-guy-dressing-room-mirror-photo",
-    "pp:chaotic-action-blockbuster-caricature-poster"
+    "pp:chaotic-action-blockbuster-caricature-poster",
+    "pp:man-monochrome-orange-studio-photography"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -534,7 +535,7 @@
     "inicio": "2026-12-02T11:40:33+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 10,
+    "feitos": 11,
     "meta": 12,
     "achados": 49,
     "msg": ""
