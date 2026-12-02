@@ -499,7 +499,8 @@
     "pp:outdoor-menswear-photography-ai-prompt",
     "pp:casual-couple-beach-selfie-sunset-portrait",
     "pp:black-and-white-thoughtful-man-portrait",
-    "pp:cool-guy-leather-jacket-photography-portrait"
+    "pp:cool-guy-leather-jacket-photography-portrait",
+    "pp:man-floral-embroidered-denim-suit-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -515,7 +516,7 @@
     "inicio": "2026-12-02T09:25:31+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 9,
+    "feitos": 10,
     "meta": 12,
     "achados": 52,
     "msg": ""
