@@ -509,7 +509,8 @@
     "pp:funny-giant-head-tiny-body-caricature",
     "pp:double-exposure-woman-sunglasses-prompt",
     "pp:girl-drawing-pencil-sketch-prompt",
-    "pp:low-angle-flower-field-boy-photo"
+    "pp:low-angle-flower-field-boy-photo",
+    "pp:men-blue-overcoat-fashion-editorial-photo"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -525,7 +526,7 @@
     "inicio": "2026-12-02T11:40:33+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 49,
     "msg": ""
