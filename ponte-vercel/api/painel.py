@@ -234,8 +234,8 @@ def resposta(rid: str):
 # ---------- fazer (no GitHub Actions) ----------
 def guardar_foto(arquivo):
     ext = Path(arquivo.filename or "").suffix.lower()
-    if ext not in (".jpg", ".jpeg", ".png", ".webp"):
-        raise ValueError("A foto precisa ser JPG, PNG ou WEBP.")
+    if ext not in (".jpg", ".jpeg", ".png", ".webp", ".gif", ".mp4", ".mov", ".webm", ".m4v"):
+        raise ValueError("Use foto (JPG, PNG, WEBP), GIF ou vídeo MP4.")
     caminho = f"uploads/{uuid.uuid4().hex}{ext}"
     return caminho, ext
 
@@ -271,9 +271,9 @@ async def fazer(resto: str, request: Request):
                 return JSONResponse({"erro": str(x)}, status_code=400)
             conteudo = await foto.read()
             if len(conteudo) > 10 * 1024 * 1024:
-                return JSONResponse({"erro": "Foto grande demais (máximo 10 MB)."}, status_code=400)
+                return JSONResponse({"erro": "Arquivo grande demais (máximo 4 MB)."}, status_code=400)
             github(f"/repos/{REPO}/contents/{arquivo}", "PUT", {
-                "message": "painel: foto de post", "content": base64.b64encode(conteudo).decode(), "branch": "main"})
+                "message": "painel: mídia de post", "content": base64.b64encode(conteudo).decode(), "branch": "main"})
             campos["foto_url"] = arquivo
         pedido["form"] = campos
     else:

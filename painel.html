@@ -640,8 +640,8 @@ button.chip{font-family:var(--font)}
             <textarea id="texto" aria-label="Texto do post" placeholder="Escreva o post. Selecione um trecho e use B, I, S ou 🔗 para formatar."></textarea>
 
             <div class="linha">
-              <div><label class="rot" for="foto">Foto do computador ou celular</label><input id="foto" type="file" accept="image/*"></div>
-              <div><label class="rot" for="foto_url">ou link da foto</label><input id="foto_url" placeholder="https://...jpg"></div>
+              <div><label class="rot" for="foto">Foto, GIF ou vídeo do computador ou celular</label><input id="foto" type="file" accept="image/*,video/mp4,video/quicktime,video/webm,.gif,.mp4,.mov"><small class="dica" style="display:block;margin-top:4px">Ou copie a imagem e aperte <b>Ctrl+V</b> aqui na página. Até 4 MB.</small></div>
+              <div><label class="rot" for="foto_url">ou link da foto, GIF ou vídeo</label><input id="foto_url" placeholder="https://...jpg ou .mp4"></div>
             </div>
             <div class="linha">
               <div><label class="rot" for="botao_texto">Texto do botão (opcional)</label><input id="botao_texto" placeholder="🛒 VER OFERTA"></div>
@@ -916,7 +916,8 @@ function previa() {
   const limite = temFoto ? 1024 : 4096, n = visivel(txt);
   $("conta").textContent = `${n} / ${limite}`; $("conta").classList.toggle("passou", n > limite);
   const src = fotoLocal || $("foto_url").value.trim();
-  $("pv_foto").innerHTML = src ? `<img src="${esc(src)}" alt="Foto do post">` : "";
+  const ehVideo = $("foto").files[0] ? $("foto").files[0].type.startsWith("video/") : /\.(mp4|mov|webm|m4v)(\?|$)/i.test(src);
+  $("pv_foto").innerHTML = !src ? "" : ehVideo ? `<video src="${esc(src)}" autoplay muted loop playsinline style="width:100%;display:block"></video>` : `<img src="${esc(src)}" alt="Foto do post">`;
   const bt = $("botao_texto").value.trim();
   const marcado = document.querySelector("#escolha_canais input:checked");
   const canal = marcado && dados ? dados.canais.find(c => String(c.id) === marcado.value) : null;
@@ -938,7 +939,22 @@ function previa() {
   $("aviso_tag").innerHTML = semTag.length ? '<span class="badge perigo">⚠️ Tem link da Amazon sem a sua tag manoeljuniorm-20. Sem ela, a comissão se perde.</span>' : "";
 }
 ["texto", "botao_texto", "botao_url", "foto_url"].forEach(id => $(id).addEventListener("input", previa));
-$("foto").addEventListener("change", () => { if (fotoLocal) URL.revokeObjectURL(fotoLocal); fotoLocal = $("foto").files[0] ? URL.createObjectURL($("foto").files[0]) : ""; previa(); });
+const MAX_MIDIA = 4 * 1024 * 1024;  // a ponte da Vercel não recebe arquivo maior que ~4,5 MB
+$("foto").addEventListener("change", () => {
+  const a = $("foto").files[0];
+  if (a && a.size > MAX_MIDIA) { alert(`Arquivo de ${(a.size / 1048576).toFixed(1).replace(".", ",")} MB. O limite é 4 MB. Diminua o vídeo ou cole o link dele no campo ao lado.`); $("foto").value = ""; }
+  if (fotoLocal) URL.revokeObjectURL(fotoLocal); fotoLocal = $("foto").files[0] ? URL.createObjectURL($("foto").files[0]) : ""; previa();
+});
+// Ctrl+V com imagem, GIF ou vídeo copiado: vira o arquivo do post (texto colado continua indo para o texto)
+document.addEventListener("paste", e => {
+  if (!$("foto").offsetParent) return;  // só na tela de Criar
+  const arq = [...(e.clipboardData && e.clipboardData.files || [])].find(f => /^(image|video)\//.test(f.type));
+  if (!arq) return;
+  e.preventDefault();
+  const dt = new DataTransfer(); dt.items.add(arq);
+  $("foto").files = dt.files; $("foto_url").value = "";
+  $("foto").dispatchEvent(new Event("change"));
+});
 $("escolha_canais").addEventListener("change", previa);
 
 document.querySelectorAll(".ferramentas [data-marca]").forEach(b => b.onclick = () => envolver(b.dataset.marca, b.dataset.marca));
@@ -1042,7 +1058,7 @@ function limpar(semPerguntar) {
 // ---------- listas ----------
 const STATUS = { fila: ["na fila", "azul"], agendado: ["agendado", "azul"], postado: ["postado", "ok"], cancelado: ["cancelado", ""],
   expirou: ["promoção acabou", "aviso"], erro: ["erro", "perigo"], publicando: ["postando", "aviso"], revisar: ["esperando aprovação", "aviso"] };
-function capa(p) { return p.foto && p.foto.startsWith("http") ? `<img class="capa" src="${esc(p.foto)}" alt="" loading="lazy">` : `<div class="capa">${ico(p.origem === "oferta" ? "carrinho" : p.origem === "livro" ? "folha" : "criar")}</div>`; }
+function capa(p) { return p.foto && p.foto.startsWith("http") && !/\.(mp4|mov|webm|m4v)(\?|$)/i.test(p.foto) ? `<img class="capa" src="${esc(p.foto)}" alt="" loading="lazy">` : `<div class="capa">${ico(p.origem === "oferta" ? "carrinho" : p.origem === "livro" ? "folha" : "criar")}</div>`; }
 // Do que o livro trata: o resumo que a IA escreveu para o post (ou a descrição da Amazon).
 function resumoLivro(p) {
   if (p.origem !== "livro") return "";

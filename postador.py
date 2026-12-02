@@ -83,8 +83,25 @@ def avisar(texto):
             print(f"[aviso] {e}")
 
 
+# vídeo e GIF: o file_id guardado leva "video:" ou "gif:" na frente, para mandar pelo método certo
+MIDIA = {"foto": ("sendPhoto", "photo"), "video": ("sendVideo", "video"), "gif": ("sendAnimation", "animation")}
+
+
+def tipo_midia(foto):
+    """Diz se a mídia do post é foto, vídeo ou GIF, e devolve (tipo, valor sem o prefixo)."""
+    for t in ("video", "gif"):
+        if foto.startswith(t + ":"):
+            return t, foto[len(t) + 1:]
+    ext = foto.split("?")[0].lower().rsplit(".", 1)[-1] if "." in foto else ""
+    if ext in ("mp4", "mov", "webm", "m4v"):
+        return "video", foto
+    if ext == "gif":
+        return "gif", foto
+    return "foto", foto
+
+
 def enviar(chat, p, teclado=None):
-    """Manda um post para um chat. Devolve (message_id, file_id da foto ou None)."""
+    """Manda um post para um chat. Devolve (message_id, file_id da mídia ou None)."""
     extra = {"parse_mode": "HTML"}
     if teclado:
         extra["reply_markup"] = teclado
@@ -93,16 +110,23 @@ def enviar(chat, p, teclado=None):
     foto = p.get("foto") or ""
     if foto:
         try:
-            if foto.startswith("uploads/"):
-                with open(PASTA / foto, "rb") as f:
-                    r = tg("sendPhoto", arquivos={"photo": f}, chat_id=chat, caption=p["legenda"], **extra)
+            tipo, valor = tipo_midia(foto)
+            metodo, campo = MIDIA[tipo]
+            if tipo == "video":
+                extra["supports_streaming"] = True
+            if valor.startswith("uploads/"):
+                with open(PASTA / valor, "rb") as f:
+                    r = tg(metodo, arquivos={campo: f}, chat_id=chat, caption=p["legenda"], **extra)
             else:
-                r = tg("sendPhoto", chat_id=chat, photo=foto, caption=p["legenda"], **extra)
-            return r["message_id"], r["photo"][-1]["file_id"]
+                r = tg(metodo, chat_id=chat, caption=p["legenda"], **{campo: valor}, **extra)
+            if tipo == "foto":
+                return r["message_id"], r["photo"][-1]["file_id"]
+            m = r.get(campo) or r.get("document") or {}
+            return r["message_id"], (f"{tipo}:{m['file_id']}" if m.get("file_id") else None)
         except RuntimeError as e:
             if "caption is too long" in str(e):
                 raise
-            print(f"[foto] {e}. Mando sem foto.")
+            print(f"[mídia] {e}. Mando sem a foto/vídeo.")
     if p.get("origem") in ("livro", "oferta"):
         extra["link_preview_options"] = {"is_disabled": True}
     r = tg("sendMessage", chat_id=chat, text=p["legenda"], **extra)

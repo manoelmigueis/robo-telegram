@@ -255,6 +255,9 @@ def crescimento(dias: int = 30):
     return metricas.crescimento(max(1, min(dias, 365)))
 
 
+EXT_MIDIA = (".jpg", ".jpeg", ".png", ".webp", ".gif", ".mp4", ".mov", ".webm", ".m4v")
+
+
 @app.post("/api/posts")
 async def criar_post(
     texto: str = Form(""), foto_url: str = Form(""), foto: UploadFile | None = File(None),
@@ -268,8 +271,8 @@ async def criar_post(
     caminho = ""
     if foto and foto.filename:
         ext = Path(foto.filename).suffix.lower()
-        if ext not in (".jpg", ".jpeg", ".png", ".webp"):
-            erro("A foto precisa ser JPG, PNG ou WEBP.")
+        if ext not in EXT_MIDIA:
+            erro("Use foto (JPG, PNG, WEBP), GIF ou vídeo MP4.")
         caminho = f"uploads/{uuid.uuid4().hex}{ext}"
         (PASTA / caminho).write_bytes(await foto.read())
     elif foto_url.strip():
@@ -277,7 +280,7 @@ async def criar_post(
     limite = 1024 if caminho else 4096
     if visivel(legenda) > limite:
         erro(f"Texto grande demais: {visivel(legenda)} caracteres. "
-             + ("Com foto, o Telegram aceita 1024." if caminho else "O Telegram aceita 4096."))
+             + ("Com foto ou vídeo, o Telegram aceita 1024." if caminho else "O Telegram aceita 4096."))
     botoes = []
     if botao_texto.strip() and botao_url.strip():
         if not botao_url.startswith(("http://", "https://", "tg://")):
