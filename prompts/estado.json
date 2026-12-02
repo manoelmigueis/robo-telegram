@@ -514,7 +514,8 @@
     "pp:photorealistic-embroidered-thread-art-portrait",
     "pp:low-angle-streetwear-girl-smoke-portrait",
     "pp:red-gown-manhattan-street-fashion-photo",
-    "pp:elegant-couple-night-walk-prompt"
+    "pp:elegant-couple-night-walk-prompt",
+    "pp:professional-male-dark-suit-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -530,7 +531,7 @@
     "inicio": "2026-12-02T11:40:33+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 49,
     "msg": ""
