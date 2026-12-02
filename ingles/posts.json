@@ -1033,5 +1033,20 @@
     "imagens": [
       "img/067.png"
     ]
+  },
+  {
+    "id": "068-hotel-stay-frases",
+    "tipo": "lista",
+    "titulo": "🏨 Hotel stay: frases e vocabulário para o hotel em inglês",
+    "corpo": "<p>Vai viajar e precisa fazer o check-in ou pedir algo na recepção do hotel em inglês? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Front desk</td><td>Recepção</td></tr><tr><td>Key card</td><td>Cartão-chave / Chave do quarto</td></tr><tr><td>Single room</td><td>Quarto de solteiro</td></tr><tr><td>Double room</td><td>Quarto de casal</td></tr><tr><td>Towels</td><td>Toalhas</td></tr><tr><td>Breakfast</td><td>Café da manhã</td></tr><tr><td>Wi-Fi password</td><td>Senha do Wi-Fi</td></tr><tr><td>Checkout time</td><td>Horário de saída</td></tr></table><details><summary>👀 Como pedir a senha do Wi-Fi na recepção?</summary><p>Para perguntar sobre a internet ao chegar, os americanos dizem <b>What is the Wi-Fi password, please?</b> de forma bem natural.</p></details><p>🔁 Mande para aquele amigo que vai viajar em breve.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "viagem",
+      "vocabulario"
+    ],
+    "imagens": [
+      "img/068.png"
+    ]
   }
 ]
