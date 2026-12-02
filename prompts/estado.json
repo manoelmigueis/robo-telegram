@@ -490,7 +490,8 @@
     "pp:dramatic-sunset-rooftop-contemplative-portrait",
     "pp:dramatic-blue-smoke-background-man-portrait",
     "pp:happy-woman-birthday-celebration-portrait",
-    "pp:magazine-cover-couple-portrait"
+    "pp:magazine-cover-couple-portrait",
+    "pp:neon-line-art-woman-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -506,7 +507,7 @@
     "inicio": "2026-12-02T09:25:31+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 52,
     "msg": ""
