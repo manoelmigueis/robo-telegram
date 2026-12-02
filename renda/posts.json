@@ -2556,5 +2556,26 @@
   "imagens": [
    "img/082.jpg"
   ]
+ },
+ {
+  "id": "083-como-transformar-hobby",
+  "tipo": "lista",
+  "titulo": "📈 Como transformar um hobby do campo em um negócio com o Sebrae",
+  "corpo": "<b>Transformar conhecimento e paixão em uma fonte de renda exige planejamento e apoio correto. Veja lições práticas do Sebrae para criar seu próprio negócio:</b><br/><br/><b>1.</b> Identifique interesses e memórias pessoais que possam virar um produto ou serviço único.<br/><b>2.</b> Busque orientação no Sebrae logo no início para estruturar custos, estrutura e precificação.<br/><b>3.</b> Crie experiências presenciais ou serviços que envolvam os clientes e gerem receita extra.<br/><b>4.</b> Reinvista parte do lucro na melhoria da propriedade, dos equipamentos ou do atendimento.<br/><b>5.</b> Faça parcerias locais para reduzir custos de produção e dar destino sustentável aos resíduos.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse o portal do Sebrae para encontrar centenas de ideias de negócios mapeadas, com orientações completas sobre investimento, estrutura e legislação.</p></details><br/>Salve esta dica ou mande para aquele amigo que quer empreender!",
+  "tags": [
+   "rendaextra",
+   "empreendedorismo",
+   "sebrae",
+   "negocios"
+  ],
+  "arte": {
+   "titulo": "5 passos do Sebrae para criar seu negócio"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/cultura-empreendedora/da-universidade-ao-campo-professora-aposentada-transforma-cultivo-de-baunilhas-em-negocio-de-turismo-de-experiencia/",
+  "materia": "Da universidade ao campo: professora aposentada transforma cultivo de baunilhas em negócio de turismo de experiência",
+  "imagens": [
+   "img/083.jpg"
+  ]
  }
 ]
