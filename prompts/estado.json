@@ -515,7 +515,8 @@
     "pp:low-angle-streetwear-girl-smoke-portrait",
     "pp:red-gown-manhattan-street-fashion-photo",
     "pp:elegant-couple-night-walk-prompt",
-    "pp:professional-male-dark-suit-portrait"
+    "pp:professional-male-dark-suit-portrait",
+    "pp:close-up-beauty-portrait-woman-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -531,7 +532,7 @@
     "inicio": "2026-12-02T11:40:33+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 49,
     "msg": ""
