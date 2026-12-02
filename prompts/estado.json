@@ -501,7 +501,8 @@
     "pp:black-and-white-thoughtful-man-portrait",
     "pp:cool-guy-leather-jacket-photography-portrait",
     "pp:man-floral-embroidered-denim-suit-portrait",
-    "pp:attractive-male-looking-over-sunglasses-prompt"
+    "pp:attractive-male-looking-over-sunglasses-prompt",
+    "pp:tan-suit-black-bowtie-style-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -517,7 +518,7 @@
     "inicio": "2026-12-02T09:25:31+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 52,
     "msg": ""
