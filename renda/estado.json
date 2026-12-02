@@ -69,7 +69,8 @@
     "073-mec-oferece-cursos",
     "074-cursos-gratis-python",
     "075-atento-abre-vagas",
-    "076-ifrs-abre-cursos"
+    "076-ifrs-abre-cursos",
+    "077-vagas-home-office"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -121,8 +122,8 @@
     "mais de cem vagas de trabalho remoto nesta terça",
     "trocas de natal 5 dicas para transformar o pós venda em uma mina de ouro"
   ],
-  "contador": 70,
-  "ultimo": "2026-12-02T12:01:02+00:00",
+  "contador": 71,
+  "ultimo": "2026-12-02T16:00:51+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -196,7 +197,8 @@
     "073-mec-oferece-cursos": "2026-12-01T12:01:02+00:00",
     "074-cursos-gratis-python": "2026-12-01T16:00:57+00:00",
     "075-atento-abre-vagas": "2026-12-01T23:00:46+00:00",
-    "076-ifrs-abre-cursos": "2026-12-02T12:01:02+00:00"
+    "076-ifrs-abre-cursos": "2026-12-02T12:01:02+00:00",
+    "077-vagas-home-office": "2026-12-02T16:00:51+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -384,6 +386,9 @@
     ],
     "076-ifrs-abre-cursos": [
       8985
+    ],
+    "077-vagas-home-office": [
+      8990
     ]
   },
   "reais": [
