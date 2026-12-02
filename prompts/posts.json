@@ -5202,5 +5202,30 @@
   "autor": "",
   "chave": "pp:man-monochrome-orange-studio-photography",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create an ultra-realistic luxury 3D editorial studio portrait of a stylish man relaxing in a glossy sculptural orange lounge chair, surrounded by a vibrant monochromatic orange environment.\nSubject:\nA handsome  man with, neatly styled hair, defined facial features, and a calm confident expression. He is seated casually in a relaxed pose. His right elbow rests on the armrest while his right hand supports the side of his face, while his other arm rests naturally on the opposite side. His legs are comfortably angled forward.\nOutfit:\nHe wears a monochromatic bright orange oversized sweatshirt and matching orange oversized jogger pants, with realistic soft fabric texture, natural folds and wrinkles, ribbed cuffs, and relaxed contemporary streetwear styling. Add clean white chunky sneakers with realistic stitching and subtle sole details.\nEnvironment &amp; Composition:\nA futuristic monochromatic orange studio set with a large glossy orange sculptural rounded lounge chair. Multiple floating and ground-level orange spheres and transparent glass-like bubbles surround the subject at different depths.\nLighting:\nWarm cinematic studio lighting with strong orange ambient illumination, soft key light on the man&#x27;s face, gentle highlights across the glossy chair and spheres, subtle shadows, realistic reflections, and controlled specular highlights. Bright but balanced exposure with a premium commercial advertising aesthetic.\nCamera &amp; Details:\nEye-level camera angle, full-body seated composition, subject centered prominently in the frame, vertical 4:5 aspect ratio, realistic perspective, shallow-to-moderate depth of field, crisp facial details, natural skin pores, realistic hair strands, detailed clothing fibers, glossy reflections, physically accurate materials, subtle floor reflections.\nStyle:\nPhotorealistic, high-end fashion campaign, premium advertising photography, sophisticated 3D set design, vibrant monochromatic orange color palette, cinematic, ultra-detailed, 8K quality, realistic textures, polished professional finish.\nNegative Prompt:\nblurry face, distorted anatomy, extra fingers, extra limbs, malformed hands, unrealistic skin, plastic-looking face, harsh shadows, low resolution, CGI-looking human, watermark, unwanted logos.</pre><p>💡 No prompt, troque &#x27;orange&#x27; por outra cor para mudar o visual.</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
+ },
+ {
+  "id": "261202-12-crie-um-retrato-de-alta-costur",
+  "tipo": "prompt",
+  "titulo": "🖤 Crie um retrato de alta-costura em preto e branco",
+  "prompt": "Elegant black and white portrait of a woman with voluminous wavy hair, chin resting on her hand, pearl drop earrings, beaded black cuff bracelet, sheer dark sleeves, thoughtful gaze upward, dark studio background --ar 9:16",
+  "prompt_en": "Elegant black and white portrait of a woman with voluminous wavy hair, chin resting on her hand, pearl drop earrings, beaded black cuff bracelet, sheer dark sleeves, thoughtful gaze upward, dark studio background --ar 9:16",
+  "dica": "troque \"woman\" por \"man\" se quiser mudar a pessoa",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "pretoebranco",
+   "moda",
+   "estudio"
+  ],
+  "imagens": [
+   "img/261202-12-crie-um-retrato-de-alta-costur.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/c6313280-9063-4f98-ab47-1a4238af0935.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/black-and-white-thoughtful-woman-portrait/",
+  "autor": "",
+  "chave": "pp:black-and-white-thoughtful-woman-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Elegant black and white portrait of a woman with voluminous wavy hair, chin resting on her hand, pearl drop earrings, beaded black cuff bracelet, sheer dark sleeves, thoughtful gaze upward, dark studio background --ar 9:16</pre><p>💡 troque &quot;woman&quot; por &quot;man&quot; se quiser mudar a pessoa</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @chatgpclaudegemini</p>"
  }
 ]
