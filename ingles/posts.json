@@ -1018,5 +1018,20 @@
     "imagens": [
       "img/066.png"
     ]
+  },
+  {
+    "id": "067-the-doctor-vocabulario",
+    "tipo": "palavra",
+    "titulo": "🩺 At the doctor: vocabulário para ir ao médico",
+    "corpo": "<p>Precisa ir a uma consulta médica no exterior e não sabe o que falar? Veja termos essenciais para o seu dia a dia:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Appointment.</td><td>Consulta agendada.</td></tr><tr><td>✅ Waiting room.</td><td>Sala de espera.</td></tr><tr><td>✅ Prescription.</td><td>Receita médica.</td></tr><tr><td>✅ Symptoms.</td><td>Sintomas.</td></tr><tr><td>✅ Blood test.</td><td>Exame de sangue.</td></tr><tr><td>✅ Painkiller.</td><td>Remédio para dor (analgésico).</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que vai morar fora!</p>",
+    "tags": [
+      "ingles",
+      "saude",
+      "vocabulario",
+      "aprenderingles"
+    ],
+    "imagens": [
+      "img/067.png"
+    ]
   }
 ]
