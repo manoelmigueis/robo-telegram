@@ -70,7 +70,8 @@
     "074-cursos-gratis-python",
     "075-atento-abre-vagas",
     "076-ifrs-abre-cursos",
-    "077-vagas-home-office"
+    "077-vagas-home-office",
+    "078-uva-abre-350"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -124,8 +125,8 @@
     "da universidade ao campo professora aposentada transforma cultivo de baunilhas e",
     "senai oferece cursos gratuitos com bolsa de até r 858 pelo programa da petrobras"
   ],
-  "contador": 71,
-  "ultimo": "2026-12-02T19:01:26+00:00",
+  "contador": 72,
+  "ultimo": "2026-12-02T23:00:56+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -200,7 +201,8 @@
     "074-cursos-gratis-python": "2026-12-01T16:00:57+00:00",
     "075-atento-abre-vagas": "2026-12-01T23:00:46+00:00",
     "076-ifrs-abre-cursos": "2026-12-02T12:01:02+00:00",
-    "077-vagas-home-office": "2026-12-02T16:00:51+00:00"
+    "077-vagas-home-office": "2026-12-02T16:00:51+00:00",
+    "078-uva-abre-350": "2026-12-02T23:00:56+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -391,6 +393,9 @@
     ],
     "077-vagas-home-office": [
       8990
+    ],
+    "078-uva-abre-350": [
+      9004
     ]
   },
   "reais": [
