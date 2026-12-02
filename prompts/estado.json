@@ -516,7 +516,8 @@
     "pp:red-gown-manhattan-street-fashion-photo",
     "pp:elegant-couple-night-walk-prompt",
     "pp:professional-male-dark-suit-portrait",
-    "pp:close-up-beauty-portrait-woman-prompt"
+    "pp:close-up-beauty-portrait-woman-prompt",
+    "pp:casual-guy-dressing-room-mirror-photo"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -532,7 +533,7 @@
     "inicio": "2026-12-02T11:40:33+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 8,
+    "feitos": 9,
     "meta": 12,
     "achados": 49,
     "msg": ""
