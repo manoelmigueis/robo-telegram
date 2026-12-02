@@ -1048,5 +1048,20 @@
     "imagens": [
       "img/068.png"
     ]
+  },
+  {
+    "id": "069-kitchen-utensils-utensilios",
+    "tipo": "lista",
+    "titulo": "🍳 Kitchen utensils: utensílios de cozinha em inglês",
+    "corpo": "<p>Vai cozinhar e precisa falar o nome dos utensílios da cozinha em inglês sem travar? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Knife</td><td>Faca</td></tr><tr><td>Fork</td><td>Garfo</td></tr><tr><td>Spoon</td><td>Colher</td></tr><tr><td>Plate</td><td>Prato</td></tr><tr><td>Pan</td><td>Panela</td></tr><tr><td>Cutting board</td><td>Tábua de corte</td></tr><tr><td>Spatula</td><td>Espátula</td></tr><tr><td>Peel</td><td>Descascador</td></tr></table><details><summary>👀 Como pedir uma faca em inglês?</summary><p>Para pedir algo na cozinha, os americanos dizem <b>Can you pass me the knife, please?</b> de forma bem natural.</p></details><p>🔁 Mande para aquele amigo que gosta de cozinhar.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "cozinha"
+    ],
+    "imagens": [
+      "img/069.png"
+    ]
   }
 ]
