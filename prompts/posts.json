@@ -5427,5 +5427,30 @@
   "autor": "",
   "chave": "pp:front-facing-navy-suit-corporate-headshot",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Use the uploaded photo only as the strict facial identity reference. Preserve the exact recognizable face, facial proportions, skin tone, hairstyle/hairline, beard pattern(if present), eye shape, nose, lips, jawline, and natural features. Do not beautify, reshape, de-age, or alter the identity.\nCreate a hyper-realistic professional corporate headshot, framed from the upper chest upward, with the subject perfectly centered and facing directly toward the camera. Keep the head straight, shoulders level, posture upright, and expression calm and approachable with a very subtle natural smile. Dress the subject in a tailored dark navy business suit, crisp white dress shirt, and textured navy tie with a simple silver tie clip. Use a clean seamless pure white background with no distractions.\nUse soft, even professional studio lighting from the front with gentle fill light, natural skin tones, subtle facial dimension, minimal shadows, and realistic skin texture. Keep the facial details extremely sharp and zoom-safe. Eye-level camera, 85mm portrait lens, natural perspective, symmetrical passport-style composition, premium LinkedIn/executive portrait aesthetic, photorealistic, ultra-detailed, 8K quality. Avoid plastic skin, excessive retouching, harsh shadows, distorted facial features, text, logos, or watermark.</pre><p>💡 Mande sua foto junto com o prompt e mude &quot;dark navy business suit&quot; para outra cor se preferir.</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261202-9-crie-uma-foto-cinematogrfica-n",
+  "tipo": "prompt",
+  "titulo": "⛰️ Crie uma foto cinematográfica nas montanhas com seu rosto",
+  "prompt": "Create a 8K hyper-realistic, cinematic mid-chest upward portrait photo of a confident young man in Andorra, Europe, standing near an old stone archway with a mountain view and soft morning golden hour light.\nPose: New stylish modeling position – three-quarter profile, arms crossed closely, shoulders slightly turned toward camera, head tilted slightly up, eyes looking directly at the lens with calm confidence and presence. Subtle smile or neutral hero expression.\nFace: Keep the exact same face from the uploaded photo – no edits or alterations. Maintain crystal-clear facial details, lifelike skin texture, clean natural tone, and realistic lighting.\nAccessory: Add matte black sunglasses – sleek, professional look, faint sunlight reflection only.\nOutfit: Oversized navy, maroon, and white patterned shirt, slightly open collar, fabric catching soft light; realistic folds and texture.\nBackground: Ancient stone arch with ivy vines and mountain horizon visible through the arch. Slight breeze moving the shirt fabric.",
+  "prompt_en": "Create a 8K hyper-realistic, cinematic mid-chest upward portrait photo of a confident young man in Andorra, Europe, standing near an old stone archway with a mountain view and soft morning golden hour light.\nPose: New stylish modeling position – three-quarter profile, arms crossed closely, shoulders slightly turned toward camera, head tilted slightly up, eyes looking directly at the lens with calm confidence and presence. Subtle smile or neutral hero expression.\nFace: Keep the exact same face from the uploaded photo – no edits or alterations. Maintain crystal-clear facial details, lifelike skin texture, clean natural tone, and realistic lighting.\nAccessory: Add matte black sunglasses – sleek, professional look, faint sunlight reflection only.\nOutfit: Oversized navy, maroon, and white patterned shirt, slightly open collar, fabric catching soft light; realistic folds and texture.\nBackground: Ancient stone arch with ivy vines and mountain horizon visible through the arch. Slight breeze moving the shirt fabric.",
+  "dica": "Mande sua foto junto com o prompt e troque \"navy, maroon, and white patterned shirt\" pelas cores da sua camisa.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "fotorealista",
+   "montanha",
+   "estilo"
+  ],
+  "imagens": [
+   "img/261202-9-crie-uma-foto-cinematogrfica-n.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/be16d3fe-10d4-4c9a-96b7-f2e3a6ce5191.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/arched-frame-striped-shirt/",
+  "autor": "",
+  "chave": "pp:arched-frame-striped-shirt",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a 8K hyper-realistic, cinematic mid-chest upward portrait photo of a confident young man in Andorra, Europe, standing near an old stone archway with a mountain view and soft morning golden hour light.\nPose: New stylish modeling position – three-quarter profile, arms crossed closely, shoulders slightly turned toward camera, head tilted slightly up, eyes looking directly at the lens with calm confidence and presence. Subtle smile or neutral hero expression.\nFace: Keep the exact same face from the uploaded photo – no edits or alterations. Maintain crystal-clear facial details, lifelike skin texture, clean natural tone, and realistic lighting.\nAccessory: Add matte black sunglasses – sleek, professional look, faint sunlight reflection only.\nOutfit: Oversized navy, maroon, and white patterned shirt, slightly open collar, fabric catching soft light; realistic folds and texture.\nBackground: Ancient stone arch with ivy vines and mountain horizon visible through the arch. Slight breeze moving the shirt fabric.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;navy, maroon, and white patterned shirt&quot; pelas cores da sua camisa.</p><p>🖼 Imagem de exemplo: PromptPlum</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]

@@ -532,7 +532,8 @@
     "pp:luxury-lifestyle-man-private-jet-portrait",
     "pp:aesthetic-blue-glowing-outline-doodles-mirror-selfie-prompt",
     "pp:bw-city-skyline-reflection-portrait",
-    "pp:front-facing-navy-suit-corporate-headshot"
+    "pp:front-facing-navy-suit-corporate-headshot",
+    "pp:arched-frame-striped-shirt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -548,7 +549,7 @@
     "inicio": "2026-12-03T01:50:55+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 8,
+    "feitos": 9,
     "meta": 12,
     "achados": 50,
     "msg": ""
