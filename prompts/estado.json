@@ -550,7 +550,8 @@
     "pc:cmx7bazio000dif080dprqi0a",
     "pp:black-and-white-amber-glasses-male-portrait",
     "pp:giant-smoke-shadow-man-photo",
-    "pc:cmx7e4jkq0001lb07txrsionc"
+    "pc:cmx7e4jkq0001lb07txrsionc",
+    "pp:man-journaling-green-meadow-photo"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -566,7 +567,7 @@
     "inicio": "2026-12-03T11:40:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 48,
     "msg": ""
