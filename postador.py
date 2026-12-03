@@ -100,6 +100,30 @@ def tipo_midia(foto):
     return "foto", foto
 
 
+def tipo_post(p):
+    """post (texto com foto), artigo (mensagem rica) ou enquete."""
+    return (p.get("dados") or {}).get("tipo") or "post"
+
+
+def mensagem_rica(p, legenda=None):
+    """O artigo no formato do Telegram (InputRichMessage) e o arquivo da capa, se ela veio do computador."""
+    html_ = legenda if legenda is not None else p["legenda"]
+    capa = (p.get("dados") or {}).get("capa") or ""
+    rica, arquivos = {"html": html_}, None
+    if capa:
+        tipo, valor = tipo_midia(capa)
+        tag = "video" if tipo in ("video", "gif") else "img"
+        if valor.startswith("uploads/") and (PASTA / valor).exists():
+            ref = "video" if tag == "video" else "photo"
+            rica["media"] = [{"id": "capa", "media": {"type": ref, "media": "attach://capa"}}]
+            arquivos = {"capa": open(PASTA / valor, "rb")}
+            src = f"tg://{ref}?id=capa"
+        else:
+            src = valor
+        rica["html"] = (f'<video src="{src}"></video>' if tag == "video" else f'<img src="{src}"/>') + html_
+    return rica, arquivos
+
+
 def enviar(chat, p, teclado=None):
     """Manda um post para um chat. Devolve (message_id, file_id da mídia ou None)."""
     extra = {"parse_mode": "HTML"}
@@ -107,6 +131,20 @@ def enviar(chat, p, teclado=None):
         extra["reply_markup"] = teclado
     elif p["botoes"]:
         extra["reply_markup"] = {"inline_keyboard": p["botoes"]}
+    tipo = tipo_post(p)
+    if tipo == "enquete":
+        extra.pop("parse_mode")
+        r = tg("sendPoll", chat_id=chat, **p["dados"]["enquete"], **extra)
+        return r["message_id"], None
+    if tipo == "artigo":
+        extra.pop("parse_mode")
+        rica, arquivos = mensagem_rica(p)
+        try:
+            r = tg("sendRichMessage", arquivos=arquivos, chat_id=chat, rich_message=rica, **extra)
+        finally:
+            for f in (arquivos or {}).values():
+                f.close()
+        return r["message_id"], None
     foto = p.get("foto") or ""
     if foto:
         try:
@@ -207,8 +245,18 @@ def editar_envio(e, p, canal):
     criar_convites(p)
     legenda, botoes = metricas.links_rastreados(p, canal, legenda_do_canal(p, canal), p["botoes"])
     teclado = {"inline_keyboard": botoes or []}
+    tipo = tipo_post(p)
+    if tipo == "enquete":
+        raise RuntimeError("enquete já enviada não muda. Apague e crie outra.")
     try:
-        if p.get("foto"):
+        if tipo == "artigo":
+            rica, arquivos = mensagem_rica(p, legenda)
+            if arquivos:  # a capa já está no canal: na edição ela fica como está
+                for f in arquivos.values():
+                    f.close()
+                raise RuntimeError("artigo com capa do computador não muda depois de enviado. Apague e crie outro.")
+            tg("editMessageText", chat_id=e["chat"], message_id=int(e["message_id"]), rich_message=rica, reply_markup=teclado)
+        elif p.get("foto"):
             tg("editMessageCaption", chat_id=e["chat"], message_id=int(e["message_id"]), caption=legenda,
                parse_mode="HTML", reply_markup=teclado)
         else:
@@ -266,6 +314,11 @@ def legenda_do_canal(p, canal):
     tags = " ".join(t if t.startswith("#") else "#" + t for t in (canal.get("tags") or "").split() if t.strip("#"))
     if escritor.estrangeiro(p.get("dados") or {}):
         tags = ""  # livro em outro idioma: as tags do canal são em português, ficam de fora
+    tipo = tipo_post(p)
+    if tipo == "enquete":
+        return legenda
+    if tipo == "artigo":
+        return legenda + (f"<p>{tags}</p>" if tags and len(legenda) + len(tags) + 7 <= 32768 else "")
     limite = 1024 if p.get("foto") else 4096
     if tags and len(legenda) + len(tags) + 2 <= limite:
         legenda = legenda.rstrip() + ("\n\n" if "\n#" not in legenda[-300:] else " ") + tags

@@ -133,10 +133,21 @@ def lotes():
             else [nomes.get(c, f"canal {c}") for c in (p["canais"] or [])],
             "no_ar": len(no_ar),
             "convite": bool((p["dados"] or {}).get("convites")), "entraram": entradas.get(p["id"], 0),
+            **_tipo_lista(p),
         })
         if len(saida) >= 40:
             break
     return saida
+
+
+def _tipo_lista(p):
+    """Artigo e enquete vão com o conteúdo original, para o painel reaproveitar sem estragar."""
+    tipo = postador.tipo_post(p)
+    if tipo == "artigo":
+        return {"tipo": tipo, "html": p["legenda"], "capa": (p["dados"] or {}).get("capa", "")}
+    if tipo == "enquete":
+        return {"tipo": tipo, "enquete": p["dados"]["enquete"]}
+    return {"tipo": tipo}
 
 
 def anuncios_antigos(ja=()):
@@ -156,7 +167,8 @@ def anuncios_antigos(ja=()):
                       "botao_texto": botao.get("text", ""), "botao_url": botao.get("url", ""), "botao_cor": botao.get("style", ""),
                       "foto": p["foto"] if str(p["foto"] or "").startswith("http") else "",
                       "quando": p.get("agendado_para") or p.get("criado"),
-                      "convite": bool((p["dados"] or {}).get("convites")), "entraram": entradas.get(p["id"], 0)})
+                      "convite": bool((p["dados"] or {}).get("convites")), "entraram": entradas.get(p["id"], 0),
+                      **_tipo_lista(p)})
         if len(saida) >= 20:
             break
     return saida
@@ -257,28 +269,95 @@ def crescimento(dias: int = 30):
 
 EXT_MIDIA = (".jpg", ".jpeg", ".png", ".webp", ".gif", ".mp4", ".mov", ".webm", ".m4v")
 
+# Tags da mensagem rica do Telegram (Bot API 10.1, "Rich HTML style"). Qualquer outra é recusada.
+TAGS_ARTIGO = set("""a b strong i em u ins s strike del code mark sub sup tg-spoiler tg-reference tg-emoji tg-time
+tg-math br h1 h2 h3 h4 h5 h6 p pre footer hr ul ol li input blockquote cite aside img video audio tg-document
+figure figcaption tg-map tg-collage tg-slideshow table caption tr th td details summary tg-math-block
+tg-button tg-button-row""".split())
+
+
+def artigo_html(h):
+    """Confere o HTML do artigo antes de guardar: só as tags do Telegram, nada de script nem evento."""
+    h = (h or "").strip()
+    if not re.sub(r"<[^>]+>|\s|&nbsp;", "", h) and not re.search(r"<(img|video|audio|tg-document|tg-map|table|hr)\b", h):
+        erro("Escreva o artigo.")
+    for tag in re.findall(r"</?([a-zA-Z][\w-]*)", h):
+        if tag.lower() not in TAGS_ARTIGO:
+            erro(f"O artigo tem um elemento que o Telegram não aceita: <{tag}>.")
+    if re.search(r"\son\w+\s*=|javascript:", h, re.I):
+        erro("O artigo tem um código que não é permitido.")
+    n = len(html.unescape(re.sub(r"<[^>]+>", "", h)))
+    if n > 32768:
+        erro(f"Artigo grande demais: {n} caracteres. O Telegram aceita 32.768.")
+    if len(re.findall(r"<(img|video|audio|tg-document)\b", h)) > 49:
+        erro("O artigo pode ter no máximo 50 imagens, vídeos, áudios e arquivos.")
+    if len(re.findall(r"<(p|h[1-6]|pre|footer|hr|li|blockquote|aside|img|video|audio|tg-document|tg-map|tr|details|tg-math-block|tg-button-row)\b", h)) > 500:
+        erro("O artigo passou de 500 blocos (parágrafos, itens de lista, linhas de tabela...). Divida em dois.")
+    return h
+
+
+def enquete_valida(texto):
+    """Confere a enquete e devolve os campos do sendPoll."""
+    try:
+        e = json.loads(texto or "{}")
+    except ValueError:
+        erro("Enquete com formato errado.")
+    pergunta = str(e.get("pergunta", "")).strip()
+    if not 1 <= len(pergunta) <= 300:
+        erro("A pergunta precisa ter de 1 a 300 letras.")
+    opcoes = [str(o).strip() for o in e.get("opcoes") or [] if str(o).strip()]
+    if not 1 <= len(opcoes) <= 12:
+        erro("A enquete precisa ter de 1 a 12 opções.")
+    if any(len(o) > 100 for o in opcoes):
+        erro("Cada opção pode ter no máximo 100 letras.")
+    poll = {"question": pergunta, "options": [{"text": o} for o in opcoes],
+            "is_anonymous": True, "allows_multiple_answers": bool(e.get("multipla"))}  # canal só aceita voto anônimo
+    if e.get("quiz"):
+        certas = sorted({int(i) for i in e.get("certas") or [] if 0 <= int(i) < len(opcoes)})
+        if not certas:
+            erro("No modo quiz, marque a resposta certa.")
+        if len(certas) > 1 and not poll["allows_multiple_answers"]:
+            erro("Mais de uma resposta certa só com múltipla escolha ligada.")
+        poll.update(type="quiz", correct_option_ids=certas)
+        explicacao = str(e.get("explicacao", "")).strip()
+        if len(explicacao) > 200:
+            erro("A explicação do quiz pode ter no máximo 200 letras.")
+        if explicacao:
+            poll["explanation"] = explicacao
+    return poll
+
 
 @app.post("/api/posts")
 async def criar_post(
     texto: str = Form(""), foto_url: str = Form(""), foto: UploadFile | None = File(None),
     botao_texto: str = Form(""), botao_url: str = Form(""), botao_cor: str = Form(""), canais: str = Form(""),
     modo: str = Form("agora"), quando: str = Form(""), expira_horas: str = Form(""),
-    saida: str = Form(""), fixar: str = Form(""),
+    saida: str = Form(""), fixar: str = Form(""), tipo: str = Form("post"), enquete: str = Form(""),
 ):
-    legenda = formatar(texto)
-    if not legenda:
-        erro("Escreva o texto do post.")
+    extra_tipo = {}
+    if tipo == "enquete":
+        extra_tipo = {"tipo": "enquete", "enquete": enquete_valida(enquete)}
+        legenda = html.escape(extra_tipo["enquete"]["question"], quote=False)
+    elif tipo == "artigo":
+        legenda = artigo_html(texto)
+        extra_tipo = {"tipo": "artigo"}
+    else:
+        legenda = formatar(texto)
+        if not legenda:
+            erro("Escreva o texto do post.")
     caminho = ""
-    if foto and foto.filename:
+    if foto and foto.filename and tipo != "enquete":
         ext = Path(foto.filename).suffix.lower()
         if ext not in EXT_MIDIA:
             erro("Use foto (JPG, PNG, WEBP), GIF ou vídeo MP4.")
         caminho = f"uploads/{uuid.uuid4().hex}{ext}"
         (PASTA / caminho).write_bytes(await foto.read())
-    elif foto_url.strip():
+    elif foto_url.strip() and tipo != "enquete":
         caminho = foto_url.strip()
+    if tipo == "artigo" and caminho:  # no artigo a foto vira a capa, no topo
+        extra_tipo["capa"], caminho = caminho, ""
     limite = 1024 if caminho else 4096
-    if visivel(legenda) > limite:
+    if tipo == "post" and visivel(legenda) > limite:
         erro(f"Texto grande demais: {visivel(legenda)} caracteres. "
              + ("Com foto ou vídeo, o Telegram aceita 1024." if caminho else "O Telegram aceita 4096."))
     botoes = []
@@ -309,7 +388,13 @@ async def criar_post(
     if saida_em and saida_em <= (agendado or banco.agora()):
         erro("A hora de sair do ar precisa ser depois da hora de entrar.")
     extra = {k: v for k, v in (("saida_em", saida_em), ("fixar", fixar in ("1", "true", "on"))) if v}
-    titulo = re.sub(r"<[^>]+>", "", legenda).split("\n")[0][:80]
+    extra.update(extra_tipo)
+    if tipo == "artigo":
+        linhas = [x.strip() for x in html.unescape(re.sub(r"</(p|h[1-6]|li|pre|blockquote|aside|footer)>|<br>", "\n",
+                                                          legenda)).split("\n")]
+        titulo = next((re.sub(r"<[^>]+>", "", x).strip() for x in linhas if re.sub(r"<[^>]+>", "", x).strip()), "Artigo")[:80]
+    else:
+        titulo = ("📊 " if tipo == "enquete" else "") + re.sub(r"<[^>]+>", "", legenda).split("\n")[0][:80]
     pid = banco.novo_post("manual", legenda, foto=caminho, botoes=botoes, canais_ids=ids,
                           agendado_para=agendado, expira_horas=horas, status=status, titulo=titulo, dados=extra)
     if modo == "agora":
@@ -397,6 +482,17 @@ def _canal_do_envio(e):
 def editar_post(pid: int, dados: dict = Body(...)):
     p = banco.post(pid) or erro("Post não existe.", 404)
     mudar = {}
+    tipo = postador.tipo_post(p)
+    if tipo != "post":  # a lista manda todos os campos: só reclama do que mudou de verdade
+        bt = p["botoes"][0][0] if p["botoes"] and p["botoes"][0] else {}
+        mudou_texto = "texto" in dados and str(dados["texto"]) != para_editor(p["legenda"])
+        mudou_botao = tipo == "enquete" and any(
+            k in dados and str(dados[k] or "") != str(bt.get(c, "")) for k, c in
+            (("botao_texto", "text"), ("botao_url", "url"), ("botao_cor", "style")))
+        if mudou_texto or mudou_botao:
+            erro(f"{'A enquete' if tipo == 'enquete' else 'O texto do artigo'} não muda depois de criado. Apague e crie de novo.")
+        for k in ("texto",) + (("botao_texto", "botao_url", "botao_cor") if tipo == "enquete" else ()):
+            dados.pop(k, None)
     if "texto" in dados:
         legenda = formatar(str(dados["texto"]))
         if not legenda:

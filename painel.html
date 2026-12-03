@@ -307,6 +307,71 @@ button.chip{font-family:var(--font)}
 .tg-hora{text-align:right;font-size:11.5px;color:var(--tg-sub);padding:0 10px 6px}
 .tg-botao.primary{background:#3390ec}.tg-botao.success{background:#31a24c}.tg-botao.danger{background:#e5484d}
 .cores-bt{flex-wrap:wrap;margin-bottom:6px}.cores-bt button{flex:1 1 0;min-width:0;white-space:nowrap}
+.tipo-post{margin-bottom:12px}
+.so-artigo,.so-enquete{display:none}
+body.t-artigo .so-artigo,body.t-enquete .so-enquete{display:block}
+body.t-artigo .so-post,body.t-enquete .so-post,body.t-enquete .nao-enquete{display:none}
+.art-barra{display:flex;gap:4px;flex-wrap:wrap;align-items:center;margin-bottom:6px}
+.art-barra>button,.menu>summary{border:1px solid var(--line);background:var(--glass-2);color:var(--ink);border-radius:10px;height:32px;padding:0 10px;font:600 13px var(--font);cursor:pointer;display:inline-flex;align-items:center;gap:5px;list-style:none}
+.menu>summary::-webkit-details-marker{display:none}
+.menu>summary::after{content:"▾";font-size:10px;opacity:.6}
+.menu{position:relative}
+.menu-lista{position:absolute;z-index:30;top:36px;left:0;min-width:230px;background:var(--glass-3,#fff);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:12px;padding:5px;box-shadow:0 14px 34px -14px rgba(20,40,80,.45);max-height:60vh;overflow:auto}
+.menu-lista button{display:flex;width:100%;align-items:center;gap:10px;border:0;background:transparent;border-radius:8px;padding:7px 9px;font:500 13.5px var(--font);color:var(--ink);cursor:pointer;text-align:left}
+.menu-lista button:hover{background:var(--soft)}
+.menu-lista button .ic{width:22px;text-align:center;font-weight:700}
+.menu-lista button kbd{margin-left:auto;font:500 11.5px var(--font);color:var(--muted)}
+.menu-lista hr{border:0;border-top:1px solid var(--line);margin:4px 2px}
+.art-ed{min-height:260px;max-height:70vh;overflow:auto;border:1px solid var(--line);border-radius:14px;background:var(--glass-2);padding:12px 14px;outline:none;font:400 15px/1.5 -apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink)}
+.art-ed:focus{border-color:#3390ec}
+.art-ed:empty::before{content:"Digite algo...";color:var(--muted)}
+.rico{white-space:normal}
+.rico>*:first-child{margin-top:0}
+.rico h1,.rico h2,.rico h3,.rico h4,.rico h5,.rico h6{margin:.6em 0 .3em;line-height:1.25}
+.rico h1{font-size:1.6em}.rico h2{font-size:1.4em}.rico h3{font-size:1.22em}.rico h4{font-size:1.1em}.rico h5{font-size:1em}.rico h6{font-size:.92em}
+.rico p{margin:.4em 0}
+.rico blockquote{border-left:3px solid #3390ec;margin:.5em 0;padding:.2em .8em;background:rgba(51,144,236,.08);border-radius:0 8px 8px 0}
+.rico aside{margin:.7em 0;padding:.3em 1em;font-size:1.12em;font-style:italic;text-align:center;border-top:1px solid currentColor;border-bottom:1px solid currentColor;opacity:.92}
+.rico cite{display:block;font-size:.85em;opacity:.7;font-style:normal}
+.rico pre{background:rgba(0,0,0,.06);border-radius:8px;padding:8px 10px;white-space:pre-wrap;font:13px/1.4 Consolas,monospace}
+.rico code{font-family:Consolas,monospace;background:rgba(0,0,0,.06);border-radius:4px;padding:0 3px}
+.rico footer{font-size:.82em;opacity:.7;margin:.4em 0}
+.rico hr{border:0;border-top:1px solid rgba(128,128,128,.4);margin:.8em 0}
+.rico mark{background:#ffe066;color:inherit;border-radius:3px}
+.rico tg-spoiler{background:rgba(120,120,120,.55);color:transparent;border-radius:4px;text-shadow:0 0 6px rgba(0,0,0,.4)}
+.rico tg-spoiler:hover,.art-ed tg-spoiler{color:inherit;text-shadow:none;background:rgba(120,120,120,.25)}
+.rico ul,.rico ol{margin:.4em 0;padding-left:1.4em}
+.rico li:has(>input[type=checkbox]){list-style:none;margin-left:-1.3em}
+.rico input[type=checkbox]{display:inline-block;width:auto;height:auto;margin:0 7px 0 0;vertical-align:-2px;accent-color:#3390ec}
+.rico table{border-collapse:collapse;margin:.5em 0;font-size:.92em;max-width:100%}
+.rico th,.rico td{border:1px solid rgba(128,128,128,.45);padding:4px 8px;min-width:30px}
+.rico th{background:rgba(128,128,128,.12)}
+.rico img,.rico video{display:block;max-width:100%;border-radius:8px;margin:.4em 0}
+.rico audio{display:block;width:100%;margin:.4em 0}
+.rico tg-document,.rico tg-map,.rico tg-math-block,.rico tg-button-row{display:block;margin:.5em 0;padding:8px 10px;border-radius:10px;background:rgba(51,144,236,.1)}
+.rico tg-document::before{content:"📎 Arquivo: " attr(src);word-break:break-all;font-size:.85em}
+.rico tg-map::before{content:"📍 Mapa  " attr(lat) ", " attr(long)}
+.rico tg-math-block{text-align:center;font:italic 15px 'Cambria Math',Cambria,serif}
+.rico tg-math{font:italic 1em 'Cambria Math',Cambria,serif;background:rgba(51,144,236,.1);border-radius:4px;padding:0 3px}
+.rico tg-time{border-bottom:1px dashed currentColor}
+.rico tg-button-row{display:flex;gap:6px;background:none;padding:0}
+.rico tg-button{flex:1;text-align:center;padding:8px;border-radius:9px;background:rgba(40,60,80,.42);color:#fff;font-weight:600}
+.rico tg-button[style=success]{background:#31a24c}.rico tg-button[style=primary]{background:#3390ec}.rico tg-button[style=danger]{background:#e5484d}
+.rico figure{margin:.4em 0}.rico figcaption{font-size:.85em;opacity:.75}
+.enq-op{display:flex;gap:6px;align-items:center;margin-bottom:6px}
+.enq-op input[type=text]{flex:1}
+.enq-op .certa{display:none;white-space:nowrap;font-size:12.5px}
+body.quiz .enq-op .certa{display:inline-flex;gap:4px;align-items:center}
+.enq-op button{border:1px solid var(--line);background:var(--glass-2);border-radius:9px;width:32px;height:32px;cursor:pointer}
+.enq-marcas{display:flex;flex-direction:column;gap:8px;margin:12px 0}
+.enq-marcas .marca-fixar{margin-top:0}
+.pv-enq{padding:10px 12px 6px;font:400 14.5px/1.4 -apple-system,'Segoe UI',Roboto,sans-serif}
+.pv-enq b{display:block;margin-bottom:2px}
+.pv-enq small{color:var(--tg-sub);display:block;margin-bottom:8px}
+.pv-enq .op{display:flex;gap:9px;align-items:center;padding:6px 0}
+.pv-enq .op i{width:18px;height:18px;border:2px solid var(--tg-sub);border-radius:50%;flex:none}
+.pv-enq.multi .op i{border-radius:5px}
+.pv-enq .op.certa i{border-color:#31a24c;background:#31a24c}
 .tg-botao{max-width:420px;margin-top:4px;border-radius:10px;padding:9px;text-align:center;font:600 14px -apple-system,'Segoe UI',Roboto,sans-serif;color:#fff;background:rgba(40,60,80,.42);backdrop-filter:blur(6px)}
 
 /* ---------- canais ---------- */
@@ -640,16 +705,94 @@ button.chip{font-family:var(--font)}
 
           <div class="card">
             <div class="secao">Texto</div>
-            <div class="ferramentas">
+            <div class="seg tipo-post" id="tipo_post" role="group" aria-label="Tipo de post">
+              <button type="button" data-tipo="post" aria-pressed="true">✏️ Post</button>
+              <button type="button" data-tipo="artigo" aria-pressed="false">📰 Artigo</button>
+              <button type="button" data-tipo="enquete" aria-pressed="false">📊 Enquete</button>
+            </div>
+
+            <div class="so-artigo">
+              <div class="art-barra" id="art_barra">
+                <button type="button" data-cmd="undo" title="Desfazer (Ctrl+Z)" aria-label="Desfazer">↶</button>
+                <button type="button" data-cmd="redo" title="Refazer (Ctrl+Y)" aria-label="Refazer">↷</button>
+                <details class="menu"><summary>Aa Formatação</summary><div class="menu-lista">
+                  <button type="button" data-fmt="b"><span class="ic">B</span>Negrito<kbd>Ctrl+B</kbd></button>
+                  <button type="button" data-fmt="i"><span class="ic"><i>I</i></span>Itálico<kbd>Ctrl+I</kbd></button>
+                  <button type="button" data-fmt="u"><span class="ic"><u>U</u></span>Sublinhado<kbd>Ctrl+U</kbd></button>
+                  <button type="button" data-fmt="s"><span class="ic"><s>S</s></span>Tachado<kbd>Ctrl+Shift+X</kbd></button>
+                  <button type="button" data-fmt="tg-spoiler"><span class="ic">▒</span>Spoiler<kbd>Ctrl+Shift+P</kbd></button>
+                  <button type="button" data-fmt="code"><span class="ic">&lt;/&gt;</span>Mono<kbd>Ctrl+Shift+M</kbd></button>
+                  <button type="button" data-fmt="sub"><span class="ic">X₂</span>Subscrito</button>
+                  <button type="button" data-fmt="sup"><span class="ic">X²</span>Sobrescrito</button>
+                  <button type="button" data-fmt="mark"><span class="ic">🖍</span>Marcado</button>
+                  <hr><button type="button" data-fmt="regular"><span class="ic"></span>Regular<kbd>Ctrl+Shift+N</kbd></button>
+                </div></details>
+                <details class="menu"><summary>A Estilo de texto</summary><div class="menu-lista">
+                  <button type="button" data-bloco="h1"><span class="ic">H1</span>Título 1</button>
+                  <button type="button" data-bloco="h2"><span class="ic">H2</span>Título 2</button>
+                  <button type="button" data-bloco="h3"><span class="ic">H3</span>Título 3</button>
+                  <button type="button" data-bloco="h4"><span class="ic">H4</span>Título 4</button>
+                  <button type="button" data-bloco="h5"><span class="ic">H5</span>Título 5</button>
+                  <button type="button" data-bloco="h6"><span class="ic">H6</span>Título 6</button>
+                  <hr>
+                  <button type="button" data-bloco="p"><span class="ic">T</span>Texto</button>
+                  <button type="button" data-bloco="blockquote"><span class="ic">❝</span>Citação</button>
+                  <button type="button" data-bloco="aside"><span class="ic">❞</span>Citação destacada</button>
+                  <button type="button" data-bloco="pre"><span class="ic">&lt;/&gt;</span>Código</button>
+                  <button type="button" data-bloco="footer"><span class="ic">▁</span>Rodapé</button>
+                  <button type="button" data-ins="hr"><span class="ic">—</span>Divisória</button>
+                </div></details>
+                <details class="menu"><summary>☰ Lista</summary><div class="menu-lista">
+                  <button type="button" data-lista="ol"><span class="ic">1.</span>Numerada</button>
+                  <button type="button" data-lista="ul"><span class="ic">•</span>Marcadores</button>
+                  <button type="button" data-lista="tarefas"><span class="ic">☑</span>Tarefas</button>
+                </div></details>
+                <details class="menu"><summary>📎 Inserir</summary><div class="menu-lista">
+                  <button type="button" data-ins="tabela"><span class="ic">▦</span>Tabela</button>
+                  <button type="button" data-ins="formula"><span class="ic">ƒx</span>Fórmula</button>
+                  <hr>
+                  <button type="button" data-ins="imagem"><span class="ic">🖼</span>Imagem</button>
+                  <button type="button" data-ins="audio"><span class="ic">🎵</span>Áudio</button>
+                  <button type="button" data-ins="arquivo"><span class="ic">📄</span>Arquivo</button>
+                  <button type="button" data-ins="local"><span class="ic">📍</span>Localização</button>
+                  <hr>
+                  <button type="button" data-ins="link"><span class="ic">🔗</span>Criar link<kbd>Ctrl+K</kbd></button>
+                  <button type="button" data-ins="botao"><span class="ic">▭</span>Botão</button>
+                  <button type="button" data-ins="data"><span class="ic">📅</span>Inserir data</button>
+                </div></details>
+                <span class="conta" id="art_conta" style="margin-left:auto;font-size:12.5px;color:var(--muted);font-weight:600">0 / 32768</span>
+              </div>
+              <div class="art-ed rico" id="art_ed" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Texto do artigo"></div>
+              <p class="dica">O artigo vai como mensagem rica do Telegram: abre inteiro no chat, com títulos, tabelas, listas e mídia. Imagem, áudio e arquivo entram por link (https://). A foto lá embaixo vira a capa, no topo.</p>
+            </div>
+
+            <div class="so-enquete">
+              <label class="rot" for="enq_pergunta" style="margin-top:0">Pergunta</label>
+              <input id="enq_pergunta" maxlength="300" placeholder="Ex.: Qual livro você quer ver amanhã?">
+              <label class="rot">Opções (até 12)</label>
+              <div id="enq_opcoes"></div>
+              <button type="button" class="btn" id="enq_mais">＋ Opção</button>
+              <div class="enq-marcas">
+                <label class="marca-fixar" title="Regra do Telegram: em canal o voto é sempre anônimo"><input type="checkbox" id="enq_anonima" checked disabled> Voto anônimo (obrigatório em canal)</label>
+                <label class="marca-fixar"><input type="checkbox" id="enq_multipla"> Múltipla escolha</label>
+                <label class="marca-fixar"><input type="checkbox" id="enq_quiz"> Modo quiz (tem resposta certa)</label>
+              </div>
+              <div id="enq_quiz_campos" class="oculto">
+                <label class="rot" for="enq_explicacao">Explicação do quiz (opcional, até 200 letras)</label>
+                <input id="enq_explicacao" maxlength="200" placeholder="Aparece para quem errar ou tocar na 💡">
+              </div>
+            </div>
+
+            <div class="ferramentas so-post">
               <button type="button" data-marca="**" title="Negrito" aria-label="Negrito">B</button>
               <button type="button" data-marca="__" title="Itálico" aria-label="Itálico" style="font-style:italic">I</button>
               <button type="button" data-marca="~~" title="Riscado" aria-label="Riscado" style="text-decoration:line-through">S</button>
               <button type="button" id="b_link" title="Pôr link no texto selecionado" aria-label="Link">🔗 Link</button>
               <span class="conta" id="conta">0 / 4096</span>
             </div>
-            <textarea id="texto" aria-label="Texto do post" placeholder="Escreva o post. Selecione um trecho e use B, I, S ou 🔗 para formatar."></textarea>
+            <textarea id="texto" class="so-post" aria-label="Texto do post" placeholder="Escreva o post. Selecione um trecho e use B, I, S ou 🔗 para formatar."></textarea>
 
-            <div class="linha">
+            <div class="linha nao-enquete">
               <div><label class="rot" for="foto">Foto, GIF ou vídeo do computador ou celular</label><input id="foto" type="file" accept="image/*,video/mp4,video/quicktime,video/webm,.gif,.mp4,.mov"><small class="dica" style="display:block;margin-top:4px">Ou copie a imagem e aperte <b>Ctrl+V</b> aqui na página. Até 4 MB.</small></div>
               <div><label class="rot" for="foto_url">ou link da foto, GIF ou vídeo</label><input id="foto_url" placeholder="https://...jpg ou .mp4"></div>
             </div>
@@ -920,12 +1063,20 @@ function renderCorBt() {
 }
 renderCorBt();
 function previa() {
-  const txt = $("texto").value;
-  $("previa").innerHTML = md(txt) || '<span style="color:var(--tg-sub)">A prévia do post aparece aqui.</span>';
-  const temFoto = !!($("foto").files.length || $("foto_url").value.trim());
-  const limite = temFoto ? 1024 : 4096, n = visivel(txt);
-  $("conta").textContent = `${n} / ${limite}`; $("conta").classList.toggle("passou", n > limite);
-  const src = fotoLocal || $("foto_url").value.trim();
+  const txt = tipoPost === "artigo" ? artigoHtml() : tipoPost === "enquete" ? $("enq_pergunta").value : $("texto").value;
+  $("previa").classList.toggle("rico", tipoPost === "artigo");
+  if (tipoPost === "artigo") {
+    $("previa").innerHTML = txt || '<span style="color:var(--tg-sub)">A prévia do artigo aparece aqui.</span>';
+    $("art_conta").textContent = `${txt.length} / 32768`; $("art_conta").style.color = txt.length > 32768 ? "#e5484d" : "";
+  } else if (tipoPost === "enquete") {
+    $("previa").innerHTML = previaEnquete();
+  } else {
+    $("previa").innerHTML = md(txt) || '<span style="color:var(--tg-sub)">A prévia do post aparece aqui.</span>';
+    const temFoto = !!($("foto").files.length || $("foto_url").value.trim());
+    const limite = temFoto ? 1024 : 4096, n = visivel(txt);
+    $("conta").textContent = `${n} / ${limite}`; $("conta").classList.toggle("passou", n > limite);
+  }
+  const src = tipoPost === "enquete" ? "" : fotoLocal || $("foto_url").value.trim();
   const ehVideo = $("foto").files[0] ? $("foto").files[0].type.startsWith("video/") : /\.(mp4|mov|webm|m4v)(\?|$)/i.test(src);
   $("pv_foto").innerHTML = !src ? "" : ehVideo ? `<video src="${esc(src)}" autoplay muted loop playsinline style="width:100%;display:block"></video>` : `<img src="${esc(src)}" alt="Foto do post">`;
   const bt = $("botao_texto").value.trim();
@@ -967,6 +1118,250 @@ document.addEventListener("paste", e => {
 });
 $("escolha_canais").addEventListener("change", previa);
 
+// ---------- tipo do post: post, artigo (mensagem rica) ou enquete ----------
+let tipoPost = "post";
+function trocarTipo(t) {
+  tipoPost = t;
+  document.body.classList.toggle("t-artigo", t === "artigo"); document.body.classList.toggle("t-enquete", t === "enquete");
+  document.querySelectorAll("#tipo_post button").forEach(b => b.setAttribute("aria-pressed", b.dataset.tipo === t));
+  previa();
+}
+$("tipo_post").addEventListener("click", e => { const b = e.target.closest("button"); if (b) trocarTipo(b.dataset.tipo); });
+
+const ed = $("art_ed");
+document.execCommand("styleWithCSS", false, false);
+document.execCommand("defaultParagraphSeparator", false, "p");
+ed.addEventListener("focus", () => {  // começa sempre dentro de um parágrafo
+  if (ed.innerHTML.trim()) return;
+  ed.innerHTML = "<p><br></p>"; const r = document.createRange(); r.setStart(ed.firstChild, 0); r.collapse(true); getSelection().removeAllRanges(); getSelection().addRange(r);
+});
+let selSalva = null;
+document.addEventListener("selectionchange", () => { const s = getSelection(); if (s.rangeCount && ed.contains(s.anchorNode)) selSalva = s.getRangeAt(0).cloneRange(); });
+function voltarSel() { ed.focus(); if (selSalva && ed.contains(selSalva.startContainer)) { const s = getSelection(); s.removeAllRanges(); s.addRange(selSalva); } }
+function fecharMenus() { document.querySelectorAll("#art_barra details").forEach(d => d.open = false); }
+document.addEventListener("click", e => { if (!e.target.closest("#art_barra details")) fecharMenus(); });
+$("art_barra").addEventListener("mousedown", e => { if (e.target.closest("button")) e.preventDefault(); });
+$("art_barra").addEventListener("toggle", e => { if (e.target.open) document.querySelectorAll("#art_barra details").forEach(d => { if (d !== e.target) d.open = false; }); }, true);
+const cmd = (c, v) => { voltarSel(); document.execCommand(c, false, v); previa(); };
+// O Chrome troca tag desconhecida (tg-spoiler, tg-map...) por <span style> no insertHTML; por isso a inserção é feita à mão.
+function porHtml(h, emBloco) {
+  voltarSel(); const s = getSelection();
+  const tpl = document.createElement("template"); tpl.innerHTML = h; const ultimo = tpl.content.lastChild;
+  let r = s.rangeCount && ed.contains(s.getRangeAt(0).startContainer) ? s.getRangeAt(0) : null;
+  if (emBloco) {
+    let topo = r ? r.startContainer : null; while (topo && topo.parentNode !== ed) topo = topo.parentNode;
+    const ehBloco = (n) => n && n.nodeType === 1 && BLOCO.has(TROCA[n.tagName.toLowerCase()] || n.tagName.toLowerCase());
+    if (topo && !ehBloco(topo)) while (topo.nextSibling && !ehBloco(topo.nextSibling)) topo = topo.nextSibling;  // linha solta: insere no fim dela
+    if (topo && topo.nodeType === 1 && !topo.textContent.trim() && !topo.querySelector("img,video,audio,table,input")) { topo.replaceWith(tpl.content); }
+    else if (topo) topo.after(tpl.content); else ed.appendChild(tpl.content);
+  } else {
+    if (!r) { ed.focus(); r = document.createRange(); r.selectNodeContents(ed); r.collapse(false); }
+    r.deleteContents(); r.insertNode(tpl.content);
+  }
+  if (ultimo) { const nr = document.createRange(); if (emBloco && ultimo.nodeType === 1) { nr.selectNodeContents(ultimo); nr.collapse(true); } else { nr.setStartAfter(ultimo); nr.collapse(true); } s.removeAllRanges(); s.addRange(nr); }
+  ed.focus(); previa();
+}
+const escA = (s) => esc(s).replace(/&#39;/g, "&#39;");
+function selHtml() { const s = getSelection(); if (!s.rangeCount || s.isCollapsed) return ""; const d = document.createElement("div"); d.appendChild(s.getRangeAt(0).cloneContents()); return d.innerHTML; }
+function desembrulhar(el) { const p = el.parentNode; while (el.firstChild) p.insertBefore(el.firstChild, el); p.removeChild(el); }
+function acimaDe(tag) { const s = getSelection(); let n = s.rangeCount ? s.anchorNode : null; while (n && n !== ed) { if (n.nodeType === 1 && n.tagName.toLowerCase() === tag) return n; n = n.parentNode; } return null; }
+function marcar(tag) {
+  voltarSel();
+  const nativo = { b: "bold", i: "italic", u: "underline", s: "strikeThrough", sub: "subscript", sup: "superscript" }[tag];
+  if (nativo) return cmd(nativo);
+  if (tag === "regular") {
+    document.execCommand("removeFormat"); const s = getSelection();
+    if (s.rangeCount) { const r = s.getRangeAt(0); ed.querySelectorAll("code,mark,tg-spoiler,s,strike,del").forEach(el => { if (r.intersectsNode(el) && !el.closest("pre")) desembrulhar(el); }); }
+    const dentro = acimaDe("code") || acimaDe("mark") || acimaDe("tg-spoiler"); if (dentro) desembrulhar(dentro);
+    return previa();
+  }
+  const ja = acimaDe(tag); if (ja) { desembrulhar(ja); return previa(); }
+  const s = getSelection(); if (!s.rangeCount) return;
+  const r = s.getRangeAt(0), el = document.createElement(tag);
+  if (r.collapsed) el.textContent = "texto"; else el.appendChild(r.extractContents());
+  r.insertNode(el); const nr = document.createRange(); nr.selectNodeContents(el); s.removeAllRanges(); s.addRange(nr); previa();
+}
+function bloco(tag) {
+  voltarSel();
+  if (tag === "pre" && acimaDe("pre")) tag = "p";
+  document.execCommand("formatBlock", false, `<${tag}>`); previa();
+}
+function lista(t) {
+  voltarSel();
+  if (t === "ol") document.execCommand("insertOrderedList");
+  else {
+    document.execCommand("insertUnorderedList");
+    if (t === "tarefas") { const ul = acimaDe("ul"); if (ul) ul.querySelectorAll(":scope > li").forEach(li => { if (!li.querySelector(":scope > input")) li.insertAdjacentHTML("afterbegin", '<input type="checkbox">'); }); }
+  }
+  previa();
+}
+ed.addEventListener("click", e => {
+  const c = e.target.closest("input[type=checkbox]"); if (!c) return;
+  e.preventDefault(); setTimeout(() => { c.checked = !c.checked; c.toggleAttribute("checked", c.checked); previa(); }, 0);
+});
+function pedirLink(tipo) {
+  const url = (prompt(tipo ? `Link do ${tipo} (https://...)` : "Cole o link (https://...)") || "").trim();
+  if (!url) return "";
+  if (!/^https?:\/\//.test(url) && !(!tipo && /^(tg|mailto|tel):/.test(url))) { toast("O link precisa começar com https://"); return ""; }
+  return url;
+}
+function inserir(o) {
+  const salva = selSalva && selSalva.cloneRange(), sel = selHtml() || (salva ? salva.toString() : "");
+  const volta = () => { selSalva = salva; };
+  const fim = "<p><br></p>";
+  if (o === "hr") return porHtml("<hr>" + fim, true);
+  if (o === "tabela") {
+    const r = (prompt("Quantas colunas e linhas? Ex.: 3x4 (3 colunas, 4 linhas contando o título)", "3x3") || "").match(/(\d+)\s*[x×,]\s*(\d+)/i); if (!r) return;
+    const c = Math.min(+r[1], 20), l = Math.min(+r[2], 100); if (c < 1 || l < 1) return;
+    let t = "<table bordered><tr>" + Array.from({ length: c }, (_, i) => `<th>Título ${i + 1}</th>`).join("") + "</tr>";
+    for (let i = 1; i < l; i++) t += "<tr>" + "<td>&nbsp;</td>".repeat(c) + "</tr>";
+    volta(); return porHtml(t + "</table>" + fim, true);
+  }
+  if (o === "formula") {
+    const f = (prompt("Fórmula em LaTeX. Ex.: x^2 + y^2 = z^2", salva ? salva.toString() : "") || "").trim(); if (!f) return;
+    volta(); return sel ? porHtml(`<tg-math>${esc(f)}</tg-math>&nbsp;`) : porHtml(`<tg-math-block contenteditable="false">${esc(f)}</tg-math-block>${fim}`, true);
+  }
+  if (o === "imagem" || o === "audio" || o === "arquivo") {
+    const url = pedirLink({ imagem: "imagem", audio: "áudio", arquivo: "arquivo" }[o]); if (!url) return;
+    const leg = (prompt("Legenda (opcional)") || "").trim();
+    const m = o === "imagem" ? (/\.(mp4|mov|webm|m4v|gif)(\?|$)/i.test(url) ? `<video src="${escA(url)}" muted loop autoplay></video>` : `<img src="${escA(url)}">`)
+      : o === "audio" ? `<audio src="${escA(url)}" controls></audio>` : `<tg-document src="${escA(url)}"></tg-document>`;
+    volta(); return porHtml((leg ? `<figure contenteditable="false">${m}<figcaption>${esc(leg)}</figcaption></figure>` : m.replace(/^<(\S+)/, '<$1 contenteditable="false"')) + fim, true);
+  }
+  if (o === "local") {
+    const t = prompt("Cole as coordenadas (ex.: -3.1190, -60.0217) ou o link do Google Maps") || "";
+    const m = t.match(/@?(-?\d{1,2}\.\d+)\s*,\s*(-?\d{1,3}\.\d+)/); if (!m) { if (t) toast("Não achei as coordenadas. No Google Maps, segure o dedo no lugar e copie os números."); return; }
+    volta(); return porHtml(`<tg-map lat="${m[1]}" long="${m[2]}" zoom="15" contenteditable="false"></tg-map>${fim}`, true);
+  }
+  if (o === "link") {
+    const url = pedirLink(); if (!url) return;
+    if (sel) { volta(); return cmd("createLink", url); }
+    const txt = (prompt("Texto do link", url) || url).trim();
+    volta(); return porHtml(`<a href="${escA(url)}">${esc(txt)}</a>&nbsp;`);
+  }
+  if (o === "botao") {
+    const txt = (prompt("Texto do botão") || "").trim(); if (!txt) return;
+    const url = pedirLink("botão"); if (!url) return;
+    const cor = { 1: "primary", 2: "success", 3: "danger" }[(prompt("Cor: 1 = azul, 2 = verde, 3 = vermelho. Deixe vazio para a cor normal.") || "").trim()] || "";
+    volta(); return porHtml(`<tg-button-row contenteditable="false"><tg-button type="url" url="${escA(url)}"${cor ? ` style="${cor}"` : ""}>${esc(txt)}</tg-button></tg-button-row>${fim}`, true);
+  }
+  if (o === "data") {
+    const agora = new Date(Date.now() - 4 * 3600e3).toISOString();  // hora de Manaus
+    const padrao = `${agora.slice(8, 10)}/${agora.slice(5, 7)}/${agora.slice(0, 4)} ${agora.slice(11, 16)}`;
+    const t = (prompt("Data e hora (dd/mm/aaaa hh:mm, hora de Manaus). Cada pessoa vê no fuso dela.", padrao) || "").match(/(\d{1,2})\/(\d{1,2})\/(\d{4})(?:\s+(\d{1,2}):(\d{2}))?/);
+    if (!t) return;
+    const unix = Math.round(Date.UTC(+t[3], +t[2] - 1, +t[1], +(t[4] || 0) + 4, +(t[5] || 0)) / 1000);
+    volta(); return porHtml(`<tg-time unix="${unix}" format="wDT">${esc(t[0])}</tg-time>&nbsp;`);
+  }
+}
+// Histórico próprio: o desfazer do navegador não enxerga o que é inserido à mão
+const hist = [""], futuro = []; let snapTimer = 0;
+function snap() { clearTimeout(snapTimer); const h = ed.innerHTML; if (h !== hist[hist.length - 1]) { hist.push(h); if (hist.length > 200) hist.shift(); futuro.length = 0; } }
+function irHist(volta) {
+  snap();
+  if (volta) { if (hist.length < 2) return; futuro.push(hist.pop()); } else { if (!futuro.length) return; hist.push(futuro.pop()); }
+  ed.innerHTML = hist[hist.length - 1]; ed.focus();
+  const r = document.createRange(); r.selectNodeContents(ed); r.collapse(false); const s = getSelection(); s.removeAllRanges(); s.addRange(r); previa();
+}
+ed.addEventListener("input", () => { clearTimeout(snapTimer); snapTimer = setTimeout(snap, 500); });
+$("art_barra").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.cmd) { irHist(b.dataset.cmd === "undo"); fecharMenus(); return; }
+  snap();
+  if (b.dataset.fmt) marcar(b.dataset.fmt);
+  else if (b.dataset.bloco) bloco(b.dataset.bloco);
+  else if (b.dataset.lista) lista(b.dataset.lista);
+  else if (b.dataset.ins) inserir(b.dataset.ins);
+  snap(); fecharMenus();
+});
+ed.addEventListener("keydown", e => {
+  if (!(e.ctrlKey || e.metaKey)) return;
+  const k = e.key.toLowerCase();
+  if (k === "z" || k === "y") { e.preventDefault(); return irHist(k === "z" && !e.shiftKey); }
+  if (!e.shiftKey && "biu".includes(k)) snap();
+  const f = e.shiftKey ? { x: "s", p: "tg-spoiler", m: "code", n: "regular" }[k] : { u: "u" }[k];
+  if (f) { e.preventDefault(); snap(); marcar(f); snap(); } else if (k === "k" && !e.shiftKey) { e.preventDefault(); inserir("link"); }
+});
+ed.addEventListener("paste", e => {
+  if ([...(e.clipboardData && e.clipboardData.files || [])].length) return;  // imagem colada vira a capa
+  e.preventDefault(); e.stopPropagation();
+  document.execCommand("insertText", false, e.clipboardData.getData("text/plain"));
+});
+ed.addEventListener("input", previa);
+
+// Converte o que está no editor para o HTML que o Telegram aceita
+const ATRIBUTOS = { a: ["href", "name"], ol: ["start", "type", "reversed"], li: ["value"], blockquote: ["expandable"], img: ["src"], video: ["src"],
+  audio: ["src"], "tg-document": ["src"], "tg-map": ["lat", "long", "zoom"], "tg-button": ["type", "style", "url"], "tg-button-row": ["align"],
+  "tg-time": ["unix", "format"], table: ["bordered", "striped", "compact"], td: ["colspan", "rowspan", "align", "valign"],
+  th: ["colspan", "rowspan", "align", "valign"], details: ["open"] };
+const TROCA = { strong: "b", em: "i", ins: "u", strike: "s", del: "s", div: "p" };
+const PERMITIDAS = new Set(("a b i u s code mark sub sup tg-spoiler tg-time tg-math br h1 h2 h3 h4 h5 h6 p pre footer hr ul ol li blockquote cite " +
+  "aside img video audio tg-document figure figcaption tg-map table caption tr th td details summary tg-math-block tg-button tg-button-row").split(" "));
+const BLOCO = new Set("h1 h2 h3 h4 h5 h6 p pre footer hr ul ol blockquote aside img video audio tg-document figure tg-map table details tg-math-block tg-button-row".split(" "));
+const txtTg = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+function serial(no, emPre) {
+  if (no.nodeType === 3) return txtTg(no.data);
+  if (no.nodeType !== 1) return "";
+  let t = no.tagName.toLowerCase(); t = TROCA[t] || t;
+  if (t === "input") return no.type === "checkbox" ? `<input type="checkbox"${no.checked ? " checked" : ""}>` : "";
+  if (t === "br") return emPre ? "\n" : "<br>";
+  const dentro = [...no.childNodes].map(n => serial(n, emPre || t === "pre")).join("");
+  if (t === "p" && [...no.children].some(c => BLOCO.has(TROCA[c.tagName.toLowerCase()] || c.tagName.toLowerCase()))) return agrupar(no.childNodes);
+  if (!PERMITIDAS.has(t)) return dentro;
+  const at = (ATRIBUTOS[t] || []).filter(a => no.hasAttribute(a)).map(a => no.getAttribute(a) === "" ? ` ${a}` : ` ${a}="${esc(no.getAttribute(a))}"`).join("");
+  if (t === "hr") return "<hr/>";
+  if (t === "img") return `<img${at}/>`;
+  if (["p", "h1", "h2", "h3", "h4", "h5", "h6", "footer", "li", "td", "th"].includes(t)) {
+    const limpo = dentro.replace(/(<br>)+$/, "");
+    if (!limpo.replace(/&nbsp;| |\s/g, "") && !/^(td|th|li)$/.test(t)) return "";
+    return `<${t}${at}>${limpo}</${t}>`;
+  }
+  return `<${t}${at}>${dentro}</${t}>`;
+}
+function artigoHtml() { return agrupar(ed.childNodes); }
+function agrupar(nos) {
+  let saida = "", solto = "";
+  const fechar = () => { const p = solto.replace(/(<br>)+$/, ""); if (p.replace(/&nbsp;| |\s|<br>/g, "")) saida += `<p>${p}</p>`; solto = ""; };
+  nos.forEach(n => {
+    const t = n.nodeType === 1 ? (TROCA[n.tagName.toLowerCase()] || n.tagName.toLowerCase()) : "";
+    if (BLOCO.has(t)) { fechar(); saida += serial(n); } else solto += serial(n);
+  });
+  fechar();
+  return saida;
+}
+
+// ---------- enquete ----------
+function linhaOpcao(v = "", certa = false) {
+  const d = document.createElement("div"); d.className = "enq-op";
+  d.innerHTML = `<input type="text" maxlength="100" placeholder="Opção" value="${esc(v)}" aria-label="Opção"><label class="certa"><input type="checkbox"${certa ? " checked" : ""}> certa</label><button type="button" aria-label="Tirar esta opção">✕</button>`;
+  d.querySelector("button").onclick = () => { if ($("enq_opcoes").children.length > 2) { d.remove(); previa(); } else toast("A enquete precisa de pelo menos 2 opções."); };
+  $("enq_opcoes").appendChild(d);
+}
+function zerarEnquete(e = {}) {
+  $("enq_pergunta").value = e.pergunta || ""; $("enq_opcoes").innerHTML = "";
+  const ops = e.opcoes && e.opcoes.length ? e.opcoes : ["", ""];
+  ops.forEach((o, i) => linhaOpcao(o, (e.certas || []).includes(i)));
+  if (ops.length < 2) linhaOpcao();
+  $("enq_anonima").checked = true; $("enq_multipla").checked = !!e.multipla; $("enq_quiz").checked = !!e.quiz;
+  $("enq_explicacao").value = e.explicacao || ""; mudouQuiz();
+}
+function mudouQuiz() { document.body.classList.toggle("quiz", $("enq_quiz").checked); $("enq_quiz_campos").classList.toggle("oculto", !$("enq_quiz").checked); previa(); }
+$("enq_mais").onclick = () => { if ($("enq_opcoes").children.length >= 12) return toast("O Telegram aceita no máximo 12 opções."); linhaOpcao(); $("enq_opcoes").lastChild.querySelector("input").focus(); };
+$("enq_quiz").addEventListener("change", mudouQuiz);
+document.querySelector(".so-enquete").addEventListener("input", previa);
+document.querySelector(".so-enquete").addEventListener("change", previa);
+function enqueteDados() {
+  const linhas = [...$("enq_opcoes").children].map(d => ({ t: d.querySelector("input[type=text]").value.trim(), c: d.querySelector(".certa input").checked })).filter(o => o.t);
+  return { pergunta: $("enq_pergunta").value.trim(), opcoes: linhas.map(o => o.t), anonima: $("enq_anonima").checked, multipla: $("enq_multipla").checked,
+    quiz: $("enq_quiz").checked, certas: linhas.map((o, i) => o.c ? i : -1).filter(i => i >= 0), explicacao: $("enq_explicacao").value.trim() };
+}
+function previaEnquete(e = enqueteDados()) {
+  const tipo = e.quiz ? "Quiz" : "Enquete", sub = (e.anonima ? `${tipo} anônimo` : `${tipo} pública`).replace("Quiz pública", "Quiz público").replace("Enquete anônimo", "Enquete anônima");
+  return `<div class="pv-enq${e.multipla ? " multi" : ""}"><b>${esc(e.pergunta || "Sua pergunta aparece aqui")}</b><small>${sub}${e.multipla ? " · várias respostas" : ""}</small>` +
+    (e.opcoes.length ? e.opcoes : ["Opção 1", "Opção 2"]).map((o, i) => `<div class="op${e.quiz && e.certas.includes(i) ? " certa" : ""}"><i></i>${esc(o)}</div>`).join("") + "</div>";
+}
+zerarEnquete();
+
 document.querySelectorAll(".ferramentas [data-marca]").forEach(b => b.onclick = () => envolver(b.dataset.marca, b.dataset.marca));
 $("b_link").onclick = () => {
   const url = prompt("Cole o link (https://...)"); if (!url) return;
@@ -989,6 +1384,7 @@ $("fontes").addEventListener("click", e => {
 function canalMarcado() { const m = document.querySelector("#escolha_canais input:checked"); return m && dados ? dados.canais.find(c => String(c.id) === m.value) : null; }
 function preencher(j, substituir = true) {
   if (!substituir && $("texto").value.trim() && !confirm("Trocar o texto que já está escrito?")) return false;
+  if (tipoPost !== "post") trocarTipo("post");
   $("texto").value = j.texto || "";
   if ("foto" in j) { $("foto_url").value = j.foto || ""; $("foto").value = ""; fotoLocal = ""; }
   if ("botao_texto" in j) $("botao_texto").value = j.botao_texto || "";
@@ -1049,17 +1445,29 @@ $("modos").addEventListener("click", e => {
 });
 async function criarPost() {
   const ids = [...document.querySelectorAll("#escolha_canais input:checked")].map(i => i.value);
-  if (modo === "agora" && ids.length && !confirm(`Postar agora em ${ids.length} canal(is)?`)) return;
   const f = new FormData();
   ["texto", "foto_url", "botao_texto", "botao_url", "quando"].forEach(id => f.append(id, $(id).value));
-  f.append("botao_cor", corBt);
-  if ($("foto").files[0]) f.append("foto", $("foto").files[0]);
+  f.append("botao_cor", corBt); f.append("tipo", tipoPost);
+  if (tipoPost === "artigo") {
+    const h = artigoHtml(); if (!h) { toast("Escreva o artigo antes de enviar."); return; }
+    if (h.length > 32768) { toast(`O artigo passou do limite: ${h.length} de 32768. Corte um pouco.`); return; }
+    f.set("texto", h);
+  }
+  if (tipoPost === "enquete") {
+    const e = enqueteDados();
+    if (!e.pergunta) { toast("Escreva a pergunta da enquete."); return; }
+    if (e.opcoes.length < 2) { toast("Preencha pelo menos 2 opções."); return; }
+    if (e.quiz && !e.certas.length) { toast("No quiz, marque qual opção é a certa."); return; }
+    f.set("texto", ""); f.set("foto_url", ""); f.append("enquete", JSON.stringify(e));
+  } else if ($("foto").files[0]) f.append("foto", $("foto").files[0]);
   f.append("canais", ids.join(",")); f.append("modo", modo); f.append("expira_horas", $("expira").value);
   f.append("saida", $("saida").value); f.append("fixar", $("fixar").checked ? "1" : "");
+  if (modo === "agora" && ids.length && !confirm(`Postar agora em ${ids.length} canal(is)?`)) return;
   await ocupado($("enviar"), modo === "agora" ? "Postando..." : "Salvando...", async () => { await api("/api/posts", f); limpar(true); carregar(); });
 }
 function limpar(semPerguntar) {
-  if (!semPerguntar && $("texto").value.trim() && !confirm("Apagar o que está escrito?")) return;
+  if (!semPerguntar && ($("texto").value.trim() || ed.textContent.trim() || $("enq_pergunta").value.trim()) && !confirm("Apagar o que está escrito?")) return;
+  ed.innerHTML = ""; hist.splice(0, hist.length, ""); futuro.length = 0; zerarEnquete();
   ["texto", "foto_url", "botao_texto", "botao_url", "quando", "expira", "saida", "am_link"].forEach(id => $(id).value = "");
   $("fixar").checked = false; corBt = ""; renderCorBt();
   $("foto").value = ""; fotoLocal = ""; previa();
@@ -1076,7 +1484,7 @@ function resumoLivro(p) {
   return t ? `<div class="resumo" title="${esc(t)}">${esc(t)}</div>` : "";
 }
 function itemPost(p, botoes) {
-  const tipo = { manual: "✍️ manual", livro: "📖 livro", oferta: "🛒 oferta" }[p.origem] || p.origem;
+  const tp = p.dados && p.dados.tipo, tipo = tp === "artigo" ? "📰 artigo" : tp === "enquete" ? "📊 enquete" : { manual: "✍️ manual", livro: "📖 livro", oferta: "🛒 oferta" }[p.origem] || p.origem;
   const [st, cor] = STATUS[p.status] || [p.status, ""];
   return `<div class="item">${capa(p)}<div class="corpo">
     <div class="tit">${esc(p.titulo || "(sem título)")}</div>${resumoLivro(p)}
@@ -1091,6 +1499,11 @@ function linkAmazon(p) {
   if (!asin || p.origem === "manual") return "";
   const url = d.link && d.link.includes("amazon.") ? d.link : `https://www.amazon.com.br/dp/${asin}?tag=manoeljuniorm-20`;
   return `<a class="badge azul" href="${esc(url)}" target="_blank" rel="noopener">🔗 ver na Amazon</a>`;
+}
+function resumoTipo(p) {
+  if (p.tipo === "artigo") return `<div class="lote-txt">📰 ${esc((p.html || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 220))}</div>`;
+  if (p.tipo === "enquete") { const q = p.enquete || {}; return `<div class="lote-txt">📊 <b>${esc(q.question || "")}</b> · ${(q.options || []).map(o => esc(o.text)).join(" / ")}</div>`; }
+  return `<div class="lote-txt">${md(p.texto || "")}</div>`;
 }
 const vazio = (t) => `<div class="vazio">${t}</div>`;
 const acoesPost = (p) => `<button class="btn peq" onclick="agora(${p.id})">${ico("foguete")}Postar agora</button><button class="btn peq perigo" onclick="cancelar(${p.id})">Cancelar</button>`;
@@ -1794,7 +2207,7 @@ function renderLotes() {
     const [st, cor] = l.status === "agendado" ? ["vai entrar", "azul"] : ["no ar", "ok"];
     const fix = l.fixados ? `<span class="badge">📌 fixado em ${l.fixados}</span>` : l.fixar ? '<span class="badge">📌 entra fixado</span>' : "";
     const ed = loteAberto.has(l.id) ? `<div class="lote-ed" data-lote="${l.id}">
-        <label class="rot" style="margin:0">Texto</label><textarea name="texto">${esc(l.texto)}</textarea>
+        <label class="rot" style="margin:0">Texto</label><textarea name="texto"${l.tipo && l.tipo !== "post" ? ` readonly title="${l.tipo === "enquete" ? "Enquete" : "Artigo"} não muda depois de criado. Para trocar, apague e crie de novo."` : ""}>${esc(l.texto)}</textarea>
         <div class="linha"><input name="botao_texto" placeholder="Texto do botão" value="${esc(l.botao_texto)}"><input name="botao_url" placeholder="https://..." value="${esc(l.botao_url)}"></div>
         <label class="rot" style="margin:0">Cor do botão</label><select name="botao_cor">${opcoesCor(l.botao_cor)}</select>
         ${l.status === "agendado" ? `<label class="rot" style="margin:0">Entra em</label><input name="quando" type="datetime-local" value="${esc((l.agendado_para || "").replace(" ", "T"))}">` : ""}
@@ -1821,7 +2234,7 @@ function renderCriarLotes() {
     return `<div class="item">${l.foto ? `<img class="capa" src="${esc(l.foto)}" alt="" loading="lazy">` : `<div class="capa">${ico("criar")}</div>`}<div class="corpo">
       <div class="tit">${esc(l.titulo || "post #" + l.id)}</div>
       <div class="meta"><span class="badge ${cor}">${st}</span><span class="badge">${l.canais.length} canal(is)</span>${l.saida_em ? `<span>sai ${dataBR(l.saida_em)}</span>` : ""}${fixado ? '<span class="badge">📌 fixado</span>' : ""}${l.convite ? `<span class="badge ok" title="Pessoas que entraram no canal pelo link deste anúncio">👥 ${l.entraram} entraram</span>` : ""}</div>
-      <div class="lote-txt">${md(l.texto || "")}</div>
+      ${resumoTipo(l)}
       <div class="botoes"><button class="btn peq" onclick="ir('noar')">Editar</button>
         <button class="btn peq" onclick="usarAnuncio('lotes', ${l.id})">↺ Usar de novo</button>
         <button class="btn peq" onclick="fixarLote(${l.id}, ${!fixado})">${fixado ? "Desafixar" : "📌 Fixar"}</button>
@@ -1831,13 +2244,17 @@ function renderCriarLotes() {
   $("criar_antigos").innerHTML = A.length ? `<details><summary class="secao" style="cursor:pointer;margin-top:14px">Anúncios anteriores <span class="conta-s">${A.length}</span></summary>` + A.map(a => `<div class="item">${a.foto ? `<img class="capa" src="${esc(a.foto)}" alt="" loading="lazy">` : `<div class="capa">${ico("criar")}</div>`}<div class="corpo">
       <div class="tit">${esc(a.titulo || "post #" + a.id)}</div>
       <div class="meta">${a.quando ? `<span>${dataBR(a.quando)}</span>` : ""}${a.convite ? `<span class="badge ok">👥 ${a.entraram} entraram</span>` : ""}</div>
-      <div class="lote-txt">${md(a.texto || "")}</div>
+      ${resumoTipo(a)}
       <div class="botoes"><button class="btn peq pri" onclick="usarAnuncio('anuncios_antigos', ${a.id})">↺ Usar de novo</button></div></div></div>`).join("") + "</details>" : "";
 }
 function usarAnuncio(lista, id) {
-  const a = (dados[lista] || []).find(x => x.id === id); if (!a) return;
-  if ($("texto").value.trim() && !confirm("Trocar o texto que está escrito agora por este anúncio?")) return;
-  $("texto").value = a.texto || "";
+  let a = (dados[lista] || []).find(x => x.id === id); if (!a) return;
+  if (($("texto").value.trim() || ed.textContent.trim() || $("enq_pergunta").value.trim()) && !confirm("Trocar o que está escrito agora por este anúncio?")) return;
+  trocarTipo(a.tipo || "post");
+  if (a.tipo === "artigo") { ed.innerHTML = a.html || ""; snap(); a = { ...a, foto: a.capa }; }
+  else if (a.tipo === "enquete") { const q = a.enquete || {}; zerarEnquete({ pergunta: q.question, opcoes: (q.options || []).map(o => o.text), anonima: q.is_anonymous,
+    multipla: q.allows_multiple_answers, quiz: q.type === "quiz", certas: q.correct_option_ids || [], explicacao: q.explanation }); }
+  $("texto").value = a.tipo && a.tipo !== "post" ? "" : a.texto || "";
   $("botao_texto").value = a.botao_texto || ""; $("botao_url").value = a.botao_url || "";
   corBt = a.botao_cor || ""; renderCorBt();
   $("foto_url").value = a.foto || "";
