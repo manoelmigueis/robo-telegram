@@ -534,7 +534,8 @@
     "pp:bw-city-skyline-reflection-portrait",
     "pp:front-facing-navy-suit-corporate-headshot",
     "pp:arched-frame-striped-shirt",
-    "pp:handsome-guy-flower-field-photography"
+    "pp:handsome-guy-flower-field-photography",
+    "pp:anime-boy-hoodie-headphones-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -550,7 +551,7 @@
     "inicio": "2026-12-03T01:50:55+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 10,
+    "feitos": 11,
     "meta": 12,
     "achados": 50,
     "msg": ""
