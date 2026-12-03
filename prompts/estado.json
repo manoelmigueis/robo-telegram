@@ -548,7 +548,8 @@
     "pp:anime-boy-hoodie-headphones-prompt",
     "pp:monochromatic-deep-teal-suit-studio-photo",
     "pc:cmx7bazio000dif080dprqi0a",
-    "pp:black-and-white-amber-glasses-male-portrait"
+    "pp:black-and-white-amber-glasses-male-portrait",
+    "pp:giant-smoke-shadow-man-photo"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -564,7 +565,7 @@
     "inicio": "2026-12-03T11:40:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 48,
     "msg": ""
