@@ -567,7 +567,8 @@
     "pp:smiling-woman-miniature-clone-portrait-prompt",
     "pp:cinematic-golden-hour-boy-portrait",
     "pp:woman-plays-acoustic-guitar",
-    "pp:confident-man-walking-crowd-portrait"
+    "pp:confident-man-walking-crowd-portrait",
+    "pp:luxury-man-lifestyle-classic-car-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -583,7 +584,7 @@
     "inicio": "2026-12-03T13:50:56+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 44,
     "msg": ""
