@@ -21,6 +21,8 @@
     { "source": "/api/crescimento", "destination": "/api/painel" },
     { "source": "/api/cursos", "destination": "/api/painel" },
     { "source": "/api/cursos/:r*", "destination": "/api/painel" },
-    { "source": "/api/garimpar", "destination": "/api/painel" }
+    { "source": "/api/garimpar", "destination": "/api/painel" },
+    { "source": "/api/alvos", "destination": "/api/painel" },
+    { "source": "/api/alvos/:r*", "destination": "/api/painel" }
   ]
 }
