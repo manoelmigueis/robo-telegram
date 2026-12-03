@@ -1091,5 +1091,20 @@
     "imagens": [
       "img/071.png"
     ]
+  },
+  {
+    "id": "072-pharmacy-farmacia-remedios",
+    "tipo": "lista",
+    "titulo": "💊 Pharmacy: farmácia e remédios em inglês",
+    "corpo": "<p>Vai viajar e precisa comprar um remédio na farmácia em inglês sem passar aperto? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Pharmacy / Drugstore</td><td>Farmácia</td></tr><tr><td>Painkiller</td><td>Analgésico / Remédio para dor</td></tr><tr><td>Cold medicine</td><td>Remédio para gripe</td></tr><tr><td>Band-aid</td><td>Curativo / Banda-id</td></tr><tr><td>Cough syrup</td><td>Xarope para tosse</td></tr><tr><td>Eye drops</td><td>Colírio</td></tr><tr><td>Pills</td><td>Pílulas / Comprimidos</td></tr><tr><td>Prescription</td><td>Receita médica</td></tr></table><details><summary>👀 Como pedir remédio para dor de cabeça?</summary><p>Para comprar algo para dor na farmácia, os americanos dizem <b>Do you have anything for a headache?</b> de forma bem natural.</p></details><p>🔁 Mande para aquele amigo que vai viajar em breve.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "viagem",
+      "vocabulario"
+    ],
+    "imagens": [
+      "img/072.png"
+    ]
   }
 ]
