@@ -573,7 +573,8 @@
     "pp:wealthy-lifestyle-yacht-ai-portrait",
     "pp:light-blue-suit-blue-background",
     "pp:black-tracksuit-blue-sky-photo",
-    "pp:woman-pencil-sketch-drawing"
+    "pp:woman-pencil-sketch-drawing",
+    "pp:woman-enjoys-snowy-view"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -589,7 +590,7 @@
     "inicio": "2026-12-03T13:50:56+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 44,
     "msg": ""

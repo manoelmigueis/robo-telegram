@@ -5977,5 +5977,30 @@
   "autor": "",
   "chave": "pp:woman-pencil-sketch-drawing",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Hyper-realistic charcoal and graphite pencil portrait of [a woman] with [her head tilted upward, chin subtly lifted, gazing softly into the distance], [natural-length, wind-swept wavy hair] with faint, softly smudged highlights without harsh contrast, [a calm, serene expression with lips gently closed], strong defined eyebrows, delicate smoky lashes, and [a single teardrop gemstone earring]. Smooth, softly blended skin with subtle tonal gradients. Behind her, both sides, [faint, loosely sketched Gothic cathedral spires] in light hatching with watercolor effect that fade into blank bright-white paper. Loose, gestural directional strokes on the shoulders and silk clothing, unfinished vignette edges. High contrast between deep velvety blacks and luminous whites, monochrome, visible paper grain, traditional hand-drawn look, soft directional lighting, vertical 3:4 portrait composition, 8k resolution.\n\nNegative prompt:\ncolor, painting, digital art, 3D render, airbrushed, plastic skin, cartoon, anime, distorted facial features, de-age, extra fingers, blurry, low resolution, text, watermark, signature, frame, border</pre><p>💡 Troque &quot;a woman&quot; por &quot;a man&quot; para mudar a pessoa do desenho.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261203-8-crie-uma-foto-de-inverno-nas-m",
+  "tipo": "prompt",
+  "titulo": "⛷️ Crie uma foto de inverno nas montanhas com seu rosto",
+  "prompt": "Create an image.\nReference image: uploaded photo\nFace: keep the same face from the reference image.\nPose: model leaning against a railing, with one arm resting on railing, holding glass of red wine, looking away.\nClothes: fluffy white faux-fur coat, black leggings. \nAccessories: transparent rectangular sunglasses. \nBackground: snowy mountain terrace, heavy snow on railings, blurred forest in background.\nLighting: cold daylight softened by fog, natural reflections on glass.\nCamera: 50mm f/2.0, natural cinematic winter tone. \nMood: luxury après-ski, calm sophistication.\nFormat: portrait 4:5.\nUse the face from the uploaded reference image and preserve the same facial features - do not alter the face.",
+  "prompt_en": "Create an image.\nReference image: uploaded photo\nFace: keep the same face from the reference image.\nPose: model leaning against a railing, with one arm resting on railing, holding glass of red wine, looking away.\nClothes: fluffy white faux-fur coat, black leggings. \nAccessories: transparent rectangular sunglasses. \nBackground: snowy mountain terrace, heavy snow on railings, blurred forest in background.\nLighting: cold daylight softened by fog, natural reflections on glass.\nCamera: 50mm f/2.0, natural cinematic winter tone. \nMood: luxury après-ski, calm sophistication.\nFormat: portrait 4:5.\nUse the face from the uploaded reference image and preserve the same facial features - do not alter the face.",
+  "dica": "Mande sua foto junto com o prompt e troque \"red wine\" pela sua bebida favorita",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "inverno",
+   "montanha",
+   "retrato",
+   "luxo"
+  ],
+  "imagens": [
+   "img/261203-8-crie-uma-foto-de-inverno-nas-m.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/0bea47b5-6652-4c84-97f6-c805af1d1dbd.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/woman-enjoys-snowy-view/",
+  "autor": "",
+  "chave": "pp:woman-enjoys-snowy-view",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create an image.\nReference image: uploaded photo\nFace: keep the same face from the reference image.\nPose: model leaning against a railing, with one arm resting on railing, holding glass of red wine, looking away.\nClothes: fluffy white faux-fur coat, black leggings. \nAccessories: transparent rectangular sunglasses. \nBackground: snowy mountain terrace, heavy snow on railings, blurred forest in background.\nLighting: cold daylight softened by fog, natural reflections on glass.\nCamera: 50mm f/2.0, natural cinematic winter tone. \nMood: luxury après-ski, calm sophistication.\nFormat: portrait 4:5.\nUse the face from the uploaded reference image and preserve the same facial features - do not alter the face.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;red wine&quot; pela sua bebida favorita</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
