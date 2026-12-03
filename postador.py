@@ -806,6 +806,21 @@ def tratar_botao(cb):
         trocar_botoes(cb, "❌ Tirado da fila", pid)
 
 
+# Botão verde fixo embaixo do campo de texto: qualquer texto mandado ao robô abre o menu,
+# então tocar nele traz o menu de volta quando a conversa sobe e as configurações somem.
+TECLADO_FIXO = {"keyboard": [[{"text": "🏠 Menu", "style": "success"}]],
+                "resize_keyboard": True, "is_persistent": True}
+
+
+def por_teclado_fixo(chat):
+    try:
+        tg("sendMessage", chat_id=chat, text="👇 Toque em 🏠 Menu sempre que quiser abrir o menu.",
+           reply_markup=TECLADO_FIXO)
+        mudar_estado(teclado_fixo=True)
+    except RuntimeError as e:
+        print(f"[teclado fixo] {e}")
+
+
 def tratar_comando(texto, chat):
     if texto.startswith("/start") and not estado().get("admin"):
         mudar_estado(admin=chat)
@@ -813,6 +828,8 @@ def tratar_comando(texto, chat):
     if chat != estado().get("admin"):
         return
     cmd = texto.split()[0].split("@")[0].lower()
+    if cmd in ("/start", "/menu") or not estado().get("teclado_fixo"):
+        por_teclado_fixo(chat)
     if cmd in ("/start", "/menu", "/fila"):
         menu(chat)
     elif cmd == "/pausar":
