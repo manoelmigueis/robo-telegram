@@ -5952,5 +5952,30 @@
   "autor": "",
   "chave": "pp:black-tracksuit-blue-sky-photo",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create Upper body portrait of uploaded image, posing at a low angle against an intense blue sky with a few white clouds. You are wearing a black athletic tracksuit with white stripes on the sleeves and a white zipper in the center. Your face is slightly tilted to the side, with a confident and relaxed expression. Soft, diffused natural midday light, vibrant colors, strong contrast between the blue sky and the black tracksuit. Editorial photographic style, sharp, realistic, with a focus on urban fashion.\nTechnical extras (to make it identical):\nLighting type: Natural, diffused light, no harsh shadows\nCamera angle: Low angle (camera pointing from below upwards)\nSimulated aperture: f/2.8 (for a slightly blurred background)\nColor tone: Saturated, moderate contrast, neutral temperature\nEditing style: Vibrant and clean, no grain, high sharpness.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;black athletic tracksuit&quot; pela roupa que quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261203-7-crie-um-retrato-realista-desen",
+  "tipo": "prompt",
+  "titulo": "✏️ Crie um retrato realista desenhado a lápis",
+  "prompt": "Hyper-realistic charcoal and graphite pencil portrait of [a woman] with [her head tilted upward, chin subtly lifted, gazing softly into the distance], [natural-length, wind-swept wavy hair] with faint, softly smudged highlights without harsh contrast, [a calm, serene expression with lips gently closed], strong defined eyebrows, delicate smoky lashes, and [a single teardrop gemstone earring]. Smooth, softly blended skin with subtle tonal gradients. Behind her, both sides, [faint, loosely sketched Gothic cathedral spires] in light hatching with watercolor effect that fade into blank bright-white paper. Loose, gestural directional strokes on the shoulders and silk clothing, unfinished vignette edges. High contrast between deep velvety blacks and luminous whites, monochrome, visible paper grain, traditional hand-drawn look, soft directional lighting, vertical 3:4 portrait composition, 8k resolution.\n\nNegative prompt:\ncolor, painting, digital art, 3D render, airbrushed, plastic skin, cartoon, anime, distorted facial features, de-age, extra fingers, blurry, low resolution, text, watermark, signature, frame, border",
+  "prompt_en": "Hyper-realistic charcoal and graphite pencil portrait of [a woman] with [her head tilted upward, chin subtly lifted, gazing softly into the distance], [natural-length, wind-swept wavy hair] with faint, softly smudged highlights without harsh contrast, [a calm, serene expression with lips gently closed], strong defined eyebrows, delicate smoky lashes, and [a single teardrop gemstone earring]. Smooth, softly blended skin with subtle tonal gradients. Behind her, both sides, [faint, loosely sketched Gothic cathedral spires] in light hatching with watercolor effect that fade into blank bright-white paper. Loose, gestural directional strokes on the shoulders and silk clothing, unfinished vignette edges. High contrast between deep velvety blacks and luminous whites, monochrome, visible paper grain, traditional hand-drawn look, soft directional lighting, vertical 3:4 portrait composition, 8k resolution.\n\nNegative prompt:\ncolor, painting, digital art, 3D render, airbrushed, plastic skin, cartoon, anime, distorted facial features, de-age, extra fingers, blurry, low resolution, text, watermark, signature, frame, border",
+  "dica": "Troque \"a woman\" por \"a man\" para mudar a pessoa do desenho.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "desenho",
+   "lapisegrafite",
+   "arte"
+  ],
+  "imagens": [
+   "img/261203-7-crie-um-retrato-realista-desen.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/53c0034f-94b7-4f01-b58b-756aa2a06d80.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/woman-pencil-sketch-drawing/",
+  "autor": "",
+  "chave": "pp:woman-pencil-sketch-drawing",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Hyper-realistic charcoal and graphite pencil portrait of [a woman] with [her head tilted upward, chin subtly lifted, gazing softly into the distance], [natural-length, wind-swept wavy hair] with faint, softly smudged highlights without harsh contrast, [a calm, serene expression with lips gently closed], strong defined eyebrows, delicate smoky lashes, and [a single teardrop gemstone earring]. Smooth, softly blended skin with subtle tonal gradients. Behind her, both sides, [faint, loosely sketched Gothic cathedral spires] in light hatching with watercolor effect that fade into blank bright-white paper. Loose, gestural directional strokes on the shoulders and silk clothing, unfinished vignette edges. High contrast between deep velvety blacks and luminous whites, monochrome, visible paper grain, traditional hand-drawn look, soft directional lighting, vertical 3:4 portrait composition, 8k resolution.\n\nNegative prompt:\ncolor, painting, digital art, 3D render, airbrushed, plastic skin, cartoon, anime, distorted facial features, de-age, extra fingers, blurry, low resolution, text, watermark, signature, frame, border</pre><p>💡 Troque &quot;a woman&quot; por &quot;a man&quot; para mudar a pessoa do desenho.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
