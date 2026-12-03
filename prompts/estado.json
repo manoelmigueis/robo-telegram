@@ -576,7 +576,8 @@
     "pp:woman-pencil-sketch-drawing",
     "pp:woman-enjoys-snowy-view",
     "pp:sky-blue-suit-studio-photo",
-    "pp:rugged-man-comic-illustration-prompt"
+    "pp:rugged-man-comic-illustration-prompt",
+    "pp:happy-couple-pink-background-selfie-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -592,7 +593,7 @@
     "inicio": "2026-12-03T13:50:56+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 10,
+    "feitos": 11,
     "meta": 12,
     "achados": 44,
     "msg": ""
