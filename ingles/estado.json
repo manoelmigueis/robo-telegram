@@ -65,10 +65,11 @@
     "063-supermarket-vocabulario-para",
     "064-sports-and-hobbies",
     "065-coffee-shop-frases",
-    "066-mini-aula-borrow"
+    "066-mini-aula-borrow",
+    "067-the-doctor-vocabulario"
   ],
-  "contador": 66,
-  "ultimo": "2026-12-03T17:00:51+00:00",
+  "contador": 67,
+  "ultimo": "2026-12-03T23:01:22+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -138,7 +139,8 @@
     "063-supermarket-vocabulario-para": "2026-12-02T17:01:03+00:00",
     "064-sports-and-hobbies": "2026-12-02T23:00:52+00:00",
     "065-coffee-shop-frases": "2026-12-03T13:01:03+00:00",
-    "066-mini-aula-borrow": "2026-12-03T17:00:51+00:00"
+    "066-mini-aula-borrow": "2026-12-03T17:00:51+00:00",
+    "067-the-doctor-vocabulario": "2026-12-03T23:01:22+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -332,6 +334,9 @@
     ],
     "066-mini-aula-borrow": [
       8563
+    ],
+    "067-the-doctor-vocabulario": [
+      8570
     ]
   }
 }
