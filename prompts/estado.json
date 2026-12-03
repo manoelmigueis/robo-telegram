@@ -555,7 +555,8 @@
     "pp:bw-corporate-headshot-with-name-job-title",
     "pc:cmx78qi3p000xk0087b24a45r",
     "pp:bw-close-up-couple-portrait-prompt",
-    "pc:cmx78op0j000tk00822ulylj7"
+    "pc:cmx78op0j000tk00822ulylj7",
+    "pp:classic-bw-couple-portrait-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -571,7 +572,7 @@
     "inicio": "2026-12-03T11:40:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 48,
     "msg": ""
