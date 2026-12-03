@@ -72,7 +72,8 @@
     "076-ifrs-abre-cursos",
     "077-vagas-home-office",
     "078-uva-abre-350",
-    "079-goiano-abre-163"
+    "079-goiano-abre-163",
+    "080-cursos-gratis-online"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -128,8 +129,8 @@
     "contajá abre vaga home office para assistente de atendimento societário com bene",
     "carteira de crédito para pequenos negócios bate recorde e soma r 668 4 bilhões"
   ],
-  "contador": 73,
-  "ultimo": "2026-12-03T12:01:00+00:00",
+  "contador": 74,
+  "ultimo": "2026-12-03T16:01:03+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -206,7 +207,8 @@
     "076-ifrs-abre-cursos": "2026-12-02T12:01:02+00:00",
     "077-vagas-home-office": "2026-12-02T16:00:51+00:00",
     "078-uva-abre-350": "2026-12-02T23:00:56+00:00",
-    "079-goiano-abre-163": "2026-12-03T12:01:00+00:00"
+    "079-goiano-abre-163": "2026-12-03T12:01:00+00:00",
+    "080-cursos-gratis-online": "2026-12-03T16:01:03+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -403,6 +405,9 @@
     ],
     "079-goiano-abre-163": [
       9010
+    ],
+    "080-cursos-gratis-online": [
+      9017
     ]
   },
   "reais": [
