@@ -1077,5 +1077,19 @@
     "imagens": [
       "img/070.png"
     ]
+  },
+  {
+    "id": "071-breakfast-table-vocabulario",
+    "tipo": "palavra",
+    "titulo": "☕ Breakfast table: vocabulário para o café da manhã",
+    "corpo": "<p>Vai tomar café da manhã e quer saber o nome das coisas em inglês? Veja termos essenciais para o seu dia a dia:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Toaster.</td><td>Torradeira.</td></tr><tr><td>✅ Mug.</td><td>Caneca.</td></tr><tr><td>✅ Jam.</td><td>Geleia.</td></tr><tr><td>✅ Butter.</td><td>Manteiga.</td></tr><tr><td>✅ Napkin.</td><td>Guardanapo.</td></tr><tr><td>✅ Teaspoon.</td><td>Colher de chá.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que ama café!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles"
+    ],
+    "imagens": [
+      "img/071.png"
+    ]
   }
 ]
