@@ -2598,5 +2598,26 @@
   "imagens": [
    "img/084.jpg"
   ]
+ },
+ {
+  "id": "085-credito-para-pequenos",
+  "tipo": "lista",
+  "titulo": "📈 Crédito para pequenos negócios bate recorde e soma R$ 668 bi",
+  "corpo": "<p>Se você tem um pequeno negócio ou é MEI, o acesso a empréstimos facilitados bateu recorde no país.</p><br/><b>1.</b> Crédito para MEI chegou a R$ 81,3 bi.<br/><b>2.</b> Alta de 18,4% em 12 meses para microempreendedores.<br/><b>3.</b> Pequenas empresas somaram R$ 587,1 bi no período.<br/><b>4.</b> Alta de 5,2% na margem trimestral das empresas.<br/><b>5.</b> Busca por recursos para estoques e giro cresceu 4,1%.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Consulte agentes financeiros para ver programas governamentais e garantias que facilitam o crédito produtivo para o seu negócio.</p></details><br/><p>Salve este post ou mande para um amigo que empreende!</p>",
+  "tags": [
+   "rendaextra",
+   "mei",
+   "empreendedorismo",
+   "negocios"
+  ],
+  "arte": {
+   "titulo": "Crédito para pequenos negócios bate recorde"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/dados/carteira-de-credito-para-pequenos-negocios-bate-recorde-e-soma-r-6684-bilhoes/",
+  "materia": "Carteira de crédito para pequenos negócios bate recorde e soma R$ 668,4 bilhões",
+  "imagens": [
+   "img/085.jpg"
+  ]
  }
 ]
