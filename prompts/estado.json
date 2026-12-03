@@ -559,7 +559,8 @@
     "pp:classic-bw-couple-portrait-prompt",
     "pc:cmx78nrji000pk008xobsz8vx",
     "pp:luxury-menswear-indoor-portrait",
-    "pp:smiling-woman-miniature-clone-portrait-prompt"
+    "pp:smiling-woman-miniature-clone-portrait-prompt",
+    "pp:cinematic-golden-hour-boy-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -575,7 +576,7 @@
     "inicio": "2026-12-03T11:40:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 48,
     "msg": ""
