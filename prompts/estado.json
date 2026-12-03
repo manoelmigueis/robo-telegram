@@ -524,7 +524,8 @@
     "pp:cinematic-street-portrait-outdoor-prompt",
     "pp:low-angle-blue-sky-photo",
     "pp:handsome-man-european-city-walk",
-    "pp:mens-light-gray-suit-executive-portrait"
+    "pp:mens-light-gray-suit-executive-portrait",
+    "pp:playful-girl-doodle-birthday-celebration-studio-photo"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -540,7 +541,7 @@
     "inicio": "2026-12-03T01:50:55+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 50,
     "msg": ""
