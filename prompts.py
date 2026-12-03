@@ -97,8 +97,6 @@ def corpo(item):
               f"<pre>{html.escape(item['prompt'])}</pre>"]
     if item.get("dica"):
         partes.append(f"<p>💡 {html.escape(item['dica'])}</p>")
-    if item.get("imagem_da_fonte"):
-        partes.append(f"<p>🖼 Imagem de exemplo: {html.escape(item.get('fonte', ''))}</p>")
     partes.append(f"<p>💾 Salve · 📤 Mande para um amigo · {html.escape(canal())}</p>")
     return "".join(partes)
 
@@ -132,7 +130,6 @@ def enviar_dica(chat, item):
     else:
         mid = postador.tg("sendMessage", chat_id=chat, text=cabeca, parse_mode="HTML")["message_id"]
     resto = (f"<pre>{html.escape(item['prompt'])}</pre>\n\n" + (f"💡 {html.escape(item['dica'])}\n\n" if item.get("dica") else "")
-             + (f"🖼 Imagem de exemplo: {html.escape(item.get('fonte', ''))}\n" if item.get("imagem_da_fonte") else "")
              + f"💾 Salve · 📤 Mande para um amigo · {html.escape(canal())}\n{html.escape(hashtags(item))}")
     postador.tg("sendMessage", chat_id=chat, text=resto[:4096], parse_mode="HTML")
     return mid
