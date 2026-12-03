@@ -531,7 +531,8 @@
     "pp:romantic-couple-hug-illustration-prompt",
     "pp:luxury-lifestyle-man-private-jet-portrait",
     "pp:aesthetic-blue-glowing-outline-doodles-mirror-selfie-prompt",
-    "pp:bw-city-skyline-reflection-portrait"
+    "pp:bw-city-skyline-reflection-portrait",
+    "pp:front-facing-navy-suit-corporate-headshot"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -547,7 +548,7 @@
     "inicio": "2026-12-03T01:50:55+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 50,
     "msg": ""
