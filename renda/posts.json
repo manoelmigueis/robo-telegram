@@ -2619,5 +2619,26 @@
   "imagens": [
    "img/085.jpg"
   ]
+ },
+ {
+  "id": "086-caminhos-sebrae-para",
+  "tipo": "lista",
+  "titulo": "📈 4 caminhos do Sebrae para criar negócios em tecnologia assistiva",
+  "corpo": "O mercado de acessibilidade movimenta bilhões e busca novas soluções.<br/><br/><b>1.</b> <b>Catalisa ICT:</b> Apoia pesquisadores a transformar ciência em negócios de base tecnológica.<br/><b>2.</b> <b>Sebrae Startups:</b> Reúne capacitação, aceleração e conexão com novos mercados.<br/><b>3.</b> <b>InovAtiva de Impacto:</b> Mentoria para negócios com sustentabilidade financeira e impacto social.<br/><b>4.</b> <b>Catalisa Gov:</b> Conecta startups aos desafios e editais do setor público.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Aposte em contratos recorrentes com empresas e escolas para garantir receita estável.</p></details><br/>Salve este post e compartilhe com quem quer empreender!",
+  "tags": [
+   "rendaextra",
+   "negocios",
+   "sebrae",
+   "empreendedorismo"
+  ],
+  "arte": {
+   "titulo": "4 caminhos do Sebrae para negócios"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/inovacao-e-tecnologia/mercado-bilionario-da-acessibilidade-abre-oportunidades-para-startups-e-pequenos-negocios/",
+  "materia": "Mercado bilionário da acessibilidade abre oportunidades para startups e pequenos negócios",
+  "imagens": [
+   "img/086.jpg"
+  ]
  }
 ]
