@@ -569,7 +569,8 @@
     "pp:woman-plays-acoustic-guitar",
     "pp:confident-man-walking-crowd-portrait",
     "pp:luxury-man-lifestyle-classic-car-prompt",
-    "pp:3d-character-design-boy-illustration-prompt"
+    "pp:3d-character-design-boy-illustration-prompt",
+    "pp:wealthy-lifestyle-yacht-ai-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -585,7 +586,7 @@
     "inicio": "2026-12-03T13:50:56+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 3,
+    "feitos": 4,
     "meta": 12,
     "achados": 44,
     "msg": ""
