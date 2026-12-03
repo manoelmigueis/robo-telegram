@@ -549,7 +549,8 @@
     "pp:monochromatic-deep-teal-suit-studio-photo",
     "pc:cmx7bazio000dif080dprqi0a",
     "pp:black-and-white-amber-glasses-male-portrait",
-    "pp:giant-smoke-shadow-man-photo"
+    "pp:giant-smoke-shadow-man-photo",
+    "pc:cmx7e4jkq0001lb07txrsionc"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -565,7 +566,7 @@
     "inicio": "2026-12-03T11:40:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 48,
     "msg": ""
