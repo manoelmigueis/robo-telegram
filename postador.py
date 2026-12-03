@@ -609,15 +609,62 @@ def resumo():
 def teclado_menu():
     e = estado()
     linhas = [
-        [{"text": "👀 Ver a fila", "callback_data": "v:0"}, {"text": "🚀 Postar o próximo", "callback_data": "m:agora"}],
+        [{"text": "👀 Ver a fila", "callback_data": "v:0"}, {"text": "🚀 Postar agora", "callback_data": "e:p"}],
         [{"text": "▶️ Ligar automático" if e.get("pausado") else "⏸ Pausar automático", "callback_data": "m:pausa"},
-         {"text": "⛏ Garimpar agora", "callback_data": "m:garimpar"}],
+         {"text": "⛏ Garimpar agora", "callback_data": "e:g"}],
         [{"text": "✋ Aprovação: " + ("ligada" if e.get("aprovacao") else "desligada"), "callback_data": "m:aprov"},
          {"text": "🔄 Atualizar", "callback_data": "m:menu"}],
     ]
     if e.get("painel_url"):
         linhas.append([{"text": "📲 Abrir painel completo", "web_app": {"url": e["painel_url"]}}])
     return {"inline_keyboard": linhas}
+
+
+def tela_escolha(tipo):
+    """Tela para marcar os canais do ⛏ Garimpar (tipo g) ou do 🚀 Postar agora (tipo p)."""
+    import alvos
+    ops = alvos.GARIMPOS if tipo == "g" else alvos.opcoes_postar()
+    marcados = [k for k in estado().get("escolha_" + tipo, []) if k in ops]
+    botoes = [{"text": ("✅ " if k in marcados else "▫️ ") + nome, "callback_data": f"e:{tipo}:{k}"} for k, nome in ops.items()]
+    linhas = [botoes[i:i + 2] for i in range(0, len(botoes), 2)]
+    linhas.append([{"text": "☑️ Marcar todos", "callback_data": f"e:{tipo}:*"},
+                   {"text": "🔲 Limpar", "callback_data": f"e:{tipo}:-"}])
+    verbo = "⛏ Garimpar" if tipo == "g" else "🚀 Postar"
+    linhas.append([{"text": f"{verbo} nos marcados ({len(marcados)})", "callback_data": f"e:{tipo}:ok"},
+                   {"text": "🏠 Menu", "callback_data": "m:menu"}])
+    texto = ("⛏ <b>Garimpar agora</b>\nMarque o que buscar e toque no botão de baixo." if tipo == "g" else
+             "🚀 <b>Postar agora</b>\nMarque os canais. Sai 1 post em cada um (o próximo da fila de cada canal).")
+    return texto, {"inline_keyboard": linhas}
+
+
+def escolher(cb, tipo, chave):
+    """Clique na tela de escolha: marca/desmarca, todos, limpar ou executa."""
+    import alvos
+    ops = alvos.GARIMPOS if tipo == "g" else alvos.opcoes_postar()
+    marcados = [k for k in estado().get("escolha_" + tipo, []) if k in ops]
+    if chave == "ok":
+        if not marcados:
+            return responder(cb, "Marque pelo menos um.", True)
+        responder(cb, "⏳ Começando...")
+        funcao = alvos.garimpar if tipo == "g" else alvos.postar
+        titulo = "⛏ Garimpo" if tipo == "g" else "🚀 Postar agora"
+        em_paralelo(lambda: avisar(f"<b>{titulo}</b>\n" + "\n".join(funcao(marcados))))
+        return
+    if chave == "*":
+        marcados = list(ops)
+    elif chave == "-":
+        marcados = []
+    elif chave in ops:
+        marcados = [k for k in marcados if k != chave] if chave in marcados else marcados + [chave]
+    mudar_estado(**{"escolha_" + tipo: marcados})
+    responder(cb)
+    texto, teclado = tela_escolha(tipo)
+    try:
+        tg("editMessageText", chat_id=cb["message"]["chat"]["id"], message_id=cb["message"]["message_id"],
+           text=texto, parse_mode="HTML", reply_markup=teclado)
+    except RuntimeError as e:
+        if "not modified" not in str(e):
+            tg("sendMessage", chat_id=cb["message"]["chat"]["id"], text=texto, parse_mode="HTML", reply_markup=teclado)
 
 
 def menu(chat, editar=None):
@@ -699,6 +746,15 @@ def tratar_botao(cb):
         responder(cb, "⏳ Um instante...")
         em_paralelo(renda.tratar_botao, cb, arg)
         return
+    if acao == "e":  # tela de escolher canais (garimpar / postar agora)
+        tipo, _, chave = arg.partition(":")
+        if tipo not in ("g", "p"):
+            return responder(cb)
+        if chave:
+            return escolher(cb, tipo, chave)
+        responder(cb)
+        texto, teclado = tela_escolha(tipo)
+        return tg("sendMessage", chat_id=chat, text=texto, parse_mode="HTML", reply_markup=teclado)
     if acao == "m":
         if arg == "pausa":
             pausado = not estado().get("pausado")

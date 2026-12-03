@@ -800,26 +800,36 @@ def central_acao(nicho: str, acao: str, dados: dict = Body(default={})):
 
 
 def garimpar_prompts():
-    """Na nuvem chama o robô do canal de prompts (prompts.yml); no PC roda aqui mesmo, em segundo plano."""
-    if os.environ.get("GITHUB_ACTIONS"):
-        import requests
-        r = requests.post(
-            f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/actions/workflows/prompts.yml/dispatches",
-            headers={"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}", "Accept": "application/vnd.github+json"},
-            json={"ref": "main", "inputs": {"acao": "garimpar"}}, timeout=30)
-        if r.status_code >= 300:
-            erro(f"Não consegui começar o garimpo ({r.status_code}). Tente de novo.")
-    else:
-        import prompts
-
-        def trabalho():
-            try:
-                prompts.garimpar()
-            except Exception as x:
-                postador.avisar(f"⚠️ O garimpo de prompts falhou: {x}")
-        threading.Thread(target=trabalho, daemon=True).start()
+    import alvos
+    try:
+        alvos.garimpar_prompts()
+    except RuntimeError as x:
+        erro(str(x))
     return {"ok": True, "msg": "Garimpo de prompts começou. Em uns 5 minutos as prévias chegam no seu privado "
                                "e aparecem aqui em “Esperando aprovação”."}
+
+
+@app.get("/api/alvos")
+def alvos_lista():
+    """Opções do ⛏ Garimpar e do 🚀 Postar agora, com o que ficou marcado da última vez."""
+    import alvos
+    e = postador.estado()
+    return {"garimpar": alvos.GARIMPOS, "postar": alvos.opcoes_postar(),
+            "marcados": {"g": e.get("escolha_g", []), "p": e.get("escolha_p", [])}}
+
+
+@app.post("/api/alvos/{tipo}")
+def alvos_fazer(tipo: str, dados: dict = Body(default={})):
+    import alvos
+    if tipo not in ("garimpar", "postar"):
+        erro("Ação desconhecida.", 404)
+    ops = alvos.GARIMPOS if tipo == "garimpar" else alvos.opcoes_postar()
+    chaves = [k for k in dados.get("chaves", []) if k in ops]
+    if not chaves:
+        erro("Marque pelo menos um.")
+    postador.mudar_estado(**{"escolha_" + tipo[0]: chaves})
+    linhas = (alvos.garimpar if tipo == "garimpar" else alvos.postar)(chaves)
+    return {"ok": True, "msg": " · ".join(linhas), "linhas": linhas}
 
 
 @app.post("/api/garimpar")

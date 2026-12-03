@@ -566,6 +566,16 @@ button.chip{font-family:var(--font)}
           <button class="btn" id="hero_pausa" onclick="alternar('pausado')"></button>
         </div>
       </div>
+      <div class="card" id="alvos_card"><div class="secao">Escolher canais</div>
+        <p class="dica" style="margin-top:0">Marque onde garimpar ou onde postar agora. Sai 1 post em cada canal marcado (o próximo da fila dele).</p>
+        <div class="rot" style="margin-top:6px">⛏ Garimpar</div><div class="chips" id="alvos_g" style="display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px"></div>
+        <div class="rot">🚀 Postar agora</div><div class="chips" id="alvos_p" style="display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px"></div>
+        <div class="acoes">
+          <button class="btn" onclick="alvosFazer('garimpar')">⛏ Garimpar nos marcados</button>
+          <button class="btn" onclick="alvosFazer('postar')">🚀 Postar agora nos marcados</button>
+          <button class="btn" onclick="alvosTodos()">☑️ Marcar todos</button>
+        </div>
+        <div id="alvos_res" class="dica" style="white-space:pre-line;margin-top:8px"></div></div>
       <div class="card ini-canais"><div class="secao">Seus canais <a class="conta-s" href="#" onclick="ir('canais');return false">ver todos</a></div>
         <p class="dica" style="margin-top:0">Toque num canal para criar, agendar e ver os posts só dele.</p><div class="hub-grade ini-lista" id="ini_canais"></div></div>
       <div class="kpis">
@@ -1870,6 +1880,26 @@ function mostrarGarimpo(ligado) {
   };
   pinta(); garimpoTimer = setInterval(pinta, 1000);
 }
+// cartão "Escolher canais": marcar onde garimpar e onde postar agora
+async function carregarAlvos() {
+  try {
+    const a = await api("/api/alvos");
+    const chips = (id, ops, marc) => $(id).innerHTML = Object.entries(ops).map(([k, n]) =>
+      `<label class="chip"><input type="checkbox" value="${esc(k)}"${marc.includes(k) ? " checked" : ""}><span class="ck"></span>${esc(n)}</label>`).join("");
+    chips("alvos_g", a.garimpar, a.marcados.g || []); chips("alvos_p", a.postar, a.marcados.p || []);
+  } catch (e) {}
+}
+function alvosTodos() { document.querySelectorAll("#alvos_card input").forEach(i => i.checked = true); }
+async function alvosFazer(tipo) {
+  const chaves = [...document.querySelectorAll(`#alvos_${tipo[0]} input:checked`)].map(i => i.value);
+  if (!chaves.length) return toast("Marque pelo menos um.");
+  if (tipo === "postar" && !confirm(`Postar agora em ${chaves.length} canal(is)?`)) return;
+  if (tipo === "garimpar" && chaves.includes("livros")) mostrarGarimpo(true);
+  $("alvos_res").textContent = "⏳ Fazendo...";
+  try { const r = await api(`/api/alvos/${tipo}`, { chaves }); $("alvos_res").textContent = (r.linhas || []).join(String.fromCharCode(10)); }
+  catch (e) { $("alvos_res").textContent = ""; }
+  carregar();
+}
 async function garimpar() {
   mostrarGarimpo(true);
   try { await api("/api/garimpar", {}); } catch (e) {}
@@ -1877,7 +1907,7 @@ async function garimpar() {
 }
 
 try { const aba = localStorage.getItem("aba"); if (aba === "ingles" || aba === "renda" || (aba && document.querySelector(`[data-pagina="${aba}"]`))) ir(aba); } catch (e) {}
-previa(); entrarPeloTelegram().then(carregar);
+previa(); entrarPeloTelegram().then(carregar).then(carregarAlvos);
 setInterval(() => { if (!document.hidden && dados) carregar(); }, 20000);
 setInterval(() => { if (!document.hidden && dados && garimpoDesde) carregar(); }, 5000);
 </script>

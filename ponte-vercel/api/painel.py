@@ -41,7 +41,7 @@ TELEGRAM_CHAVE = "e7bf03a2fa4602af4580703d88dda5bb59f32ed8b02a56c187fe7d34caed24
 
 # o que mexe na fila de livros espera o robô de postar terminar
 ESCREVE = ("/api/posts", "/api/envios/", "/api/apagar-link", "/api/canais", "/api/ajustes")
-NAVEGADOR = re.compile(r"^/api/(criar/amazon|posts/\d+/agora|central/renda/(criar|noticia))$")
+NAVEGADOR = re.compile(r"^/api/(criar/amazon|posts/\d+/agora|alvos/postar|central/renda/(criar|noticia))$")
 
 app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
 _trava = threading.Lock()
