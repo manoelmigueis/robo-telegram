@@ -570,7 +570,8 @@
     "pp:confident-man-walking-crowd-portrait",
     "pp:luxury-man-lifestyle-classic-car-prompt",
     "pp:3d-character-design-boy-illustration-prompt",
-    "pp:wealthy-lifestyle-yacht-ai-portrait"
+    "pp:wealthy-lifestyle-yacht-ai-portrait",
+    "pp:light-blue-suit-blue-background"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -586,7 +587,7 @@
     "inicio": "2026-12-03T13:50:56+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 44,
     "msg": ""
