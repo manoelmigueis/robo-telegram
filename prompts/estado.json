@@ -535,7 +535,8 @@
     "pp:front-facing-navy-suit-corporate-headshot",
     "pp:arched-frame-striped-shirt",
     "pp:handsome-guy-flower-field-photography",
-    "pp:anime-boy-hoodie-headphones-prompt"
+    "pp:anime-boy-hoodie-headphones-prompt",
+    "pp:monochromatic-deep-teal-suit-studio-photo"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -551,7 +552,7 @@
     "inicio": "2026-12-03T01:50:55+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 50,
     "msg": ""
