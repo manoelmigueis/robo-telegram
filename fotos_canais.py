@@ -4,6 +4,7 @@ Roda no GitHub Actions (workflow fotos.yml), uma vez por dia. Gera fotos/index.j
 """
 import hashlib
 import json
+import time
 from pathlib import Path
 
 import requests
@@ -26,6 +27,16 @@ def chats():
 
 
 def baixar(chat):
+    for tentativa in range(3):  # o Telegram às vezes derruba a conexão; tenta de novo
+        try:
+            return _baixar(chat)
+        except requests.RequestException:
+            if tentativa == 2:
+                raise
+            time.sleep(5)
+
+
+def _baixar(chat):
     info = postador.tg("getChat", chat_id=chat)
     foto = info.get("photo")
     if not foto:
@@ -43,11 +54,21 @@ def main():
     postador.carregar_env()
     PASTA.mkdir(exist_ok=True)
     indice, bios = {}, {}
+    antigos = {}  # se um canal falhar hoje, fica a foto e o nome de ontem
+    for arq in ("index.json", "info.json"):
+        try:
+            antigos[arq] = json.loads((PASTA / arq).read_text(encoding="utf-8"))
+        except Exception:
+            antigos[arq] = {}
     for chat in chats():
         try:
             nome, info = baixar(chat)
         except Exception as erro:
-            print(f"[fotos] {chat}: {erro}")
+            print(f"[fotos] {chat}: {erro} (fica o de ontem)")
+            if chat in antigos["index.json"]:
+                indice[chat] = antigos["index.json"][chat]
+            if chat in antigos["info.json"]:
+                bios[chat] = antigos["info.json"][chat]
             continue
         chaves = {chat, str(info["id"]), "@" + info["username"] if info.get("username") else chat}
         for chave in chaves:

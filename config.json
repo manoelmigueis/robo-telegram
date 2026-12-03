@@ -138,7 +138,8 @@
     ]
   },
   "prompts": {
-    "canal": "@chatgpclaudegemini",
+    "canal": "@promptslucrativos",
+    "canais_antigos": ["@chatgpclaudegemini"],
     "horarios": [
       "09:00",
       "12:30",

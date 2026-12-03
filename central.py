@@ -62,6 +62,12 @@ def garantir_canais():
     pelo Criar post e eles entram no crescimento. Ficam sem automático de livros e ofertas."""
     import banco
     for chat, n in canais_conteudo().items():
+        # canal que mudou de @: a linha antiga (e o histórico de membros) passa para o @ novo
+        for antigo in getattr(modulo(n), "CFG", {}).get("canais_antigos", []):
+            if banco.sql("SELECT 1 FROM canais WHERE chat=?", (antigo,), um=True) and                     not banco.sql("SELECT 1 FROM canais WHERE chat=?", (chat,), um=True):
+                banco.sql("UPDATE canais SET chat=? WHERE chat=?", (chat, antigo))
+                print(f"[canais] {antigo} agora é {chat}")
+            banco.sql("UPDATE membros SET chat=? WHERE chat=?", (chat, antigo))
         if banco.sql("SELECT 1 FROM canais WHERE chat=?", (chat,), um=True):
             continue
         nome = f"{NICHOS[n]['emoji']} {NICHOS[n]['nome']}"
