@@ -266,8 +266,8 @@ def _preco(valor, lingua):
 
 def estrangeiro(item):
     """Livro em outro idioma (não sai com as tags em português do canal)."""
-    return item.get("tipo") != "oferta" and (item.get("idioma") or "português") in LINGUAS \
-        and item.get("idioma") not in ("", "português")
+    idioma = item.get("idioma") or "português"  # post sem idioma (manual, artigo) é português
+    return item.get("tipo") != "oferta" and idioma in LINGUAS and idioma != "português"
 
 
 def legenda_livro(l):
