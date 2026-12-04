@@ -620,7 +620,8 @@
     "pp:engraved-face-heart-leaf-portrait",
     "pp:boy-black-royal-enfield-photo",
     "pp:monochrome-couple-in-cupped-hands-prompt",
-    "pp:full-body-3d-character-illustration-prompt"
+    "pp:full-body-3d-character-illustration-prompt",
+    "pp:minimalist-monochrome-male-portrait-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -636,7 +637,7 @@
     "inicio": "2026-12-04T19:54:03+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 41,
     "msg": ""
