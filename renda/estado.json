@@ -75,7 +75,8 @@
     "079-goiano-abre-163",
     "080-cursos-gratis-online",
     "081-mais-100-vagas",
-    "082-dicas-sebrae-para"
+    "082-dicas-sebrae-para",
+    "083-como-transformar-hobby"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -135,8 +136,8 @@
     "congresso aprova pl dos mercados digitais marco trará mais transparência e equil",
     "reforma tributária 376 mil pedidos de pequenos negócios pelo simples nacional fo"
   ],
-  "contador": 76,
-  "ultimo": "2026-12-04T12:01:18+00:00",
+  "contador": 77,
+  "ultimo": "2026-12-04T16:02:03+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -216,7 +217,8 @@
     "079-goiano-abre-163": "2026-12-03T12:01:00+00:00",
     "080-cursos-gratis-online": "2026-12-03T16:01:03+00:00",
     "081-mais-100-vagas": "2026-12-03T23:00:54+00:00",
-    "082-dicas-sebrae-para": "2026-12-04T12:01:18+00:00"
+    "082-dicas-sebrae-para": "2026-12-04T12:01:18+00:00",
+    "083-como-transformar-hobby": "2026-12-04T16:02:03+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -422,6 +424,9 @@
     ],
     "082-dicas-sebrae-para": [
       9032
+    ],
+    "083-como-transformar-hobby": [
+      9039
     ]
   },
   "reais": [
