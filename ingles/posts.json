@@ -1121,5 +1121,20 @@
     "imagens": [
       "img/073.png"
     ]
+  },
+  {
+    "id": "074-mini-aula-lose",
+    "tipo": "aula",
+    "titulo": "📘 Mini-aula: LOSE ou MISS?",
+    "corpo": "<p>Em português usamos a palavra <b>perder</b> para quase tudo, mas em inglês precisamos escolher entre <b>lose</b> e <b>miss</b>.</p><table><tr><th>📉 LOSE: não achar, extraviar ou ser derrotado</th><th>⏰ MISS: perder horário, transporte ou sentir falta</th></tr><tr><td>lose my keys (perder minhas chaves)</td><td>miss the bus (perder o ônibus)</td></tr><tr><td>lose the game (perder o jogo)</td><td>miss the meeting (perder a reunião)</td></tr><tr><td>lose money (perder dinheiro)</td><td>I miss you (sinto sua falta)</td></tr></table><p>💡 <b>Regra prática:</b> use <b>lose</b> quando você não sabe onde colocou algo físico ou perdeu uma partida. Use <b>miss</b> quando você se atrasa para um compromisso ou transporte, ou sente saudade de alguém.</p><details><summary>🧠 Desafio: \"Hurry up or we will ___ the train!\" É lose ou miss?</summary><p><b>Miss</b>. Estamos falando de perder o transporte por causa do horário. Salve este post e mande para aquele amigo que vive se atrasando!</p></details>",
+    "tags": [
+      "ingles",
+      "gramaticainglesa",
+      "aprenderingles",
+      "dicasdeingles"
+    ],
+    "imagens": [
+      "img/074.png"
+    ]
   }
 ]
