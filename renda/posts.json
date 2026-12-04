@@ -2640,5 +2640,26 @@
   "imagens": [
    "img/086.jpg"
   ]
+ },
+ {
+  "id": "087-congresso-aprova-novas",
+  "tipo": "lista",
+  "titulo": "⚖️ Congresso aprova novas regras para quem vende na internet",
+  "corpo": "Quem usa redes sociais e aplicativos para vender produtos na internet vai ter mais direitos e transparência nas vendas.<br/><br/><b>1.</b> Regras claras de ranqueamento para mostrar como as plataformas definem a visibilidade dos produtos.<br/><b>2.</b> Previsibilidade em taxas e comissões para evitar aumentos abusivos e sem aviso prévio.<br/><b>3.</b> Acesso total aos dados gerados pelo próprio negócio e pelo histórico de clientes.<br/><b>4.</b> Liberdade para atuar em mais de um aplicativo ou site ao mesmo tempo sem punições.<br/><b>5.</b> Defesa rápida contra bloqueios repentinos de contas ou retenção de valores.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acompanhe o texto-base do Projeto de Lei 4.675/2025 aprovado pela Câmara para entender seus direitos nas plataformas digitais.</p></details><br/>Salve este post e compartilhe com quem vende online!",
+  "tags": [
+   "rendaextra",
+   "pequenosnegocios",
+   "empreendedorismo",
+   "comercioeletronico"
+  ],
+  "arte": {
+   "titulo": "5 mudanças nas regras dos mercados digitais"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/economia-e-politica/congresso-aprova-pl-dos-mercados-digitais-marco-trara-mais-transparencia-e-equilibrio-para-pequenos-negocios/",
+  "materia": "Congresso aprova PL dos Mercados Digitais; marco trará mais transparência e equilíbrio para pequenos negócios",
+  "imagens": [
+   "img/087.jpg"
+  ]
  }
 ]
