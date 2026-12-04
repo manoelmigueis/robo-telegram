@@ -619,7 +619,8 @@
     "pp:woman-autumn-maple-leaves-portrait",
     "pp:engraved-face-heart-leaf-portrait",
     "pp:boy-black-royal-enfield-photo",
-    "pp:monochrome-couple-in-cupped-hands-prompt"
+    "pp:monochrome-couple-in-cupped-hands-prompt",
+    "pp:full-body-3d-character-illustration-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -635,7 +636,7 @@
     "inicio": "2026-12-04T19:54:03+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 41,
     "msg": ""
