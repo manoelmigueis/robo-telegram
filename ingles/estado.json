@@ -66,10 +66,11 @@
     "064-sports-and-hobbies",
     "065-coffee-shop-frases",
     "066-mini-aula-borrow",
-    "067-the-doctor-vocabulario"
+    "067-the-doctor-vocabulario",
+    "068-hotel-stay-frases"
   ],
-  "contador": 67,
-  "ultimo": "2026-12-03T23:01:22+00:00",
+  "contador": 68,
+  "ultimo": "2026-12-04T13:01:13+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -140,7 +141,8 @@
     "064-sports-and-hobbies": "2026-12-02T23:00:52+00:00",
     "065-coffee-shop-frases": "2026-12-03T13:01:03+00:00",
     "066-mini-aula-borrow": "2026-12-03T17:00:51+00:00",
-    "067-the-doctor-vocabulario": "2026-12-03T23:01:22+00:00"
+    "067-the-doctor-vocabulario": "2026-12-03T23:01:22+00:00",
+    "068-hotel-stay-frases": "2026-12-04T13:01:13+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -337,6 +339,9 @@
     ],
     "067-the-doctor-vocabulario": [
       8570
+    ],
+    "068-hotel-stay-frases": [
+      8573
     ]
   }
 }
