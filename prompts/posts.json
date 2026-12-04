@@ -6327,5 +6327,30 @@
   "autor": "",
   "chave": "pp:engraved-face-heart-leaf-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Ultra-realistic macro photography of a transparent skeleton Redbud leaf being held between fingers, with a detailed engraved close-up, chest-up portrait of an uploaded person inside the leaf veins, intricate natural leaf texture, centred composition, soft sunlight, dreamy blue sky with fluffy clouds in the background, blurred green forest landscape, shallow depth of field, cinematic lighting, warm tones, ultra-detailed facial features, realistic hair texture, artistic nature portrait fusion, DSLR quality, bokeh effect, 4k, highly detailed, aesthetic Instagram art style—4:5 aspect ratio.</pre><p>💡 Mande sua foto junto com o prompt e troque a cor da folha de &quot;Redbud&quot; se quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261204-3-crie-sua-foto-de-moto-estilo-r",
+  "tipo": "prompt",
+  "titulo": "🏍️ Crie sua foto de moto estilo revista com seu rosto",
+  "prompt": "Ultra-realistic 8K cinematic full-body portrait of a stylish young man, face and hairstyle exactly from the uploaded reference image, hairstyle perfectly styled and set, face directly toward the camera with a confident slight smile.\nHe is leaning casually against a matte black Royal Enfield parked outdoors in natural daylight.\nOutfit: white fitted tank top, light pants, white sneakers, and a half white cargo jacket casually draped over his left arm.\nAccessories: bracelet, chain, and wristwatch reflecting soft daylight. Red sunglasses add contrast to his look.\nEnvironment: cinematic outdoor setting, with warm yellow-orange natural light, shallow depth of field, soft shadows, and smooth urban background bokeh. No extra objects.\nStyle: hyper-photorealistic, sharp details, glossy skin texture, magazine-quality tone, perfect lighting balance, DSLR-level clarity, premium lifestyle aesthetic.",
+  "prompt_en": "Ultra-realistic 8K cinematic full-body portrait of a stylish young man, face and hairstyle exactly from the uploaded reference image, hairstyle perfectly styled and set, face directly toward the camera with a confident slight smile.\nHe is leaning casually against a matte black Royal Enfield parked outdoors in natural daylight.\nOutfit: white fitted tank top, light pants, white sneakers, and a half white cargo jacket casually draped over his left arm.\nAccessories: bracelet, chain, and wristwatch reflecting soft daylight. Red sunglasses add contrast to his look.\nEnvironment: cinematic outdoor setting, with warm yellow-orange natural light, shallow depth of field, soft shadows, and smooth urban background bokeh. No extra objects.\nStyle: hyper-photorealistic, sharp details, glossy skin texture, magazine-quality tone, perfect lighting balance, DSLR-level clarity, premium lifestyle aesthetic.",
+  "dica": "Mande sua foto junto com o prompt e troque \"white fitted tank top\" pela roupa que quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "fotorrealista",
+   "moto",
+   "urbano"
+  ],
+  "imagens": [
+   "img/261204-3-crie-sua-foto-de-moto-estilo-r.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/977097a4-b5c5-43f6-99b8-8e1c04d1d103.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/boy-black-royal-enfield-photo/",
+  "autor": "",
+  "chave": "pp:boy-black-royal-enfield-photo",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Ultra-realistic 8K cinematic full-body portrait of a stylish young man, face and hairstyle exactly from the uploaded reference image, hairstyle perfectly styled and set, face directly toward the camera with a confident slight smile.\nHe is leaning casually against a matte black Royal Enfield parked outdoors in natural daylight.\nOutfit: white fitted tank top, light pants, white sneakers, and a half white cargo jacket casually draped over his left arm.\nAccessories: bracelet, chain, and wristwatch reflecting soft daylight. Red sunglasses add contrast to his look.\nEnvironment: cinematic outdoor setting, with warm yellow-orange natural light, shallow depth of field, soft shadows, and smooth urban background bokeh. No extra objects.\nStyle: hyper-photorealistic, sharp details, glossy skin texture, magazine-quality tone, perfect lighting balance, DSLR-level clarity, premium lifestyle aesthetic.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;white fitted tank top&quot; pela roupa que quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
