@@ -365,6 +365,11 @@ body.quiz .enq-op .certa{display:inline-flex;gap:4px;align-items:center}
 .enq-op button{border:1px solid var(--line);background:var(--glass-2);border-radius:9px;width:32px;height:32px;cursor:pointer}
 .enq-marcas{display:flex;flex-direction:column;gap:8px;margin:12px 0}
 .enq-marcas .marca-fixar{margin-top:0}
+.pv-iv{margin:8px 10px 6px;border-left:3px solid var(--tg-link,#3390ec);padding:2px 0 4px 9px;font:400 14px/1.35 -apple-system,'Segoe UI',Roboto,sans-serif}
+.pv-iv small{color:var(--tg-link,#3390ec);font-weight:600;display:block}
+.pv-iv b{display:block;margin:2px 0}
+.pv-iv img{width:100%;border-radius:6px;margin-top:6px;display:block}
+.pv-iv .iv-bt{margin-top:8px;text-align:center;font-weight:700;font-size:13px;color:var(--tg-link,#3390ec);letter-spacing:.3px}
 .pv-enq{padding:10px 12px 6px;font:400 14.5px/1.4 -apple-system,'Segoe UI',Roboto,sans-serif}
 .pv-enq b{display:block;margin-bottom:2px}
 .pv-enq small{color:var(--tg-sub);display:block;margin-bottom:8px}
@@ -763,7 +768,8 @@ body.quiz .enq-op .certa{display:inline-flex;gap:4px;align-items:center}
                 <span class="conta" id="art_conta" style="margin-left:auto;font-size:12.5px;color:var(--muted);font-weight:600">0 / 32768</span>
               </div>
               <div class="art-ed rico" id="art_ed" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Texto do artigo"></div>
-              <p class="dica">O artigo vai como mensagem rica do Telegram: abre inteiro no chat, com títulos, tabelas, listas e mídia. Imagem, áudio e arquivo entram por link (https://). A foto lá embaixo vira a capa, no topo.</p>
+              <label class="marca-fixar"><input type="checkbox" id="art_leitura" checked onchange="previa()"> Leitura rápida: no chat aparece só o card com a capa, o título e o botão LEITURA RÁPIDA</label>
+              <p class="dica">Com Leitura rápida, o artigo vira uma página do Telegraph e abre por cima do chat. Lá, tabela vira linhas, fórmula vira código e o mapa vira link. Desmarque para o texto inteiro aparecer no chat. Imagem, áudio e arquivo entram por link (https://). A foto lá embaixo vira a capa.</p>
             </div>
 
             <div class="so-enquete">
@@ -1065,7 +1071,20 @@ renderCorBt();
 function previa() {
   const txt = tipoPost === "artigo" ? artigoHtml() : tipoPost === "enquete" ? $("enq_pergunta").value : $("texto").value;
   $("previa").classList.toggle("rico", tipoPost === "artigo");
-  if (tipoPost === "artigo") {
+  const ivOn = tipoPost === "artigo" && $("art_leitura").checked;
+  $("previa").classList.toggle("rico", tipoPost === "artigo" && !ivOn);
+  if (ivOn) {
+    const d = document.createElement("div"); d.innerHTML = txt;
+    const tit = d.querySelector("h1,h2,h3,h4,h5,h6"), titulo = tit ? tit.textContent : "";
+    if (tit) tit.remove();
+    const p1 = [...d.querySelectorAll("p,li,blockquote")].find(x => x.textContent.trim()), resumo = ((p1 || d).textContent || "").trim().slice(0, 160);
+    const capa = fotoLocal || $("foto_url").value.trim();
+    $("previa").innerHTML = !txt ? '<span style="color:var(--tg-sub)">A prévia do artigo aparece aqui.</span>' :
+      `<div style="color:var(--tg-link,#3390ec);text-decoration:underline;word-break:break-all">https://telegra.ph/…</div>
+       <div class="pv-iv"><small>Telegraph</small><b>${esc(titulo || resumo.slice(0, 60))}</b>${esc(resumo)}${capa ? `<img src="${esc(capa)}" alt="Capa">` : ""}
+       <div class="iv-bt">⚡ LEITURA RÁPIDA</div></div>`;
+    $("art_conta").textContent = `${txt.length} / 32768`; $("art_conta").style.color = txt.length > 32768 ? "#e5484d" : "";
+  } else if (tipoPost === "artigo") {
     $("previa").innerHTML = txt || '<span style="color:var(--tg-sub)">A prévia do artigo aparece aqui.</span>';
     $("art_conta").textContent = `${txt.length} / 32768`; $("art_conta").style.color = txt.length > 32768 ? "#e5484d" : "";
   } else if (tipoPost === "enquete") {
@@ -1076,7 +1095,7 @@ function previa() {
     const limite = temFoto ? 1024 : 4096, n = visivel(txt);
     $("conta").textContent = `${n} / ${limite}`; $("conta").classList.toggle("passou", n > limite);
   }
-  const src = tipoPost === "enquete" ? "" : fotoLocal || $("foto_url").value.trim();
+  const src = tipoPost === "enquete" || (tipoPost === "artigo" && $("art_leitura").checked) ? "" : fotoLocal || $("foto_url").value.trim();
   const ehVideo = $("foto").files[0] ? $("foto").files[0].type.startsWith("video/") : /\.(mp4|mov|webm|m4v)(\?|$)/i.test(src);
   $("pv_foto").innerHTML = !src ? "" : ehVideo ? `<video src="${esc(src)}" autoplay muted loop playsinline style="width:100%;display:block"></video>` : `<img src="${esc(src)}" alt="Foto do post">`;
   const bt = $("botao_texto").value.trim();
@@ -1451,7 +1470,7 @@ async function criarPost() {
   if (tipoPost === "artigo") {
     const h = artigoHtml(); if (!h) { toast("Escreva o artigo antes de enviar."); return; }
     if (h.length > 32768) { toast(`O artigo passou do limite: ${h.length} de 32768. Corte um pouco.`); return; }
-    f.set("texto", h);
+    f.set("texto", h); f.append("formato", $("art_leitura").checked ? "leitura" : "chat");
   }
   if (tipoPost === "enquete") {
     const e = enqueteDados();
@@ -2251,7 +2270,7 @@ function usarAnuncio(lista, id) {
   let a = (dados[lista] || []).find(x => x.id === id); if (!a) return;
   if (($("texto").value.trim() || ed.textContent.trim() || $("enq_pergunta").value.trim()) && !confirm("Trocar o que está escrito agora por este anúncio?")) return;
   trocarTipo(a.tipo || "post");
-  if (a.tipo === "artigo") { ed.innerHTML = a.html || ""; snap(); a = { ...a, foto: a.capa }; }
+  if (a.tipo === "artigo") { ed.innerHTML = a.html || ""; snap(); $("art_leitura").checked = a.formato !== "chat"; a = { ...a, foto: a.capa }; }
   else if (a.tipo === "enquete") { const q = a.enquete || {}; zerarEnquete({ pergunta: q.question, opcoes: (q.options || []).map(o => o.text), anonima: q.is_anonymous,
     multipla: q.allows_multiple_answers, quiz: q.type === "quiz", certas: q.correct_option_ids || [], explicacao: q.explanation }); }
   $("texto").value = a.tipo && a.tipo !== "post" ? "" : a.texto || "";

@@ -124,6 +124,137 @@ def mensagem_rica(p, legenda=None):
     return rica, arquivos
 
 
+# ---------- artigo em "Leitura rápida" (página do Telegraph) ----------
+REPO_RAW = "https://raw.githubusercontent.com/manoelmigueis/robo-telegram/main/"
+# tag do editor -> tag que o Telegraph aceita (None = some a tag, fica o texto)
+TELEGRAPH = {"h1": "h3", "h2": "h3", "h3": "h3", "h4": "h4", "h5": "h4", "h6": "h4", "p": "p", "br": "br", "hr": "hr",
+             "b": "b", "strong": "b", "i": "i", "em": "i", "u": "u", "ins": "u", "s": "s", "strike": "s", "del": "s",
+             "a": "a", "code": "code", "pre": "pre", "blockquote": "blockquote", "aside": "aside", "cite": "i",
+             "ul": "ul", "ol": "ol", "li": "li", "figure": "figure", "figcaption": "figcaption", "img": "img",
+             "video": "video", "footer": "p", "tr": "p", "caption": "p", "summary": "b", "details": "p",
+             "tg-math": "code", "tg-math-block": "pre", "tg-button-row": "p", "tg-collage": "figure", "tg-slideshow": "figure"}
+VAZIAS = {"br", "hr", "img", "input", "video", "audio", "tg-map", "tg-document"}
+
+
+def _url_publica(src):
+    return REPO_RAW + src if src.startswith("uploads/") else src
+
+
+def telegraph_nos(h):
+    """Converte o HTML do artigo nos nós do Telegraph. Devolve (título, nós)."""
+    from html.parser import HTMLParser
+
+    raiz = {"children": []}
+    pilha = [raiz]
+
+    def poe(no):
+        pilha[-1]["children"].append(no)
+
+    class Leitor(HTMLParser):
+        def handle_starttag(self, tag, attrs):
+            a = dict(attrs)
+            if tag == "input" and a.get("type") == "checkbox":
+                return poe("☑ " if "checked" in a else "☐ ")
+            if tag in ("img", "video") and a.get("src", "").startswith("http"):
+                return poe({"tag": tag, "attrs": {"src": a["src"]}})
+            if tag in ("audio", "tg-document") and a.get("src", "").startswith("http"):
+                return poe({"tag": "p", "children": [{"tag": "a", "attrs": {"href": a["src"]}, "children": ["📎 " + a["src"].rsplit("/", 1)[-1]]}]})
+            if tag == "tg-map":
+                url = f"https://maps.google.com/?q={a.get('lat')},{a.get('long')}"
+                return poe({"tag": "p", "children": [{"tag": "a", "attrs": {"href": url}, "children": ["📍 Ver no mapa"]}]})
+            if tag in VAZIAS:
+                if tag in ("br", "hr"):
+                    poe({"tag": tag})
+                return
+            novo = {"tag": TELEGRAPH.get(tag), "nome": tag, "children": []}
+            if tag in ("a", "tg-button") and a.get("href", "").startswith(("http", "tg:")):
+                novo = {"tag": "a", "nome": tag, "attrs": {"href": a["href"]}, "children": []}
+            if tag in ("td", "th"):
+                novo["sep"] = True
+            poe(novo)
+            pilha.append(novo)
+
+        def handle_endtag(self, tag):
+            if tag in VAZIAS:
+                return
+            for i in range(len(pilha) - 1, 0, -1):
+                if pilha[i]["nome"] == tag:
+                    del pilha[i:]
+                    return
+
+        def handle_data(self, d):
+            poe(d)
+
+    Leitor(convert_charrefs=True).feed(h)
+
+    def limpo(no):  # tira o que o Telegraph não aceita e solta o texto das tags sem par
+        if isinstance(no, str):
+            return [no]
+        filhos = [x for c in no.get("children", []) for x in limpo(c)]
+        if no.get("sep") and filhos:
+            filhos = filhos + [" · "]
+        if filhos and filhos[-1] == " · " and not no.get("sep"):
+            filhos = filhos[:-1]
+        if not no.get("tag"):
+            return filhos
+        r = {"tag": no["tag"]}
+        if no.get("attrs"):
+            r["attrs"] = no["attrs"]
+        if filhos:
+            r["children"] = filhos
+        return [r]
+
+    nos = [x for c in raiz["children"] for x in limpo(c)]
+    titulo = ""
+    for i, n in enumerate(nos):  # o primeiro título vira o título da página
+        if isinstance(n, dict) and n["tag"] in ("h3", "h4"):
+            titulo = _texto(n)
+            del nos[i]
+            break
+    if not titulo:
+        titulo = (_texto({"children": nos}).strip() or "Artigo")[:80]
+    return titulo[:256], nos
+
+
+def _texto(no):
+    return "".join(c if isinstance(c, str) else _texto(c) for c in no.get("children", []))
+
+
+def pagina_telegraph(p, html_):
+    """Publica o artigo como página do Telegraph e devolve (link, título). Sem capa, a página fica só com o texto."""
+    titulo, nos = telegraph_nos(html_)
+    capa = (p.get("dados") or {}).get("capa") or ""
+    if capa:
+        tipo, valor = tipo_midia(capa)
+        nos.insert(0, {"tag": "video" if tipo in ("video", "gif") else "img", "attrs": {"src": _url_publica(valor)}})
+    nome = (p.get("dados") or {}).get("autor") or CONFIG.get("telegraph_autor", "")
+
+    def api(metodo, **d):
+        r = requests.post(f"https://api.telegra.ph/{metodo}", data=d, timeout=40).json()
+        if not r.get("ok"):
+            raise RuntimeError(f"Telegraph recusou {metodo}: {r.get('error')}")
+        return r["result"]
+
+    # conta nova por página: o token não fica guardado em lugar nenhum (o repositório é público)
+    conta = api("createAccount", short_name="robo", author_name=nome[:128])
+    pag = api("createPage", access_token=conta["access_token"], title=titulo, author_name=nome[:128],
+              content=json.dumps(nos, ensure_ascii=False), return_content="false")
+    return pag["url"], titulo
+
+
+def artigo_leitura(p, legenda):
+    """Publica a página e devolve (link, texto do chat). No chat vai o link (o Telegram mostra capa, título
+    e o botão Leitura rápida) e, embaixo, as tags do canal, que o legenda_do_canal pôs no fim do artigo."""
+    m = re.search(r"<p>((?:#\w+\s*)+)</p>\s*$", legenda)
+    tags = m.group(1).strip() if m else ""
+    url, _ = pagina_telegraph(p, legenda[:m.start()] if m else legenda)
+    return url, url + (f"\n\n{tags}" if tags else "")
+
+
+def leitura_rapida(p):
+    return (p.get("dados") or {}).get("formato") == "leitura"  # artigo antigo, sem formato, foi no chat
+
+
 def enviar(chat, p, teclado=None):
     """Manda um post para um chat. Devolve (message_id, file_id da mídia ou None)."""
     extra = {"parse_mode": "HTML"}
@@ -135,6 +266,10 @@ def enviar(chat, p, teclado=None):
     if tipo == "enquete":
         extra.pop("parse_mode")
         r = tg("sendPoll", chat_id=chat, **p["dados"]["enquete"], **extra)
+        return r["message_id"], None
+    if tipo == "artigo" and leitura_rapida(p):
+        url, texto = artigo_leitura(p, p["legenda"])
+        r = tg("sendMessage", chat_id=chat, text=texto, link_preview_options={"url": url, "prefer_large_media": True}, **extra)
         return r["message_id"], None
     if tipo == "artigo":
         extra.pop("parse_mode")
@@ -249,7 +384,11 @@ def editar_envio(e, p, canal):
     if tipo == "enquete":
         raise RuntimeError("enquete já enviada não muda. Apague e crie outra.")
     try:
-        if tipo == "artigo":
+        if tipo == "artigo" and leitura_rapida(p):  # página nova com o texto editado; a mensagem passa a apontar para ela
+            url, texto = artigo_leitura(p, legenda)
+            tg("editMessageText", chat_id=e["chat"], message_id=int(e["message_id"]), text=texto,
+               parse_mode="HTML", link_preview_options={"url": url, "prefer_large_media": True}, reply_markup=teclado)
+        elif tipo == "artigo":
             rica, arquivos = mensagem_rica(p, legenda)
             if arquivos:  # a capa já está no canal: na edição ela fica como está
                 for f in arquivos.values():

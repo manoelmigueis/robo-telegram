@@ -332,7 +332,7 @@ async def criar_post(
     texto: str = Form(""), foto_url: str = Form(""), foto: UploadFile | None = File(None),
     botao_texto: str = Form(""), botao_url: str = Form(""), botao_cor: str = Form(""), canais: str = Form(""),
     modo: str = Form("agora"), quando: str = Form(""), expira_horas: str = Form(""),
-    saida: str = Form(""), fixar: str = Form(""), tipo: str = Form("post"), enquete: str = Form(""),
+    saida: str = Form(""), fixar: str = Form(""), tipo: str = Form("post"), enquete: str = Form(""), formato: str = Form("leitura"),
 ):
     extra_tipo = {}
     if tipo == "enquete":
@@ -340,7 +340,7 @@ async def criar_post(
         legenda = html.escape(extra_tipo["enquete"]["question"], quote=False)
     elif tipo == "artigo":
         legenda = artigo_html(texto)
-        extra_tipo = {"tipo": "artigo"}
+        extra_tipo = {"tipo": "artigo", "formato": "chat" if formato == "chat" else "leitura"}
     else:
         legenda = formatar(texto)
         if not legenda:
