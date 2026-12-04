@@ -597,7 +597,8 @@
     "pc:cmx8tc0sb0001l208hkprxl9i",
     "pp:vector-art-fashion-illustration",
     "pp:man-standing-in-front-of-orange-wall",
-    "pp:cinematic-sunset-flower-field-portrait-prompt"
+    "pp:cinematic-sunset-flower-field-portrait-prompt",
+    "pp:street-style-male-photography-ai-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -613,7 +614,7 @@
     "inicio": "2026-12-04T11:40:33+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 44,
     "msg": ""
