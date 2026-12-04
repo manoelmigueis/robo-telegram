@@ -43,7 +43,8 @@
     "261125-2-crie-um-retrato-de-terno-preto",
     "261125-3-crie-um-retrato-de-moda-elegan",
     "261125-6-crie-um-retrato-de-terno-elega",
-    "261125-7-crie-um-tnel-de-flores-roxas-i"
+    "261125-7-crie-um-tnel-de-flores-roxas-i",
+    "261125-8-crie-uma-foto-macro-de-fruta-c"
   ],
   "pulados": [],
   "frente": [],
@@ -94,7 +95,8 @@
     "261125-2-crie-um-retrato-de-terno-preto": "2026-12-03T22:05:35+00:00",
     "261125-3-crie-um-retrato-de-moda-elegan": "2026-12-04T01:05:51+00:00",
     "261125-6-crie-um-retrato-de-terno-elega": "2026-12-04T13:05:31+00:00",
-    "261125-7-crie-um-tnel-de-flores-roxas-i": "2026-12-04T17:05:41+00:00"
+    "261125-7-crie-um-tnel-de-flores-roxas-i": "2026-12-04T17:05:41+00:00",
+    "261125-8-crie-uma-foto-macro-de-fruta-c": "2026-12-04T22:05:33+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -228,9 +230,12 @@
     ],
     "261125-7-crie-um-tnel-de-flores-roxas-i": [
       86
+    ],
+    "261125-8-crie-uma-foto-macro-de-fruta-c": [
+      87
     ]
   },
-  "contador": 44,
+  "contador": 45,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -633,7 +638,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-04T17:05:41+00:00",
+  "ultimo": "2026-12-04T22:05:33+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
