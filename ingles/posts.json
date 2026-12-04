@@ -1106,5 +1106,20 @@
     "imagens": [
       "img/072.png"
     ]
+  },
+  {
+    "id": "073-driving-and-cars",
+    "tipo": "lista",
+    "titulo": "🚗 Driving and cars: trânsito e carros em inglês",
+    "corpo": "<p>Vai dirigir ou alugar um carro na viagem e precisa saber o nome das partes e do trânsito em inglês? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Steering wheel</td><td>Volante</td></tr><tr><td>Seat belt</td><td>Cinto de segurança</td></tr><tr><td>Windshield</td><td>Para-brisa</td></tr><tr><td>Gas pedal</td><td>Acelerador</td></tr><tr><td>Brake</td><td>Freio</td></tr><tr><td>Traffic light</td><td>Semáforo / Farol</td></tr><tr><td>Gas station</td><td>Posto de gasolina</td></tr><tr><td>Driver's license</td><td>Carteira de motorista</td></tr></table><details><summary>👀 Como pedir para colocar gasolina?</summary><p>Para pedir combustível no posto, os americanos dizem <b>Regular, please</b> para a gasolina comum de forma bem natural.</p></details><p>🔁 Mande paraquele amigo que ama carros.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "viagem",
+      "vocabulario"
+    ],
+    "imagens": [
+      "img/073.png"
+    ]
   }
 ]
