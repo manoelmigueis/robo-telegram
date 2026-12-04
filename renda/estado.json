@@ -74,7 +74,8 @@
     "078-uva-abre-350",
     "079-goiano-abre-163",
     "080-cursos-gratis-online",
-    "081-mais-100-vagas"
+    "081-mais-100-vagas",
+    "082-dicas-sebrae-para"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -133,8 +134,8 @@
     "mec lança curso gratuito de educação digital para estudantes do ensino fundament",
     "congresso aprova pl dos mercados digitais marco trará mais transparência e equil"
   ],
-  "contador": 75,
-  "ultimo": "2026-12-03T23:00:54+00:00",
+  "contador": 76,
+  "ultimo": "2026-12-04T12:01:18+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -213,7 +214,8 @@
     "078-uva-abre-350": "2026-12-02T23:00:56+00:00",
     "079-goiano-abre-163": "2026-12-03T12:01:00+00:00",
     "080-cursos-gratis-online": "2026-12-03T16:01:03+00:00",
-    "081-mais-100-vagas": "2026-12-03T23:00:54+00:00"
+    "081-mais-100-vagas": "2026-12-03T23:00:54+00:00",
+    "082-dicas-sebrae-para": "2026-12-04T12:01:18+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -416,6 +418,9 @@
     ],
     "081-mais-100-vagas": [
       9028
+    ],
+    "082-dicas-sebrae-para": [
+      9032
     ]
   },
   "reais": [
