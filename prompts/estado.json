@@ -41,7 +41,8 @@
     "261125-5-crie-uma-ilustrao-de-moda-em-a",
     "261125-12-transforme-sua-foto-em-um-dese",
     "261125-2-crie-um-retrato-de-terno-preto",
-    "261125-3-crie-um-retrato-de-moda-elegan"
+    "261125-3-crie-um-retrato-de-moda-elegan",
+    "261125-6-crie-um-retrato-de-terno-elega"
   ],
   "pulados": [],
   "frente": [],
@@ -90,7 +91,8 @@
     "261125-5-crie-uma-ilustrao-de-moda-em-a": "2026-12-03T13:05:42+00:00",
     "261125-12-transforme-sua-foto-em-um-dese": "2026-12-03T17:05:34+00:00",
     "261125-2-crie-um-retrato-de-terno-preto": "2026-12-03T22:05:35+00:00",
-    "261125-3-crie-um-retrato-de-moda-elegan": "2026-12-04T01:05:51+00:00"
+    "261125-3-crie-um-retrato-de-moda-elegan": "2026-12-04T01:05:51+00:00",
+    "261125-6-crie-um-retrato-de-terno-elega": "2026-12-04T13:05:31+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -218,9 +220,12 @@
     ],
     "261125-3-crie-um-retrato-de-moda-elegan": [
       82
+    ],
+    "261125-6-crie-um-retrato-de-terno-elega": [
+      85
     ]
   },
-  "contador": 42,
+  "contador": 43,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -610,7 +615,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-04T01:05:51+00:00",
+  "ultimo": "2026-12-04T13:05:31+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
