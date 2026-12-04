@@ -6277,5 +6277,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmx8nthps000ll5071s5vc66n",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic close-up photograph of a freshly harvested wooden honeycomb frame on a rustic farmhouse table in early morning light. The frame stands upright, slightly angled toward the viewer, its pale pine edges worn and sticky. Most of the comb is still sealed with smooth ivory-white wax caps; the lower third has been freshly uncapped, revealing hundreds of perfect hexagonal cells brimming with glossy amber honey. A thick, slow ribbon of honey runs from the bottom edge of the comb and folds into a small round glass jar below, which is already half full and glowing like liquid gold.\n\nAround it on the weathered oak table: a wooden honey dipper resting in a shallow ceramic dish, a few broken pieces of honeycomb on a linen cloth, a stainless steel uncapping fork with a wooden handle, a small pile of pale wax cappings, and a sprig of dried lavender. A few drops of honey have fallen on the wood and catch the light.\n\nSoft, low morning sunlight from behind and to the left shines through the honey and the thin wax, so the cells glow warm amber and gold and the edges of the comb are rim-lit; the background falls away into a soft, blurred farmhouse kitchen with a window and a hint of green garden outside. 100 mm macro lens, f/4, eye level with the honey ribbon, the uncapped cells and the honey stream tack-sharp, gentle depth of falloff toward the back.\n\nWarm, fresh, natural harvest mood with rich honey tones and natural colors. No bees, no people, no hands, no faces, no readable text, labels or logos. Landscape 4:3.</pre><p>💡 Troque &quot;dried lavender&quot; por outra flor ou erva para mudar os detalhes da mesa.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261204-1-crie-um-retrato-de-outono-acon",
+  "tipo": "prompt",
+  "titulo": "🍁 Crie um retrato de outono aconchegante",
+  "prompt": "\"Overhead shot of a woman lying on a bed of golden autumn maple leaves, wearing a chunky brown ribbed turtleneck sweater, gold watch and gold earrings. She holds a dried maple leaf playfully over one eye with white manicured nails. Long straight hair spread out around her on the leaves. Soft warm autumn lighting, close-up beauty portrait, professional photography, shallow depth of field, cozy fall aesthetic.\" 4:5\"",
+  "prompt_en": "\"Overhead shot of a woman lying on a bed of golden autumn maple leaves, wearing a chunky brown ribbed turtleneck sweater, gold watch and gold earrings. She holds a dried maple leaf playfully over one eye with white manicured nails. Long straight hair spread out around her on the leaves. Soft warm autumn lighting, close-up beauty portrait, professional photography, shallow depth of field, cozy fall aesthetic.\" 4:5\"",
+  "dica": "Troque \"woman\" por \"man\" ou mude a cor do suéter em \"sweater\".",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "outono",
+   "retrato",
+   "fotografia",
+   "estetica"
+  ],
+  "imagens": [
+   "img/261204-1-crie-um-retrato-de-outono-acon.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/1eb425dc-7dd8-46f4-a302-c495bd6667ca.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/woman-autumn-maple-leaves-portrait/",
+  "autor": "",
+  "chave": "pp:woman-autumn-maple-leaves-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>&quot;Overhead shot of a woman lying on a bed of golden autumn maple leaves, wearing a chunky brown ribbed turtleneck sweater, gold watch and gold earrings. She holds a dried maple leaf playfully over one eye with white manicured nails. Long straight hair spread out around her on the leaves. Soft warm autumn lighting, close-up beauty portrait, professional photography, shallow depth of field, cozy fall aesthetic.&quot; 4:5&quot;</pre><p>💡 Troque &quot;woman&quot; por &quot;man&quot; ou mude a cor do suéter em &quot;sweater&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
