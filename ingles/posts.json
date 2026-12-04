@@ -1136,5 +1136,20 @@
     "imagens": [
       "img/074.png"
     ]
+  },
+  {
+    "id": "075-gym-workout-vocabulario",
+    "tipo": "palavra",
+    "titulo": "🏋️‍♂️ Gym workout: vocabulário para a academia",
+    "corpo": "<p>Vai treinar na academia e quer saber o nome dos equipamentos e termos em inglês? Veja palavras essenciais para o seu treino:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Treadmill.</td><td>Esteira.</td></tr><tr><td>✅ Dumbbell.</td><td>Halter.</td></tr><tr><td>✅ Locker.</td><td>Armário (vestiário).</td></tr><tr><td>✅ Towel.</td><td>Toalha.</td></tr><tr><td>✅ Stretching.</td><td>Alongamento.</td></tr><tr><td>✅ Water bottle.</td><td>Garrafa de água.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que não perde um treino!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles",
+      "fitness"
+    ],
+    "imagens": [
+      "img/075.png"
+    ]
   }
 ]
