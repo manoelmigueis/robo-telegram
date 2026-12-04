@@ -6502,5 +6502,30 @@
   "autor": "",
   "chave": "pp:female-school-id-card-photo",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a realistic vertical school ID-card portrait using the uploaded face as the strict identity reference. Preserve the exact facial structure, face shape, eyes, eyebrows, nose, lips, skin tone, age, and natural proportions. Do not beautify, de-age, or alter the identity.\nShow the subject centered, straight-on, from mid-chest upward, looking directly into the camera with a calm, confident, slightly cool expression.\nKeep the hairstyle neat but natural, with soft layered hair framing the face. Add large black rectangular eyeglasses similar to the reference.\nOutfit: formal black school blazer, black V-neck sweater vest with thin white trim, yellow-and-white striped collared shirt, and plain black necktie. Add a small realistic school-style embroidered badge on the blazer.\nBackground: clean light gray/off-white studio background, completely uncluttered. Use soft, even ID-photo lighting with realistic skin texture, sharp eyes, individual hair strands, and crisp fabric details.\nComposition should resemble a premium school yearbook / student ID photograph: symmetrical framing, head centered, shoulders visible, minimal headroom, thin black rectangular border surrounding the portrait.\nAt the bottom, add a separate clean white/light-gray name strip and write exactly:\n“YOUR NAME”\nin bold black uppercase sans-serif typography, centered, correctly spelled and clearly readable.\nPhotorealistic, natural proportions, high-resolution, sharp facial detail, clean professional ID-photo finish. No glamour makeup, no dramatic fashion posing, no cartoon/anime look, no extra text, no watermark. Vertical 3:4.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;YOUR NAME&quot; pelo seu nome.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261204-10-crie-um-retrato-de-perfil-com-",
+  "tipo": "prompt",
+  "titulo": "🕶️ Crie um retrato de perfil com seu rosto e óculos escuros",
+  "prompt": "Vertical 4:5 cinematic portrait. Preserve subject's exact facial identity — identical bone structure, hairstyle. No facial alteration. Realistic human proportions.\nSubject & Pose: Side profile facing right, close-up profile view, small confident expression.\nOutfit & Styling: Deep crimson-red and black color scheme. Round black sunglasses with matte black frames, obscuring eyes. Clean minimal styling.\nEnvironment: Pure black background with a deep red neon glowing accent at top — red and black palette.\nLighting & Mood: Minimal flat lighting, dark tones, strong contrast between red neon and black void, mysterious and iconic.\nCamera & Composition: Tight crop, sharp profile lines, minimalist composition.\nQuality & Finish: Photorealistic with high-contrast editorial finish, sharp profile detail, bold club color accent, 8K.\nNegative prompt: anime, cartoon, illustration, full face, looking at camera, blurry, watermark, text",
+  "prompt_en": "Vertical 4:5 cinematic portrait. Preserve subject's exact facial identity — identical bone structure, hairstyle. No facial alteration. Realistic human proportions.\nSubject & Pose: Side profile facing right, close-up profile view, small confident expression.\nOutfit & Styling: Deep crimson-red and black color scheme. Round black sunglasses with matte black frames, obscuring eyes. Clean minimal styling.\nEnvironment: Pure black background with a deep red neon glowing accent at top — red and black palette.\nLighting & Mood: Minimal flat lighting, dark tones, strong contrast between red neon and black void, mysterious and iconic.\nCamera & Composition: Tight crop, sharp profile lines, minimalist composition.\nQuality & Finish: Photorealistic with high-contrast editorial finish, sharp profile detail, bold club color accent, 8K.\nNegative prompt: anime, cartoon, illustration, full face, looking at camera, blurry, watermark, text",
+  "dica": "Mande sua foto junto com o prompt e troque \"crimson-red\" por outra cor se quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "perfil",
+   "editorial",
+   "neon"
+  ],
+  "imagens": [
+   "img/261204-10-crie-um-retrato-de-perfil-com-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/053a8c77-0795-4006-9c84-4b041356ad4f.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/red-neon-side-profile-portrait/",
+  "autor": "",
+  "chave": "pp:red-neon-side-profile-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Vertical 4:5 cinematic portrait. Preserve subject&#x27;s exact facial identity — identical bone structure, hairstyle. No facial alteration. Realistic human proportions.\nSubject &amp; Pose: Side profile facing right, close-up profile view, small confident expression.\nOutfit &amp; Styling: Deep crimson-red and black color scheme. Round black sunglasses with matte black frames, obscuring eyes. Clean minimal styling.\nEnvironment: Pure black background with a deep red neon glowing accent at top — red and black palette.\nLighting &amp; Mood: Minimal flat lighting, dark tones, strong contrast between red neon and black void, mysterious and iconic.\nCamera &amp; Composition: Tight crop, sharp profile lines, minimalist composition.\nQuality &amp; Finish: Photorealistic with high-contrast editorial finish, sharp profile detail, bold club color accent, 8K.\nNegative prompt: anime, cartoon, illustration, full face, looking at camera, blurry, watermark, text</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;crimson-red&quot; por outra cor se quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
