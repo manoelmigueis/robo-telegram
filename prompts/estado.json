@@ -600,7 +600,8 @@
     "pp:cinematic-sunset-flower-field-portrait-prompt",
     "pp:street-style-male-photography-ai-prompt",
     "pc:cmx8nw1or000tl507js86xqu6",
-    "pp:mens-fashion-photography-nature-prompt"
+    "pp:mens-fashion-photography-nature-prompt",
+    "pc:cmx8nvbvj000pl507l3mr5s78"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -616,7 +617,7 @@
     "inicio": "2026-12-04T11:40:33+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 44,
     "msg": ""
