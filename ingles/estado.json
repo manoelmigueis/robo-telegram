@@ -68,10 +68,11 @@
     "066-mini-aula-borrow",
     "067-the-doctor-vocabulario",
     "068-hotel-stay-frases",
-    "069-kitchen-utensils-utensilios"
+    "069-kitchen-utensils-utensilios",
+    "070-mini-aula-look"
   ],
-  "contador": 69,
-  "ultimo": "2026-12-04T17:01:04+00:00",
+  "contador": 70,
+  "ultimo": "2026-12-04T23:00:53+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -144,7 +145,8 @@
     "066-mini-aula-borrow": "2026-12-03T17:00:51+00:00",
     "067-the-doctor-vocabulario": "2026-12-03T23:01:22+00:00",
     "068-hotel-stay-frases": "2026-12-04T13:01:13+00:00",
-    "069-kitchen-utensils-utensilios": "2026-12-04T17:01:04+00:00"
+    "069-kitchen-utensils-utensilios": "2026-12-04T17:01:04+00:00",
+    "070-mini-aula-look": "2026-12-04T23:00:53+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -347,6 +349,9 @@
     ],
     "069-kitchen-utensils-utensilios": [
       8578
+    ],
+    "070-mini-aula-look": [
+      8586
     ]
   }
 }
