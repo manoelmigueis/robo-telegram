@@ -602,7 +602,8 @@
     "pc:cmx8nw1or000tl507js86xqu6",
     "pp:mens-fashion-photography-nature-prompt",
     "pc:cmx8nvbvj000pl507l3mr5s78",
-    "pp:motion-blur-crowd-hoodie-portrait"
+    "pp:motion-blur-crowd-hoodie-portrait",
+    "pc:cmx8nthps000ll5071s5vc66n"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -618,7 +619,7 @@
     "inicio": "2026-12-04T11:40:33+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 44,
     "msg": ""
