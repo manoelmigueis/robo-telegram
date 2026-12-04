@@ -68,6 +68,14 @@ async def mostrar_erro(_, e):
     return JSONResponse({"erro": e.detail}, status_code=e.status_code)
 
 
+@app.exception_handler(Exception)
+async def erro_inesperado(request, e):
+    """Erro que ninguém previu: o motivo completo vai para o log; para a página, só o tipo do erro."""
+    import traceback
+    print(f"[painel] erro em {request.url.path}:\n{''.join(traceback.format_exception(e))}", flush=True)
+    return JSONResponse({"erro": f"Deu erro aqui dentro ({type(e).__name__}). Tente de novo."}, status_code=500)
+
+
 # ---------- páginas ----------
 @app.get("/")
 def pagina():

@@ -11,6 +11,8 @@ import requests
 
 import postador
 
+sys.stdout.reconfigure(line_buffering=True)  # no log do GitHub, cada linha sai na hora certa
+
 
 def disparar_garimpo():
     """Na nuvem o garimpo roda no seu próprio robô (garimpar.yml), não aqui dentro."""
@@ -105,7 +107,8 @@ def tratar_painel(carga):
         try:
             corpo = r.json()
         except ValueError:
-            corpo = {"erro": "A nuvem deu erro. Tente de novo."}
+            print(f"[painel] resposta sem JSON ({r.status_code}): {r.text[:2000]}")
+            corpo = {"erro": f"A nuvem deu erro ({r.status_code}). Tente de novo."}
         with open(os.path.join(RESPOSTAS, f"{rid}.json"), "w", encoding="utf-8") as f:
             json.dump({"pronto": True, "status": r.status_code, "json": corpo}, f, ensure_ascii=False)
 
