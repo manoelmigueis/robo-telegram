@@ -2661,5 +2661,26 @@
   "imagens": [
    "img/087.jpg"
   ]
+ },
+ {
+  "id": "088-376-mil-pedidos",
+  "tipo": "lista",
+  "titulo": "📊 376 mil pedidos no Simples Nacional são aceitos",
+  "corpo": "Se você tem um pequeno negócio, precisa conferir as novidades sobre impostos que começam a valer.<br/><br/><b>1.</b> 376 mil pedidos de adesão ao Simples Nacional foram aceitos pela Receita Federal.<br/><b>2.</b> A escolha vale a partir de 1º de janeiro de 2027 junto com a Reforma Tributária.<br/><b>3.</b> O prazo para cancelar a opção de recolhimento segue aberto até 20 de dezembro.<br/><b>4.</b> O Sebrae disponibiliza um simulador para ajudar empresas a comparar os cenários.<br/><b>5.</b> O Sebrae também oferece um curso online gratuito sobre a Reforma Tributária.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse o site do Sebrae para usar o simulador gratuito da Reforma Tributária e ver qual regime compensa mais para sua empresa faturar melhor.</p></details><br/>Salve este post ou mande para um empreendedor que precisa saber disso.",
+  "tags": [
+   "rendaextra",
+   "mei",
+   "negocios",
+   "empreendedorismo"
+  ],
+  "arte": {
+   "titulo": "Simples Nacional: 376 mil pedidos aceitos"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-376-mil-pedidos-de-pequenos-negocios-pelo-simples-nacional-foram-aceitos/",
+  "materia": "Reforma Tributária: 376 mil pedidos de pequenos negócios pelo Simples Nacional foram aceitos",
+  "imagens": [
+   "img/088.jpg"
+  ]
  }
 ]
