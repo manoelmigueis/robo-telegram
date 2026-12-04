@@ -6527,5 +6527,30 @@
   "autor": "",
   "chave": "pp:red-neon-side-profile-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Vertical 4:5 cinematic portrait. Preserve subject&#x27;s exact facial identity — identical bone structure, hairstyle. No facial alteration. Realistic human proportions.\nSubject &amp; Pose: Side profile facing right, close-up profile view, small confident expression.\nOutfit &amp; Styling: Deep crimson-red and black color scheme. Round black sunglasses with matte black frames, obscuring eyes. Clean minimal styling.\nEnvironment: Pure black background with a deep red neon glowing accent at top — red and black palette.\nLighting &amp; Mood: Minimal flat lighting, dark tones, strong contrast between red neon and black void, mysterious and iconic.\nCamera &amp; Composition: Tight crop, sharp profile lines, minimalist composition.\nQuality &amp; Finish: Photorealistic with high-contrast editorial finish, sharp profile detail, bold club color accent, 8K.\nNegative prompt: anime, cartoon, illustration, full face, looking at camera, blurry, watermark, text</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;crimson-red&quot; por outra cor se quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261204-11-crie-uma-foto-de-campanha-de-m",
+  "tipo": "prompt",
+  "titulo": "🧥 Crie uma foto de campanha de moda urbana",
+  "prompt": "Urban fashion photograph of a beautiful woman with striking features, wavy hair, and red lipstick, wearing a white coat and sunglasses, standing at a busy pedestrian crossing surrounded by a blurred crowd in dark winter clothing. View from above. Contrast between the model and the gray surroundings. Dynamic composition. Casual street photography atmosphere. Shot on a Fujifilm GFX 100. Daylight.--ar 2:3.",
+  "prompt_en": "Urban fashion photograph of a beautiful woman with striking features, wavy hair, and red lipstick, wearing a white coat and sunglasses, standing at a busy pedestrian crossing surrounded by a blurred crowd in dark winter clothing. View from above. Contrast between the model and the gray surroundings. Dynamic composition. Casual street photography atmosphere. Shot on a Fujifilm GFX 100. Daylight.--ar 2:3.",
+  "dica": "Troque \"white coat\" para mudar a cor do casaco e \"red lipstick\" para trocar a cor do batom.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "moda",
+   "urbano",
+   "retrato",
+   "inverno"
+  ],
+  "imagens": [
+   "img/261204-11-crie-uma-foto-de-campanha-de-m.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/8f41a071-0dfd-4c74-98f5-a4c9a936ee40.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/woman-motion-blur-urban-street-portrait/",
+  "autor": "",
+  "chave": "pp:woman-motion-blur-urban-street-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Urban fashion photograph of a beautiful woman with striking features, wavy hair, and red lipstick, wearing a white coat and sunglasses, standing at a busy pedestrian crossing surrounded by a blurred crowd in dark winter clothing. View from above. Contrast between the model and the gray surroundings. Dynamic composition. Casual street photography atmosphere. Shot on a Fujifilm GFX 100. Daylight.--ar 2:3.</pre><p>💡 Troque &quot;white coat&quot; para mudar a cor do casaco e &quot;red lipstick&quot; para trocar a cor do batom.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]

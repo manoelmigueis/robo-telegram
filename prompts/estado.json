@@ -625,7 +625,8 @@
     "pp:elegant-gentleman-boss-vibe-portrait-in-black-suit",
     "pp:green-suit-menswear-photoshoot",
     "pp:female-school-id-card-photo",
-    "pp:red-neon-side-profile-portrait"
+    "pp:red-neon-side-profile-portrait",
+    "pp:woman-motion-blur-urban-street-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -641,7 +642,7 @@
     "inicio": "2026-12-04T19:54:03+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 10,
+    "feitos": 11,
     "meta": 12,
     "achados": 41,
     "msg": ""
