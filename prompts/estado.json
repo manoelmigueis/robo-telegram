@@ -616,7 +616,8 @@
     "pc:cmx8nthps000ll5071s5vc66n",
     "pp:black-and-white-suit-portrait-with-name-prompt",
     "pp:man-writing-in-library-cafe-ai-prompt",
-    "pp:woman-autumn-maple-leaves-portrait"
+    "pp:woman-autumn-maple-leaves-portrait",
+    "pp:engraved-face-heart-leaf-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -632,7 +633,7 @@
     "inicio": "2026-12-04T19:54:03+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 41,
     "msg": ""

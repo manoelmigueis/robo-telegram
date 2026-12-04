@@ -6302,5 +6302,30 @@
   "autor": "",
   "chave": "pp:woman-autumn-maple-leaves-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>&quot;Overhead shot of a woman lying on a bed of golden autumn maple leaves, wearing a chunky brown ribbed turtleneck sweater, gold watch and gold earrings. She holds a dried maple leaf playfully over one eye with white manicured nails. Long straight hair spread out around her on the leaves. Soft warm autumn lighting, close-up beauty portrait, professional photography, shallow depth of field, cozy fall aesthetic.&quot; 4:5&quot;</pre><p>💡 Troque &quot;woman&quot; por &quot;man&quot; ou mude a cor do suéter em &quot;sweater&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261204-2-crie-um-retrato-artstico-com-s",
+  "tipo": "prompt",
+  "titulo": "🍃 Crie um retrato artístico com seu rosto dentro de uma folha",
+  "prompt": "Ultra-realistic macro photography of a transparent skeleton Redbud leaf being held between fingers, with a detailed engraved close-up, chest-up portrait of an uploaded person inside the leaf veins, intricate natural leaf texture, centred composition, soft sunlight, dreamy blue sky with fluffy clouds in the background, blurred green forest landscape, shallow depth of field, cinematic lighting, warm tones, ultra-detailed facial features, realistic hair texture, artistic nature portrait fusion, DSLR quality, bokeh effect, 4k, highly detailed, aesthetic Instagram art style—4:5 aspect ratio.",
+  "prompt_en": "Ultra-realistic macro photography of a transparent skeleton Redbud leaf being held between fingers, with a detailed engraved close-up, chest-up portrait of an uploaded person inside the leaf veins, intricate natural leaf texture, centred composition, soft sunlight, dreamy blue sky with fluffy clouds in the background, blurred green forest landscape, shallow depth of field, cinematic lighting, warm tones, ultra-detailed facial features, realistic hair texture, artistic nature portrait fusion, DSLR quality, bokeh effect, 4k, highly detailed, aesthetic Instagram art style—4:5 aspect ratio.",
+  "dica": "Mande sua foto junto com o prompt e troque a cor da folha de \"Redbud\" se quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "natureza",
+   "macrofotografia",
+   "artistico"
+  ],
+  "imagens": [
+   "img/261204-2-crie-um-retrato-artstico-com-s.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/9dab7a30-8479-48e8-8cec-a86d5033025b.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/engraved-face-heart-leaf-portrait/",
+  "autor": "",
+  "chave": "pp:engraved-face-heart-leaf-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Ultra-realistic macro photography of a transparent skeleton Redbud leaf being held between fingers, with a detailed engraved close-up, chest-up portrait of an uploaded person inside the leaf veins, intricate natural leaf texture, centred composition, soft sunlight, dreamy blue sky with fluffy clouds in the background, blurred green forest landscape, shallow depth of field, cinematic lighting, warm tones, ultra-detailed facial features, realistic hair texture, artistic nature portrait fusion, DSLR quality, bokeh effect, 4k, highly detailed, aesthetic Instagram art style—4:5 aspect ratio.</pre><p>💡 Mande sua foto junto com o prompt e troque a cor da folha de &quot;Redbud&quot; se quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
