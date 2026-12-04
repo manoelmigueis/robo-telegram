@@ -6227,5 +6227,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmx8nvbvj000pl507l3mr5s78",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A vintage-style botanical watercolor plate of winter citrus, painted with the precision of a 19th-century scientific illustration on warm off-white cold-press watercolor paper. The page is arranged in a balanced grid with generous white space between the subjects.\n\nTop row: a whole blood orange with a deep red-orange blush on its dimpled rind and two glossy dark green leaves on a short woody stem; next to it the same fruit cut in half, showing ruby and crimson segments with lighter streaks and a pale pith ring. Middle row: a whole bright lemon with a pointed tip and a leafy twig with three small white star-shaped blossoms and pink-tinged buds; a thin lemon wheel seen straight on, translucent pale yellow segments radiating like a wheel. Bottom row: a large pale green-yellow pomelo, cut open to show thick white pith and pale pink flesh; and a small branch of kumquats, four tiny oval orange fruits among narrow leaves, one cut lengthwise to show its seeds.\n\nPainting style: fine graphite underdrawing faintly visible in places, layered transparent washes, crisp edges on the leaves, soft wet-in-wet blooms on the rinds, tiny white highlights left as bare paper on the glossy skins, delicate veins on the leaves, and soft gray-violet shadows under each fruit. A thin hand-ruled sepia border frames the page, and the paper shows a gentle texture and slight age-toned edges.\n\nFresh, bright, calm and scholarly mood with clean natural colors: oranges, lemon yellow, ruby red, pale pink and deep leaf greens. No people, no hands, no labels, no numbers, no captions, no readable text, letters, signatures or logos. Portrait 3:4.</pre><p>💡 Troque &quot;winter citrus&quot; por outras frutas ou flores, como &quot;berries&quot; ou &quot;wildflowers&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261204-6-crie-seu-retrato-editorial-com",
+  "tipo": "prompt",
+  "titulo": "🧥 Crie seu retrato editorial com efeito de movimento",
+  "prompt": "Create a cinematic close-up editorial portrait of the uploaded person, centered in the frame, standing still and maintaining direct eye contact with a stoic, emotionally detached expression. Natural wavy hair framing the face.\n\nWearing a black oversized heavyweight hoodie with “NEVER” in muted white and “lonely” in electric blue printed on the chest.\n\nMotion-blurred pedestrian silhouettes pass around the subject, creating horizontal burnt-orange and dark blue-grey streaks. Keep the subject perfectly sharp against a minimal dark charcoal fog-gradient background.\n\nSoft backlit rim lighting, 85mm f/1.2 lens, extreme subject isolation, crushed blacks, cool cyan shadows, neutral skin tones, subtle anamorphic lens distortion, realistic skin texture, and ultra-sharp facial details. Premium cinematic fashion campaign photography.\n\n**Aspect ratio: 4:5.**@Create image",
+  "prompt_en": "Create a cinematic close-up editorial portrait of the uploaded person, centered in the frame, standing still and maintaining direct eye contact with a stoic, emotionally detached expression. Natural wavy hair framing the face.\n\nWearing a black oversized heavyweight hoodie with “NEVER” in muted white and “lonely” in electric blue printed on the chest.\n\nMotion-blurred pedestrian silhouettes pass around the subject, creating horizontal burnt-orange and dark blue-grey streaks. Keep the subject perfectly sharp against a minimal dark charcoal fog-gradient background.\n\nSoft backlit rim lighting, 85mm f/1.2 lens, extreme subject isolation, crushed blacks, cool cyan shadows, neutral skin tones, subtle anamorphic lens distortion, realistic skin texture, and ultra-sharp facial details. Premium cinematic fashion campaign photography.\n\n**Aspect ratio: 4:5.**@Create image",
+  "dica": "Mande sua foto junto com o prompt e troque \"black oversized heavyweight hoodie\" pelo tipo ou cor de roupa que preferir.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "cinematografico",
+   "moda",
+   "urbano"
+  ],
+  "imagens": [
+   "img/261204-6-crie-seu-retrato-editorial-com.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/d3f30285-f29a-4f74-aeff-b814cbe93990.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/motion-blur-crowd-hoodie-portrait/",
+  "autor": "",
+  "chave": "pp:motion-blur-crowd-hoodie-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a cinematic close-up editorial portrait of the uploaded person, centered in the frame, standing still and maintaining direct eye contact with a stoic, emotionally detached expression. Natural wavy hair framing the face.\n\nWearing a black oversized heavyweight hoodie with “NEVER” in muted white and “lonely” in electric blue printed on the chest.\n\nMotion-blurred pedestrian silhouettes pass around the subject, creating horizontal burnt-orange and dark blue-grey streaks. Keep the subject perfectly sharp against a minimal dark charcoal fog-gradient background.\n\nSoft backlit rim lighting, 85mm f/1.2 lens, extreme subject isolation, crushed blacks, cool cyan shadows, neutral skin tones, subtle anamorphic lens distortion, realistic skin texture, and ultra-sharp facial details. Premium cinematic fashion campaign photography.\n\n**Aspect ratio: 4:5.**@Create image</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;black oversized heavyweight hoodie&quot; pelo tipo ou cor de roupa que preferir.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
