@@ -674,7 +674,8 @@
     "pp:double-exposure-paint-splatter-portrait",
     "pp:woman-pencil-sketch-illustration",
     "pp:vintage-monochrome-male-portrait",
-    "pp:maroon-mini-me-magic"
+    "pp:maroon-mini-me-magic",
+    "pp:aesthetic-biker-boy-cafe-racer"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -690,7 +691,7 @@
     "inicio": "2026-12-05T19:29:48+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 8,
+    "feitos": 9,
     "meta": 12,
     "achados": 38,
     "msg": ""
