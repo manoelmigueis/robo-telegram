@@ -71,10 +71,11 @@
     "069-kitchen-utensils-utensilios",
     "070-mini-aula-look",
     "071-breakfast-table-vocabulario",
-    "072-pharmacy-farmacia-remedios"
+    "072-pharmacy-farmacia-remedios",
+    "073-driving-and-cars"
   ],
-  "contador": 72,
-  "ultimo": "2026-12-05T17:01:11+00:00",
+  "contador": 73,
+  "ultimo": "2026-12-05T23:00:42+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -150,7 +151,8 @@
     "069-kitchen-utensils-utensilios": "2026-12-04T17:01:04+00:00",
     "070-mini-aula-look": "2026-12-04T23:00:53+00:00",
     "071-breakfast-table-vocabulario": "2026-12-05T13:00:56+00:00",
-    "072-pharmacy-farmacia-remedios": "2026-12-05T17:01:11+00:00"
+    "072-pharmacy-farmacia-remedios": "2026-12-05T17:01:11+00:00",
+    "073-driving-and-cars": "2026-12-05T23:00:42+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -362,6 +364,9 @@
     ],
     "072-pharmacy-farmacia-remedios": [
       8596
+    ],
+    "073-driving-and-cars": [
+      8603
     ]
   }
 }
