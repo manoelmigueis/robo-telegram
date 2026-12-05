@@ -79,7 +79,8 @@
     "083-como-transformar-hobby",
     "084-contaja-abre-vaga",
     "085-credito-para-pequenos",
-    "086-caminhos-sebrae-para"
+    "086-caminhos-sebrae-para",
+    "087-congresso-aprova-novas"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -145,8 +146,8 @@
     "mec cria curso gratuito de educação midiática para estudantes",
     "amazon web services fundação marcopolo instituto unimed serra gaúcha e campinho "
   ],
-  "contador": 80,
-  "ultimo": "2026-12-05T19:00:55+00:00",
+  "contador": 81,
+  "ultimo": "2026-12-05T23:00:51+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -230,7 +231,8 @@
     "083-como-transformar-hobby": "2026-12-04T16:02:03+00:00",
     "084-contaja-abre-vaga": "2026-12-04T23:01:10+00:00",
     "085-credito-para-pequenos": "2026-12-05T12:00:59+00:00",
-    "086-caminhos-sebrae-para": "2026-12-05T16:01:20+00:00"
+    "086-caminhos-sebrae-para": "2026-12-05T16:01:20+00:00",
+    "087-congresso-aprova-novas": "2026-12-05T23:00:51+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -448,6 +450,9 @@
     ],
     "086-caminhos-sebrae-para": [
       9064
+    ],
+    "087-congresso-aprova-novas": [
+      9076
     ]
   },
   "reais": [
