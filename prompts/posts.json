@@ -6952,5 +6952,30 @@
   "autor": "",
   "chave": "pp:black-white-red-lipstick-woman-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Black and white studio portrait of a young woman wearing an oversized wide-brim black felt hat tilted to partially cover one eye, hair blowing across her face. Only add color in red lipstick. makes a &quot;shh&quot; gesture with her index finger pressed to her lips, wearing multiple sparkling diamond rings and a stacked diamond bracelet. Dressed in an oversized white button-down shirt with collar popped, small diamond stud earrings visible. Dramatic side lighting creates strong shadows under the hat brim, soft gray seamless background. High-fashion editorial photography style, sharp focus on face and hand, monochrome, high contrast, glossy magazine aesthetic.\nOptional technical add-ons:\n85mm lens, f/1.8, studio strobe lighting, shot on medium format camera\n--ar 4:5 --style raw</pre><p>💡 Troque &quot;red lipstick&quot; pela cor que quiser destacar na foto.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261205-5-crie-uma-arte-digital-moderna-",
+  "tipo": "prompt",
+  "titulo": "🎨 Crie uma arte digital moderna com pintura abstrata",
+  "prompt": "A striking double-exposure digital art portrait of a young man seen in a sharp profile view facing left, eyes closed with a calm expression. The composition fuses a realistic human portrait with chaotic, expressive abstract painting techniques. The primary color scheme features a vivid cyberpunk palette of deep electric blues, rich purples, and neon magenta highlights, contrasted against a clean, minimalist off-white studio background. Sweeping, textured brushstrokes and dynamic paint splatters overlay the subject, creating a multi-layered visual depth where the figure dissolves into textured strokes of paint at the edges and back of the head. Bold, distressed typography spelling \"TREND\" is embedded naturally across the cheek and temple area, integrated seamlessly into the color grading and texture of the skin. Modern minimalist streetwear hoodie collar visible at the bottom. High-end contemporary graphic design style, cinematic studio lighting, intricate texture details, 8k resolution, masterpiece.",
+  "prompt_en": "A striking double-exposure digital art portrait of a young man seen in a sharp profile view facing left, eyes closed with a calm expression. The composition fuses a realistic human portrait with chaotic, expressive abstract painting techniques. The primary color scheme features a vivid cyberpunk palette of deep electric blues, rich purples, and neon magenta highlights, contrasted against a clean, minimalist off-white studio background. Sweeping, textured brushstrokes and dynamic paint splatters overlay the subject, creating a multi-layered visual depth where the figure dissolves into textured strokes of paint at the edges and back of the head. Bold, distressed typography spelling \"TREND\" is embedded naturally across the cheek and temple area, integrated seamlessly into the color grading and texture of the skin. Modern minimalist streetwear hoodie collar visible at the bottom. High-end contemporary graphic design style, cinematic studio lighting, intricate texture details, 8k resolution, masterpiece.",
+  "dica": "Troque a palavra \"TREND\" pelo texto que você quiser e \"cyberpunk\" pelas cores de sua preferência.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "arte",
+   "retrato",
+   "cyberpunk",
+   "abstrato"
+  ],
+  "imagens": [
+   "img/261205-5-crie-uma-arte-digital-moderna-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/f87fc1b8-1924-4d43-ba75-ceec43bfb5f5.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/double-exposure-paint-splatter-portrait/",
+  "autor": "",
+  "chave": "pp:double-exposure-paint-splatter-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A striking double-exposure digital art portrait of a young man seen in a sharp profile view facing left, eyes closed with a calm expression. The composition fuses a realistic human portrait with chaotic, expressive abstract painting techniques. The primary color scheme features a vivid cyberpunk palette of deep electric blues, rich purples, and neon magenta highlights, contrasted against a clean, minimalist off-white studio background. Sweeping, textured brushstrokes and dynamic paint splatters overlay the subject, creating a multi-layered visual depth where the figure dissolves into textured strokes of paint at the edges and back of the head. Bold, distressed typography spelling &quot;TREND&quot; is embedded naturally across the cheek and temple area, integrated seamlessly into the color grading and texture of the skin. Modern minimalist streetwear hoodie collar visible at the bottom. High-end contemporary graphic design style, cinematic studio lighting, intricate texture details, 8k resolution, masterpiece.</pre><p>💡 Troque a palavra &quot;TREND&quot; pelo texto que você quiser e &quot;cyberpunk&quot; pelas cores de sua preferência.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
