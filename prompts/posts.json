@@ -6577,5 +6577,30 @@
   "autor": "",
   "chave": "pp:cinematic-amber-backlit-male-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create an ultra-realistic cinematic portrait of the same male person from the uploaded reference image. Preserve his recognizable facial identity, natural skin tone, facial hair, and overall appearance.\nShow him in a three-quarter side profile, body angled slightly away while his head turns toward the left side of the frame. Give him a relaxed, confident expression.\nDress him in a premium black button-down shirt with the top few buttons naturally open. Add classic round black sunglasses with a thin gold metal frame.\nCreate naturally voluminous, textured hair with individual strands visible and realistic movement, while keeping the hairstyle believable for the person.\nUse a dark black-to-deep-brown studio background filled with subtle atmospheric smoke and haze. Place a strong warm golden backlight behind and slightly above the subject, creating a brilliant rim light around the hair, ears, shoulders, and jawline. Add a soft warm key light on the face while maintaining rich cinematic shadows and dimensional facial contours.\nLuxury cinematic portrait photography, dramatic chiaroscuro lighting, warm amber highlights, deep blacks, realistic skin pores, natural facial texture, crisp hair detail, realistic sunglasses reflections, subtle filmic contrast, shallow depth of field, atmospheric volumetric glow, premium editorial color grading, photorealistic, HDR, ultra-detailed, high-end commercial photography.\n85mm portrait lens, f/1.8, ISO 100, medium close-up framing from the upper chest upward, subject slightly off-center, comfortable headroom, sharp focus on the face and hair.\nNo text, captions, logos, watermark, borders, interface elements, arrows, buttons, or icons. No plastic skin, excessive retouching, distorted sunglasses, artificial hair, stiff pose, or cartoon/AI-generated appearance.\nAspect ratio: 4:5.</pre><p>💡 Mande sua foto junto com o prompt e mude a cor ou peça de roupa em &quot;black button-down shirt&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261205-2-crie-um-personagem-fofo-em-3d-",
+  "tipo": "prompt",
+  "titulo": "🧸 Crie um personagem fofo em 3D estilo massinha",
+  "prompt": "Cute 3D render of a [subject], matte surface, kneaded clay icon style, simple stylized design, [doing action], [emotion or mood], rounded proportions, soft sculpted details, playful body language, vibrant [color1], [color2], and [color3] accents, clean white background, minimal composition, soft ambient lighting, subtle shadow, charming character design, high-resolution, polished toy-like aesthetic",
+  "prompt_en": "Cute 3D render of a [subject], matte surface, kneaded clay icon style, simple stylized design, [doing action], [emotion or mood], rounded proportions, soft sculpted details, playful body language, vibrant [color1], [color2], and [color3] accents, clean white background, minimal composition, soft ambient lighting, subtle shadow, charming character design, high-resolution, polished toy-like aesthetic",
+  "dica": "Troque [subject] pelo que quiser criar e mude [doing action] pela ação do boneco.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "prompts",
+   "personagem",
+   "massinha",
+   "3d"
+  ],
+  "imagens": [
+   "img/261205-2-crie-um-personagem-fofo-em-3d-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1796464965481-hc2gz7.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxa8uzxg0005l707asp4ngxi_cute-3d-kneaded-clay-character-icon",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxa8uzxg0005l707asp4ngxi",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Cute 3D render of a [subject], matte surface, kneaded clay icon style, simple stylized design, [doing action], [emotion or mood], rounded proportions, soft sculpted details, playful body language, vibrant [color1], [color2], and [color3] accents, clean white background, minimal composition, soft ambient lighting, subtle shadow, charming character design, high-resolution, polished toy-like aesthetic</pre><p>💡 Troque [subject] pelo que quiser criar e mude [doing action] pela ação do boneco.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
