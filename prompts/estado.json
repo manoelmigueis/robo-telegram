@@ -653,7 +653,8 @@
     "pp:old-money-aesthetic-men-fashion-portrait",
     "pp:modern-mens-fashion-selfie-prompt",
     "pp:boy-sitting-on-porsche-gt3",
-    "pp:cyberpunk-neon-lighting-male-portrait"
+    "pp:cyberpunk-neon-lighting-male-portrait",
+    "pp:mixed-media-ink-dispersion-poster"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -669,7 +670,7 @@
     "inicio": "2026-12-05T11:40:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 42,
     "msg": ""

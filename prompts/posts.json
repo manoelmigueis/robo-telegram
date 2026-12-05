@@ -6827,5 +6827,30 @@
   "autor": "",
   "chave": "pp:cyberpunk-neon-lighting-male-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Cinematic close-up portrait of a man using an image for face reference, looking over his shoulder toward the camera with an intense, confident expression, wearing oval, transparent sunglasses. Dramatic neon lighting with deep blue key light and vivid red rim light creating strong color contrast across the face. Moody cyberpunk atmosphere, shallow depth of field, soft bokeh, dark blurred background, highly detailed skin texture, sharp eyes, professional studio photography, ultra-realistic, high contrast, volumetric lighting, cinematic color grading, 85mm lens, f/1.8, photorealistic, premium magazine portrait, 8K quality.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;deep blue&quot; e &quot;vivid red&quot; pelas cores de neon que preferir.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261205-12-crie-um-pster-artstico-mistura",
+  "tipo": "prompt",
+  "titulo": "🎨 Crie um pôster artístico misturando foto e tinta",
+  "prompt": "A high-impact mixed-media artistic portrait poster of a person wearing bold black-rimmed glasses, viewed from a low angle with an upward gaze. The composition seamlessly merges a crisp, high-detail monochrome photographic portrait with expressive watercolor and ink splash effects. Vibrant, textured yellow paint strokes and splatters streak dynamically across the face, hair, and glasses frame, contrasting sharply against a clean, minimalist off-white and light-gray background. The left side of the subject dissolves into a stylized graphic dispersion of dark charcoal ink and fine particles, weaving together typography elements and vertical text overlays. Cinematic studio lighting sculpts the features with high contrast, capturing sharp reflections in the lenses and detailed skin textures. Modern editorial design aesthetic, highly detailed graphic art, 8k resolution.",
+  "prompt_en": "A high-impact mixed-media artistic portrait poster of a person wearing bold black-rimmed glasses, viewed from a low angle with an upward gaze. The composition seamlessly merges a crisp, high-detail monochrome photographic portrait with expressive watercolor and ink splash effects. Vibrant, textured yellow paint strokes and splatters streak dynamically across the face, hair, and glasses frame, contrasting sharply against a clean, minimalist off-white and light-gray background. The left side of the subject dissolves into a stylized graphic dispersion of dark charcoal ink and fine particles, weaving together typography elements and vertical text overlays. Cinematic studio lighting sculpts the features with high contrast, capturing sharp reflections in the lenses and detailed skin textures. Modern editorial design aesthetic, highly detailed graphic art, 8k resolution.",
+  "dica": "Troque a cor dos respingos mudando \"yellow paint\" para a cor que você preferir, como \"blue paint\" ou \"red paint\".",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "poster",
+   "retrato",
+   "aquarela",
+   "editorial"
+  ],
+  "imagens": [
+   "img/261205-12-crie-um-pster-artstico-mistura.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/6e75e7ec-9da9-42e2-85f9-f3b04e6845bb.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/mixed-media-ink-dispersion-poster/",
+  "autor": "",
+  "chave": "pp:mixed-media-ink-dispersion-poster",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A high-impact mixed-media artistic portrait poster of a person wearing bold black-rimmed glasses, viewed from a low angle with an upward gaze. The composition seamlessly merges a crisp, high-detail monochrome photographic portrait with expressive watercolor and ink splash effects. Vibrant, textured yellow paint strokes and splatters streak dynamically across the face, hair, and glasses frame, contrasting sharply against a clean, minimalist off-white and light-gray background. The left side of the subject dissolves into a stylized graphic dispersion of dark charcoal ink and fine particles, weaving together typography elements and vertical text overlays. Cinematic studio lighting sculpts the features with high contrast, capturing sharp reflections in the lenses and detailed skin textures. Modern editorial design aesthetic, highly detailed graphic art, 8k resolution.</pre><p>💡 Troque a cor dos respingos mudando &quot;yellow paint&quot; para a cor que você preferir, como &quot;blue paint&quot; ou &quot;red paint&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
