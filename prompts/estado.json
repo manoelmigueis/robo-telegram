@@ -672,7 +672,8 @@
     "pp:black-white-yellow-sunglasses-male-portrait",
     "pp:black-white-red-lipstick-woman-portrait",
     "pp:double-exposure-paint-splatter-portrait",
-    "pp:woman-pencil-sketch-illustration"
+    "pp:woman-pencil-sketch-illustration",
+    "pp:vintage-monochrome-male-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -688,7 +689,7 @@
     "inicio": "2026-12-05T19:29:48+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 38,
     "msg": ""
