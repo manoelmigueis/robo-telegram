@@ -2746,5 +2746,27 @@
   "imagens": [
    "img/091.jpg"
   ]
+ },
+ {
+  "id": "092-mec-lanca-curso",
+  "tipo": "lista",
+  "titulo": "📚 MEC lança curso grátis sobre algoritmos e IA com certificado",
+  "corpo": "Quer entender como funcionam os algoritmos e a inteligência artificial para usar no seu dia a dia?<br/><br/><b>1.</b> O Ministério da Educação lançou o Acampamídia, um curso online e gratuito voltado para letramento digital.<br/><b>2.</b> A formação tem carga horária de 40 horas e oferece certificado para quem completar as tarefas.<br/><b>3.</b> As aulas são feitas no modelo autoinstrucional dentro do ambiente virtual Avamec.<br/><b>4.</b> O conteúdo aborda a evolução dos meios audiovisuais, além da dinâmica dos algoritmos e de ferramentas de inteligência artificial.<br/><b>5.</b> O método utiliza gamificação com etapas, desafios e insígnias digitais para o aprendizado.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse a plataforma Avamec do MEC hoje mesmo para conferir os detalhes e iniciar sua capacitação gratuita no ambiente virtual.</p></details><br/>Salve este post ou mande para um amigo que quer aprender sobre inteligência artificial.",
+  "tags": [
+   "rendaextra",
+   "cursos",
+   "ia",
+   "educacao",
+   "certificado"
+  ],
+  "arte": {
+   "titulo": "📚 Curso grátis de IA do MEC"
+  },
+  "fonte": "primeira página sc",
+  "link": "https://www.primeirapaginasc.com/mec-lanca-curso-de-educacao-digital-para-alunos-do-ensino-basico/",
+  "materia": "MEC cria curso gratuito de educação midiática para estudantes",
+  "imagens": [
+   "img/092.jpg"
+  ]
  }
 ]
