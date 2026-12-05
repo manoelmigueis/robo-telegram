@@ -6977,5 +6977,30 @@
   "autor": "",
   "chave": "pp:double-exposure-paint-splatter-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A striking double-exposure digital art portrait of a young man seen in a sharp profile view facing left, eyes closed with a calm expression. The composition fuses a realistic human portrait with chaotic, expressive abstract painting techniques. The primary color scheme features a vivid cyberpunk palette of deep electric blues, rich purples, and neon magenta highlights, contrasted against a clean, minimalist off-white studio background. Sweeping, textured brushstrokes and dynamic paint splatters overlay the subject, creating a multi-layered visual depth where the figure dissolves into textured strokes of paint at the edges and back of the head. Bold, distressed typography spelling &quot;TREND&quot; is embedded naturally across the cheek and temple area, integrated seamlessly into the color grading and texture of the skin. Modern minimalist streetwear hoodie collar visible at the bottom. High-end contemporary graphic design style, cinematic studio lighting, intricate texture details, 8k resolution, masterpiece.</pre><p>💡 Troque a palavra &quot;TREND&quot; pelo texto que você quiser e &quot;cyberpunk&quot; pelas cores de sua preferência.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261205-6-crie-uma-ilustrao-editorial-mi",
+  "tipo": "prompt",
+  "titulo": "📰 Crie uma ilustração editorial minimalista em estilo gravura",
+  "prompt": "A high-detail digital illustration of a stylish woman sitting gracefully on a stone ledge, posing with one hand near her chin and legs crossed. She is wearing vintage-inspired round sunglasses, a white blouse with rolled-up sleeves, denim overalls, and rugged lace-up combat boots. The subject is rendered in a desaturated, monochromatic pencil-sketch style with soft cross-hatching and charcoal textures. In the background, a large, vibrant solid orange circle creates a bold geometric contrast against a clean, light grey backdrop. The overall composition is minimalist, editorial, and features a clean \"indie-magazine\" aesthetic with sharp linework and soft shading.\n\nAspect ratio is 9:16",
+  "prompt_en": "A high-detail digital illustration of a stylish woman sitting gracefully on a stone ledge, posing with one hand near her chin and legs crossed. She is wearing vintage-inspired round sunglasses, a white blouse with rolled-up sleeves, denim overalls, and rugged lace-up combat boots. The subject is rendered in a desaturated, monochromatic pencil-sketch style with soft cross-hatching and charcoal textures. In the background, a large, vibrant solid orange circle creates a bold geometric contrast against a clean, light grey backdrop. The overall composition is minimalist, editorial, and features a clean \"indie-magazine\" aesthetic with sharp linework and soft shading.\n\nAspect ratio is 9:16",
+  "dica": "Troque \"woman\" por \"man\" se quiser mudar a pessoa do desenho.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "ilustracao",
+   "editorial",
+   "minimalista",
+   "gravura"
+  ],
+  "imagens": [
+   "img/261205-6-crie-uma-ilustrao-editorial-mi.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/4e06cd47-7580-4ba1-aadc-96208328fa83.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/woman-pencil-sketch-illustration/",
+  "autor": "",
+  "chave": "pp:woman-pencil-sketch-illustration",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A high-detail digital illustration of a stylish woman sitting gracefully on a stone ledge, posing with one hand near her chin and legs crossed. She is wearing vintage-inspired round sunglasses, a white blouse with rolled-up sleeves, denim overalls, and rugged lace-up combat boots. The subject is rendered in a desaturated, monochromatic pencil-sketch style with soft cross-hatching and charcoal textures. In the background, a large, vibrant solid orange circle creates a bold geometric contrast against a clean, light grey backdrop. The overall composition is minimalist, editorial, and features a clean &quot;indie-magazine&quot; aesthetic with sharp linework and soft shading.\n\nAspect ratio is 9:16</pre><p>💡 Troque &quot;woman&quot; por &quot;man&quot; se quiser mudar a pessoa do desenho.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
