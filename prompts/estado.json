@@ -641,7 +641,8 @@
     "pp:3d-character-girl-burgundy-sweater",
     "pp:cinematic-urban-male-photography",
     "pp:stylish-fashion-man-pink-supercar",
-    "pp:high-fashion-faux-fur-coat-portrait"
+    "pp:high-fashion-faux-fur-coat-portrait",
+    "pp:cinematic-amber-backlit-male-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -657,7 +658,7 @@
     "inicio": "2026-12-05T11:40:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 42,
     "msg": ""
