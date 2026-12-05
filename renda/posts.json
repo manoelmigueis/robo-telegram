@@ -2703,5 +2703,26 @@
   "imagens": [
    "img/089.jpg"
   ]
+ },
+ {
+  "id": "090-sebrae-mostra-caminhos",
+  "tipo": "lista",
+  "titulo": "💡 Sebrae mostra caminhos para empreender e inovar",
+  "corpo": "Quer tirar uma ideia do papel e criar o seu próprio negócio? O Sebrae revelou os projetos vencedores da quarta edição do Desafio Liga Jovem, que podem inspirar novas iniciativas de impacto.<br/><br/><b>1.</b> Negócios voltados para o meio ambiente e sustentabilidade lideram as iniciativas inovadoras no país.<br/><b>2.</b> Soluções criadas em escolas públicas mostram que é possível resolver problemas reais com poucos recursos.<br/><b>3.</b> Projetos na área de economia e de inclusão social abrem espaço para novos nichos de mercado.<br/><b>4.</b> Alunos desenvolveram desde redes de pesca biodegradáveis até bioinseticidas e tecnologia assistiva.<br/><b>5.</b> O programa oferece suporte e capacitação para transformar ideias em protótipos reais.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Identifique um problema real na sua região e pense em como resolvê-lo de forma sustentável ou digital para criar seu negócio.</p></details><br/>Salve este post e compartilhe com quem quer empreender!",
+  "tags": [
+   "rendaextra",
+   "empreendedorismo",
+   "sebrae",
+   "negocios"
+  ],
+  "arte": {
+   "titulo": "Inovações do Sebrae para negócios"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/cultura-empreendedora/nordeste-conquista-primeiro-lugar-nas-tres-categorias-do-desafio-liga-jovem-em-edicao-recorde/",
+  "materia": "Nordeste conquista primeiro lugar nas três categorias do Desafio Liga Jovem em edição recorde",
+  "imagens": [
+   "img/090.jpg"
+  ]
  }
 ]
