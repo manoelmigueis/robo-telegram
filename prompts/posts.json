@@ -6927,5 +6927,30 @@
   "autor": "",
   "chave": "pp:black-white-yellow-sunglasses-male-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a cinematic black-and-white portrait of the uploaded person with striking golden-yellow accents. Preserve their natural facial identity and hairstyle.\n\nThe subject leans slightly forward, head subtly tilted toward image-left, looking directly at the camera with a confident, serious expression. One hand rests beneath the chin in a thoughtful pose.\n\nWearing a fitted black crew-neck T-shirt, oversized black-framed aviator sunglasses with transparent yellow lenses, and a premium silver chronograph watch with a black leather strap.\n\nDark charcoal smoky background with intense golden-yellow rim lighting outlining the hair, shoulders, and arms. Keep everything monochromatic except the yellow lenses and rim lighting.\n\nDramatic studio lighting, deep blacks, realistic skin texture, razor-sharp facial details, 85mm portrait lens, high-contrast cinematic color grading, and premium fashion editorial photography.\n\n**Aspect ratio: 4:5.**</pre><p>💡 Mande sua foto junto com o prompt e troque a cor dos óculos em &quot;yellow lenses&quot; se preferir.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261205-4-crie-um-retrato-editorial-em-p",
+  "tipo": "prompt",
+  "titulo": "💋 Crie um retrato editorial em P&B com batom vermelho",
+  "prompt": "Black and white studio portrait of a young woman wearing an oversized wide-brim black felt hat tilted to partially cover one eye, hair blowing across her face. Only add color in red lipstick. makes a \"shh\" gesture with her index finger pressed to her lips, wearing multiple sparkling diamond rings and a stacked diamond bracelet. Dressed in an oversized white button-down shirt with collar popped, small diamond stud earrings visible. Dramatic side lighting creates strong shadows under the hat brim, soft gray seamless background. High-fashion editorial photography style, sharp focus on face and hand, monochrome, high contrast, glossy magazine aesthetic.\nOptional technical add-ons:\n85mm lens, f/1.8, studio strobe lighting, shot on medium format camera\n--ar 4:5 --style raw",
+  "prompt_en": "Black and white studio portrait of a young woman wearing an oversized wide-brim black felt hat tilted to partially cover one eye, hair blowing across her face. Only add color in red lipstick. makes a \"shh\" gesture with her index finger pressed to her lips, wearing multiple sparkling diamond rings and a stacked diamond bracelet. Dressed in an oversized white button-down shirt with collar popped, small diamond stud earrings visible. Dramatic side lighting creates strong shadows under the hat brim, soft gray seamless background. High-fashion editorial photography style, sharp focus on face and hand, monochrome, high contrast, glossy magazine aesthetic.\nOptional technical add-ons:\n85mm lens, f/1.8, studio strobe lighting, shot on medium format camera\n--ar 4:5 --style raw",
+  "dica": "Troque \"red lipstick\" pela cor que quiser destacar na foto.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "prompts",
+   "retrato",
+   "moda",
+   "pretoebranco"
+  ],
+  "imagens": [
+   "img/261205-4-crie-um-retrato-editorial-em-p.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/d3da8db2-0d76-4db1-a3d3-efb0df26af50.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/black-white-red-lipstick-woman-portrait/",
+  "autor": "",
+  "chave": "pp:black-white-red-lipstick-woman-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Black and white studio portrait of a young woman wearing an oversized wide-brim black felt hat tilted to partially cover one eye, hair blowing across her face. Only add color in red lipstick. makes a &quot;shh&quot; gesture with her index finger pressed to her lips, wearing multiple sparkling diamond rings and a stacked diamond bracelet. Dressed in an oversized white button-down shirt with collar popped, small diamond stud earrings visible. Dramatic side lighting creates strong shadows under the hat brim, soft gray seamless background. High-fashion editorial photography style, sharp focus on face and hand, monochrome, high contrast, glossy magazine aesthetic.\nOptional technical add-ons:\n85mm lens, f/1.8, studio strobe lighting, shot on medium format camera\n--ar 4:5 --style raw</pre><p>💡 Troque &quot;red lipstick&quot; pela cor que quiser destacar na foto.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
