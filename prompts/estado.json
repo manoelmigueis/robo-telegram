@@ -649,7 +649,8 @@
     "pp:mens-fashion-black-suit-street-style-portrait",
     "pc:cmxa3rium000til08cur2lloo",
     "pp:adventure-lifestyle-man-car-mountain-portrait",
-    "pc:cmxa3q73h000pil08u5ee6kbs"
+    "pc:cmxa3q73h000pil08u5ee6kbs",
+    "pp:old-money-aesthetic-men-fashion-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -665,7 +666,7 @@
     "inicio": "2026-12-05T11:40:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 8,
+    "feitos": 9,
     "meta": 12,
     "achados": 42,
     "msg": ""
