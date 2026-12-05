@@ -643,7 +643,8 @@
     "pp:stylish-fashion-man-pink-supercar",
     "pp:high-fashion-faux-fur-coat-portrait",
     "pp:cinematic-amber-backlit-male-portrait",
-    "pc:cmxa8uzxg0005l707asp4ngxi"
+    "pc:cmxa8uzxg0005l707asp4ngxi",
+    "pp:typography-text-portrait-ai-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -659,7 +660,7 @@
     "inicio": "2026-12-05T11:40:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 42,
     "msg": ""

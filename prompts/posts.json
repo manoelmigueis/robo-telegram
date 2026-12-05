@@ -6602,5 +6602,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmxa8uzxg0005l707asp4ngxi",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Cute 3D render of a [subject], matte surface, kneaded clay icon style, simple stylized design, [doing action], [emotion or mood], rounded proportions, soft sculpted details, playful body language, vibrant [color1], [color2], and [color3] accents, clean white background, minimal composition, soft ambient lighting, subtle shadow, charming character design, high-resolution, polished toy-like aesthetic</pre><p>💡 Troque [subject] pelo que quiser criar e mude [doing action] pela ação do boneco.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261205-3-crie-um-retrato-feito-de-palav",
+  "tipo": "prompt",
+  "titulo": "✍️ Crie um retrato feito de palavras com seu rosto",
+  "prompt": "Create a typographic art portrait using the uploaded photo of a person as reference. Display a left-facing side profile portrait. The entire image--including the face. hair. and facial features--must be formed exclusively from repeated white calligraphic text using the words: \"PLACE WORD HERE\" The text should follow the natural contours of the face and hair, clearly shaping the person's profile silhouette. Use a deep black background with high contrast. The style should be clean vector art with sharp edges. Output in high-resolution 8K quality. Do not alter the person's facial identity. No additional colors. no textures. and no watermark. Dimension 4:5",
+  "prompt_en": "Create a typographic art portrait using the uploaded photo of a person as reference. Display a left-facing side profile portrait. The entire image--including the face. hair. and facial features--must be formed exclusively from repeated white calligraphic text using the words: \"PLACE WORD HERE\" The text should follow the natural contours of the face and hair, clearly shaping the person's profile silhouette. Use a deep black background with high contrast. The style should be clean vector art with sharp edges. Output in high-resolution 8K quality. Do not alter the person's facial identity. No additional colors. no textures. and no watermark. Dimension 4:5",
+  "dica": "Mande sua foto junto com o prompt e troque \"PLACE WORD HERE\" pelo seu nome ou frase favorita.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "tipografia",
+   "vetor",
+   "pretoebranco"
+  ],
+  "imagens": [
+   "img/261205-3-crie-um-retrato-feito-de-palav.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/557e5280-a0f6-4651-9ba8-d9a46ab758c0.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/typography-text-portrait-ai-prompt/",
+  "autor": "",
+  "chave": "pp:typography-text-portrait-ai-prompt",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a typographic art portrait using the uploaded photo of a person as reference. Display a left-facing side profile portrait. The entire image--including the face. hair. and facial features--must be formed exclusively from repeated white calligraphic text using the words: &quot;PLACE WORD HERE&quot; The text should follow the natural contours of the face and hair, clearly shaping the person&#x27;s profile silhouette. Use a deep black background with high contrast. The style should be clean vector art with sharp edges. Output in high-resolution 8K quality. Do not alter the person&#x27;s facial identity. No additional colors. no textures. and no watermark. Dimension 4:5</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;PLACE WORD HERE&quot; pelo seu nome ou frase favorita.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
