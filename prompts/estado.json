@@ -646,7 +646,8 @@
     "pc:cmxa8uzxg0005l707asp4ngxi",
     "pp:typography-text-portrait-ai-prompt",
     "pc:cmxa3sg8h000xil08luchnsq1",
-    "pp:mens-fashion-black-suit-street-style-portrait"
+    "pp:mens-fashion-black-suit-street-style-portrait",
+    "pc:cmxa3rium000til08cur2lloo"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -662,7 +663,7 @@
     "inicio": "2026-12-05T11:40:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 42,
     "msg": ""
