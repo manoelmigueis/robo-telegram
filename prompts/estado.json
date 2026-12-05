@@ -667,7 +667,8 @@
     "pp:mixed-media-ink-dispersion-poster",
     "pp:pop-art-female-portrait-ai-prompt",
     "pp:christmas-portrait-woman-red-blazer-prompt",
-    "pp:man-high-contrast-monochrome-illustration-prompt"
+    "pp:man-high-contrast-monochrome-illustration-prompt",
+    "pp:man-cinematic-beach-photography-ai-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -683,7 +684,7 @@
     "inicio": "2026-12-05T19:29:48+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 38,
     "msg": ""
