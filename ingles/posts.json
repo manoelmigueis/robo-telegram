@@ -1166,5 +1166,20 @@
     "imagens": [
       "img/076.png"
     ]
+  },
+  {
+    "id": "077-haircut-vocabulario-salao",
+    "tipo": "lista",
+    "titulo": "💇 Haircut: vocabulário de salão e barbearia em inglês",
+    "corpo": "<p>Vai cortar o cabelo ou fazer a barba fora do Brasil e não sabe como pedir em inglês? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Haircut</td><td>Corte de cabelo</td></tr><tr><td>Trim</td><td>Aparar as pontas</td></tr><tr><td>Bangs</td><td>Franja</td></tr><tr><td>Layers</td><td>Camadas / Repicado</td></tr><tr><td>Beard</td><td>Barba</td></tr><tr><td>Shave</td><td>Barbear / Fazer a barba</td></tr><tr><td>Hair dye</td><td>Tintura de cabelo</td></tr><tr><td>Blow-dry</td><td>Escova / Secagem</td></tr></table><details><summary>👀 Como pedir para cortar só as pontas?</summary><p>Para pedir para tirar só as pontinhas, os americanos dizem <b>Just a trim, please</b> de forma bem natural.</p></details><p>🔁 Mande para aquele amigo que sempre muda o visual.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "viagem"
+    ],
+    "imagens": [
+      "img/077.png"
+    ]
   }
 ]
