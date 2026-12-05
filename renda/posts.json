@@ -2724,5 +2724,27 @@
   "imagens": [
    "img/090.jpg"
   ]
+ },
+ {
+  "id": "091-dicas-sebrae-para",
+  "tipo": "lista",
+  "titulo": "♿ 5 dicas do Sebrae para tornar seu negócio acessível",
+  "corpo": "Conquistar mais clientes e melhorar o atendimento passa por eliminar barreiras no seu negócio.<br/><br/><b>1.</b> Identifique barreiras avaliando toda a jornada do consumidor desde a entrada.<br/><b>2.</b> Mantenha corredores livres de obstáculos e produtos em alturas acessíveis.<br/><b>3.</b> Diversifique a comunicação com cardápios ilustrados e atendimento escrito.<br/><b>4.</b> Capacite sua equipe para respeitar a autonomia e evitar preconceitos.<br/><b>5.</b> Leve a inclusão para o digital com descrição de imagens e leitores de tela.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Faça o curso gratuito e online do Sebrae sobre Atendimento inclusivo para PcD e neurodiversidade.</p></details><br/>Salve esta dica ou mande para um empreendedor que precisa ver isso!<br/><br/>#rendaextra #sebrae #empreendedorismo #inclusao #negocios",
+  "tags": [
+   "rendaextra",
+   "sebrae",
+   "empreendedorismo",
+   "inclusao",
+   "negocios"
+  ],
+  "arte": {
+   "titulo": "5 passos de acessibilidade do Sebrae"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/cultura-empreendedora/quando-a-inclusao-abre-portas-os-negocios-ganham-novos-mercados/",
+  "materia": "Quando a inclusão abre portas, os negócios ganham novos mercados",
+  "imagens": [
+   "img/091.jpg"
+  ]
  }
 ]
