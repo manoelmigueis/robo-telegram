@@ -78,7 +78,8 @@
     "082-dicas-sebrae-para",
     "083-como-transformar-hobby",
     "084-contaja-abre-vaga",
-    "085-credito-para-pequenos"
+    "085-credito-para-pequenos",
+    "086-caminhos-sebrae-para"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -142,8 +143,8 @@
     "nordeste conquista primeiro lugar nas três categorias do desafio liga jovem em e",
     "quando a inclusão abre portas os negócios ganham novos mercados"
   ],
-  "contador": 79,
-  "ultimo": "2026-12-05T12:00:59+00:00",
+  "contador": 80,
+  "ultimo": "2026-12-05T16:01:20+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -226,7 +227,8 @@
     "082-dicas-sebrae-para": "2026-12-04T12:01:18+00:00",
     "083-como-transformar-hobby": "2026-12-04T16:02:03+00:00",
     "084-contaja-abre-vaga": "2026-12-04T23:01:10+00:00",
-    "085-credito-para-pequenos": "2026-12-05T12:00:59+00:00"
+    "085-credito-para-pequenos": "2026-12-05T12:00:59+00:00",
+    "086-caminhos-sebrae-para": "2026-12-05T16:01:20+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -441,6 +443,9 @@
     ],
     "085-credito-para-pequenos": [
       9057
+    ],
+    "086-caminhos-sebrae-para": [
+      9064
     ]
   },
   "reais": [
