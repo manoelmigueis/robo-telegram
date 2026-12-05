@@ -6802,5 +6802,30 @@
   "autor": "",
   "chave": "pp:modern-mens-fashion-selfie-prompt",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create an ultra-realistic luxury mirror selfie portrait of a man standing indoors in a warm, elegant hotel room. Use the reference image for accurate facial identity, facial structure, and natural proportions.\nSubject &amp; Appearance:\nA fit man with neatly-styled look, wearing slim dark oval sunglasses. He wears a black oversized crew-neck T-shirt underneath a premium black leather jacket with a slightly glossy natural leather texture.\nPose &amp; Composition:\nHe stands facing a large mirror, taking a mirror selfie with a modern black iPhone smartphone held vertically in his right hand. His head is slightly tilted downward and to the side, giving a calm, relaxed, confident expression. His left hand gently grips the lapel/front of his leather jacket near the chest. A silver luxury wristwatch is clearly visible on his left wrist, along with a subtle ring. Natural relaxed posture, centered framing, upper-body composition.\nEnvironment:\nWarm upscale hotel interior with dark wooden doors and furniture, beige/cream walls, and a softly warm glowing table lamp visible in the background on the right. The mirror frame subtly surrounds the composition. Background softly blurred while retaining realistic architectural details.\nLighting &amp; Style:\nWarm-golden ambient indoor lighting mixed with soft lamp light, gentle highlights on the face, leather jacket and hair, natural shadows, cinematic warm tones, realistic skin texture, realistic reflections in the mirror, subtle depth and atmospheric softness.\nCamera &amp; Quality:\nPhotorealistic smartphone mirror photography, eye-level perspective, vertical 4:5 composition, natural perspective, shallow depth of field, high dynamic range, realistic skin pores, detailed hair strands, authentic leather texture, sharp subject with softly blurred background, premium fashion-editorial aesthetic, 8K ultra-detailed realism.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;black leather jacket&quot; pela roupa que preferir.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261205-11-crie-seu-retrato-estilo-cyberp",
+  "tipo": "prompt",
+  "titulo": "🌆 Crie seu retrato estilo cyberpunk com seu rosto",
+  "prompt": "Cinematic close-up portrait of a man using an image for face reference, looking over his shoulder toward the camera with an intense, confident expression, wearing oval, transparent sunglasses. Dramatic neon lighting with deep blue key light and vivid red rim light creating strong color contrast across the face. Moody cyberpunk atmosphere, shallow depth of field, soft bokeh, dark blurred background, highly detailed skin texture, sharp eyes, professional studio photography, ultra-realistic, high contrast, volumetric lighting, cinematic color grading, 85mm lens, f/1.8, photorealistic, premium magazine portrait, 8K quality.",
+  "prompt_en": "Cinematic close-up portrait of a man using an image for face reference, looking over his shoulder toward the camera with an intense, confident expression, wearing oval, transparent sunglasses. Dramatic neon lighting with deep blue key light and vivid red rim light creating strong color contrast across the face. Moody cyberpunk atmosphere, shallow depth of field, soft bokeh, dark blurred background, highly detailed skin texture, sharp eyes, professional studio photography, ultra-realistic, high contrast, volumetric lighting, cinematic color grading, 85mm lens, f/1.8, photorealistic, premium magazine portrait, 8K quality.",
+  "dica": "Mande sua foto junto com o prompt e troque \"deep blue\" e \"vivid red\" pelas cores de neon que preferir.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "cyberpunk",
+   "neon",
+   "fotorrealista"
+  ],
+  "imagens": [
+   "img/261205-11-crie-seu-retrato-estilo-cyberp.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/ed9d2d45-f95b-4ab0-bb6f-7c97366f6bde.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/cyberpunk-neon-lighting-male-portrait/",
+  "autor": "",
+  "chave": "pp:cyberpunk-neon-lighting-male-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Cinematic close-up portrait of a man using an image for face reference, looking over his shoulder toward the camera with an intense, confident expression, wearing oval, transparent sunglasses. Dramatic neon lighting with deep blue key light and vivid red rim light creating strong color contrast across the face. Moody cyberpunk atmosphere, shallow depth of field, soft bokeh, dark blurred background, highly detailed skin texture, sharp eyes, professional studio photography, ultra-realistic, high contrast, volumetric lighting, cinematic color grading, 85mm lens, f/1.8, photorealistic, premium magazine portrait, 8K quality.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;deep blue&quot; e &quot;vivid red&quot; pelas cores de neon que preferir.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
