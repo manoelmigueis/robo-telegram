@@ -707,7 +707,8 @@
     "pc:cmxbj6m81000tld082hi2830a",
     "pp:stylish-men-travel-photography-at-the-colosseum",
     "pc:cmxbj5c2n000pld08s79uo2bv",
-    "pp:cinematic-man-hanging-chopper-prompt"
+    "pp:cinematic-man-hanging-chopper-prompt",
+    "pp:stylish-man-crossing-city-street-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -723,7 +724,7 @@
     "inicio": "2026-12-06T19:30:04+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 8,
+    "feitos": 9,
     "meta": 12,
     "achados": 37,
     "msg": ""
