@@ -1196,5 +1196,20 @@
     "imagens": [
       "img/078.png"
     ]
+  },
+  {
+    "id": "079-the-bathroom-vocabulario",
+    "tipo": "palavra",
+    "titulo": "🚿 In the bathroom: vocabulário do banheiro em inglês",
+    "corpo": "<p>Você sabe falar o nome dos itens do banheiro em inglês? Veja palavras essenciais para o seu dia a dia:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Toothbrush.</td><td>Escova de dentes.</td></tr><tr><td>✅ Toothpaste.</td><td>Pasta de dente.</td></tr><tr><td>✅ Soap.</td><td>Sabonete.</td></tr><tr><td>✅ Shampoo.</td><td>Xampu.</td></tr><tr><td>✅ Mirror.</td><td>Espelho.</td></tr><tr><td>✅ Floss.</td><td>Fio dental.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que está aprendendo inglês!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles",
+      "inglesbasico"
+    ],
+    "imagens": [
+      "img/079.png"
+    ]
   }
 ]
