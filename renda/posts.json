@@ -2810,5 +2810,26 @@
   "imagens": [
    "img/094.jpg"
   ]
+ },
+ {
+  "id": "095-ifes-abre-vagas",
+  "tipo": "lista",
+  "titulo": "🏫 Ifes abre 80 vagas em pós-graduação grátis EAD",
+  "corpo": "Quem tem ensino superior e quer melhorar o currículo com uma pós-graduação gratuita já pode se candidatar.<br/><br/><b>1.</b> O Ifes abriu 80 vagas para a especialização em Design Educacional a distância.<br/><b>2.</b> A pós-graduação é totalmente gratuita, sem cobrança de mensalidade.<br/><b>3.</b> Podem participar profissionais com diploma de graduação em qualquer área reconhecido pelo MEC.<br/><b>4.</b> O curso conta com aulas a partir de 9 de março de 2027 no ambiente virtual do Cefor.<br/><b>5.</b> A grade inclui a disciplina de Inteligência Artificial Aplicada ao Design Educacional com 60 horas.<br/><b>6.</b> A seleção é feita por sorteio eletrônico, sem necessidade de prova.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>As inscrições ficam abertas até o dia 17 de dezembro de 2026, às 23h59, e devem ser feitas no sistema SIGAA do Ifes.</p></details><br/>Salve esta dica ou mande para aquele amigo que quer fazer uma pós grátis!",
+  "tags": [
+   "rendaextra",
+   "cursosgratuitos",
+   "posgraduacao",
+   "educacao"
+  ],
+  "arte": {
+   "titulo": "80 vagas em pós grátis EAD"
+  },
+  "fonte": "PEBSP",
+  "link": "https://www.pebsp.com/instituto-federal-abre-vagas-para-especializacao-em-design-educacional-ead/",
+  "materia": "Instituto Federal abre vagas para Especialização em Design Educacional EAD",
+  "imagens": [
+   "img/095.jpg"
+  ]
  }
 ]
