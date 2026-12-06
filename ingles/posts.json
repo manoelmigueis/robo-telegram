@@ -1211,5 +1211,20 @@
     "imagens": [
       "img/079.png"
     ]
+  },
+  {
+    "id": "080-bank-and-money",
+    "tipo": "lista",
+    "titulo": "🏦 Bank and money: banco e finanças em inglês",
+    "corpo": "<p>Precisa abrir uma conta, sacar dinheiro ou falar sobre finanças em inglês? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Bank account</td><td>Conta bancária</td></tr><tr><td>Savings account</td><td>Conta poupança</td></tr><tr><td>ATM</td><td>Caixa eletrônico</td></tr><tr><td>Cash</td><td>Dinheiro em espécie</td></tr><tr><td>Credit card</td><td>Cartão de crédito</td></tr><tr><td>Debit card</td><td>Cartão de débito</td></tr><tr><td>Deposit</td><td>Depósito</td></tr><tr><td>Withdrawal</td><td>Saque</td></tr></table><details><summary>👀 Como perguntar onde tem um caixa eletrônico?</summary><p>Para achar um caixa eletrônico na rua, os americanos dizem <b>Where is the nearest ATM?</b> de forma bem natural.</p></details><p>🔁 Mande para aquele amigo que vai viajar para fora.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "viagem",
+      "vocabulario"
+    ],
+    "imagens": [
+      "img/080.png"
+    ]
   }
 ]
