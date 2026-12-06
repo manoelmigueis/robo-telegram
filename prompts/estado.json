@@ -710,7 +710,8 @@
     "pp:cinematic-man-hanging-chopper-prompt",
     "pp:stylish-man-crossing-city-street-prompt",
     "pp:cinematic-silhouette-profile-picture",
-    "pp:muscular-man-takes-selfie"
+    "pp:muscular-man-takes-selfie",
+    "pp:renaissance-noblewoman-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -726,7 +727,7 @@
     "inicio": "2026-12-06T19:30:04+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 37,
     "msg": ""
