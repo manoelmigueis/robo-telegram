@@ -95,13 +95,13 @@
     "microsoft-excel-desde-cero",
     "complete-salesforce-administrator-masterclass-training-2026",
     "desarrolla-apis-con-fastapi-en-python",
-    "desarrolla-aplicaciones-con-chatgpt-con-proyectos-reales"
+    "desarrolla-aplicaciones-con-chatgpt-con-proyectos-reales",
+    "humanresourceshrm"
   ],
-  "ultimo": "2026-12-06T16:02:42+00:00",
+  "ultimo": "2026-12-06T19:02:03+00:00",
   "idiomas": [
     "Português",
     "Português",
-    "Português",
     "Inglês",
     "Espanhol",
     "Inglês",
@@ -128,6 +128,7 @@
     "Espanhol",
     "Inglês",
     "Espanhol",
-    "Espanhol"
+    "Espanhol",
+    "Inglês"
   ]
 }
