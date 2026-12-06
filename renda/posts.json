@@ -2789,5 +2789,26 @@
   "imagens": [
    "img/093.jpg"
   ]
+ },
+ {
+  "id": "094-senar-abre-cursos",
+  "tipo": "lista",
+  "titulo": "🎓 Senar abre 16 cursos grátis de audiovisual com certificado",
+  "corpo": "Quer aprender uma nova habilidade na área de audiovisual sem gastar nada e melhorar o seu currículo? O Senar está com inscrições abertas para 16 capacitações totalmente gratuitas.<br/><br/><b>1.</b> Cursos 100% online na área de audiovisual para quem quer aprender uma nova profissão.<br/><b>2.</b> Vagas abertas para pessoas de todo o Brasil que possuem um número de CPF.<br/><b>3.</b> Formação sem nenhum custo de mensalidade ou taxa de inscrição.<br/><b>4.</b> Certificado gratuito garantido ao final para quem concluir os estudos e for aprovado.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse o site oficial do Senar hoje mesmo para conferir a lista completa com os 16 cursos de audiovisual disponíveis e garanta sua vaga online.</p></details><br/>Salve esta dica ou mande para aquele amigo que quer trabalhar com audiovisual!",
+  "tags": [
+   "rendaextra",
+   "cursosgratuitos",
+   "audiovisual",
+   "capacitacao"
+  ],
+  "arte": {
+   "titulo": "16 cursos grátis de audiovisual"
+  },
+  "fonte": "InfoEducação",
+  "link": "https://infoeducacao.com.br/senar-abre-inscricoes-para-16-cursos-gratuitos-e-100-online-na-area-de-audiovisual-e-oferece-certificado/",
+  "materia": "SENAR abre inscrições para 16 cursos gratuitos e 100% online na área de audiovisual e oferece certificado",
+  "imagens": [
+   "img/094.jpg"
+  ]
  }
 ]
