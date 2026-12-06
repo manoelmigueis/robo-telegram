@@ -51,7 +51,8 @@
     "261125-3-crie-uma-foto-realista-de-algu",
     "261125-4-crie-um-retrato-de-moda-luxuos",
     "261125-6-crie-um-retrato-elegante-de-te",
-    "261125-9-crie-um-retrato-de-moda-escuro"
+    "261125-9-crie-um-retrato-de-moda-escuro",
+    "261125-10-crie-bonecas-rusas-de-madeira-"
   ],
   "pulados": [],
   "frente": [],
@@ -110,7 +111,8 @@
     "261125-3-crie-uma-foto-realista-de-algu": "2026-12-05T22:05:30+00:00",
     "261125-4-crie-um-retrato-de-moda-luxuos": "2026-12-06T01:05:38+00:00",
     "261125-6-crie-um-retrato-elegante-de-te": "2026-12-06T13:05:37+00:00",
-    "261125-9-crie-um-retrato-de-moda-escuro": "2026-12-06T17:05:30+00:00"
+    "261125-9-crie-um-retrato-de-moda-escuro": "2026-12-06T17:05:30+00:00",
+    "261125-10-crie-bonecas-rusas-de-madeira-": "2026-12-06T22:05:33+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -268,9 +270,12 @@
     ],
     "261125-9-crie-um-retrato-de-moda-escuro": [
       109
+    ],
+    "261125-10-crie-bonecas-rusas-de-madeira-": [
+      112
     ]
   },
-  "contador": 52,
+  "contador": 53,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -718,7 +723,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-06T17:05:30+00:00",
+  "ultimo": "2026-12-06T22:05:33+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
