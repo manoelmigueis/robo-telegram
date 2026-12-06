@@ -7152,5 +7152,30 @@
   "autor": "",
   "chave": "pp:man-stands-amidst-chaos",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a Hyper-Realistic, cinematic streetwear portrait of a young person standing alone on an urban road beside a grey concrete wall covered with graffiti. The subject’s face is recreated with exact, natural details from the uploaded photo—no alterations to identity. They wear matte black sunglasses, a loose-fit light gray sweatshirt with visible fabric texture, olive green cargo pants with defined stitching and pockets, and worn black-and-white Vans sneakers. Their hands rest casually in their pockets, projecting a calm, confident attitude as they gaze slightly upward toward the camera. Around them, crowds of people rush past in blurred motion, their movements captured with streaks of motion blur to emphasize speed and energy. The blurred figures partly overlap with the subject but they remain sharply in focus, standing still as the world moves around them. On the asphalt ground, there are scattered pieces of urban garbage—wrinkled paper, plastic cups, and cigarette butts—adding gritty realism to the street scene. The camera is positioned from a slightly elevated high angle, shooting down toward the subject, with full-body framing, and the subject is placed perfectly centered in the composition. The ground texture is detailed with fine asphalt grain, faint cracks, and dirt. Lighting is natural daylight, soft and diffused, with cinematic shadows and muted tones. The overall mood is 8K hyperrealistic, urban cinematic, raw and editorial, combining sharp subject clarity with blurred, rushing pedestrians in motion. Aspect ratio 9:16.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;olive green cargo pants&quot; pela cor da calça que você quer</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261206-1-crie-sua-foto-saindo-de-uma-pg",
+  "tipo": "prompt",
+  "titulo": "💥 Crie sua foto saindo de uma página de mangá",
+  "prompt": "Use the uploaded picture as a reference to create an ultra-realistic, vibrant photorealistic rendering of [PERSON AS PHOTO REFERENCE], with sharp details and dramatic lighting. The subject is captured mid-run in a dynamic pose, as if breaking out of a manga panel — one leg and one arm already emerging into the real world while the rest of the body remains inside the comic frame.\n\nBackground: a detailed black-and-white manga layout filled with humorous, exaggerated scenes that directly interact with the subject. The fully colored figure appears to escape from the monochromatic manga world, engaging with the surrounding panels through motion and expression.\n\nThe manga panels are illustrated in a classic high-contrast style with crisp lines, creatively composed to visually connect the vivid subject to the playful, comic environment.",
+  "prompt_en": "Use the uploaded picture as a reference to create an ultra-realistic, vibrant photorealistic rendering of [PERSON AS PHOTO REFERENCE], with sharp details and dramatic lighting. The subject is captured mid-run in a dynamic pose, as if breaking out of a manga panel — one leg and one arm already emerging into the real world while the rest of the body remains inside the comic frame.\n\nBackground: a detailed black-and-white manga layout filled with humorous, exaggerated scenes that directly interact with the subject. The fully colored figure appears to escape from the monochromatic manga world, engaging with the surrounding panels through motion and expression.\n\nThe manga panels are illustrated in a classic high-contrast style with crisp lines, creatively composed to visually connect the vivid subject to the playful, comic environment.",
+  "dica": "Mande sua foto junto com o prompt e troque \"mid-run\" por \"jumping\" para mudar o movimento.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "manga",
+   "quadrinhos",
+   "fotorrealismo",
+   "popart"
+  ],
+  "imagens": [
+   "img/261206-1-crie-sua-foto-saindo-de-uma-pg.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/ffa489f3-c09b-4150-8064-54d1eb9af40b.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/photorealistic-manga-escape-image/",
+  "autor": "",
+  "chave": "pp:photorealistic-manga-escape-image",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Use the uploaded picture as a reference to create an ultra-realistic, vibrant photorealistic rendering of [PERSON AS PHOTO REFERENCE], with sharp details and dramatic lighting. The subject is captured mid-run in a dynamic pose, as if breaking out of a manga panel — one leg and one arm already emerging into the real world while the rest of the body remains inside the comic frame.\n\nBackground: a detailed black-and-white manga layout filled with humorous, exaggerated scenes that directly interact with the subject. The fully colored figure appears to escape from the monochromatic manga world, engaging with the surrounding panels through motion and expression.\n\nThe manga panels are illustrated in a classic high-contrast style with crisp lines, creatively composed to visually connect the vivid subject to the playful, comic environment.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;mid-run&quot; por &quot;jumping&quot; para mudar o movimento.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]

@@ -699,7 +699,8 @@
     "pp:cinematic-woman-studying-portrait-prompt",
     "pp:formal-shirt-passport-size-photo",
     "pc:cmxbo4c630009l2084qviglhk",
-    "pp:man-stands-amidst-chaos"
+    "pp:man-stands-amidst-chaos",
+    "pp:photorealistic-manga-escape-image"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -715,7 +716,7 @@
     "inicio": "2026-12-06T19:30:04+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 37,
     "msg": ""
