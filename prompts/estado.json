@@ -706,7 +706,8 @@
     "pp:handsome-man-mustache-suit-portrait",
     "pc:cmxbj6m81000tld082hi2830a",
     "pp:stylish-men-travel-photography-at-the-colosseum",
-    "pc:cmxbj5c2n000pld08s79uo2bv"
+    "pc:cmxbj5c2n000pld08s79uo2bv",
+    "pp:cinematic-man-hanging-chopper-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -722,7 +723,7 @@
     "inicio": "2026-12-06T19:30:04+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 37,
     "msg": ""
