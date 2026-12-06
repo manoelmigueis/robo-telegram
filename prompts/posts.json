@@ -7077,5 +7077,30 @@
   "autor": "",
   "chave": "pp:aesthetic-biker-boy-cafe-racer",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Use the uploaded image as a reference to create a cinematic cyberpunk fashion portrait of a stylish subject sitting casually on a custom black café racer motorcycle at sunset, wearing oversized premium headphones, round mirrored sunglasses, an oversized blue denim jacket, ripped light-wash jeans, and white high-top sneakers. Hair blowing naturally in the wind (use haircut style and beard style from the reference picture), confident stylish pose looking sideways. The subject is seated sideways on the motorcycle in a relaxed, premium editorial pose, with one hand resting naturally near the lap and the other placed casually on the bike. Show the subject in a full-body to three-quarter-body composition, with the motorcycle prominently visible in the frame. Use a low-angle camera perspective to enhance presence and style, keeping the subject as the clear focal point while preserving enough space around the body and bike for a clean magazine-style composition.\n\nWarm golden-hour sunlight with vibrant orange and pink sky, soft atmospheric haze, shallow depth of field, urban roadside background with blurred power lines, premium streetwear aesthetic, teal and orange cinematic color grading, ultra-realistic skin texture, detailed motorcycle reflections, volumetric lighting.\n\nHDR, photorealistic, fashion editorial, luxury lifestyle photography, 85mm lens, f/1.8, low-angle composition, bokeh background, ultra-detailed, 8K, masterpiece, sharp focus, high dynamic range, realistic shadows, magazine cover quality, moody yet elegant vibe. No anatomy errors.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;blue denim jacket&quot; pela jaqueta ou roupa que você preferir.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261206-1-crie-sua-foto-3x4-oficial-com-",
+  "tipo": "prompt",
+  "titulo": "🪪 Crie sua foto 3x4 oficial com seu rosto",
+  "prompt": "Turn the uploaded photo into a realistic passport-size portrait. Keep my exact facial features, skin tone, hair, and identity with no changes, filters, or beautification. Neutral expression with mouth closed, looking straight ahead, head centered, both ears visible, and shoulders level. Change the outfit to a clean, plain formal shirt. Use a solid plain white background with even, shadow-free studio lighting, sharp focus, and natural skin texture.",
+  "prompt_en": "Turn the uploaded photo into a realistic passport-size portrait. Keep my exact facial features, skin tone, hair, and identity with no changes, filters, or beautification. Neutral expression with mouth closed, looking straight ahead, head centered, both ears visible, and shoulders level. Change the outfit to a clean, plain formal shirt. Use a solid plain white background with even, shadow-free studio lighting, sharp focus, and natural skin texture.",
+  "dica": "Mande sua foto junto com o prompt e mude a cor da camisa em \"formal shirt\".",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "documento",
+   "passaporte",
+   "fotografia"
+  ],
+  "imagens": [
+   "img/261206-1-crie-sua-foto-3x4-oficial-com-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/e8a777f0-b4b7-4135-b07d-4fcf01c99950.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/formal-shirt-passport-size-photo/",
+  "autor": "",
+  "chave": "pp:formal-shirt-passport-size-photo",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Turn the uploaded photo into a realistic passport-size portrait. Keep my exact facial features, skin tone, hair, and identity with no changes, filters, or beautification. Neutral expression with mouth closed, looking straight ahead, head centered, both ears visible, and shoulders level. Change the outfit to a clean, plain formal shirt. Use a solid plain white background with even, shadow-free studio lighting, sharp focus, and natural skin texture.</pre><p>💡 Mande sua foto junto com o prompt e mude a cor da camisa em &quot;formal shirt&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
