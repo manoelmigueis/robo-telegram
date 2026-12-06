@@ -7102,5 +7102,30 @@
   "autor": "",
   "chave": "pp:formal-shirt-passport-size-photo",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Turn the uploaded photo into a realistic passport-size portrait. Keep my exact facial features, skin tone, hair, and identity with no changes, filters, or beautification. Neutral expression with mouth closed, looking straight ahead, head centered, both ears visible, and shoulders level. Change the outfit to a clean, plain formal shirt. Use a solid plain white background with even, shadow-free studio lighting, sharp focus, and natural skin texture.</pre><p>💡 Mande sua foto junto com o prompt e mude a cor da camisa em &quot;formal shirt&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261206-2-crie-uma-arte-delicada-em-cama",
+  "tipo": "prompt",
+  "titulo": "✂️ Crie uma arte delicada em camadas de papel",
+  "prompt": "Layered paper-cut illustration of [subject], built with overlapping shapes in soft [color1] and [color2], handcrafted textures, subtle shadows between layers, clean vector edges, centered on a matte cream background, whimsical and modern",
+  "prompt_en": "Layered paper-cut illustration of [subject], built with overlapping shapes in soft [color1] and [color2], handcrafted textures, subtle shadows between layers, clean vector edges, centered on a matte cream background, whimsical and modern",
+  "dica": "Troque [subject] pelo tema que quiser (ex: a fox) e defina as cores em [color1] e [color2].",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "ilustracao",
+   "papelcortado",
+   "papercut",
+   "vetorial"
+  ],
+  "imagens": [
+   "img/261206-2-crie-uma-arte-delicada-em-cama.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1796551062469-0dgcd1.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxbo4c630009l2084qviglhk_layered-paper-cut-illustration-template-for-any-subject",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxbo4c630009l2084qviglhk",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Layered paper-cut illustration of [subject], built with overlapping shapes in soft [color1] and [color2], handcrafted textures, subtle shadows between layers, clean vector edges, centered on a matte cream background, whimsical and modern</pre><p>💡 Troque [subject] pelo tema que quiser (ex: a fox) e defina as cores em [color1] e [color2].</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
