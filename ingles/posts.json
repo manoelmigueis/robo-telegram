@@ -1226,5 +1226,20 @@
     "imagens": [
       "img/080.png"
     ]
+  },
+  {
+    "id": "081-pet-shop-animais",
+    "tipo": "lista",
+    "titulo": "🐾 Pet shop: animais de estimação e cuidados em inglês",
+    "corpo": "<p>Vai cuidar de um pet ou precisa comprar ração e acessórios fora do Brasil? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Leash</td><td>Coleira guia</td></tr><tr><td>Collar</td><td>Coleira de pescoço</td></tr><tr><td>Pet food</td><td>Ração</td></tr><tr><td>Water bowl</td><td>Comedouro / Tigela de água</td></tr><tr><td>Toy</td><td>Brinquedo</td></tr><tr><td>Vet</td><td>Veterinário</td></tr><tr><td>Grooming</td><td>Banho e tosa</td></tr><tr><td>Litter box</td><td>Caixa de areia</td></tr></table><details><summary>👀 Como perguntar o preço de uma ração?</summary><p>Para saber quanto custa a ração para o seu pet, os americanos dizem <b>How much is this pet food?</b> de forma bem natural.</p></details><p>🔁 Mande para aquele amigo que ama animais.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "pets"
+    ],
+    "imagens": [
+      "img/081.png"
+    ]
   }
 ]
