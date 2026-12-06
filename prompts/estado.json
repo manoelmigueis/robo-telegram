@@ -703,7 +703,8 @@
     "pp:photorealistic-manga-escape-image",
     "pp:sun-flare-portrait-photography",
     "pc:cmxbj7u1s000xld082qrbetmw",
-    "pp:handsome-man-mustache-suit-portrait"
+    "pp:handsome-man-mustache-suit-portrait",
+    "pc:cmxbj6m81000tld082hi2830a"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -719,7 +720,7 @@
     "inicio": "2026-12-06T19:30:04+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 37,
     "msg": ""
