@@ -2768,5 +2768,26 @@
   "imagens": [
    "img/092.jpg"
   ]
+ },
+ {
+  "id": "093-caminhos-sebrae-para",
+  "tipo": "lista",
+  "titulo": "📚 4 caminhos do Sebrae para investir na sua educação empreendedora",
+  "corpo": "Quem quer abrir um negócio próprio precisa buscar capacitação para garantir que a empresa dure por muitos anos.<br/><br/><b>1.</b> O presidente do Sebrae, Décio Lima, destaca que a educação empreendedora protege o negócio e dá força para os jovens donos de empresas.<br/><b>2.</b> A instituição já soma cerca de 10 milhões de atendimentos voltados a estudantes, professores e gestores por todo o país.<br/><b>3.</b> Somente no ano passado, o Brasil registrou a abertura de 1,8 milhão de novos empregos e 5 milhões de novas micro e pequenas empresas.<br/><b>4.</b> O Sebrae oferece conteúdos voltados a temas em alta como criatividade, inteligência artificial, economia criativa e segurança digital.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse o portal do Sebrae ou procure a unidade mais próxima para conhecer os cursos e programas de capacitação voltados para quem quer começar a empreender.</p></details><br/>Salve este post e compartilhe com quem quer começar um negócio próprio.",
+  "tags": [
+   "rendaextra",
+   "empreendedorismo",
+   "sebrae",
+   "negocios"
+  ],
+  "arte": {
+   "titulo": "4 caminhos para investir em seu negócio"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/cultura-empreendedora/educacao-empreendedora-garante-longevidade-na-execucao-dos-negocios-destaca-decio-lima/",
+  "materia": "“Educação empreendedora garante longevidade na execução dos negócios”, destaca Décio Lima",
+  "imagens": [
+   "img/093.jpg"
+  ]
  }
 ]
