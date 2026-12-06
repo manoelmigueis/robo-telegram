@@ -705,7 +705,8 @@
     "pc:cmxbj7u1s000xld082qrbetmw",
     "pp:handsome-man-mustache-suit-portrait",
     "pc:cmxbj6m81000tld082hi2830a",
-    "pp:stylish-men-travel-photography-at-the-colosseum"
+    "pp:stylish-men-travel-photography-at-the-colosseum",
+    "pc:cmxbj5c2n000pld08s79uo2bv"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -721,7 +722,7 @@
     "inicio": "2026-12-06T19:30:04+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 37,
     "msg": ""
