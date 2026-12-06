@@ -702,7 +702,8 @@
     "pp:man-stands-amidst-chaos",
     "pp:photorealistic-manga-escape-image",
     "pp:sun-flare-portrait-photography",
-    "pc:cmxbj7u1s000xld082qrbetmw"
+    "pc:cmxbj7u1s000xld082qrbetmw",
+    "pp:handsome-man-mustache-suit-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -718,7 +719,7 @@
     "inicio": "2026-12-06T19:30:04+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 3,
+    "feitos": 4,
     "meta": 12,
     "achados": 37,
     "msg": ""
