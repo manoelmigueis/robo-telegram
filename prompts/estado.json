@@ -704,7 +704,8 @@
     "pp:sun-flare-portrait-photography",
     "pc:cmxbj7u1s000xld082qrbetmw",
     "pp:handsome-man-mustache-suit-portrait",
-    "pc:cmxbj6m81000tld082hi2830a"
+    "pc:cmxbj6m81000tld082hi2830a",
+    "pp:stylish-men-travel-photography-at-the-colosseum"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -720,7 +721,7 @@
     "inicio": "2026-12-06T19:30:04+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 37,
     "msg": ""
