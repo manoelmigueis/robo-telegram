@@ -73,10 +73,11 @@
     "071-breakfast-table-vocabulario",
     "072-pharmacy-farmacia-remedios",
     "073-driving-and-cars",
-    "074-mini-aula-lose"
+    "074-mini-aula-lose",
+    "075-gym-workout-vocabulario"
   ],
-  "contador": 74,
-  "ultimo": "2026-12-06T13:00:48+00:00",
+  "contador": 75,
+  "ultimo": "2026-12-06T17:00:49+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -154,7 +155,8 @@
     "071-breakfast-table-vocabulario": "2026-12-05T13:00:56+00:00",
     "072-pharmacy-farmacia-remedios": "2026-12-05T17:01:11+00:00",
     "073-driving-and-cars": "2026-12-05T23:00:42+00:00",
-    "074-mini-aula-lose": "2026-12-06T13:00:48+00:00"
+    "074-mini-aula-lose": "2026-12-06T13:00:48+00:00",
+    "075-gym-workout-vocabulario": "2026-12-06T17:00:49+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -372,6 +374,9 @@
     ],
     "074-mini-aula-lose": [
       8606
+    ],
+    "075-gym-workout-vocabulario": [
+      8611
     ]
   }
 }
