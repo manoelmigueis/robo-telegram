@@ -7552,5 +7552,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmxcyanqv000pkz08ch5rb31d",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic, wide sunrise view across quiet coastal sand dunes. In the foreground and middle ground, rolling pale golden dunes are covered in thick clumps of tall marram grass with long, thin, arching blades and slender seed heads, lit from behind by the low sun so every blade glows warm gold at its edges. A weathered wooden post-and-rope path marker with three short posts stands at the lower left beside a narrow sandy footpath that curves into the dunes, with soft footprint-free ripples in the sand.\n\nThe sun has just risen above the dunes on the right, low in the sky, with a soft warm glow and long shadows of the grass falling across the sand toward the camera. The sky fades from warm peach near the horizon to clear pale blue above, with a few small, soft pink clouds. The sea is not visible; only the dunes, the grass and the sky.\n\nCamera at standing eye level on the path, looking across the dunes toward the sunrise, 35 mm lens, f/8, everything sharp from the grass in the foreground to the farthest dune. Calm, fresh, early-morning mood, natural warm colors.\n\nNo people, no hands, no animals, no birds, no water, no buildings, no fences other than the three path posts, no readable text, signs, numbers or logos. Landscape 16:9.</pre><p>💡 Troque &quot;coastal sand dunes&quot; por outro cenário na dica, como &quot;desert dunes&quot;</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261207-5-crie-sua-foto-com-o-fantasma-d",
+  "tipo": "prompt",
+  "titulo": "🔪 Crie sua foto com o fantasma do Pânico no quarto",
+  "prompt": "Using the uploaded photo as facial identity only; ignore its original pose, clothing, hairstyle, framing and background. Recreate the person as a young woman in the viral Y2K Ghostface bedroom trend. Keep the face recognizable and natural. Show her lying comfortably on a glossy pink satin bed, holding a cream-colored vintage corded phone to her ear, with a dreamy expression and soft feminine Y2K styling. Place her in a cozy pink-toned nostalgic bedroom with wall photos, a warm bedside lamp, and subtle early-2000s decor. In the dark doorway behind her, show a mysterious Ghostface figure standing quietly in the background. Use soft flash lighting, moody ambient shadows, subtle film grain, and a retro horror-movie photo feel. Keep the composition vertical, intimate, and visually close to the viral trend aesthetic. Avoid modern objects, modern phone devices, or unrelated cinematic scenes.",
+  "prompt_en": "Using the uploaded photo as facial identity only; ignore its original pose, clothing, hairstyle, framing and background. Recreate the person as a young woman in the viral Y2K Ghostface bedroom trend. Keep the face recognizable and natural. Show her lying comfortably on a glossy pink satin bed, holding a cream-colored vintage corded phone to her ear, with a dreamy expression and soft feminine Y2K styling. Place her in a cozy pink-toned nostalgic bedroom with wall photos, a warm bedside lamp, and subtle early-2000s decor. In the dark doorway behind her, show a mysterious Ghostface figure standing quietly in the background. Use soft flash lighting, moody ambient shadows, subtle film grain, and a retro horror-movie photo feel. Keep the composition vertical, intimate, and visually close to the viral trend aesthetic. Avoid modern objects, modern phone devices, or unrelated cinematic scenes.",
+  "dica": "Mande sua foto junto com o prompt e troque \"young woman\" por \"young man\" se preferir",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "terror",
+   "anos2000",
+   "quarto",
+   "vintage"
+  ],
+  "imagens": [
+   "img/261207-5-crie-sua-foto-com-o-fantasma-d.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/a321883c-8f7f-47af-9e2b-37385cc98ed1.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/y2k-ghostface-bedroom-trend/",
+  "autor": "",
+  "chave": "pp:y2k-ghostface-bedroom-trend",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Using the uploaded photo as facial identity only; ignore its original pose, clothing, hairstyle, framing and background. Recreate the person as a young woman in the viral Y2K Ghostface bedroom trend. Keep the face recognizable and natural. Show her lying comfortably on a glossy pink satin bed, holding a cream-colored vintage corded phone to her ear, with a dreamy expression and soft feminine Y2K styling. Place her in a cozy pink-toned nostalgic bedroom with wall photos, a warm bedside lamp, and subtle early-2000s decor. In the dark doorway behind her, show a mysterious Ghostface figure standing quietly in the background. Use soft flash lighting, moody ambient shadows, subtle film grain, and a retro horror-movie photo feel. Keep the composition vertical, intimate, and visually close to the viral trend aesthetic. Avoid modern objects, modern phone devices, or unrelated cinematic scenes.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;young woman&quot; por &quot;young man&quot; se preferir</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
