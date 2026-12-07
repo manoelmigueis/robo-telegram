@@ -7577,5 +7577,30 @@
   "autor": "",
   "chave": "pp:y2k-ghostface-bedroom-trend",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Using the uploaded photo as facial identity only; ignore its original pose, clothing, hairstyle, framing and background. Recreate the person as a young woman in the viral Y2K Ghostface bedroom trend. Keep the face recognizable and natural. Show her lying comfortably on a glossy pink satin bed, holding a cream-colored vintage corded phone to her ear, with a dreamy expression and soft feminine Y2K styling. Place her in a cozy pink-toned nostalgic bedroom with wall photos, a warm bedside lamp, and subtle early-2000s decor. In the dark doorway behind her, show a mysterious Ghostface figure standing quietly in the background. Use soft flash lighting, moody ambient shadows, subtle film grain, and a retro horror-movie photo feel. Keep the composition vertical, intimate, and visually close to the viral trend aesthetic. Avoid modern objects, modern phone devices, or unrelated cinematic scenes.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;young woman&quot; por &quot;young man&quot; se preferir</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261207-6-crie-uma-paisagem-realista-de-",
+  "tipo": "prompt",
+  "titulo": "🌅 Crie uma paisagem realista de pedras antigas ao amanhecer",
+  "prompt": "A photorealistic landscape photograph of a prehistoric stone circle on an open moor at sunrise on the winter solstice. About a dozen tall, weathered grey standing stones, covered in pale lichen and patches of moss, stand in a wide ring on low frosted heather and grass. The rising sun sits exactly in the gap between the two tallest stones in the center of the frame, a small, bright golden disc just above a distant, gently rolling horizon.\n\nLong blue shadows of the stones stretch across the white frost toward the camera. A thin layer of low mist lies in a shallow valley far behind the circle. The sky glows from warm orange and pink near the horizon to pale clear blue above, with a few thin streaks of cloud lit gold from below. Every blade of frosted grass in the foreground sparkles in the low light.\n\nCamera low, close to the ground just outside the circle, 24 mm lens, f/11, a soft natural sunstar between the stones, everything sharp from the frosted grass in the foreground to the horizon. Quiet, ancient, hopeful mood of the shortest day turning toward the light.\n\nNo people, no animals, no buildings, no roads, no fences, no power lines, no snow falling, no readable text, numbers or logos. Landscape 4:3.",
+  "prompt_en": "A photorealistic landscape photograph of a prehistoric stone circle on an open moor at sunrise on the winter solstice. About a dozen tall, weathered grey standing stones, covered in pale lichen and patches of moss, stand in a wide ring on low frosted heather and grass. The rising sun sits exactly in the gap between the two tallest stones in the center of the frame, a small, bright golden disc just above a distant, gently rolling horizon.\n\nLong blue shadows of the stones stretch across the white frost toward the camera. A thin layer of low mist lies in a shallow valley far behind the circle. The sky glows from warm orange and pink near the horizon to pale clear blue above, with a few thin streaks of cloud lit gold from below. Every blade of frosted grass in the foreground sparkles in the low light.\n\nCamera low, close to the ground just outside the circle, 24 mm lens, f/11, a soft natural sunstar between the stones, everything sharp from the frosted grass in the foreground to the horizon. Quiet, ancient, hopeful mood of the shortest day turning toward the light.\n\nNo people, no animals, no buildings, no roads, no fences, no power lines, no snow falling, no readable text, numbers or logos. Landscape 4:3.",
+  "dica": "Troque \"winter solstice\" por outra estação ou data no prompt",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "paisagem",
+   "fotorrealista",
+   "natureza",
+   "amanhecer"
+  ],
+  "imagens": [
+   "img/261207-6-crie-uma-paisagem-realista-de-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1796628576484-4wkebg.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxcy9w4l000lkz08riccgcrv_winter-solstice-sunrise-through-ancient-standing-stones-on-a-frosty-moor",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxcy9w4l000lkz08riccgcrv",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic landscape photograph of a prehistoric stone circle on an open moor at sunrise on the winter solstice. About a dozen tall, weathered grey standing stones, covered in pale lichen and patches of moss, stand in a wide ring on low frosted heather and grass. The rising sun sits exactly in the gap between the two tallest stones in the center of the frame, a small, bright golden disc just above a distant, gently rolling horizon.\n\nLong blue shadows of the stones stretch across the white frost toward the camera. A thin layer of low mist lies in a shallow valley far behind the circle. The sky glows from warm orange and pink near the horizon to pale clear blue above, with a few thin streaks of cloud lit gold from below. Every blade of frosted grass in the foreground sparkles in the low light.\n\nCamera low, close to the ground just outside the circle, 24 mm lens, f/11, a soft natural sunstar between the stones, everything sharp from the frosted grass in the foreground to the horizon. Quiet, ancient, hopeful mood of the shortest day turning toward the light.\n\nNo people, no animals, no buildings, no roads, no fences, no power lines, no snow falling, no readable text, numbers or logos. Landscape 4:3.</pre><p>💡 Troque &quot;winter solstice&quot; por outra estação ou data no prompt</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]

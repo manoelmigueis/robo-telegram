@@ -728,7 +728,8 @@
     "pc:cmxd3ujbl0001l8087ztvoxtm",
     "pp:gritty-mechanic-editorial-portrait",
     "pc:cmxcyanqv000pkz08ch5rb31d",
-    "pp:y2k-ghostface-bedroom-trend"
+    "pp:y2k-ghostface-bedroom-trend",
+    "pc:cmxcy9w4l000lkz08riccgcrv"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -744,7 +745,7 @@
     "inicio": "2026-12-07T11:40:27+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 34,
     "msg": ""
