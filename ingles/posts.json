@@ -1256,5 +1256,20 @@
     "imagens": [
       "img/082.png"
     ]
+  },
+  {
+    "id": "083-movie-night-vocabulario",
+    "tipo": "palavra",
+    "titulo": "🍿 Movie night: vocabulário para cinema e filmes",
+    "corpo": "<p>Vai ver um filme ou ir ao cinema e quer saber como falar sobre isso em inglês? Veja palavras essenciais para o seu dia a dia:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Popcorn.</td><td>Pipoca.</td></tr><tr><td>✅ Ticket.</td><td>Ingresso.</td></tr><tr><td>✅ Screen.</td><td>Tela.</td></tr><tr><td>✅ Subtitles.</td><td>Legendas.</td></tr><tr><td>✅ Seat.</td><td>Assento.</td></tr><tr><td>✅ Snacks.</td><td>Lanches.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que adora ver filmes!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles",
+      "movienight"
+    ],
+    "imagens": [
+      "img/083.png"
+    ]
   }
 ]
