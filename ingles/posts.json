@@ -1241,5 +1241,20 @@
     "imagens": [
       "img/081.png"
     ]
+  },
+  {
+    "id": "082-mini-aula-bring",
+    "tipo": "aula",
+    "titulo": "📘 Mini-aula: BRING ou TAKE?",
+    "corpo": "<p>Em português usamos <b>trazer</b> e <b>levar</b>, mas muita gente se confunde na hora de escolher entre <b>bring</b> e <b>take</b> em inglês.</p><table><tr><th>📦 BRING: trazer (em direção a quem fala)</th><th>🚗 TAKE: levar (para longe de quem fala)</th></tr><tr><td>bring me some water (me traga um pouco de água)</td><td>take an umbrella with you (leve um guarda-chuva)</td></tr><tr><td>bring your friend to the party (traga seu amigo para a festa)</td><td>take this file to the manager (leve este arquivo ao gerente)</td></tr><tr><td>can you bring it here? (pode trazer aqui?)</td><td>don't forget to take your keys (não esqueça de levar suas chaves)</td></tr></table><p>💡 <b>Regra prática:</b> pense na direção do movimento. Se a coisa ou pessoa está vindo para perto de você (aqui), use <b>bring</b>. Se está indo para longe de você (lá), use <b>take</b>.</p><details><summary>🧠 Desafio: \"Don't forget to ___ your coat, it's cold outside!\" É bring ou take?</summary><p><b>Take</b>. A pessoa vai sair e levar o casaco com ela para outro lugar. Salve este post e mande para um amigo que estuda inglês!</p></details>",
+    "tags": [
+      "ingles",
+      "gramaticainglesa",
+      "aprenderingles",
+      "dicasdeingles"
+    ],
+    "imagens": [
+      "img/082.png"
+    ]
   }
 ]
