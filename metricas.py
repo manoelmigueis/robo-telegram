@@ -298,11 +298,21 @@ def crescimento(dias=30):
     """Por canal: membros por dia, entradas e saídas (estimadas pela diferença de hora em hora)."""
     from datetime import timedelta
     desde = (datetime.now(banco.FUSO) - timedelta(days=dias)).strftime("%Y-%m-%d 00:00")
-    por_chat = {}
+    # junta o histórico do mesmo canal (o @ antigo e o de hoje) e deixa de fora os canais removidos
+    por_chat, achados = {}, {}
     for r in banco.membros_desde(desde):
-        por_chat.setdefault(r["chat"], []).append(r)
+        if r["chat"] not in achados:
+            achados[r["chat"]] = banco.canal_por_chat(r["chat"])
+        c = achados[r["chat"]]
+        if c and not c["ativo"]:
+            continue
+        chave = f"#{c['id']}" if c else r["chat"]
+        por_chat.setdefault(chave, {"chat": c["chat"] if c else r["chat"], "nome": c["nome"] if c else "", "pontos": {}})
+        por_chat[chave]["pontos"][r["hora"]] = r
     canais = []
-    for chat, pontos in por_chat.items():
+    for grupo in por_chat.values():
+        chat = grupo["chat"]
+        pontos = [grupo["pontos"][h] for h in sorted(grupo["pontos"])]
         dia_a_dia = {}
         anterior = None
         for p in pontos:
@@ -322,9 +332,9 @@ def crescimento(dias=30):
             alvo = (datetime.now(banco.FUSO) - timedelta(days=n)).strftime("%Y-%m-%d %H:%M")
             antes = [p["total"] for p in pontos if p["hora"] <= alvo]
             return antes[-1] if antes else pontos[0]["total"]
-        canais.append({"chat": chat, "nome": pontos[-1]["nome"] or chat, "atual": atual,
+        canais.append({"chat": chat, "nome": grupo["nome"] or pontos[-1]["nome"] or chat, "atual": atual,
                        "dia": atual - ha(1), "semana": atual - ha(7), "desde": pontos[0]["hora"],
                        "entradas": sum(d["entradas"] for d in serie), "saidas": sum(d["saidas"] for d in serie),
                        "serie": serie})
     canais.sort(key=lambda c: -c["atual"])
-    return {"dias": dias, "canais": canais, "medido": max((p["hora"] for v in por_chat.values() for p in v), default=None)}
+    return {"dias": dias, "canais": canais, "medido": max((h for v in por_chat.values() for h in v["pontos"]), default=None)}

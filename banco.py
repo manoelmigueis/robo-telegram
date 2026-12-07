@@ -202,6 +202,7 @@ def trocar_chat(cid, novo, tg_id=""):
         if _sem_arroba(c["chat"]) != _sem_arroba(novo):
             antigos.append(c["chat"])
             sql("UPDATE OR IGNORE membros SET chat=? WHERE chat=?", (novo, c["chat"]))
+            sql("DELETE FROM membros WHERE chat=?", (c["chat"],))  # sobra só a hora que os dois @ mediram
         antigos = list(dict.fromkeys(a for a in antigos if _sem_arroba(a) != _sem_arroba(novo)))
         assinatura = c.get("assinatura") or ""
         if _sem_arroba(assinatura) in {_sem_arroba(c["chat"]), _sem_arroba(novo)} | {_sem_arroba(a) for a in antigos}:

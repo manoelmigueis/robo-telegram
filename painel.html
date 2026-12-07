@@ -394,6 +394,9 @@ body.quiz .enq-op .certa{display:inline-flex;gap:4px;align-items:center}
 .cx-ag input{max-width:230px}
 .cx-criar .linha input{flex:1 1 260px}
 .cx-it{flex-wrap:wrap}
+.ag-canal+.ag-canal{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.ag-cab{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+.ag-cab b{font-size:15px;margin-right:auto}
 .cx-it .tit{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .cx-bts,.cx-it .cx-ag{flex-basis:100%;display:flex;gap:6px;flex-wrap:wrap;padding-left:66px;margin-top:-2px}
 .cx-it:has(.cx-quando) .cx-bts,.cx-it:has(.cx-quando) .cx-ag{padding-left:172px}
@@ -866,9 +869,10 @@ body.quiz .enq-op .certa{display:inline-flex;gap:4px;align-items:center}
 
     <!-- AGENDA -->
     <section data-pagina="agenda" class="oculto">
-      <div class="titulo"><div><h1>Agenda e fila</h1><p>A fila automática solta um post em cada horário. Os agendados saem na hora marcada.</p></div></div>
+      <div class="titulo"><div><h1>Agenda e fila</h1><p>Tudo o que vai sair, de todos os canais. Os agendados saem na hora marcada; as filas soltam um post em cada horário do canal.</p></div></div>
       <div class="card"><div class="secao">Agendados <span class="conta-s" id="c_agendados"></span></div><div id="lista_agendados"></div></div>
-      <div class="card"><div class="secao">Fila automática <span class="conta-s" id="c_fila"></span></div><div class="linha-garimpo"><button class="btn pri peq bt-garimpo" onclick="garimpar()"><svg class="i"><use href="#i-picareta"/></svg>Garimpar novos</button></div><div class="garimpo-barra oculto"><div class="gb-t"><b>⛏ Garimpando livros e ofertas na Amazon…</b><span class="gb-tempo"></span></div><div class="gb-trilho"><div class="gb-enche"></div></div></div><div id="lista_fila"></div></div>
+      <div class="card"><div class="secao">Próximos de cada canal <span class="conta-s" id="c_canaisfila"></span></div><p class="dica">Os 3 próximos posts da fila de cada canal de conteúdo, na hora em que vão sair. Toque em “Abrir canal” para ver a fila inteira, postar ou agendar.</p><div id="lista_canais_fila"></div></div>
+      <div class="card"><div class="secao">Fila de livros e ofertas <span class="conta-s" id="c_fila"></span></div><div class="linha-garimpo"><button class="btn pri peq bt-garimpo" onclick="garimpar()"><svg class="i"><use href="#i-picareta"/></svg>Garimpar novos</button></div><div class="garimpo-barra oculto"><div class="gb-t"><b>⛏ Garimpando livros e ofertas na Amazon…</b><span class="gb-tempo"></span></div><div class="gb-trilho"><div class="gb-enche"></div></div></div><div id="lista_fila"></div></div>
       <div class="card oculto" id="card_revisar"><div class="secao">🔎 Esperando aprovação <span class="conta-s" id="c_revisar"></span></div><p class="dica">Livros com romance LGBT ou conteúdo erótico. Só entram na fila se você aprovar.</p><div id="lista_revisar"></div></div>
       <div class="card"><div class="secao">Histórico</div><div id="lista_historico"></div></div>
     </section>
@@ -1556,8 +1560,8 @@ function render() {
 
   renderEscolha(d);
 
-  $("c_agendados").textContent = d.agendados.length || ""; $("c_fila").textContent = d.fila.length ? `${livros} livros · ${ofertas} ofertas` : "";
-  $("lista_agendados").innerHTML = d.agendados.map(p => itemPost(p, acoesPost(p))).join("") || vazio("Nada agendado.");
+  $("c_fila").textContent = d.fila.length ? `${livros} livros · ${ofertas} ofertas` : "";
+  renderAgenda();
   $("lista_fila").innerHTML = d.fila.map(p => itemPost(p, acoesPost(p))).join("") || vazio("Fila vazia. Use “Garimpar” em Ajustes.");
   const rev = d.revisar || [];
   $("card_revisar").classList.toggle("oculto", !rev.length); $("c_revisar").textContent = rev.length || "";
@@ -1835,7 +1839,29 @@ function renderHub() {
 }
 $("hub_busca").addEventListener("input", renderHub);
 $("hub_busca").addEventListener("keydown", e => { if (e.key === "Enter") { const b = document.querySelector("#hub_canais .hub-c"); if (b) b.click(); } });
-function buscarCentrais() { Object.keys(CONTEUDO).forEach(n => { if (!CENTRAL[n]) api(`/api/central/${n}`).then(g => { if (g && Array.isArray(g.fila)) { CENTRAL[n] = g; renderHub(); } }).catch(() => {}); }); }
+function buscarCentrais() { Object.keys(CONTEUDO).forEach(n => { if (!CENTRAL[n]) api(`/api/central/${n}`).then(g => { if (g && Array.isArray(g.fila)) { CENTRAL[n] = g; renderHub(); renderAgenda(); } }).catch(() => {}); }); }
+// Agenda: agendados de todos os canais juntos, e os próximos posts da fila de cada canal de conteúdo
+function renderAgenda() {
+  if (!dados) return;
+  const abrir = n => `<button class="btn peq" onclick="abrirCanal('c:${n}')">Abrir canal</button>`;
+  const nomeC = n => (CENTRAL[n] && CENTRAL[n].nome) || CONTEUDO[n].nome;
+  const doConteudo = Object.keys(CONTEUDO).filter(n => CENTRAL[n]).flatMap(n => (CENTRAL[n].agendados || []).map(i => ({ n, i })));
+  const ag = [...dados.agendados.map(p => ({ t: (p.agendado_para || "").replace("T", " "), html: itemPost(p, acoesPost(p)) })),
+              ...doConteudo.map(({ n, i }) => ({ t: (i.iso || "").replace("T", " "), html: cxItem(n, i, `<span class="badge azul">${esc(nomeC(n))}</span>${abrir(n)}`, `<div class="cx-quando">${esc(i.quando)}</div>`) }))]
+    .sort((x, y) => x.t.localeCompare(y.t));
+  $("c_agendados").textContent = ag.length || "";
+  $("lista_agendados").innerHTML = ag.map(x => x.html).join("") || vazio("Nada agendado.");
+  const ns = Object.keys(CONTEUDO);
+  $("c_canaisfila").textContent = ns.some(n => !CENTRAL[n]) ? "carregando…" : `${ns.reduce((s, n) => s + CENTRAL[n].fila.length, 0)} posts nas filas`;
+  $("lista_canais_fila").innerHTML = ns.map(n => {
+    const g = CENTRAL[n], ct = CONTEUDO[n];
+    if (!g) return `<div class="ag-canal"><div class="ag-cab"><b>${ct.emoji} ${esc(ct.nome)}</b><span class="conta-s">carregando…</span></div></div>`;
+    const prox = (g.agenda || []).filter(i => i.tipo !== "vazio").slice(0, 3);
+    return `<div class="ag-canal"><div class="ag-cab"><b>${esc(g.emoji || ct.emoji)} ${esc(g.nome || ct.nome)}</b>
+        <span class="badge ${g.fila.length <= 9 ? "aviso" : "ok"}">${g.fila.length} na fila · ${String(g.dias).replace(".", ",")} dias</span>${abrir(n)}</div>
+      ${prox.map(i => cxItem(n, i, "", `<div class="cx-quando">${esc(i.quando)}</div>`)).join("") || vazio("A fila acabou. Abra o canal para criar posts novos.")}</div>`;
+  }).join("");
+}
 function abrirCanal(chave) { canalAtual = chave; try { localStorage.setItem("canal", chave); } catch (e) {} fecharTroca(); ir("canal"); }
 function mostrarCanal() {
   const c = listaCanais().find(x => x.chave === canalAtual);
