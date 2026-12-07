@@ -734,7 +734,8 @@
     "pc:cmxcy946d000hkz080e3k7gd8",
     "pp:evening-portrait-man-scenic-lake-background",
     "pp:stylish-man-motorcycle-urban-portrait",
-    "pp:cinematic-overhead-portrait-suited-man"
+    "pp:cinematic-overhead-portrait-suited-man",
+    "pp:low-angle-cinematic-suit-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -750,7 +751,7 @@
     "inicio": "2026-12-07T11:40:27+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 34,
     "msg": ""

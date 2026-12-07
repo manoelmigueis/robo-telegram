@@ -7727,5 +7727,30 @@
   "autor": "",
   "chave": "pp:cinematic-overhead-portrait-suited-man",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Use the uploaded reference image for exact facial identity and overall appearance. Create an ultra-realistic full-body fashion editorial photograph of a man standing on an urban asphalt street, photographed from a high-angle viewpoint looking downward. Preserve the subject’s exact facial structure, natural proportions, and distinctive features with realistic identity consistency.\nComposition &amp; Pose:\nFull-body vertical composition, subject standing confidently near the center of the frame. His body is slightly angled with a relaxed, slightly asymmetrical stance. Left hand casually placed inside the trouser pocket, while the right hand hangs naturally beside his body holding a large black leather travel bag. Feet positioned naturally apart, creating a sophisticated effortless fashion pose. He looks directly up toward the camera with a calm, serious, slightly intense expression.\nOutfit:\nHe wears a loose-fit dark navy/black pinstripe oversized three-piece-inspired suit, consisting of a structured single-breasted blazer with thin vertical white pinstripes and matching wide-leg pleated trousers. Underneath is a crisp white dress shirt with a classic collar and a deep burgundy/red tie featuring diagonal gold stripes. The trousers have a relaxed, oversized tailoring aesthetic. Finish the outfit with polished black leather shoes.\nAccessories:\nLarge black textured leather travel bag carried in his right hand, with visible handles, straps, metallic hardware and subtle leather texture. Minimal accessories, maintaining a refined classic menswear aesthetic.\nEnvironment:\nA realistic urban American-style roadway viewed from above, with textured black asphalt surrounding the subject. Clean, minimal, and free of background distractions.\nLighting:\nSoft natural overcast daylight with gentle, diffused illumination across the face and suit. Subtle shadows beneath the subject and bag, balanced exposure, natural contrast, and detailed fabric texture.\nPhotography &amp; Quality:\nHigh-fashion street-style editorial photography, eye-catching high-angle camera perspective, full-body framing, realistic proportions, natural depth, photorealistic skin and fabric, extremely detailed pinstripes and leather texture, sharp subject, subtle background softness, professional fashion photography, 85mm lens look, realistic optical rendering, cinematic color grading, 8K ultra-detailed quality, vertical 4:5 aspect ratio.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;dark navy/black pinstripe&quot; pela cor do terno</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261207-12-crie-um-pster-de-cinema-noir-c",
+  "tipo": "prompt",
+  "titulo": "🤵 Crie um pôster de cinema noir com seu rosto",
+  "prompt": "High-quality semi-realistic digital portrait of a uploaded man, preserving the exact facial structure and age from the reference image. Calm, confident expression with natural masculinity. Wearing round, dark-tinted sunglasses with subtle reflections, a tailored black suit, a crisp white shirt, and a black tie. One hand in his pocket, the other adjusting his sunglasses. Ultra low-angle cinematic shot (35mm), dramatic high-contrast rim lighting, noir mood, clean minimal dark black background. Sleek movie-poster aesthetic, ultra-sharp detail, professional color grading, premium finish. Aspect ratio 4:5. Negative: cartoon, anime, flat style, blur, soft lighting, plastic skin, over-smoothing. Replicate the face exactly, pixel-perfect 1:1.",
+  "prompt_en": "High-quality semi-realistic digital portrait of a uploaded man, preserving the exact facial structure and age from the reference image. Calm, confident expression with natural masculinity. Wearing round, dark-tinted sunglasses with subtle reflections, a tailored black suit, a crisp white shirt, and a black tie. One hand in his pocket, the other adjusting his sunglasses. Ultra low-angle cinematic shot (35mm), dramatic high-contrast rim lighting, noir mood, clean minimal dark black background. Sleek movie-poster aesthetic, ultra-sharp detail, professional color grading, premium finish. Aspect ratio 4:5. Negative: cartoon, anime, flat style, blur, soft lighting, plastic skin, over-smoothing. Replicate the face exactly, pixel-perfect 1:1.",
+  "dica": "Mande sua foto junto com o prompt e troque \"black suit\" por outra cor de terno se quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "cinematografico",
+   "noir",
+   "poster"
+  ],
+  "imagens": [
+   "img/261207-12-crie-um-pster-de-cinema-noir-c.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/a76384d6-96e3-4a00-bd8c-bd8ba869a31c.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/low-angle-cinematic-suit-portrait/",
+  "autor": "",
+  "chave": "pp:low-angle-cinematic-suit-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>High-quality semi-realistic digital portrait of a uploaded man, preserving the exact facial structure and age from the reference image. Calm, confident expression with natural masculinity. Wearing round, dark-tinted sunglasses with subtle reflections, a tailored black suit, a crisp white shirt, and a black tie. One hand in his pocket, the other adjusting his sunglasses. Ultra low-angle cinematic shot (35mm), dramatic high-contrast rim lighting, noir mood, clean minimal dark black background. Sleek movie-poster aesthetic, ultra-sharp detail, professional color grading, premium finish. Aspect ratio 4:5. Negative: cartoon, anime, flat style, blur, soft lighting, plastic skin, over-smoothing. Replicate the face exactly, pixel-perfect 1:1.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;black suit&quot; por outra cor de terno se quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
