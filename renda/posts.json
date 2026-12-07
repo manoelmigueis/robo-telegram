@@ -2831,5 +2831,26 @@
   "imagens": [
    "img/095.jpg"
   ]
+ },
+ {
+  "id": "096-usp-abre-mil",
+  "tipo": "lista",
+  "titulo": "🤖 USP abre 5 mil vagas em curso grátis de IA com certificado",
+  "corpo": "<p>Aprender sobre inteligência artificial em uma das melhores universidades do país pode dar um salto no seu currículo sem gastar nada.</p><p><b>1. Formação gratuita:</b> a Escola Politécnica da USP abriu 5 mil vagas para o curso online de Governança de TI na era dos agentes de IA.<br/><b>2. Sem exigência de diploma:</b> qualquer pessoa no Brasil pode participar, basta ter acesso à internet e interesse no tema.<br/><b>3. Conteúdo direto ao ponto:</b> a formação tem carga de 5 horas dividida em seis módulos temáticos.<br/><b>4. Certificado oficial:</b> quem cumprir a frequência mínima de 75% recebe o documento emitido pela própria USP de graça.<br/><b>5. Período das aulas:</b> o conteúdo fica disponível de 24 de fevereiro a 25 de março de 2027.<br/><b>6. Como se inscrever:</b> o cadastro é feito no portal Poli-USP PRO, com matrícula pelo sistema Apolo da universidade.</p><details><summary>👀 Toque para ver a dica de ouro</summary><p>As inscrições vão até 24 de fevereiro de 2027, mas as vagas são limitadas a 5 mil inscritos. Acesse o portal Poli-USP PRO logo no início do prazo para garantir sua vaga antes que esgote.</p></details><p>Salve esta dica para não esquecer o prazo e compartilhe com quem quer se qualificar de graça!</p>",
+  "tags": [
+   "rendaextra",
+   "cursogratis",
+   "usp",
+   "inteligenciaartificial"
+  ],
+  "arte": {
+   "titulo": "USP abre 5 mil vagas em curso grátis de IA"
+  },
+  "fonte": "Seletronic",
+  "link": "https://seletronic.com.br/usp-abre-5-mil-vagas-curso-gratuito-ti-agentes-ia-inscricao/",
+  "materia": "USP abre 5 mil vagas em curso gratuito de Tecnologia da Informação e Inteligência Artificial — veja como se inscrever",
+  "imagens": [
+   "img/096.jpg"
+  ]
  }
 ]
