@@ -101,11 +101,11 @@
     "food-safety-foundation-course-level-1-2",
     "database-design-development",
     "auth0-na-pratica-login-apis-e-sso-corporativo",
-    "ai-engineering-bootcamp-apps-rag-agents-mcp"
+    "ai-engineering-bootcamp-apps-rag-agents-mcp",
+    "curso-completo-de-flutter-y-dart-desarrollo-de-apps-mobile"
   ],
-  "ultimo": "2026-12-07T19:00:40+00:00",
+  "ultimo": "2026-12-07T22:00:50+00:00",
   "idiomas": [
-    "Espanhol",
     "Inglês",
     "Espanhol",
     "Português",
@@ -134,6 +134,7 @@
     "Inglês",
     "Inglês",
     "Português",
-    "Inglês"
+    "Inglês",
+    "Espanhol"
   ]
 }
