@@ -75,10 +75,11 @@
     "073-driving-and-cars",
     "074-mini-aula-lose",
     "075-gym-workout-vocabulario",
-    "076-mail-and-packages"
+    "076-mail-and-packages",
+    "077-haircut-vocabulario-salao"
   ],
-  "contador": 76,
-  "ultimo": "2026-12-06T23:00:46+00:00",
+  "contador": 77,
+  "ultimo": "2026-12-07T13:01:24+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -158,7 +159,8 @@
     "073-driving-and-cars": "2026-12-05T23:00:42+00:00",
     "074-mini-aula-lose": "2026-12-06T13:00:48+00:00",
     "075-gym-workout-vocabulario": "2026-12-06T17:00:49+00:00",
-    "076-mail-and-packages": "2026-12-06T23:00:46+00:00"
+    "076-mail-and-packages": "2026-12-06T23:00:46+00:00",
+    "077-haircut-vocabulario-salao": "2026-12-07T13:01:24+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -382,6 +384,9 @@
     ],
     "076-mail-and-packages": [
       8618
+    ],
+    "077-haircut-vocabulario-salao": [
+      8621
     ]
   }
 }
