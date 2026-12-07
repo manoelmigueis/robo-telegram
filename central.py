@@ -68,7 +68,7 @@ def garantir_canais():
                 banco.sql("UPDATE canais SET chat=? WHERE chat=?", (chat, antigo))
                 print(f"[canais] {antigo} agora é {chat}")
             banco.sql("UPDATE membros SET chat=? WHERE chat=?", (chat, antigo))
-        if banco.sql("SELECT 1 FROM canais WHERE chat=?", (chat,), um=True):
+        if banco.canal_por_chat(chat):  # já está (talvez com o @ trocado no painel): não duplica
             continue
         nome = f"{NICHOS[n]['emoji']} {NICHOS[n]['nome']}"
         try:
@@ -317,7 +317,7 @@ def achar(n, alvo, banco=None):
 # ---------------- postar ----------------
 def espelhos(m):
     """Canais que repetem cada post do nicho, só com o @ trocado (config.json -> nicho -> "espelhos")."""
-    return [c for c in m.CFG.get("espelhos", []) if c and c != m.canal()]
+    return postador.espelhos_do_canal(m.canal(), m.CFG.get("espelhos", []))
 
 
 def enviar(n, item, chat, contador=0):
@@ -386,7 +386,8 @@ def postar(n, item_id=None):
     mid = enviar(n, item, m.canal(), e["contador"])
     for chat in espelhos(m):  # espelho que falhar não derruba o post principal
         try:
-            enviar(n, item, chat, e["contador"])
+            with postador.arroba_trocado(m.canal(), chat):  # o @ do canal vira o do espelho
+                enviar(n, item, chat, e["contador"])
         except Exception as erro:
             print(f"[central] {n}: espelho {chat} falhou: {erro}")
     registrar_postado(n, item["id"], mid)
@@ -537,6 +538,7 @@ def postar_noticia(n="renda"):
         raise Erro("Não achei notícia nova boa agora. Tente mais tarde.")
     x = noticias[0]
     m.enviar_noticia(m.canal(), x)
+    postador.nos_espelhos(m.canal(), m.enviar_noticia, x, do_config=m.CFG.get("espelhos", []))
     agora = agora_iso()
 
     def mudar(e):

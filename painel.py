@@ -675,10 +675,14 @@ async def adicionar_canal(request: Request):
     if membro["status"] != "administrator" or not membro.get("can_post_messages", True):
         erro("O robô está no canal, mas não é administrador com permissão de postar.")
     chat_final = f"@{info['username']}" if info.get("username") else str(info["id"])
-    banco.novo_canal(chat_final, info.get("title", chat_final), auto=False)
+    ja = banco.mesmo_canal(chat_final, str(info["id"]))
+    banco.novo_canal(chat_final, info.get("title", chat_final), auto=False, tg_id=str(info["id"]))
     baixar_fotos_depois()
     aviso = "" if membro.get("can_delete_messages") else \
         " Atenção: sem a permissão 'Apagar mensagens', o robô não consegue apagar posts nem fazer a validade."
+    if ja:  # mesmo canal com outro @: não duplica, só atualiza
+        return {"ok": True, "chat": chat_final, "msg": f"Esse canal já estava aqui. Atualizei o @ para {chat_final} "
+                "e mantive tudo dele (espelhos, horários e histórico)." + aviso}
     return {"ok": True, "chat": chat_final, "msg": f"Canal {info.get('title')} adicionado. A foto dele aparece em 1 ou 2 minutos." + aviso}
 
 
@@ -696,10 +700,61 @@ async def mudar_canal(cid: int, request: Request):
         dados["cor_botao"] = ""
     if "recebe" in dados:
         dados["recebe"] = ",".join(t for t in ("livro", "oferta") if t in str(dados["recebe"]))
+    if "espelho_de" in dados:  # vazio = canal normal; um id = repete tudo que sai naquele canal
+        pai_id = int(dados["espelho_de"]) if str(dados["espelho_de"] or "").strip().isdigit() else None
+        if pai_id is not None:
+            pai = banco.sql("SELECT * FROM canais WHERE id=? AND ativo=1", (pai_id,), um=True)
+            if pai_id == cid:
+                erro("Um canal não pode ser espelho dele mesmo.")
+            if not pai:
+                erro("Não achei o canal principal escolhido.")
+            if pai.get("espelho_de"):
+                erro(f"{pai['nome'] or pai['chat']} já é espelho de outro canal. Escolha o canal principal.")
+            if banco.sql("SELECT 1 FROM canais WHERE espelho_de=? AND ativo=1", (cid,), um=True):
+                erro("Este canal já tem espelhos ligados nele. Tire os espelhos dele antes.")
+        dados["espelho_de"] = pai_id
+    novo_chat = str(dados.pop("chat", "") or "").strip()
+    msg = "Canal atualizado."
+    if novo_chat:
+        msg = trocar_arroba(cid, novo_chat) or msg
+    if dados.get("assinatura"):  # assinatura igual ao @ do canal (de hoje ou antigo) = vazia: segue o @ de hoje
+        c = banco.sql("SELECT chat, antigos FROM canais WHERE id=?", (cid,), um=True) or {}
+        proprios = {x.lower().lstrip("@") for x in [c.get("chat") or "", *(c.get("antigos") or "").split(",")] if x}
+        if dados["assinatura"].lower().lstrip("@") in proprios:
+            dados["assinatura"] = ""
     banco.mudar_canal(cid, **{k: v for k, v in dados.items() if k != "remover"})
     if dados.get("remover"):
         banco.sql("UPDATE canais SET ativo=0 WHERE id=?", (cid,))
-    return {"ok": True, "msg": "Canal atualizado."}
+        banco.sql("UPDATE canais SET espelho_de=NULL WHERE espelho_de=?", (cid,))  # espelhos dele viram normais
+    return {"ok": True, "msg": msg}
+
+
+def trocar_arroba(cid, bruto):
+    """Você trocou o @ do canal no Telegram: muda só o endereço aqui. Posts, espelhos, horários e
+    histórico continuam. Se o @ novo tinha virado um canal repetido, junta os dois."""
+    c = banco.sql("SELECT * FROM canais WHERE id=?", (cid,), um=True)
+    if not c:
+        erro("Não achei esse canal.")
+    m = re.search(r"t\.me/([A-Za-z0-9_]{4,})", bruto)
+    chat = "@" + m.group(1) if m else bruto
+    if not chat.startswith(("@", "-100")):
+        chat = "@" + chat.lstrip("@")
+    if chat.lower() == c["chat"].lower():
+        return None
+    try:
+        info = postador.tg("getChat", chat_id=chat)
+        eu = postador.tg("getMe")
+        membro = postador.tg("getChatMember", chat_id=info["id"], user_id=eu["id"])
+    except RuntimeError as x:
+        erro(f"Não achei o canal {chat} ou o robô não está nele. ({x})")
+    if c.get("tg_id") and str(info["id"]) != str(c["tg_id"]):
+        erro(f"{chat} é outro canal, não este. Confira o @ novo no Telegram.")
+    if membro["status"] not in ("administrator", "creator"):
+        erro("O robô não é administrador desse canal.")
+    novo = f"@{info['username']}" if info.get("username") else str(info["id"])
+    banco.trocar_chat(cid, novo, str(info["id"]))
+    baixar_fotos_depois()
+    return f"Pronto: o canal agora é {novo}. Continua postando e espelhando igual."
 
 
 # ---------- ajustes ----------

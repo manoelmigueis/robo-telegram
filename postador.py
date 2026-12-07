@@ -61,8 +61,90 @@ def opcao(chave):
 
 
 # ---------- Telegram ----------
+_troca = threading.local()  # (de, para): post de espelho, o @ do canal-pai vira o do espelho
+
+
+class arroba_trocado:
+    """Dentro do with, todo texto mandado ao Telegram sai com o @ (e o t.me/) do pai trocado pelo do espelho."""
+    def __init__(self, de, para):
+        self.par = (str(de or "").lstrip("@"), str(para or "").lstrip("@"))
+
+    def __enter__(self):
+        self.antes = getattr(_troca, "par", None)
+        _troca.par = self.par if all(self.par) and not str(self.par[1]).lstrip("-").isdigit() else None
+        return self
+
+    def __exit__(self, *erro):
+        _troca.par = self.antes
+
+
+def _trocar_arroba(valor, de, para):
+    if isinstance(valor, str):
+        # link de uma mensagem (t.me/pai/123) fica: o número da mensagem é do canal-pai
+        return re.sub(rf"(@|t\.me/){re.escape(de)}(?![A-Za-z0-9_])(?!/\d)", lambda m: m.group(1) + para, valor, flags=re.I)
+    if isinstance(valor, dict):
+        return {k: _trocar_arroba(v, de, para) for k, v in valor.items()}
+    if isinstance(valor, list):
+        return [_trocar_arroba(v, de, para) for v in valor]
+    return valor
+
+
+def chat_certo(chat):
+    """O canal trocou de @? Manda pelo id fixo dele (não muda nunca); sem id, pelo @ de hoje."""
+    if not isinstance(chat, str) or not chat.startswith("@"):
+        return chat
+    try:
+        c = banco.canal_por_chat(chat)
+    except Exception:
+        return chat
+    if not c:
+        return chat
+    if str(c.get("tg_id") or "").lstrip("-").isdigit():
+        return int(c["tg_id"])
+    return c["chat"]
+
+
+def chat_de_hoje(chat):
+    """O @ de hoje de um canal (o config.json pode guardar um @ antigo)."""
+    try:
+        return banco.chat_atual(chat)
+    except Exception:
+        return chat
+
+
+def espelhos_do_canal(principal, do_config=()):
+    """@ de hoje dos espelhos de um canal: os do config.json mais os ligados no painel, sem repetir."""
+    try:
+        principal_hoje = banco.chat_atual(principal)
+        lista = [banco.chat_atual(c) for c in do_config if c] + banco.espelhos_de(principal)
+    except Exception:
+        principal_hoje, lista = principal, [c for c in do_config if c]
+    vistos, saida = {str(principal_hoje).lower(), str(principal).lower()}, []
+    for c in lista:
+        if str(c).lower() not in vistos:
+            vistos.add(str(c).lower())
+            saida.append(c)
+    return saida
+
+
+def nos_espelhos(principal, enviar, *args, do_config=()):
+    """Repete um post nos espelhos do canal, trocando só o @. Espelho que falhar não derruba nada."""
+    for chat in espelhos_do_canal(principal, do_config):
+        try:
+            with arroba_trocado(banco.chat_atual(principal), chat):
+                enviar(chat, *args)
+        except Exception as erro:
+            print(f"[espelho] {chat} falhou: {erro}")
+
+
 def tg(metodo, arquivos=None, **dados):
     url = f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/{metodo}"
+    if "chat_id" in dados and metodo != "getChat":  # getChat: pergunta ao Telegram quem é esse @ hoje
+        dados["chat_id"] = chat_certo(dados["chat_id"])
+    par = getattr(_troca, "par", None)
+    if par and metodo.startswith(("send", "edit", "copy")):
+        dados = {k: (_trocar_arroba(v, *par) if k in ("text", "caption", "reply_markup", "question") else v)
+                 for k, v in dados.items()}
     if arquivos:
         dados = {k: json.dumps(v) if isinstance(v, (dict, list)) else v for k, v in dados.items()}
         r = requests.post(url, data=dados, files=arquivos, timeout=70)
@@ -72,6 +154,32 @@ def tg(metodo, arquivos=None, **dados):
     if not resposta.get("ok"):
         raise RuntimeError(f"Telegram recusou {metodo}: {resposta.get('description')}")
     return resposta["result"]
+
+
+def conferir_canais(forcar=False):
+    """Uma vez por hora: guarda o id fixo de cada canal (ele não muda nunca) e, se você trocou
+    o @ direto no Telegram, troca aqui também. Assim o canal segue postando e espelhando."""
+    hora = banco.agora()[:13]
+    if not forcar and estado().get("canais_conferidos") == hora:
+        return
+    mudar_estado(canais_conferidos=hora)
+    eu = None
+    for c in banco.canais():
+        tem_id = str(c.get("tg_id") or "").lstrip("-").isdigit()
+        try:
+            info = tg("getChat", chat_id=int(c["tg_id"]) if tem_id else c["chat"])
+            if not tem_id:  # sem o id ainda: só guarda se o robô é admin desse canal (não pega canal alheio)
+                eu = eu or tg("getMe")
+                if tg("getChatMember", chat_id=info["id"], user_id=eu["id"]).get("status") not in ("administrator", "creator"):
+                    continue
+        except Exception as x:
+            print(f"[canais] não consegui conferir {c['chat']}: {x}")
+            continue
+        novo = f"@{info['username']}" if info.get("username") else str(info["id"])
+        if str(info["id"]) != str(c.get("tg_id") or "") or novo.lower() != c["chat"].lower():
+            if novo.lower() != c["chat"].lower():
+                print(f"[canais] {c['chat']} agora é {novo}")
+            banco.trocar_chat(c["id"], novo, str(info["id"]))
 
 
 def avisar(texto):
@@ -495,6 +603,14 @@ def alvos_do_post(p, canais_lista=None):
     if canais_lista is not None:
         ids = {c["id"] for c in canais_lista}
         alvos = [c for c in alvos if c["id"] in ids]
+    # espelhos: cada canal-alvo leva junto os canais ligados como espelho dele (só o @ muda)
+    todos = {c["id"]: c for c in banco.canais()}
+    ids = {c["id"] for c in alvos}
+    for c in list(todos.values()):
+        pai = todos.get(c.get("espelho_de"))
+        if pai and pai["id"] in ids and c["id"] not in ids:
+            alvos.append({**c, "_pai": pai["chat"]})
+            ids.add(c["id"])
     return alvos
 
 
@@ -575,7 +691,8 @@ def publicar(pid, conferir=True, so_canais=None, so_gratis=False, forcar=False):
     def _um(canal, foto):
         """Só fala com o Telegram (pode rodar junto com outros canais). Devolve mid, file_id, fixou, erro."""
         leg, bts = textos[canal["id"]]
-        mid, file_id = enviar(canal["chat"], {**p, "foto": foto, "legenda": leg, "botoes": bts})
+        with arroba_trocado(canal.get("_pai"), canal["chat"]):  # espelho: o @ do pai vira o dele
+            mid, file_id = enviar(canal["chat"], {**p, "foto": foto, "legenda": leg, "botoes": bts})
         fixou, aviso = False, None
         if fixa:
             try:

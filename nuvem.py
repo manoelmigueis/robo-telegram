@@ -38,6 +38,10 @@ def relogio(so_manuais=True):
         metricas.coletar()
     except Exception as x:
         print(f"[métricas] {x}")
+    try:  # @ trocado direto no Telegram: acompanha (uma vez por hora)
+        postador.conferir_canais()
+    except Exception as x:
+        print(f"[canais] {x}")
     try:  # membros de cada canal, uma vez por hora (gráfico de crescimento do painel)
         import metricas
         metricas.medir_membros()

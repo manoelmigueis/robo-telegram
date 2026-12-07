@@ -51,12 +51,14 @@ NOVOS = ("today", "yesterday")  # cupom de curso grátis acaba em poucos dias: s
 
 
 def canal():
-    return CFG.get("canal", "@cursosgratuitosudemy")
+    # o @ de hoje: se você trocou o @ no painel, vale o novo (o config.json pode ter o antigo)
+    return postador.chat_de_hoje(CFG.get("canal", "@cursosgratuitosudemy"))
 
 
 def espelhos():
     """Canais que recebem o mesmo post, só com o @ trocado (config.json -> "cursos" -> "espelhos")."""
-    return [c for c in CFG.get("espelhos", []) if c and c != canal()]
+    # os do config.json mais os ligados como "Espelho de" no painel
+    return postador.espelhos_do_canal(canal(), CFG.get("espelhos", []))
 
 
 def horarios():
@@ -235,7 +237,8 @@ def publicar(c):
     mid = enviar(canal(), c)
     for chat in espelhos():
         try:
-            enviar(chat, c)
+            with postador.arroba_trocado(canal(), chat):
+                enviar(chat, c)
         except Exception as erro:
             print(f"[cursos] espelho {chat} falhou: {erro}")
     return mid

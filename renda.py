@@ -83,7 +83,8 @@ def salvar_estado(e):
 
 
 def canal():
-    return CFG.get("canal", "@rendaextraparatodos")
+    # o @ de hoje: se você trocou o @ no painel, vale o novo (o config.json pode ter o antigo)
+    return postador.chat_de_hoje(CFG.get("canal", "@rendaextraparatodos"))
 
 
 def proximas(n=1):
@@ -407,6 +408,7 @@ def postar_noticia(sem_dica=False):
         return False if sem_dica else postar_dica()
     n = noticias[0]
     mid = enviar_noticia(canal(), n)
+    postador.nos_espelhos(canal(), enviar_noticia, n, do_config=CFG.get("espelhos", []))
     e["noticias"].append(chave(n["titulo"]))
     e["ultimo"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     salvar_estado(e)
@@ -551,6 +553,7 @@ def tratar_botao(cb, arg):
                 return postador.trocar_botoes(cb, "Essa dica já saiu ou foi tirada")
             postador.trocar_botoes(cb, "⏳ Postando...")
             enviar_dica(canal(), item)
+            postador.nos_espelhos(canal(), enviar_dica, item, do_config=CFG.get("espelhos", []))
 
             def marcar(e):
                 e["postados"].append(item["id"]); e["contador"] += 1; e["ultimo"] = agora
@@ -568,6 +571,7 @@ def tratar_botao(cb, arg):
             if acao == "np":
                 postador.trocar_botoes(cb, "⏳ Postando...")
                 enviar_noticia(canal(), n)
+                postador.nos_espelhos(canal(), enviar_noticia, n, do_config=CFG.get("espelhos", []))
 
             def marcar_noticia(e):
                 e["noticias"].append(chave(n["titulo"]))

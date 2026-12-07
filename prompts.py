@@ -73,7 +73,8 @@ def salvar_estado(e):
 
 
 def canal():
-    return CFG.get("canal", "@chatgpclaudegemini")
+    # o @ de hoje: se você trocou o @ no painel, vale o novo (o config.json pode ter o antigo)
+    return postador.chat_de_hoje(CFG.get("canal", "@chatgpclaudegemini"))
 
 
 def ligado():

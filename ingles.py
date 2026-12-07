@@ -43,12 +43,14 @@ def salvar_estado(e):
 
 
 def canal():
-    return CFG.get("canal", "@inglescomia")
+    # o @ de hoje: se você trocou o @ no painel, vale o novo (o config.json pode ter o antigo)
+    return postador.chat_de_hoje(CFG.get("canal", "@inglescomia"))
 
 
 def espelhos():
     """Canais que recebem o mesmo post, só com o @ trocado (config.json -> "ingles" -> "espelhos")."""
-    return [c for c in CFG.get("espelhos", []) if c and c != canal()]
+    # os do config.json mais os ligados como "Espelho de" no painel
+    return postador.espelhos_do_canal(canal(), CFG.get("espelhos", []))
 
 
 def perfil(chat):

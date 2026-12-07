@@ -42,7 +42,11 @@ CREATE TABLE IF NOT EXISTS envios (
 _tem = {l[1] for l in _con.execute("PRAGMA table_info(canais)")}
 for _col, _tipo in (("nicho", "TEXT DEFAULT ''"), ("recebe", "TEXT DEFAULT 'livro,oferta'"),
                     ("assinatura", "TEXT DEFAULT ''"), ("tags", "TEXT DEFAULT ''"),
-                    ("horarios", "TEXT DEFAULT ''"), ("cor_botao", "TEXT DEFAULT ''")):
+                    ("horarios", "TEXT DEFAULT ''"), ("cor_botao", "TEXT DEFAULT ''"),
+                    # identidade fixa: o id numérico do Telegram não muda quando o @ muda
+                    ("tg_id", "TEXT DEFAULT ''"), ("antigos", "TEXT DEFAULT ''"),
+                    # espelho: repete tudo que sai no canal-pai, trocando só o @
+                    ("espelho_de", "INTEGER")):
     if _col not in _tem:
         _con.execute(f"ALTER TABLE canais ADD COLUMN {_col} {_tipo}")
 _cols_envios = {l[1] for l in _con.execute("PRAGMA table_info(envios)")}
@@ -75,23 +79,142 @@ def sql(comando, args=(), um=False):
 
 # ---------- canais ----------
 def canais(so_auto=False):
-    filtro = "WHERE ativo=1" + (" AND auto=1" if so_auto else "")
+    # espelho não entra sozinho no automático: ele repete o que sai no canal-pai
+    filtro = "WHERE ativo=1" + (" AND auto=1 AND espelho_de IS NULL" if so_auto else "")
     return sql(f"SELECT * FROM canais {filtro} ORDER BY id")
 
 
 def garantir_canal(chat, nome):
     """Põe o canal na tabela se ainda não estiver (sem livros/ofertas e sem automático). Não religa um tirado."""
+    if canal_por_chat(chat):  # já está, talvez com outro @
+        return
     sql("INSERT OR IGNORE INTO canais (chat, nome, auto, recebe) VALUES (?,?,0,'')", (chat, nome))
 
 
-def novo_canal(chat, nome, auto=True):
+def novo_canal(chat, nome, auto=True, tg_id=""):
+    """Cadastra o canal. Se ele já existe (mesmo id do Telegram ou um @ antigo dele), não duplica:
+    atualiza o @ da linha que já existe e religa."""
+    velho = mesmo_canal(chat, tg_id)
+    if velho:
+        trocar_chat(velho["id"], chat, tg_id)
+        if nome and nome != chat:
+            sql("UPDATE canais SET nome=? WHERE id=?", (nome, velho["id"]))
+        return velho["id"]
+    liberar_antigo(chat)
     # canal novo não recebe livros nem ofertas da Amazon até você marcar isso na ficha dele
     sql("INSERT OR IGNORE INTO canais (chat, nome, auto, recebe) VALUES (?,?,?,?)",
         (chat, nome, int(auto), "livro,oferta" if auto else ""))
     sql("UPDATE canais SET ativo=1 WHERE chat=?", (chat,))  # se tinha sido tirado, volta
+    if tg_id:
+        sql("UPDATE canais SET tg_id=? WHERE chat=?", (str(tg_id), chat))
+    return (sql("SELECT id FROM canais WHERE chat=?", (chat,), um=True) or {}).get("id")
 
 
-CAMPOS_CANAL = ("nome", "auto", "nicho", "recebe", "assinatura", "tags", "horarios", "cor_botao")
+def _sem_arroba(chat):
+    return (chat or "").strip().lstrip("@").lower()
+
+
+def canal_por_chat(chat):
+    """Acha o canal pelo @ de hoje, por um @ antigo ou pelo id numérico (sem ligar para maiúsculas)."""
+    alvo = _sem_arroba(str(chat))
+    if not alvo:
+        return None
+    for c in sql("SELECT * FROM canais ORDER BY ativo DESC, id"):
+        if alvo in (_sem_arroba(c["chat"]), _sem_arroba(c.get("tg_id"))):
+            return c
+    for c in sql("SELECT * FROM canais ORDER BY ativo DESC, id"):
+        if alvo in {_sem_arroba(a) for a in (c.get("antigos") or "").split(",")}:
+            return c
+    return None
+
+
+def mesmo_canal(chat, tg_id=""):
+    """A linha deste canal: pelo id fixo do Telegram, ou pelo @ de hoje (se a linha não tem outro id)."""
+    tg_id = str(tg_id or "")
+    for c in sql("SELECT * FROM canais ORDER BY ativo DESC, id"):
+        if tg_id and str(c.get("tg_id") or "") == tg_id:
+            return c
+    for c in sql("SELECT * FROM canais ORDER BY ativo DESC, id"):
+        if _sem_arroba(c["chat"]) == _sem_arroba(chat) and (not tg_id or str(c.get("tg_id") or "") in ("", tg_id)):
+            return c
+    return None
+
+
+def liberar_antigo(chat, menos=None):
+    """Um @ que outro canal pegou deixa de valer como "@ antigo" das outras linhas."""
+    for c in sql("SELECT id, antigos FROM canais WHERE antigos<>''"):
+        if c["id"] == menos:
+            continue
+        lista = [a for a in c["antigos"].split(",") if a and _sem_arroba(a) != _sem_arroba(chat)]
+        if ",".join(lista) != c["antigos"]:
+            sql("UPDATE canais SET antigos=? WHERE id=?", (",".join(lista), c["id"]))
+
+
+def chat_atual(chat):
+    """O @ de hoje de um canal que pode ter sido trocado (o config.json guarda o @ antigo)."""
+    c = canal_por_chat(chat)
+    return c["chat"] if c else chat
+
+
+def espelhos_de(chat):
+    """@ de hoje dos canais ligados como espelho deste canal."""
+    c = canal_por_chat(chat)
+    if not c:
+        return []
+    return [e["chat"] for e in sql("SELECT chat FROM canais WHERE espelho_de=? AND ativo=1 ORDER BY id", (c["id"],))]
+
+
+def trocar_chat(cid, novo, tg_id=""):
+    """O canal trocou de @: muda só o endereço e guarda o antigo. Se o novo @ já tinha virado
+    outra linha (cadastro repetido), junta as duas nesta, sem perder envios, posts nem espelhos."""
+    with _trava:
+        c = sql("SELECT * FROM canais WHERE id=?", (cid,), um=True)
+        if not c:
+            return None
+        tg_id = str(tg_id or c.get("tg_id") or "")
+        repetidos = []
+        for d in sql("SELECT * FROM canais WHERE id<>?", (cid,)):
+            outro_id = str(d.get("tg_id") or "")
+            if tg_id and outro_id == tg_id:
+                repetidos.append(d)
+            elif _sem_arroba(d["chat"]) == _sem_arroba(novo):
+                if outro_id and tg_id and outro_id != tg_id:  # outro canal que tinha esse @ antes: fica pelo id
+                    sql("UPDATE canais SET chat=? WHERE id=?", (outro_id, d["id"]))
+                else:
+                    repetidos.append(d)
+        antigos = [a for a in (c.get("antigos") or "").split(",") if a]
+        for d in repetidos:
+            sql("UPDATE envios SET canal_id=? WHERE canal_id=?", (cid, d["id"]))
+            sql("UPDATE eventos SET canal_id=? WHERE canal_id=?", (cid, d["id"]))
+            sql("UPDATE canais SET espelho_de=? WHERE espelho_de=?", (cid, d["id"]))
+            for p in sql("SELECT id, canais FROM posts WHERE canais LIKE ?", (f"%{d['id']}%",)):
+                try:
+                    lista = json.loads(p["canais"] or "[]")
+                except ValueError:
+                    continue
+                if isinstance(lista, list) and d["id"] in lista:
+                    lista = list(dict.fromkeys(cid if x == d["id"] else x for x in lista))
+                    sql("UPDATE posts SET canais=? WHERE id=?", (json.dumps(lista), p["id"]))
+            antigos += [a for a in (d.get("antigos") or "").split(",") if a]
+            if _sem_arroba(d["chat"]) != _sem_arroba(novo):
+                antigos.append(d["chat"])
+            sql("DELETE FROM canais WHERE id=?", (d["id"],))
+        if _sem_arroba(c["chat"]) != _sem_arroba(novo):
+            antigos.append(c["chat"])
+            sql("UPDATE OR IGNORE membros SET chat=? WHERE chat=?", (novo, c["chat"]))
+        antigos = list(dict.fromkeys(a for a in antigos if _sem_arroba(a) != _sem_arroba(novo)))
+        assinatura = c.get("assinatura") or ""
+        if _sem_arroba(assinatura) in {_sem_arroba(c["chat"]), _sem_arroba(novo)} | {_sem_arroba(a) for a in antigos}:
+            assinatura = ""  # era o próprio @: fica vazia e o post assina com o @ de hoje
+        liberar_antigo(novo, menos=cid)
+        sql("UPDATE canais SET chat=?, tg_id=?, antigos=?, assinatura=?, ativo=1 WHERE id=?",
+            (novo, tg_id, ",".join(antigos), assinatura, cid))
+        if c.get("espelho_de") == cid:
+            sql("UPDATE canais SET espelho_de=NULL WHERE id=?", (cid,))
+        return sql("SELECT * FROM canais WHERE id=?", (cid,), um=True)
+
+
+CAMPOS_CANAL = ("nome", "auto", "nicho", "recebe", "assinatura", "tags", "horarios", "cor_botao", "espelho_de")
 CORES_BOTAO = ("primary", "success", "danger")  # azul, verde, vermelho
 
 

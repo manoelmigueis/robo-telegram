@@ -1634,14 +1634,29 @@ const CENTRAL = { ingles: null, renda: null };
 const TIPOS_IA = { ingles: [["lista", "Lista de frases"], ["aula", "Mini-aula"], ["palavra", "Expressão do dia"], ["quiz", "Quiz"]],
                    renda: [["lista", "Dica em lista"], ["quiz", "Quiz"]] };
 const tipoIA = { ingles: "lista", renda: "lista" };
+function canalPorId(id) { return ((dados && dados.canais) || []).find(x => x.id === id); }
+function opcoesEspelho(c) {
+  const temEspelhos = ((dados && dados.canais) || []).some(x => x.espelho_de === c.id);
+  const pais = ((dados && dados.canais) || []).filter(x => x.id !== c.id && !x.espelho_de)
+    .sort((x, y) => (x.nome || "").localeCompare(y.nome || "", "pt-BR"));
+  return `<option value="">Nenhum (canal normal)</option>` + (temEspelhos ? "" : pais.map(p =>
+    `<option value="${p.id}" ${p.id === c.espelho_de ? "selected" : ""}>${esc(p.nome || p.chat)} (${esc(p.chat)})</option>`).join(""));
+}
 function formCanal(c) {
     const rec = (c.recebe || "").split(",");
     const a = dados.ajustes || {}, proprios = (c.horarios || "").trim(), gerais = (a.horarios || []).join(" ");
-    const selo = !c.auto ? '<span class="badge">automático desligado</span>'
+    const pai = c.espelho_de && canalPorId(c.espelho_de);
+    const selo = pai ? `<span class="badge ok">🪞 espelho de ${esc(pai.nome || pai.chat)}</span>`
+      : !c.auto ? '<span class="badge">automático desligado</span>'
       : a.pausado ? '<span class="badge aviso">automático pausado geral</span>'
       : `<span class="badge ok">automático · ${proprios ? proprios.split(" ").length + " horários próprios" : "horários gerais"}</span>`;
     return `<div class="card canal-c" data-canal="${c.id}">
       <div class="cab"><div class="av">${esc(c.nome.trim().charAt(0).toUpperCase())}</div><div style="min-width:150px;flex:1"><b>${esc(c.nome)}</b><small>${esc(c.chat)}</small></div>${selo}</div>
+      <div class="linha">
+        <div><label class="rot">@ do canal</label><input name="chat" value="${esc(c.chat)}" placeholder="@seucanal"></div>
+        <div><label class="rot">Espelho de</label><select name="espelho_de">${opcoesEspelho(c)}</select></div>
+      </div>
+      <p class="dica" style="margin-top:4px">Trocou o @ no Telegram? Mude aqui e salve: o canal segue postando igual. Espelho repete tudo que sai no canal escolhido, só trocando o @.</p>
       <div class="linha">
         <div><label class="rot">Nicho</label><input name="nicho" list="lista_nichos" value="${esc(c.nicho)}" placeholder="ex.: livros, tecnologia"></div>
         <div><label class="rot">@ na assinatura</label><input name="assinatura" value="${esc(c.assinatura)}" placeholder="${esc(c.chat.startsWith("@") ? c.chat : "@seucanal")}"></div>
@@ -1689,6 +1704,8 @@ function listaCanais() {
     out.push({ chave: "b:" + c.id, tipo: am ? "livros" : "outros", nome: c.nome, sub: [c.chat, c.nicho].filter(Boolean).join(" · "),
                chat: c.chat, inicial: ((c.nome || "").replace(/^[^\p{L}\p{N}]+/u, "") || "?").charAt(0).toUpperCase(), nicho: c.nicho,
                status: am ? status : nf ? `${nf} na fila` : "você cria os posts", cor: am ? (!c.auto ? "" : a.pausado ? "aviso" : "ok") : "" });
+    const pai = c.espelho_de && canalPorId(c.espelho_de);
+    if (pai) { const it = out[out.length - 1]; it.status = `🪞 espelho de ${pai.nome || pai.chat}`; it.cor = "ok"; }
   });
   return out.sort((x, y) => x.nome.localeCompare(y.nome, "pt-BR"));
 }
@@ -2129,7 +2146,7 @@ async function salvarCanal(id) {
   const box = document.querySelector(`[data-canal="${id}"]`), v = (n) => box.querySelector(`[name=${n}]`);
   const recebe = ["livro", "oferta"].filter(t => v(t).checked).join(",");
   if (v("auto").checked && !recebe) { toast("Marque Livros ou Ofertas, ou desligue o “Receber da fila sozinho”."); return; }
-  try { await api(`/api/canais/${id}`, { nicho: v("nicho").value.trim(), assinatura: v("assinatura").value, tags: v("tags").value.trim(), cor_botao: v("cor_botao").value, auto: v("auto").checked && !!recebe, recebe, horarios: v("horarios").value }); } catch (e) {}
+  try { await api(`/api/canais/${id}`, { chat: v("chat").value.trim(), espelho_de: v("espelho_de").value, nicho: v("nicho").value.trim(), assinatura: v("assinatura").value, tags: v("tags").value.trim(), cor_botao: v("cor_botao").value, auto: v("auto").checked && !!recebe, recebe, horarios: v("horarios").value }); } catch (e) {}
   document.activeElement && document.activeElement.blur(); carregar();
 }
 async function removerCanal(id) { if (confirm("Tirar este canal do painel? (o canal não é apagado)")) { try { await api(`/api/canais/${id}`, { remover: true }); } catch (e) {} carregar(); } }

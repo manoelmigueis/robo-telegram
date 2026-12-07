@@ -44,7 +44,8 @@ IDADE_MAX = timedelta(hours=CFG.get("idade_max_horas", 36))  # oferta velha cost
 
 
 def canal():
-    return CFG.get("canal", "@achadinhoscasacozinhabr")
+    # o @ de hoje: se você trocou o @ no painel, vale o novo (o config.json pode ter o antigo)
+    return postador.chat_de_hoje(CFG.get("canal", "@achadinhoscasacozinhabr"))
 
 
 def horarios():
@@ -223,6 +224,7 @@ def postar_um():
         print("Nenhuma oferta nova de casa e cozinha agora.")
         return False
     mid = enviar(canal(), c)
+    postador.nos_espelhos(canal(), enviar, c, do_config=CFG.get("espelhos", []))
     e = estado()
     e["postados"].append(c["id"])
     e["asins"] = (e.get("asins", []) + [c["asin"]])[-2000:]
