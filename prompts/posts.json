@@ -7452,5 +7452,30 @@
   "autor": "",
   "chave": "pp:renaissance-noblewoman-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Use the uploaded image for face and identity reference only. Create an elegant Renaissance-inspired painterly digital portrait of a refined noblewoman with soft luminous porcelain skin and delicate features. Her blonde/brown curly hair is styled in an intricate classical updo with braided volume, soft sculpted curls, and subtle pearl accents, rendered naturally with believable texture and graceful flow, not artificial or overly glossy. She wears an ornate antique gold necklace and matching drop earrings set with deep royal-blue sapphire gemstones, paired with a luxurious ivory satin gown and a rich deep-crimson velvet shawl draped gracefully around her shoulders. Show her in a tight chest-up three-quarter portrait, gazing softly to the side with a calm aristocratic expression, one graceful hand resting gently beneath her chin. Use a nearly black painterly studio background, slightly lighter behind the subject, with soft dramatic chiaroscuro lighting that gives depth and gentle luminosity to the face, hair, satin, velvet, and jewelry. Emphasize refined skin, natural elegant curls, rich velvet folds, luminous satin sheen, and intricate gemstone details. Style and mood: polished painterly realism, Renaissance fine-art aesthetic, serene, regal, timeless, romantic, graceful, intimate, moody, and museum-quality. Rich color harmony, subtle artistic softness, luxurious visual depth, and a sophisticated classical atmosphere. 4:5 aspect ratio.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;blonde/brown&quot; cor do cabelo</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261207-1-crie-sua-caricatura-artstica-c",
+  "tipo": "prompt",
+  "titulo": "🎨 Crie sua caricatura artística colorida com seu rosto",
+  "prompt": "A high-quality digital caricature of a person(ignore the original pose) with a joyful, exaggerated, expressive facial expression and laugh. The art style features bold, clean lines, vibrant hand-drawn illustrative aesthetics, and a stylised, slightly distorted anatomy characteristic of high-end editorial caricatures. The subject wears thick-rimmed circular glasses, and is dressed in a textured, patterned collared shirt. The background is a solid, warm, distressed mustard-yellow wash with artistic paint-splatter edges. The lighting is bright and studio-focused, emphasising the subject’s wide grin and expressive eyes, rendered in a crisp, polished digital painting style. medium close-up.",
+  "prompt_en": "A high-quality digital caricature of a person(ignore the original pose) with a joyful, exaggerated, expressive facial expression and laugh. The art style features bold, clean lines, vibrant hand-drawn illustrative aesthetics, and a stylised, slightly distorted anatomy characteristic of high-end editorial caricatures. The subject wears thick-rimmed circular glasses, and is dressed in a textured, patterned collared shirt. The background is a solid, warm, distressed mustard-yellow wash with artistic paint-splatter edges. The lighting is bright and studio-focused, emphasising the subject’s wide grin and expressive eyes, rendered in a crisp, polished digital painting style. medium close-up.",
+  "dica": "Mande sua foto junto com o prompt e troque \"collared shirt\" pela roupa que quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "caricatura",
+   "arte",
+   "ilustracao",
+   "retrato"
+  ],
+  "imagens": [
+   "img/261207-1-crie-sua-caricatura-artstica-c.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/86070d55-f38c-4e70-b714-3b6ccba6b844.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/joyful-digital-caricature-portrait/",
+  "autor": "",
+  "chave": "pp:joyful-digital-caricature-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A high-quality digital caricature of a person(ignore the original pose) with a joyful, exaggerated, expressive facial expression and laugh. The art style features bold, clean lines, vibrant hand-drawn illustrative aesthetics, and a stylised, slightly distorted anatomy characteristic of high-end editorial caricatures. The subject wears thick-rimmed circular glasses, and is dressed in a textured, patterned collared shirt. The background is a solid, warm, distressed mustard-yellow wash with artistic paint-splatter edges. The lighting is bright and studio-focused, emphasising the subject’s wide grin and expressive eyes, rendered in a crisp, polished digital painting style. medium close-up.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;collared shirt&quot; pela roupa que quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
