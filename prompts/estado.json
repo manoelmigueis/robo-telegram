@@ -733,7 +733,8 @@
     "pp:smiling-woman-dark-blue-background-portrait",
     "pc:cmxcy946d000hkz080e3k7gd8",
     "pp:evening-portrait-man-scenic-lake-background",
-    "pp:stylish-man-motorcycle-urban-portrait"
+    "pp:stylish-man-motorcycle-urban-portrait",
+    "pp:cinematic-overhead-portrait-suited-man"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -749,7 +750,7 @@
     "inicio": "2026-12-07T11:40:27+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 10,
+    "feitos": 11,
     "meta": 12,
     "achados": 34,
     "msg": ""
