@@ -726,7 +726,8 @@
     "pp:cute-3d-couple-character-portrait",
     "pp:joyful-digital-caricature-portrait",
     "pc:cmxd3ujbl0001l8087ztvoxtm",
-    "pp:gritty-mechanic-editorial-portrait"
+    "pp:gritty-mechanic-editorial-portrait",
+    "pc:cmxcyanqv000pkz08ch5rb31d"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -742,7 +743,7 @@
     "inicio": "2026-12-07T11:40:27+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 3,
+    "feitos": 4,
     "meta": 12,
     "achados": 34,
     "msg": ""
