@@ -7502,5 +7502,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmxd3ujbl0001l8087ztvoxtm",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Exploding [food item] with [filling], broken into two pieces with [filling action]. [outer texture], [internal layers] visible, crumbs or particles suspended mid-air. Clean [background], studio lighting, high-end commercial food photography, ultra-detailed, sharp focus.</pre><p>💡 Troque &quot;food item&quot; pela comida e &quot;filling&quot; pelo recheio que você quer usar.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261207-3-crie-um-ensaio-de-moda-com-sua",
+  "tipo": "prompt",
+  "titulo": "🔧 Crie um ensaio de moda com sua foto numa oficina",
+  "prompt": "Generate an image of the person from the attached photo. Preserve exact facial likeness. The image should be a gritty and dramatic fashion editorial-style portrait, set in a dimly lit auto repair garage. The composition is a low-angle medium shot, making the subject appear powerful and statuesque. The subject is wearing a tight-fitting white tank top, stained with grease and dirt, and leaning against a red and white industrial pillar. The pose is dynamic—torso twisted, head tilted back, looking upwards and away from the camera. The lighting is crucial: employ dramatic, high-contrast chiaroscuro lighting, with a strong key light from the side that carves out the form of the body, highlights hyper-detailed muscle definition on the arms, and casts deep shadows. The visible skin on the face, neck, and arms must have a realistic oily sheen and be smudged with grease. The subject also wears grey mechanic's coveralls unfastened and tied around the waist, and worn, dirty work gloves. One hand rests on a car tire in the foreground. The color palette is muted, dominated by dark greens and greys, with the bright white of the tank top and the warm, golden light on the skin creating strong focal points. The final image should be sharp, high-resolution, and exude an aura of raw, masculine energy.",
+  "prompt_en": "Generate an image of the person from the attached photo. Preserve exact facial likeness. The image should be a gritty and dramatic fashion editorial-style portrait, set in a dimly lit auto repair garage. The composition is a low-angle medium shot, making the subject appear powerful and statuesque. The subject is wearing a tight-fitting white tank top, stained with grease and dirt, and leaning against a red and white industrial pillar. The pose is dynamic—torso twisted, head tilted back, looking upwards and away from the camera. The lighting is crucial: employ dramatic, high-contrast chiaroscuro lighting, with a strong key light from the side that carves out the form of the body, highlights hyper-detailed muscle definition on the arms, and casts deep shadows. The visible skin on the face, neck, and arms must have a realistic oily sheen and be smudged with grease. The subject also wears grey mechanic's coveralls unfastened and tied around the waist, and worn, dirty work gloves. One hand rests on a car tire in the foreground. The color palette is muted, dominated by dark greens and greys, with the bright white of the tank top and the warm, golden light on the skin creating strong focal points. The final image should be sharp, high-resolution, and exude an aura of raw, masculine energy.",
+  "dica": "Mande sua foto junto com o prompt e troque \"white tank top\" pela roupa que quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "editorial",
+   "oficina",
+   "moda"
+  ],
+  "imagens": [
+   "img/261207-3-crie-um-ensaio-de-moda-com-sua.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/a2c0c112-88bc-4211-9141-4af9412ae79e.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/gritty-mechanic-editorial-portrait/",
+  "autor": "",
+  "chave": "pp:gritty-mechanic-editorial-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Generate an image of the person from the attached photo. Preserve exact facial likeness. The image should be a gritty and dramatic fashion editorial-style portrait, set in a dimly lit auto repair garage. The composition is a low-angle medium shot, making the subject appear powerful and statuesque. The subject is wearing a tight-fitting white tank top, stained with grease and dirt, and leaning against a red and white industrial pillar. The pose is dynamic—torso twisted, head tilted back, looking upwards and away from the camera. The lighting is crucial: employ dramatic, high-contrast chiaroscuro lighting, with a strong key light from the side that carves out the form of the body, highlights hyper-detailed muscle definition on the arms, and casts deep shadows. The visible skin on the face, neck, and arms must have a realistic oily sheen and be smudged with grease. The subject also wears grey mechanic&#x27;s coveralls unfastened and tied around the waist, and worn, dirty work gloves. One hand rests on a car tire in the foreground. The color palette is muted, dominated by dark greens and greys, with the bright white of the tank top and the warm, golden light on the skin creating strong focal points. The final image should be sharp, high-resolution, and exude an aura of raw, masculine energy.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;white tank top&quot; pela roupa que quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
