@@ -85,7 +85,8 @@
     "089-154-cursos-gratis",
     "090-sebrae-mostra-caminhos",
     "091-dicas-sebrae-para",
-    "092-mec-lanca-curso"
+    "092-mec-lanca-curso",
+    "093-caminhos-sebrae-para"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -159,8 +160,8 @@
     "ministério da saúde abre processo seletivo com 300 vagas e ganhos de até r 11 5 ",
     "if goiano abre 45 vagas gratuitas de especialização em inteligência artificial 1"
   ],
-  "contador": 86,
-  "ultimo": "2026-12-07T19:01:25+00:00",
+  "contador": 87,
+  "ultimo": "2026-12-07T23:00:49+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -250,7 +251,8 @@
     "089-154-cursos-gratis": "2026-12-06T16:00:50+00:00",
     "090-sebrae-mostra-caminhos": "2026-12-06T23:00:53+00:00",
     "091-dicas-sebrae-para": "2026-12-07T12:00:57+00:00",
-    "092-mec-lanca-curso": "2026-12-07T16:00:46+00:00"
+    "092-mec-lanca-curso": "2026-12-07T16:00:46+00:00",
+    "093-caminhos-sebrae-para": "2026-12-07T23:00:49+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -486,6 +488,9 @@
     ],
     "092-mec-lanca-curso": [
       9105
+    ],
+    "093-caminhos-sebrae-para": [
+      9112
     ]
   },
   "reais": [
