@@ -77,10 +77,11 @@
     "075-gym-workout-vocabulario",
     "076-mail-and-packages",
     "077-haircut-vocabulario-salao",
-    "078-mini-aula-hear"
+    "078-mini-aula-hear",
+    "079-the-bathroom-vocabulario"
   ],
-  "contador": 78,
-  "ultimo": "2026-12-07T17:02:50+00:00",
+  "contador": 79,
+  "ultimo": "2026-12-07T23:00:56+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -162,7 +163,8 @@
     "075-gym-workout-vocabulario": "2026-12-06T17:00:49+00:00",
     "076-mail-and-packages": "2026-12-06T23:00:46+00:00",
     "077-haircut-vocabulario-salao": "2026-12-07T13:01:24+00:00",
-    "078-mini-aula-hear": "2026-12-07T17:02:50+00:00"
+    "078-mini-aula-hear": "2026-12-07T17:02:50+00:00",
+    "079-the-bathroom-vocabulario": "2026-12-07T23:00:56+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -392,6 +394,9 @@
     ],
     "078-mini-aula-hear": [
       8626
+    ],
+    "079-the-bathroom-vocabulario": [
+      8630
     ]
   }
 }
