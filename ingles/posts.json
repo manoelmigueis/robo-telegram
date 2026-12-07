@@ -1271,5 +1271,20 @@
     "imagens": [
       "img/083.png"
     ]
+  },
+  {
+    "id": "084-tools-ferramentas-reparos",
+    "tipo": "lista",
+    "titulo": "🛠️ Tools: ferramentas e reparos em inglês",
+    "corpo": "<p>Precisa consertar alguma coisa em casa ou falar sobre ferramentas em inglês? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Hammer</td><td>Martelo</td></tr><tr><td>Screwdriver</td><td>Chave de fenda</td></tr><tr><td>Pliers</td><td>Alicate</td></tr><tr><td>Nail</td><td>Prego</td></tr><tr><td>Screw</td><td>Parafuso</td></tr><tr><td>Drill</td><td>Furadeira</td></tr><tr><td>Tape measure</td><td>Trena</td></tr><tr><td>Saw</td><td>Serrote</td></tr></table><details><summary>👀 Como pedir uma ferramenta emprestada?</summary><p>Para pedir uma ferramenta a alguém, os americanos dizem <b>Can I borrow your hammer?</b> de forma bem natural.</p></details><p>🔁 Mande para aquele amigo que gosta de consertar as coisas em casa.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "ferramentas"
+    ],
+    "imagens": [
+      "img/084.png"
+    ]
   }
 ]
