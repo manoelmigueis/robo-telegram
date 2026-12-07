@@ -2852,5 +2852,26 @@
   "imagens": [
    "img/096.jpg"
   ]
+ },
+ {
+  "id": "097-passos-sebrae-para",
+  "tipo": "lista",
+  "titulo": "🎨 4 passos do Sebrae para profissionalizar seu artesanato",
+  "corpo": "Sabe aquele talento manual que você tem e que pode virar uma fonte de renda? O Sebrae mostra caminhos práticos para organizar e valorizar o seu produto no mercado.<br/><br/><b>1.</b> Invista em capacitação em gestão e design para qualificar suas peças.<br/><b>2.</b> Faça consultorias sobre precificação e organização financeira do seu negócio.<br/><b>3.</b> Fortaleça associações ou participe de cooperativas para dividir custos e crescer junto com outros profissionais.<br/><b>4.</b> Busque orientações para adequar seus produtos e buscar novos mercados.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Procure o Sebrae da sua região para buscar mentorias e capacitações que ajudem a dar mais valor e visibilidade ao que você produz.</p></details><br/>Salve este post ou mande para aquele amigo que faz artesanato!",
+  "tags": [
+   "rendaextra",
+   "artesanato",
+   "sebrae",
+   "negocios"
+  ],
+  "arte": {
+   "titulo": "4 passos do Sebrae para artesãos"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/cultura-empreendedora/capacitacao-e-conexoes-impulsionam-artesaos-rumo-ao-mercado-internacional/",
+  "materia": "Capacitação e conexões impulsionam artesãos rumo ao mercado internacional",
+  "imagens": [
+   "img/097.jpg"
+  ]
  }
 ]
