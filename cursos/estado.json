@@ -100,11 +100,11 @@
     "analisis-de-datos-con-python-desde-excel",
     "food-safety-foundation-course-level-1-2",
     "database-design-development",
-    "auth0-na-pratica-login-apis-e-sso-corporativo"
+    "auth0-na-pratica-login-apis-e-sso-corporativo",
+    "ai-engineering-bootcamp-apps-rag-agents-mcp"
   ],
-  "ultimo": "2026-12-07T16:02:12+00:00",
+  "ultimo": "2026-12-07T19:00:40+00:00",
   "idiomas": [
-    "Inglês",
     "Espanhol",
     "Inglês",
     "Espanhol",
@@ -133,6 +133,7 @@
     "Espanhol",
     "Inglês",
     "Inglês",
-    "Português"
+    "Português",
+    "Inglês"
   ]
 }
