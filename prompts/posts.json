@@ -7477,5 +7477,30 @@
   "autor": "",
   "chave": "pp:joyful-digital-caricature-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A high-quality digital caricature of a person(ignore the original pose) with a joyful, exaggerated, expressive facial expression and laugh. The art style features bold, clean lines, vibrant hand-drawn illustrative aesthetics, and a stylised, slightly distorted anatomy characteristic of high-end editorial caricatures. The subject wears thick-rimmed circular glasses, and is dressed in a textured, patterned collared shirt. The background is a solid, warm, distressed mustard-yellow wash with artistic paint-splatter edges. The lighting is bright and studio-focused, emphasising the subject’s wide grin and expressive eyes, rendered in a crisp, polished digital painting style. medium close-up.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;collared shirt&quot; pela roupa que quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261207-2-crie-uma-foto-profissional-de-",
+  "tipo": "prompt",
+  "titulo": "🍔 Crie uma foto profissional de comida explodindo",
+  "prompt": "Exploding [food item] with [filling], broken into two pieces with [filling action]. [outer texture], [internal layers] visible, crumbs or particles suspended mid-air. Clean [background], studio lighting, high-end commercial food photography, ultra-detailed, sharp focus.",
+  "prompt_en": "Exploding [food item] with [filling], broken into two pieces with [filling action]. [outer texture], [internal layers] visible, crumbs or particles suspended mid-air. Clean [background], studio lighting, high-end commercial food photography, ultra-detailed, sharp focus.",
+  "dica": "Troque \"food item\" pela comida e \"filling\" pelo recheio que você quer usar.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "comida",
+   "fotografia",
+   "estudio",
+   "comercial"
+  ],
+  "imagens": [
+   "img/261207-2-crie-uma-foto-profissional-de-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1796637941355-1mnil7.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxd3ujbl0001l8087ztvoxtm_exploding-food-commercial-photography-template",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxd3ujbl0001l8087ztvoxtm",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Exploding [food item] with [filling], broken into two pieces with [filling action]. [outer texture], [internal layers] visible, crumbs or particles suspended mid-air. Clean [background], studio lighting, high-end commercial food photography, ultra-detailed, sharp focus.</pre><p>💡 Troque &quot;food item&quot; pela comida e &quot;filling&quot; pelo recheio que você quer usar.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
