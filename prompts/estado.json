@@ -760,7 +760,8 @@
     "pc:cmxdblzsg000pl007p0r0n11y",
     "pp:crossed-arms-man-sitting-bw-portrait",
     "pp:golden-neon-ring-portrait",
-    "pp:black-and-white-portrait-red-glasses"
+    "pp:black-and-white-portrait-red-glasses",
+    "pp:mafia-boss-style-mens-fashion-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -776,7 +777,7 @@
     "inicio": "2026-12-08T00:46:43+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 29,
     "msg": ""
