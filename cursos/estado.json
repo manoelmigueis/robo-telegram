@@ -103,11 +103,11 @@
     "auth0-na-pratica-login-apis-e-sso-corporativo",
     "ai-engineering-bootcamp-apps-rag-agents-mcp",
     "curso-completo-de-flutter-y-dart-desarrollo-de-apps-mobile",
-    "fostering-creativity-in-children"
+    "fostering-creativity-in-children",
+    "engenharia-de-grafos-com-claude-na-pratica"
   ],
-  "ultimo": "2026-12-08T01:00:40+00:00",
+  "ultimo": "2026-12-08T13:01:41+00:00",
   "idiomas": [
-    "Espanhol",
     "Português",
     "Inglês",
     "Espanhol",
@@ -136,6 +136,7 @@
     "Português",
     "Inglês",
     "Espanhol",
-    "Inglês"
+    "Inglês",
+    "Português"
   ]
 }
