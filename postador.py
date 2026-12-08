@@ -137,7 +137,46 @@ def nos_espelhos(principal, enviar, *args, do_config=()):
             print(f"[espelho] {chat} falhou: {erro}")
 
 
+_TAG = re.compile(r"<(/?)(b|strong|i|em|u|ins|s|strike|del|code|pre|a|tg-spoiler|blockquote)(\s[^>]*)?>", re.I)
+
+
+def html_valido(t):
+    """Conserta marcações cruzadas (<b><s>..</b>..</s>) que o Telegram recusa: fecha e reabre na ordem
+    certa, joga fora o fechamento que sobra e fecha o que ficou aberto."""
+    if not isinstance(t, str) or "<" not in t:
+        return t
+    out, pilha, pos = [], [], 0
+    for m in _TAG.finditer(t):
+        out.append(t[pos:m.start()])
+        pos = m.end()
+        nome = m.group(2).lower()
+        if not m.group(1):
+            pilha.append((nome, m.group(0)))
+            out.append(m.group(0))
+            continue
+        if not any(n == nome for n, _ in pilha):
+            continue  # fecha algo que não estava aberto
+        reabrir = []
+        while pilha[-1][0] != nome:
+            n, abre = pilha.pop()
+            out.append(f"</{n}>")
+            reabrir.append((n, abre))
+        pilha.pop()
+        out.append(f"</{nome}>")
+        for n, abre in reversed(reabrir):
+            if n != "a":  # link não se reabre: o texto de fora fica sem link
+                pilha.append((n, abre))
+                out.append(abre)
+    out.append(t[pos:])
+    out += [f"</{n}>" for n, _ in reversed(pilha)]
+    return re.sub(r"<(b|i|s|u)></\1>", "", "".join(out))
+
+
 def tg(metodo, arquivos=None, **dados):
+    if str(dados.get("parse_mode", "")).upper() == "HTML":
+        for k in ("text", "caption"):
+            if k in dados:
+                dados[k] = html_valido(dados[k])
     url = f"https://api.telegram.org/bot{os.environ['TELEGRAM_BOT_TOKEN']}/{metodo}"
     if "chat_id" in dados and metodo != "getChat":  # getChat: pergunta ao Telegram quem é esse @ hoje
         dados["chat_id"] = chat_certo(dados["chat_id"])

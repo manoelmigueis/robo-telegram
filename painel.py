@@ -253,7 +253,7 @@ def formatar(texto):
     t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t, flags=re.S)
     t = re.sub(r"__(.+?)__", r"<i>\1</i>", t, flags=re.S)
     t = re.sub(r"~~(.+?)~~", r"<s>\1</s>", t, flags=re.S)
-    return re.sub(r"\x00(\d+)\x01(.*?)\x02", lambda m: f'<a href="{links[int(m.group(1))]}">{m.group(2)}</a>', t, flags=re.S)
+    return postador.html_valido(re.sub(r"\x00(\d+)\x01(.*?)\x02", lambda m: f'<a href="{links[int(m.group(1))]}">{m.group(2)}</a>', t, flags=re.S))
 
 
 def visivel(legenda):
