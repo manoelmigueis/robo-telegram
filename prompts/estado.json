@@ -799,7 +799,8 @@
     "pp:geometric-3d-vector-portrait",
     "pp:yellow-pop-art-avatar-digital-art",
     "pp:handsome-man-walking-sidewalk-portrait",
-    "lk:e557844fa96696"
+    "lk:e557844fa96696",
+    "pp:stylish-man-city-night-photography"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -815,7 +816,7 @@
     "inicio": "2026-12-08T12:00:47+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 26,
     "msg": ""
