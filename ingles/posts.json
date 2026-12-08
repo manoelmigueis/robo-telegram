@@ -1316,5 +1316,20 @@
     "imagens": [
       "img/086.png"
     ]
+  },
+  {
+    "id": "087-rainy-day-vocabulario",
+    "tipo": "palavra",
+    "titulo": "🌧️ Rainy day: vocabulário para dias de chuva",
+    "corpo": "<p>O tempo fechou e começou a chover? Veja palavras essenciais para falar sobre o clima chuvoso em inglês:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Umbrella.</td><td>Guarda-chuva.</td></tr><tr><td>✅ Raincoat.</td><td>Capa de chuva.</td></tr><tr><td>✅ Puddle.</td><td>Poça de água.</td></tr><tr><td>✅ Thunder.</td><td>Trovão.</td></tr><tr><td>✅ Lightning.</td><td>Relâmpago.</td></tr><tr><td>✅ Storm.</td><td>Tempestade.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que ama dias chuvosos!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles",
+      "inglesbasico"
+    ],
+    "imagens": [
+      "img/087.png"
+    ]
   }
 ]
