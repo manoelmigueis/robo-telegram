@@ -758,7 +758,8 @@
     "pp:black-white-red-rim-light-vector-portrait-prompt",
     "pp:kids-fashion-scrapbook-collage",
     "pc:cmxdblzsg000pl007p0r0n11y",
-    "pp:crossed-arms-man-sitting-bw-portrait"
+    "pp:crossed-arms-man-sitting-bw-portrait",
+    "pp:golden-neon-ring-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -774,7 +775,7 @@
     "inicio": "2026-12-08T00:46:43+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 29,
     "msg": ""
