@@ -1301,5 +1301,20 @@
     "imagens": [
       "img/085.png"
     ]
+  },
+  {
+    "id": "086-mini-aula-make",
+    "tipo": "aula",
+    "titulo": "📘 Mini-aula: MAKE ou DO?",
+    "corpo": "<p>Essas duas palavrinhas significam <b>fazer</b> em português, mas os americanos usam cada uma em situações bem diferentes.</p><table><tr><th>🛠️ MAKE: criar, construir, produzir</th><th>📋 DO: realizar uma tarefa, ação</th></tr><tr><td>make a cake (fazer um bolo)</td><td>do homework (fazer a lição de casa)</td></tr><tr><td>make a mistake (cometer um erro)</td><td>do the laundry (lavar a roupa)</td></tr><tr><td>make a decision (tomar uma decisão)</td><td>do a good job (fazer um bom trabalho)</td></tr></table><p>💡 <b>Regra prática:</b> use <b>make</b> quando você cria ou produz algo físico ou novo. Use <b>do</b> quando você está apenas executando uma tarefa, trabalho ou obrigação rotineira.</p><details><summary>🧠 Desafio: \"I need to ___ the dishes.\" É make ou do?</summary><p><b>Do</b>. Em inglês, lavar a louça é visto como uma tarefa da casa. Salve este post e compartilhe com um amigo que estuda inglês!</p></details>",
+    "tags": [
+      "ingles",
+      "gramaticainglesa",
+      "aprenderingles",
+      "dicasdeingles"
+    ],
+    "imagens": [
+      "img/086.png"
+    ]
   }
 ]
