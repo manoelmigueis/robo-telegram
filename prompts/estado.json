@@ -832,7 +832,8 @@
     "pp:anime-girl-peeking-wall",
     "pp:vintage-record-store-portrait",
     "pp:outdoor-nature-portrait-mens-fashion",
-    "pp:corporate-lifestyle-outdoor-portrait"
+    "pp:corporate-lifestyle-outdoor-portrait",
+    "pp:lifestyle-portrait-man-with-coffee"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -848,7 +849,7 @@
     "inicio": "2026-12-08T22:37:54+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 10,
+    "feitos": 11,
     "meta": 12,
     "achados": 25,
     "msg": ""
