@@ -801,12 +801,12 @@
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
   ],
   "garimpo": {
-    "inicio": "2026-12-08T11:40:26+00:00",
+    "inicio": "2026-12-08T12:00:47+00:00",
     "fim": null,
-    "fase": "escrevendo",
-    "feitos": 11,
-    "meta": 12,
-    "achados": 31,
+    "fase": "buscando",
+    "feitos": 0,
+    "meta": 0,
+    "achados": 0,
     "msg": ""
   }
 }
