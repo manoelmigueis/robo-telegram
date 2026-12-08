@@ -826,7 +826,8 @@
     "pp:comic-style-phone-caricature-portrait",
     "pp:black-and-white-hyper-realistic-sketch-portrait-prompt",
     "pp:spring-outdoor-male-portrait-prompt",
-    "pp:cinematic-mens-fashion-studio-portrait-prompt"
+    "pp:cinematic-mens-fashion-studio-portrait-prompt",
+    "pp:ceo-corporate-portrait-ai-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -842,7 +843,7 @@
     "inicio": "2026-12-08T22:37:54+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 25,
     "msg": ""
