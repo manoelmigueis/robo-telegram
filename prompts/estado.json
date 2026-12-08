@@ -777,7 +777,8 @@
     "pp:premium-powder-explosion",
     "pp:seated-man-neon-studio-photography",
     "pp:dark-theme-birthday-poster-prompt",
-    "pp:male-model-orange-blazer-sunglasses-portrait"
+    "pp:male-model-orange-blazer-sunglasses-portrait",
+    "pp:3d-coffee-woman-pencil-sketch"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -793,7 +794,7 @@
     "inicio": "2026-12-08T11:40:26+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 31,
     "msg": ""
