@@ -8304,5 +8304,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmxedcuye000llh071k2are6w",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic macro photograph of an antique brass music box mechanism resting on a piece of deep green velvet. In the center, a polished brass cylinder studded with hundreds of tiny steel pins lies beside a fine steel comb with about twenty slender teeth of slightly different lengths, the pins just touching the tips of the teeth. To the right, a small brass flywheel and a coiled spring with a winding key sit on a worn brass base plate, held in place by tiny blued-steel screws.\n\nThe open lid of the walnut box rises behind the mechanism, its inside lined with faded cream silk and a simple inlaid border of pale wood, with no writing or emblem on it. A few soft reflections of a warm desk lamp glow on the curved cylinder and along the comb teeth.\n\nLighting: one warm, low key light from the upper left, a soft cool rim light from behind that outlines the comb teeth and the pins, deep shadows around the velvet. Tiny dust particles are visible in the light just above the cylinder.\n\nCamera: true macro, low angle almost level with the comb, 100 mm macro lens, f/5.6, the comb teeth and the nearest row of pins tack-sharp, the lid and background falling into smooth, creamy blur. Rich brass, steel and walnut tones, crisp metal texture, quiet and nostalgic mood.\n\nNo people, no hands, no readable text, letters, numbers, engravings, logos or brand marks on any part. Landscape 4:3.</pre><p>💡 Troque &quot;brass&quot; por &quot;silver&quot; para mudar o metal do mecanismo</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261208-11-crie-um-retrato-cinematogrfico",
+  "tipo": "prompt",
+  "titulo": "🪓 Crie um retrato cinematográfico viking realista",
+  "prompt": "IMAX cinematic 4:5 close-up of a rugged Scandinavian Viking, hyperreal historical-blockbuster realism. Direct soul-piercing gaze, cold eyes, shaved temples with tight crown braids, thick braided beard. Dirt, scars, black war paint, melting snow droplets visible. Worn bear-fur armor, leather belts, oxidized Celtic brooches. Snowy forest bokeh, blizzard fog, diffused cold light, steel tones, high micro-contrast, 35mm grain.",
+  "prompt_en": "IMAX cinematic 4:5 close-up of a rugged Scandinavian Viking, hyperreal historical-blockbuster realism. Direct soul-piercing gaze, cold eyes, shaved temples with tight crown braids, thick braided beard. Dirt, scars, black war paint, melting snow droplets visible. Worn bear-fur armor, leather belts, oxidized Celtic brooches. Snowy forest bokeh, blizzard fog, diffused cold light, steel tones, high micro-contrast, 35mm grain.",
+  "dica": "Troque \"Scandinavian Viking\" pelo personagem que você quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "viking",
+   "cinema",
+   "inverno",
+   "retrato"
+  ],
+  "imagens": [
+   "img/261208-11-crie-um-retrato-cinematogrfico.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/d9ce21bb-9fd6-4c68-9e61-766bf919a28c.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/scandinavian-viking-portrait/",
+  "autor": "",
+  "chave": "pp:scandinavian-viking-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>IMAX cinematic 4:5 close-up of a rugged Scandinavian Viking, hyperreal historical-blockbuster realism. Direct soul-piercing gaze, cold eyes, shaved temples with tight crown braids, thick braided beard. Dirt, scars, black war paint, melting snow droplets visible. Worn bear-fur armor, leather belts, oxidized Celtic brooches. Snowy forest bokeh, blizzard fog, diffused cold light, steel tones, high micro-contrast, 35mm grain.</pre><p>💡 Troque &quot;Scandinavian Viking&quot; pelo personagem que você quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]

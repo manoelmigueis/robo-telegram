@@ -787,7 +787,8 @@
     "pp:celebrity-red-carpet-ai-prompt",
     "pc:cmxeddncy000plh077po13c0l",
     "pp:casual-and-confident",
-    "pc:cmxedcuye000llh071k2are6w"
+    "pc:cmxedcuye000llh071k2are6w",
+    "pp:scandinavian-viking-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -803,7 +804,7 @@
     "inicio": "2026-12-08T11:40:26+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 10,
+    "feitos": 11,
     "meta": 12,
     "achados": 31,
     "msg": ""
