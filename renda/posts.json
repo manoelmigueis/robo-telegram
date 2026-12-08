@@ -2958,5 +2958,26 @@
   "imagens": [
    "img/101.jpg"
   ]
+ },
+ {
+  "id": "102-google-kaggle-abrem",
+  "tipo": "lista",
+  "titulo": "🤖 Google e Kaggle abrem curso grátis de IA",
+  "corpo": "Quem trabalha com tecnologia e quer aprender a testar agentes de inteligência artificial tem uma nova oportunidade gratuita.<br/><br/><b>1.</b> Curso intensivo de 5 dias sobre avaliação de agentes de IA.<br/><b>2.</b> Treinamento promovido pelo Google em parceria com o Kaggle.<br/><b>3.</b> Aulas previstas para acontecerem de 25 a 29 de janeiro de 2027.<br/><b>4.</b> Conteúdo voltado para criar testes rigorosos e detectar falhas em sistemas.<br/><b>5.</b> Participação em estudos de caso reais e codelabs para estruturar métricas.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse a página oficial do Google com o Kaggle para garantir sua inscrição no treinamento gratuito antes do início das aulas.</p></details><br/>Salve este post para não perder as datas ou mande para um amigo que trabalha com tecnologia.",
+  "tags": [
+   "rendaextra",
+   "inteligenciaartificial",
+   "cursosgratis",
+   "tecnologia"
+  ],
+  "arte": {
+   "titulo": "5 Dias de curso grátis de IA com Google"
+  },
+  "fonte": "Dica App do Dia",
+  "link": "https://dicaappdodia.com/?p=94892",
+  "materia": "Google e Kaggle abrem curso gratuito de avaliação de IA",
+  "imagens": [
+   "img/102.jpg"
+  ]
  }
 ]
