@@ -28,7 +28,7 @@ from pathlib import Path
 from urllib.parse import parse_qsl
 
 from fastapi import FastAPI, Request
-from fastapi.responses import HTMLResponse, JSONResponse, RedirectResponse
+from fastapi.responses import HTMLResponse, JSONResponse, RedirectResponse, Response
 
 REPO = os.environ.get("REPO", "manoelmigueis/robo-telegram")
 PASTA = Path("/tmp/robo")
@@ -297,3 +297,166 @@ async def fazer(resto: str, request: Request):
         print(f"[painel] GitHub recusou: {erro} {detalhe}")
         return JSONResponse({"erro": "A nuvem não respondeu. Tente de novo."}, status_code=502)
     return {"ok": True, "espera": rid}
+
+
+# ---------- MCP: qualquer IA (ChatGPT, Claude...) cria e posta pelo robô ----------
+# Endereço secreto: /mcp/<chave>. A chave sai do SESSAO_SEGREDO; quem está logado vê o link em /api/mcp-link.
+# Fala MCP "Streamable HTTP" sem estado: cada POST traz uma mensagem JSON-RPC e volta JSON.
+MCP_VERSOES = ("2025-06-18", "2025-03-26", "2024-11-05")
+
+
+def mcp_chave():
+    return hmac.new(os.environ["SESSAO_SEGREDO"].encode(), b"mcp", hashlib.sha256).hexdigest()[:32]
+
+
+@app.get("/api/mcp-link")
+def mcp_link(request: Request):
+    return {"ok": True, "url": f"https://{request.url.hostname}/mcp/{mcp_chave()}"}
+
+
+MCP_FERRAMENTAS = [
+    {"name": "listar_canais",
+     "description": "Lista os canais do Telegram do robô (id, @, nome, se está ativo e se é espelho de outro). "
+                    "Use os ids daqui em criar_post.",
+     "inputSchema": {"type": "object", "properties": {}},
+     "annotations": {"title": "Ver canais", "readOnlyHint": True}},
+    {"name": "ver_agendados",
+     "description": "Mostra os posts manuais agendados que ainda não saíram (id, hora, título, canais).",
+     "inputSchema": {"type": "object", "properties": {}},
+     "annotations": {"title": "Ver agendados", "readOnlyHint": True}},
+    {"name": "criar_post",
+     "description": (
+         "Cria um post nos canais do Telegram. Mostre o texto final e os canais ao usuário e só chame depois que ele "
+         "aprovar. Formatação do texto: **negrito**, __itálico__, ~~riscado~~, [texto](https://link). "
+         "Sem foto: até 4096 letras; com foto ou vídeo: até 1024. "
+         "modo 'agora' publica na hora; 'agendar' publica em 'quando'; 'fila' entra na fila automática."),
+     "inputSchema": {"type": "object", "required": ["texto", "canais", "modo"], "properties": {
+         "texto": {"type": "string", "description": "Texto do post."},
+         "canais": {"type": "array", "items": {"type": "integer"}, "minItems": 1,
+                    "description": "Ids dos canais (veja listar_canais)."},
+         "modo": {"type": "string", "enum": ["agora", "agendar", "fila"]},
+         "quando": {"type": "string", "description": "Só no modo agendar: 'AAAA-MM-DD HH:MM', horário de Manaus."},
+         "foto_url": {"type": "string", "description": "Link público https de uma foto, GIF ou vídeo MP4 (opcional)."},
+         "botao_texto": {"type": "string", "description": "Texto do botão embaixo do post (opcional)."},
+         "botao_url": {"type": "string", "description": "Link https do botão (opcional)."}}},
+     "annotations": {"title": "Criar post", "readOnlyHint": False, "destructiveHint": False, "openWorldHint": True}},
+    {"name": "cancelar_post",
+     "description": "Cancela um post agendado ou na fila, pelo id (veja ver_agendados).",
+     "inputSchema": {"type": "object", "required": ["id"], "properties": {"id": {"type": "integer"}}},
+     "annotations": {"title": "Cancelar post", "readOnlyHint": False, "destructiveHint": True}},
+    {"name": "ver_pedido",
+     "description": "Confere o resultado de um pedido que demorou (use o código que criar_post ou cancelar_post devolveu).",
+     "inputSchema": {"type": "object", "required": ["codigo"], "properties": {"codigo": {"type": "string"}}},
+     "annotations": {"title": "Ver pedido", "readOnlyHint": True}},
+]
+
+
+def mcp_resultado(rid, espera=50):
+    """Espera a nuvem (GitHub Actions) atender o pedido; devolve o texto da resposta ou None se demorar."""
+    fim = time.time() + espera
+    while True:
+        try:
+            r = json.loads(github(f"/repos/{REPO}/contents/respostas/{rid}.json?ref=painel-respostas", bruto=True))
+            j = r.get("json") or {}
+            texto = j.get("msg") or j.get("erro") or j.get("detail") or json.dumps(j, ensure_ascii=False)
+            return (r.get("status", 200) < 400), str(texto)
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                raise
+        if time.time() > fim:
+            return None
+        time.sleep(4)
+
+
+def mcp_pedir(caminho, form):
+    rid = uuid.uuid4().hex
+    grupo = "robo" if caminho.startswith(ESCREVE) else "solto"
+    ramo_por(f"pedidos/{rid}.json", json.dumps({"pedido": {"id": rid, "caminho": caminho, "form": form},
+                                                "grupo": grupo, "navegador": False}, ensure_ascii=False).encode(),
+             "painel: pedido (mcp)")
+    chamar_nuvem(rid, grupo, False)
+    r = mcp_resultado(rid)
+    if r is None:
+        return True, f"Pedido enviado, a nuvem ainda está atendendo. Confira em 1 minuto com ver_pedido, código {rid}."
+    return r
+
+
+def mcp_ferramenta(nome, a):
+    if nome == "listar_canais":
+        canais = [{k: c.get(k) for k in ("id", "chat", "nome", "ativo", "nicho", "espelho_de")}
+                  for c in painel().resumo()["canais"]]
+        return True, json.dumps(canais, ensure_ascii=False)
+    if nome == "ver_agendados":
+        itens = [{"id": p["id"], "quando": p.get("agendado_para"), "titulo": p.get("titulo"), "canais": p.get("canais")}
+                 for p in painel().resumo()["agendados"] if p.get("origem") == "manual"]
+        return True, json.dumps(itens, ensure_ascii=False) if itens else "Nenhum post manual agendado."
+    if nome == "criar_post":
+        canais = [int(c) for c in a.get("canais") or []]
+        if not str(a.get("texto", "")).strip() or not canais:
+            return False, "Faltou o texto ou os canais."
+        modo = a.get("modo") if a.get("modo") in ("agora", "agendar", "fila") else "agendar"
+        foto = str(a.get("foto_url", "")).strip()
+        if foto and not foto.startswith("https://"):
+            return False, "A foto precisa ser um link público que começa com https://"
+        return mcp_pedir("/api/posts", {
+            "texto": str(a["texto"]), "canais": ",".join(map(str, canais)), "modo": modo,
+            "quando": str(a.get("quando", "")).strip().replace(" ", "T"), "foto_url": foto,
+            "botao_texto": str(a.get("botao_texto", "")), "botao_url": str(a.get("botao_url", ""))})
+    if nome == "cancelar_post":
+        return mcp_pedir(f"/api/posts/{int(a['id'])}/cancelar", {})
+    if nome == "ver_pedido":
+        rid = str(a.get("codigo", ""))
+        if not re.fullmatch(r"[a-f0-9]{32}", rid):
+            return False, "Código inválido."
+        r = mcp_resultado(rid, espera=0)
+        return r if r is not None else (True, "Ainda não terminou. Confira de novo em 1 minuto.")
+    return False, f"Ferramenta desconhecida: {nome}"
+
+
+def mcp_responder(m):
+    metodo, mid = m.get("method"), m.get("id")
+    if mid is None:  # notificação: não tem resposta
+        return None
+    if metodo == "initialize":
+        pedida = (m.get("params") or {}).get("protocolVersion")
+        resultado = {"protocolVersion": pedida if pedida in MCP_VERSOES else MCP_VERSOES[0],
+                     "capabilities": {"tools": {}},
+                     "serverInfo": {"name": "robo-telegram", "version": "1.0"},
+                     "instructions": "Cria e agenda posts nos canais do Telegram do Manoel. Comece por listar_canais. "
+                                     "Sempre mostre o post e peça OK antes de criar_post."}
+    elif metodo == "ping":
+        resultado = {}
+    elif metodo == "tools/list":
+        resultado = {"tools": MCP_FERRAMENTAS}
+    elif metodo == "tools/call":
+        p = m.get("params") or {}
+        try:
+            ok, texto = mcp_ferramenta(p.get("name"), p.get("arguments") or {})
+        except Exception as e:
+            print(f"[mcp] erro em {p.get('name')}: {e}")
+            ok, texto = False, f"Deu erro ({type(e).__name__}). Tente de novo."
+        resultado = {"content": [{"type": "text", "text": texto}], "isError": not ok}
+    else:
+        return {"jsonrpc": "2.0", "id": mid, "error": {"code": -32601, "message": f"Método desconhecido: {metodo}"}}
+    return {"jsonrpc": "2.0", "id": mid, "result": resultado}
+
+
+@app.post("/mcp/{chave}")
+async def mcp(chave: str, request: Request):
+    if not hmac.compare_digest(chave, mcp_chave()):
+        return JSONResponse({"erro": "Endereço errado."}, status_code=404)
+    try:
+        corpo = await request.json()
+    except Exception:
+        return JSONResponse({"jsonrpc": "2.0", "id": None, "error": {"code": -32700, "message": "JSON inválido"}},
+                            status_code=400)
+    if isinstance(corpo, list):
+        respostas = [r for r in map(mcp_responder, corpo) if r]
+        return JSONResponse(respostas) if respostas else Response(status_code=202)
+    r = mcp_responder(corpo)
+    return JSONResponse(r) if r else Response(status_code=202)
+
+
+@app.get("/mcp/{chave}")
+def mcp_get(chave: str):
+    return Response(status_code=405, headers={"Allow": "POST"})

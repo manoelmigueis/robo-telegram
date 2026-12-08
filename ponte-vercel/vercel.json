@@ -1,4 +1,5 @@
 {
+  "functions": { "api/painel.py": { "maxDuration": 60 } },
   "rewrites": [
     { "source": "/", "destination": "/api/painel" },
     { "source": "/r/:r*", "destination": "/api/clique" },
@@ -23,6 +24,8 @@
     { "source": "/api/cursos/:r*", "destination": "/api/painel" },
     { "source": "/api/garimpar", "destination": "/api/painel" },
     { "source": "/api/alvos", "destination": "/api/painel" },
-    { "source": "/api/alvos/:r*", "destination": "/api/painel" }
+    { "source": "/api/alvos/:r*", "destination": "/api/painel" },
+    { "source": "/api/mcp-link", "destination": "/api/painel" },
+    { "source": "/mcp/:r*", "destination": "/api/painel" }
   ]
 }
