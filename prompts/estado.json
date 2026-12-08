@@ -780,7 +780,8 @@
     "pp:male-model-orange-blazer-sunglasses-portrait",
     "pp:3d-coffee-woman-pencil-sketch",
     "pc:cmxej9pn70005jn08cr2o72ae",
-    "pp:indian-woman-traditional-yellow-saree-portrait"
+    "pp:indian-woman-traditional-yellow-saree-portrait",
+    "pc:cmxej8hwb0001jn08rcsfct6u"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -796,7 +797,7 @@
     "inicio": "2026-12-08T11:40:26+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 3,
+    "feitos": 4,
     "meta": 12,
     "achados": 31,
     "msg": ""
