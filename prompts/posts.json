@@ -7777,5 +7777,30 @@
   "autor": "Neenatt jogi",
   "chave": "pc:cmxdblzsg000pl007p0r0n11y",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Fixation\nDate: 30/12/2026\nVenue: Mandapathil heritage Centre, Palai\nDress code: Pastels or neutral shades</pre><p>💡 Troque a data em &#x27;Date&#x27; e o local em &#x27;Venue&#x27; para os seus dados</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261207-2-crie-seu-retrato-profissional-",
+  "tipo": "prompt",
+  "titulo": "📸 Crie seu retrato profissional em P&B com seu rosto",
+  "prompt": "Use the face from the uploaded reference image and preserve the same facial features - do not alter the face. Well-groomed man seated on a wooden chair, his arms crossed casually over the back. He wears a simple black crew-neck t-shirt and square, black-framed eyeglasses. His hair is styled naturally with individual hair strands. Gazes directly at the viewer with a composed, neutral expression. His build is athletic and well-defined, and he appears to be in good physical condition. The background is a stark black, which emphasizes the subject's face and upper body. The lighting is soft and focused, creating a high-contrast black and white photograph with shadows. The composition is centered, placing the man firmly in the frame and suggesting a sense of formality and intimacy. The overall style is clean, modern, and slightly dramatic, resembling a professional portrait.\nAspect ratio 4:5",
+  "prompt_en": "Use the face from the uploaded reference image and preserve the same facial features - do not alter the face. Well-groomed man seated on a wooden chair, his arms crossed casually over the back. He wears a simple black crew-neck t-shirt and square, black-framed eyeglasses. His hair is styled naturally with individual hair strands. Gazes directly at the viewer with a composed, neutral expression. His build is athletic and well-defined, and he appears to be in good physical condition. The background is a stark black, which emphasizes the subject's face and upper body. The lighting is soft and focused, creating a high-contrast black and white photograph with shadows. The composition is centered, placing the man firmly in the frame and suggesting a sense of formality and intimacy. The overall style is clean, modern, and slightly dramatic, resembling a professional portrait.\nAspect ratio 4:5",
+  "dica": "Mande sua foto junto com o prompt e troque \"black t-shirt\" pela roupa que quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "pretoepreto",
+   "fotografia",
+   "estudio"
+  ],
+  "imagens": [
+   "img/261207-2-crie-seu-retrato-profissional-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/144d5ab3-ba20-4acf-a721-0832ad74aa20.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/crossed-arms-man-sitting-bw-portrait/",
+  "autor": "",
+  "chave": "pp:crossed-arms-man-sitting-bw-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Use the face from the uploaded reference image and preserve the same facial features - do not alter the face. Well-groomed man seated on a wooden chair, his arms crossed casually over the back. He wears a simple black crew-neck t-shirt and square, black-framed eyeglasses. His hair is styled naturally with individual hair strands. Gazes directly at the viewer with a composed, neutral expression. His build is athletic and well-defined, and he appears to be in good physical condition. The background is a stark black, which emphasizes the subject&#x27;s face and upper body. The lighting is soft and focused, creating a high-contrast black and white photograph with shadows. The composition is centered, placing the man firmly in the frame and suggesting a sense of formality and intimacy. The overall style is clean, modern, and slightly dramatic, resembling a professional portrait.\nAspect ratio 4:5</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;black t-shirt&quot; pela roupa que quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
