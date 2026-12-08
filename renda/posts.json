@@ -2937,5 +2937,26 @@
   "imagens": [
    "img/100.jpg"
   ]
+ },
+ {
+  "id": "101-ifto-abre-curso",
+  "tipo": "lista",
+  "titulo": "🤖 IFTO abre curso grátis de IA para professores",
+  "corpo": "Professores de todo o país já podem garantir uma vaga em capacitação gratuita na área de tecnologia.<br/><br/><b>1.</b> Carga horária total de 280 horas, divididas em 44 horas de aulas e 236 horas de prática orientada.<br/><b>2.</b> Formação 100% a distância pelo Instituto Federal do Tocantins (IFTO), com duração de cerca de cinco meses.<br/><b>3.</b> Aulas realizadas no ambiente Moodle, com encontros síncronos à noite e dedicação média de 15 horas semanais.<br/><b>4.</b> Conteúdo voltado ao planejamento de aulas, produção de materiais didáticos e uso ético de ferramentas gratuitas de IA.<br/><b>5.</b> Certificado de formação continuada emitido pelo IFTO para quem obtiver frequência e média exigidas.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>O prazo de inscrição vai até 14 de dezembro de 2026. Acesse o portal oficial do IFTO para conferir o edital e preencher o formulário de inscrição.</p></details><br/>Salve este post ou compartilhe com aquele colega professor que precisa aproveitar essa chance!",
+  "tags": [
+   "rendaextra",
+   "cursosgratuitos",
+   "inteligenciaartificial",
+   "educacao"
+  ],
+  "arte": {
+   "titulo": "Curso grátis de IA para professores"
+  },
+  "fonte": "PEBSP",
+  "link": "https://www.pebsp.com/instituto-federal-oferece-curso-de-inteligencia-artificial-para-professores-de-todo-o-brasil/",
+  "materia": "Instituto Federal oferece curso de Inteligência Artificial para professores de todo o Brasil",
+  "imagens": [
+   "img/101.jpg"
+  ]
  }
 ]
