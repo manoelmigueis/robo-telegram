@@ -823,7 +823,8 @@
     "pp:man-teal-leather-jacket-portrait",
     "pp:noir-suit-oil-painting-portrait",
     "pp:stylish-indian-man-with-kurta-mirror-selfie",
-    "pp:comic-style-phone-caricature-portrait"
+    "pp:comic-style-phone-caricature-portrait",
+    "pp:black-and-white-hyper-realistic-sketch-portrait-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -839,7 +840,7 @@
     "inicio": "2026-12-08T22:37:54+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 25,
     "msg": ""
