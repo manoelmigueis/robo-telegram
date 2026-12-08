@@ -782,7 +782,8 @@
     "pc:cmxej9pn70005jn08cr2o72ae",
     "pp:indian-woman-traditional-yellow-saree-portrait",
     "pc:cmxej8hwb0001jn08rcsfct6u",
-    "pp:south-indian-man-mundu-portrait"
+    "pp:south-indian-man-mundu-portrait",
+    "pc:cmxeded4q000tlh079rd1aux8"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -798,7 +799,7 @@
     "inicio": "2026-12-08T11:40:26+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 31,
     "msg": ""
