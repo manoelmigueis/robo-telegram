@@ -831,7 +831,8 @@
     "pp:moody-window-shadow-man-portrait",
     "pp:anime-girl-peeking-wall",
     "pp:vintage-record-store-portrait",
-    "pp:outdoor-nature-portrait-mens-fashion"
+    "pp:outdoor-nature-portrait-mens-fashion",
+    "pp:corporate-lifestyle-outdoor-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -847,7 +848,7 @@
     "inicio": "2026-12-08T22:37:54+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 9,
+    "feitos": 10,
     "meta": 12,
     "achados": 25,
     "msg": ""
