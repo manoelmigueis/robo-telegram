@@ -1286,5 +1286,20 @@
     "imagens": [
       "img/084.png"
     ]
+  },
+  {
+    "id": "085-art-and-stationery",
+    "tipo": "lista",
+    "titulo": "🎨 Art and stationery: material escolar e de arte em inglês",
+    "corpo": "<p>Precisa comprar material de desenho ou itens de papelaria fora do Brasil? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Pencil</td><td>Lápis</td></tr><tr><td>Eraser</td><td>Borracha</td></tr><tr><td>Scissors</td><td>Tesoura</td></tr><tr><td>Glue</td><td>Cola</td></tr><tr><td>Ruler</td><td>Régua</td></tr><tr><td>Crayons</td><td>Giz de cera</td></tr><tr><td>Paintbrush</td><td>Pincel</td></tr><tr><td>Markers</td><td>Canetinhas</td></tr></table><details><summary>👀 Como pedir uma borracha emprestada?</summary><p>Para pedir material emprestado a alguém, os americanos dizem <b>Can I use your eraser?</b> de forma bem natural.</p></details><p>🔁 Mande para aquele amigo que adora papelaria.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "papelaria"
+    ],
+    "imagens": [
+      "img/085.png"
+    ]
   }
 ]
