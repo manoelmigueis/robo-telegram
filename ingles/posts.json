@@ -1331,5 +1331,20 @@
     "imagens": [
       "img/087.png"
     ]
+  },
+  {
+    "id": "088-house-cleaning-produtos",
+    "tipo": "lista",
+    "titulo": "🧹 House cleaning: produtos e limpeza da casa em inglês",
+    "corpo": "<p>Precisa falar sobre limpeza ou comprar produtos para a casa fora do Brasil? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Broom</td><td>Vassoura</td></tr><tr><td>Mop</td><td>Esfregão</td></tr><tr><td>Bucket</td><td>Balde</td></tr><tr><td>Vacuum cleaner</td><td>Aspirador de pó</td></tr><tr><td>Duster</td><td>Espanador</td></tr><tr><td>Sponge</td><td>Esponja</td></tr><tr><td>Trash can</td><td>Lixeira</td></tr><tr><td>Detergent</td><td>Detergente</td></tr></table><details><summary>👀 Como pedir para alguém limpar algo?</summary><p>Para pedir a alguém para varrer a casa, os americanos dizem <b>Can you sweep the floor?</b> de forma bem natural.</p></details><p>🔁 Mande para aquele amigo que gosta de manter a casa sempre limpa.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "limpeza"
+    ],
+    "imagens": [
+      "img/088.png"
+    ]
   }
 ]
