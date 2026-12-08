@@ -767,7 +767,8 @@
     "pp:bw-cinematic-reflective-sunglasses-portrait",
     "pp:fisheye-top-down-portrait",
     "pp:3d-animated-family-heart-frame",
-    "pp:red-jacket-streetwear-urban-portrait"
+    "pp:red-jacket-streetwear-urban-portrait",
+    "pp:rugged-man-pencil-sketch-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -783,7 +784,7 @@
     "inicio": "2026-12-08T00:46:43+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 29,
     "msg": ""
