@@ -260,7 +260,7 @@ def mensagem_rica(p, legenda=None):
     if capa:
         tipo, valor = tipo_midia(capa)
         tag = "video" if tipo in ("video", "gif") else "img"
-        if valor.startswith("uploads/") and (PASTA / valor).exists():
+        if valor.startswith("uploads/") and garantir_upload(valor).exists():
             ref = "video" if tag == "video" else "photo"
             rica["media"] = [{"id": "capa", "media": {"type": ref, "media": "attach://capa"}}]
             arquivos = {"capa": open(PASTA / valor, "rb")}
@@ -281,6 +281,26 @@ TELEGRAPH = {"h1": "h3", "h2": "h3", "h3": "h3", "h4": "h4", "h5": "h4", "h6": "
              "video": "video", "footer": "p", "tr": "p", "caption": "p", "summary": "b", "details": "p",
              "tg-math": "code", "tg-math-block": "pre", "tg-button-row": "p", "tg-collage": "figure", "tg-slideshow": "figure"}
 VAZIAS = {"br", "hr", "img", "input", "video", "audio", "tg-map", "tg-document"}
+
+
+def garantir_upload(valor):
+    """Arquivo de uploads/ que ainda não chegou nesta cópia (o robô baixou o código antes do painel subir a mídia):
+    busca no GitHub e guarda. Devolve o caminho local."""
+    local = PASTA / valor
+    if local.exists() or not valor.startswith("uploads/"):
+        return local
+    for tentativa in range(3):
+        try:
+            r = requests.get(REPO_RAW + valor, timeout=60)
+            if r.ok and r.content:
+                local.parent.mkdir(parents=True, exist_ok=True)
+                local.write_bytes(r.content)
+                print(f"[mídia] {valor} baixada do GitHub")
+                return local
+        except requests.RequestException as e:
+            print(f"[mídia] {e}")
+        time.sleep(3 * (tentativa + 1))
+    return local
 
 
 def _url_publica(src):
@@ -435,7 +455,7 @@ def enviar(chat, p, teclado=None):
             if tipo == "video":
                 extra["supports_streaming"] = True
             if valor.startswith("uploads/"):
-                with open(PASTA / valor, "rb") as f:
+                with open(garantir_upload(valor), "rb") as f:
                     r = tg(metodo, arquivos={campo: f}, chat_id=chat, caption=p["legenda"], **extra)
             else:
                 r = tg(metodo, chat_id=chat, caption=p["legenda"], **{campo: valor}, **extra)
