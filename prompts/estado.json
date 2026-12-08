@@ -795,7 +795,8 @@
     "pp:cinematic-male-portrait-with-rose",
     "pp:warm-lighting-studio-portrait",
     "pp:bw-noir-portrait-crows",
-    "pp:fashion-in-lemon-green-studio"
+    "pp:fashion-in-lemon-green-studio",
+    "pp:geometric-3d-vector-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -811,7 +812,7 @@
     "inicio": "2026-12-08T12:00:47+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 26,
     "msg": ""

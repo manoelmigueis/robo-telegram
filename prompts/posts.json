@@ -8429,5 +8429,30 @@
   "autor": "",
   "chave": "pp:fashion-in-lemon-green-studio",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a high-end, minimalist fashion editorial studio portrait. Use the uploaded image strictly as a reference for the subject&#x27;s face and identity, preserving their exact facial structure, proportions, skin tone, and natural features with no alterations.\nSubject: Well groomed stylish man.\nPose: The subject is seated on a clean white cube in a relaxed yet structured posture. The left foot is placed slightly forward toward the camera, while the right foot is pulled slightly back, creating natural depth and asymmetry. The legs are comfortably apart, with the hands resting loosely between the knees. The expression is confident and energetic, with direct eye contact and no smile.\nOutfit: An oversized, crisp white sweatshirt paired with oversized lemon-green cargo-style combat trousers featuring visible utility pockets and elasticated cuffs. Styled with white ribbed crew socks and muted lemon-green sneakers that complement the overall palette.\nComposition: Full-body vertical portrait in a 3:4 aspect ratio, centered with balanced negative space on both sides. The subject occupies approximately 65–70% of the frame height, with no cropping at the head or feet.\nBackground: A seamless, muted lemon-green studio infinity cove, where the floor blends smoothly into the wall with no visible edges, seams, or color inconsistencies.\nLighting: Soft, diffused studio lighting with a frontal key light and subtle fill, producing even skin tones, gentle shadows, and a clean editorial look without harsh contrast.\nCamera: Eye-level angle, 50mm lens, sharp focus on the subject with a slight background falloff. Ultra-realistic detail with natural skin texture (no smoothing or plastic appearance), 8K resolution, professional fashion editorial photography.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;lemon-green&quot; pela cor que quiser da calça em &quot;lemon-green cargo-style&quot;</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261208-5-crie-sua-caricatura-3d-com-olh",
+  "tipo": "prompt",
+  "titulo": "🎨 Crie sua caricatura 3D com olhos grandes e fundo vermelho",
+  "prompt": "Stylized digital illustration blending vector and 3D effects. High geometric definition, sharp-contoured 3D graphic style. Close-up portrait of the subject, low-angle shot, subject looking diagonally upwards, with exaggeratedly large and comedic eyes; thick natural color arched eyebrows, a highly recognizable big nose, an elongated neck, and wearing a black T-shirt.\nImage characteristics: crisp angular planes, smooth gradients, intricate shadows, geometric natural color hair, strong light and shadow contrast. The subject is placed alone on a pure, vibrant deep-red solid color studio background, with a resolution of 300 dpi, and a minimalist, elegant graphic design aesthetic.",
+  "prompt_en": "Stylized digital illustration blending vector and 3D effects. High geometric definition, sharp-contoured 3D graphic style. Close-up portrait of the subject, low-angle shot, subject looking diagonally upwards, with exaggeratedly large and comedic eyes; thick natural color arched eyebrows, a highly recognizable big nose, an elongated neck, and wearing a black T-shirt.\nImage characteristics: crisp angular planes, smooth gradients, intricate shadows, geometric natural color hair, strong light and shadow contrast. The subject is placed alone on a pure, vibrant deep-red solid color studio background, with a resolution of 300 dpi, and a minimalist, elegant graphic design aesthetic.",
+  "dica": "Troque \"black T-shirt\" pela roupa que quiser e \"deep-red\" pela cor de fundo desejada.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "caricatura",
+   "3d",
+   "ilustracao",
+   "retrato"
+  ],
+  "imagens": [
+   "img/261208-5-crie-sua-caricatura-3d-com-olh.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/b0408ce2-23e8-4165-897d-25f3229f57f1.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/geometric-3d-vector-portrait/",
+  "autor": "",
+  "chave": "pp:geometric-3d-vector-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Stylized digital illustration blending vector and 3D effects. High geometric definition, sharp-contoured 3D graphic style. Close-up portrait of the subject, low-angle shot, subject looking diagonally upwards, with exaggeratedly large and comedic eyes; thick natural color arched eyebrows, a highly recognizable big nose, an elongated neck, and wearing a black T-shirt.\nImage characteristics: crisp angular planes, smooth gradients, intricate shadows, geometric natural color hair, strong light and shadow contrast. The subject is placed alone on a pure, vibrant deep-red solid color studio background, with a resolution of 300 dpi, and a minimalist, elegant graphic design aesthetic.</pre><p>💡 Troque &quot;black T-shirt&quot; pela roupa que quiser e &quot;deep-red&quot; pela cor de fundo desejada.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
