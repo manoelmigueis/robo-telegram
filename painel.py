@@ -708,11 +708,10 @@ async def mudar_canal(cid: int, request: Request):
                 erro("Um canal não pode ser espelho dele mesmo.")
             if not pai:
                 erro("Não achei o canal principal escolhido.")
-            if pai.get("espelho_de"):
+            if pai.get("espelho_de") and pai["espelho_de"] != cid:
                 erro(f"{pai['nome'] or pai['chat']} já é espelho de outro canal. Escolha o canal principal.")
-            if banco.sql("SELECT 1 FROM canais WHERE espelho_de=? AND ativo=1", (cid,), um=True):
-                erro("Este canal já tem espelhos ligados nele. Tire os espelhos dele antes.")
         dados["espelho_de"] = pai_id
+
     novo_chat = str(dados.pop("chat", "") or "").strip()
     msg = "Canal atualizado."
     if novo_chat:
@@ -722,6 +721,9 @@ async def mudar_canal(cid: int, request: Request):
         proprios = {x.lower().lstrip("@") for x in [c.get("chat") or "", *(c.get("antigos") or "").split(",")] if x}
         if dados["assinatura"].lower().lstrip("@") in proprios:
             dados["assinatura"] = ""
+    if dados.get("espelho_de"):  # o escolhido vira o principal; quem copiava este passa a copiar ele
+        banco.sql("UPDATE canais SET espelho_de=NULL WHERE id=?", (dados["espelho_de"],))
+        banco.sql("UPDATE canais SET espelho_de=? WHERE espelho_de=? AND id<>?", (dados["espelho_de"], cid, dados["espelho_de"]))
     banco.mudar_canal(cid, **{k: v for k, v in dados.items() if k != "remover"})
     if dados.get("remover"):
         banco.sql("UPDATE canais SET ativo=0 WHERE id=?", (cid,))

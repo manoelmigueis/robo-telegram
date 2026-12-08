@@ -1640,11 +1640,21 @@ const TIPOS_IA = { ingles: [["lista", "Lista de frases"], ["aula", "Mini-aula"],
 const tipoIA = { ingles: "lista", renda: "lista" };
 function canalPorId(id) { return ((dados && dados.canais) || []).find(x => x.id === id); }
 function opcoesEspelho(c) {
-  const temEspelhos = ((dados && dados.canais) || []).some(x => x.espelho_de === c.id);
-  const pais = ((dados && dados.canais) || []).filter(x => x.id !== c.id && !x.espelho_de)
+  // pode copiar um canal principal ou um espelho deste canal (aí os dois trocam de lugar)
+  const pais = ((dados && dados.canais) || []).filter(x => x.id !== c.id && (!x.espelho_de || x.espelho_de === c.id))
     .sort((x, y) => (x.nome || "").localeCompare(y.nome || "", "pt-BR"));
-  return `<option value="">Nenhum (canal normal)</option>` + (temEspelhos ? "" : pais.map(p =>
-    `<option value="${p.id}" ${p.id === c.espelho_de ? "selected" : ""}>${esc(p.nome || p.chat)} (${esc(p.chat)})</option>`).join(""));
+  return `<option value="">Ninguém: é um canal principal e posta sozinho</option>` + pais.map(p =>
+    `<option value="${p.id}" ${p.id === c.espelho_de ? "selected" : ""}>${esc(p.chat)} · ${esc(p.nome || "")}</option>`).join("");
+}
+// explica, em palavras, o que a escolha do espelho faz com este canal
+function dicaEspelho(sel) {
+  const card = sel.closest("[data-canal]"), c = canalPorId(+card.dataset.canal), pai = canalPorId(+sel.value);
+  const copias = ((dados && dados.canais) || []).filter(x => x.espelho_de === c.id && x.ativo !== 0);
+  const el = card.querySelector(".dica-espelho");
+  el.innerHTML = pai
+    ? `🪞 Tudo que sair em <b>${esc(pai.chat)}</b> vai sair também em <b>${esc(c.chat)}</b>, só trocando o @. <b>${esc(c.chat)}</b> deixa de postar sozinho.`
+    : copias.length ? `⭐ Canal principal. ${copias.map(x => `<b>${esc(x.chat)}</b>`).join(", ")} ${copias.length > 1 ? "repetem" : "repete"} tudo que sai aqui.`
+    : "⭐ Canal principal: posta sozinho. Para outro canal repetir este, abra o outro canal e escolha este aqui.";
 }
 function formCanal(c) {
     const rec = (c.recebe || "").split(",");
@@ -1658,9 +1668,10 @@ function formCanal(c) {
       <div class="cab"><div class="av">${esc(c.nome.trim().charAt(0).toUpperCase())}</div><div style="min-width:150px;flex:1"><b>${esc(c.nome)}</b><small>${esc(c.chat)}</small></div>${selo}</div>
       <div class="linha">
         <div><label class="rot">@ do canal</label><input name="chat" value="${esc(c.chat)}" placeholder="@seucanal"></div>
-        <div><label class="rot">Espelho de</label><select name="espelho_de">${opcoesEspelho(c)}</select></div>
+        <div><label class="rot">Este canal copia os posts de</label><select name="espelho_de" onchange="dicaEspelho(this)">${opcoesEspelho(c)}</select></div>
       </div>
-      <p class="dica" style="margin-top:4px">Trocou o @ no Telegram? Mude aqui e salve: o canal segue postando igual. Espelho repete tudo que sai no canal escolhido, só trocando o @.</p>
+      <p class="dica dica-espelho" style="margin-top:4px"></p>
+      <p class="dica" style="margin-top:4px">Trocou o @ no Telegram? Mude aqui e salve: o canal segue postando igual.</p>
       <div class="linha">
         <div><label class="rot">Nicho</label><input name="nicho" list="lista_nichos" value="${esc(c.nicho)}" placeholder="ex.: livros, tecnologia"></div>
         <div><label class="rot">@ na assinatura</label><input name="assinatura" value="${esc(c.assinatura)}" placeholder="${esc(c.chat.startsWith("@") ? c.chat : "@seucanal")}"></div>
@@ -1875,6 +1886,7 @@ function mostrarCanal() {
   } else {
     const b = dados.canais.find(x => "b:" + x.id === canalAtual);
     $("canal_corpo").innerHTML = paginaCanal(b, c);
+    $("canal_corpo").querySelectorAll("select[name=espelho_de]").forEach(dicaEspelho);
   }
 }
 // posts de um canal: os marcados para ele, e os da fila geral se ele recebe livros/ofertas sozinho
@@ -2172,6 +2184,8 @@ async function salvarCanal(id) {
   const box = document.querySelector(`[data-canal="${id}"]`), v = (n) => box.querySelector(`[name=${n}]`);
   const recebe = ["livro", "oferta"].filter(t => v(t).checked).join(",");
   if (v("auto").checked && !recebe) { toast("Marque Livros ou Ofertas, ou desligue o “Receber da fila sozinho”."); return; }
+  const c = canalPorId(id), pai = canalPorId(+v("espelho_de").value);
+  if (pai && pai.id !== c.espelho_de && !confirm(`${c.chat} vai parar de postar sozinho e só repetir o que sair em ${pai.chat}. Confirma?`)) return;
   try { await api(`/api/canais/${id}`, { chat: v("chat").value.trim(), espelho_de: v("espelho_de").value, nicho: v("nicho").value.trim(), assinatura: v("assinatura").value, tags: v("tags").value.trim(), cor_botao: v("cor_botao").value, auto: v("auto").checked && !!recebe, recebe, horarios: v("horarios").value }); } catch (e) {}
   document.activeElement && document.activeElement.blur(); carregar();
 }
