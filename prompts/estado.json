@@ -792,7 +792,8 @@
     "pp:traditional-girl-colored-pencil-drawing",
     "pp:men-in-yellow-background",
     "pp:high-class-lifestyle-portrait-prompt",
-    "pp:cinematic-male-portrait-with-rose"
+    "pp:cinematic-male-portrait-with-rose",
+    "pp:warm-lighting-studio-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -808,7 +809,7 @@
     "inicio": "2026-12-08T12:00:47+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 26,
     "msg": ""
