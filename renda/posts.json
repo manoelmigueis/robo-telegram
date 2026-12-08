@@ -2916,5 +2916,26 @@
   "imagens": [
    "img/099.jpg"
   ]
+ },
+ {
+  "id": "100-usp-abre-curso",
+  "tipo": "lista",
+  "titulo": "📈 USP abre curso grátis de inteligência financeira com dados",
+  "corpo": "Quer melhorar suas decisões no trabalho ou nos negócios? A USP está com inscrições abertas para um curso online e gratuito.<br/><br/><b>1.</b> Tema focado em transformar dados e indicadores em decisões de resultado.<br/><b>2.</b> Aulas ministradas ao vivo pelo professor doutor Rafael Confetti Gatsios.<br/><b>3.</b> Transmissão agendada para o dia 16 de fevereiro de 2027, das 19h às 22h.<br/><b>4.</b> Certificado gratuito oferecido para os alunos aprovados no final.<br/><b>5.</b> Inscrições abertas para pessoas interessadas de todo o Brasil.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse o site oficial mbauspesalq.com/minicursos para garantir sua vaga e estudar com um professor da USP sem pagar nada.</p></details><br/>Salve este post ou mande para quem quer aprender a lidar melhor com o dinheiro e os negócios!",
+  "tags": [
+   "cursos",
+   "capacitacao",
+   "usp",
+   "rendaextra"
+  ],
+  "arte": {
+   "titulo": "USP: Curso grátis de finanças com dados"
+  },
+  "fonte": "InfoEducação",
+  "link": "https://infoeducacao.com.br/usp-afertara-curso-online-gratuito-sobre-inteligencia-financeira-em-2027-inscricoes-abertas/",
+  "materia": "USP afertará curso online gratuito sobre Inteligência Financeira em 2027; inscrições abertas",
+  "imagens": [
+   "img/100.jpg"
+  ]
  }
 ]
