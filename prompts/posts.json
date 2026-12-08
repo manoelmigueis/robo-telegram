@@ -7752,5 +7752,30 @@
   "autor": "",
   "chave": "pp:low-angle-cinematic-suit-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>High-quality semi-realistic digital portrait of a uploaded man, preserving the exact facial structure and age from the reference image. Calm, confident expression with natural masculinity. Wearing round, dark-tinted sunglasses with subtle reflections, a tailored black suit, a crisp white shirt, and a black tie. One hand in his pocket, the other adjusting his sunglasses. Ultra low-angle cinematic shot (35mm), dramatic high-contrast rim lighting, noir mood, clean minimal dark black background. Sleek movie-poster aesthetic, ultra-sharp detail, professional color grading, premium finish. Aspect ratio 4:5. Negative: cartoon, anime, flat style, blur, soft lighting, plastic skin, over-smoothing. Replicate the face exactly, pixel-perfect 1:1.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;black suit&quot; por outra cor de terno se quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261207-1-crie-um-convite-elegante-para-",
+  "tipo": "prompt",
+  "titulo": "📸 Crie um convite elegante para casamento e eventos",
+  "prompt": "Fixation\nDate: 30/12/2026\nVenue: Mandapathil heritage Centre, Palai\nDress code: Pastels or neutral shades",
+  "prompt_en": "Fixation\nDate: 30/12/2026\nVenue: Mandapathil heritage Centre, Palai\nDress code: Pastels or neutral shades",
+  "dica": "Troque a data em 'Date' e o local em 'Venue' para os seus dados",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "convite",
+   "casamento",
+   "elegante",
+   "festa"
+  ],
+  "imagens": [
+   "img/261207-1-crie-um-convite-elegante-para-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1796650983749-kr9yn0.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxdblzsg000pl007p0r0n11y_wedding-fixation",
+  "autor": "Neenatt jogi",
+  "chave": "pc:cmxdblzsg000pl007p0r0n11y",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Fixation\nDate: 30/12/2026\nVenue: Mandapathil heritage Centre, Palai\nDress code: Pastels or neutral shades</pre><p>💡 Troque a data em &#x27;Date&#x27; e o local em &#x27;Venue&#x27; para os seus dados</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
