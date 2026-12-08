@@ -86,7 +86,8 @@
     "090-sebrae-mostra-caminhos",
     "091-dicas-sebrae-para",
     "092-mec-lanca-curso",
-    "093-caminhos-sebrae-para"
+    "093-caminhos-sebrae-para",
+    "094-senar-abre-cursos"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -161,8 +162,8 @@
     "if goiano abre 45 vagas gratuitas de especialização em inteligência artificial 1",
     "stefanini abre vaga home office para assistente de marketing com benefícios veja"
   ],
-  "contador": 87,
-  "ultimo": "2026-12-07T23:00:49+00:00",
+  "contador": 88,
+  "ultimo": "2026-12-08T12:00:58+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -253,7 +254,8 @@
     "090-sebrae-mostra-caminhos": "2026-12-06T23:00:53+00:00",
     "091-dicas-sebrae-para": "2026-12-07T12:00:57+00:00",
     "092-mec-lanca-curso": "2026-12-07T16:00:46+00:00",
-    "093-caminhos-sebrae-para": "2026-12-07T23:00:49+00:00"
+    "093-caminhos-sebrae-para": "2026-12-07T23:00:49+00:00",
+    "094-senar-abre-cursos": "2026-12-08T12:00:58+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -492,6 +494,9 @@
     ],
     "093-caminhos-sebrae-para": [
       9112
+    ],
+    "094-senar-abre-cursos": [
+      9115
     ]
   },
   "reais": [
