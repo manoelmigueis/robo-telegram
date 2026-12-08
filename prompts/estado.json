@@ -794,7 +794,8 @@
     "pp:high-class-lifestyle-portrait-prompt",
     "pp:cinematic-male-portrait-with-rose",
     "pp:warm-lighting-studio-portrait",
-    "pp:bw-noir-portrait-crows"
+    "pp:bw-noir-portrait-crows",
+    "pp:fashion-in-lemon-green-studio"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -810,7 +811,7 @@
     "inicio": "2026-12-08T12:00:47+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 3,
+    "feitos": 4,
     "meta": 12,
     "achados": 26,
     "msg": ""
