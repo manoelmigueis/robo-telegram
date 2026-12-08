@@ -328,7 +328,7 @@ MCP_FERRAMENTAS = [
      "description": (
          "Cria um post nos canais do Telegram. Mostre o texto final e os canais ao usuário e só chame depois que ele "
          "aprovar. Formatação do texto: **negrito**, __itálico__, ~~riscado~~, [texto](https://link). "
-         "Sem foto: até 4096 letras; com foto ou vídeo: até 1024. "
+         "Sem foto: até 4096 letras; com foto ou vídeo: até 1024. Imagem gerada ou anexada na conversa vai no campo foto. "
          "modo 'agora' publica na hora; 'agendar' publica em 'quando'; 'fila' entra na fila automática."),
      "inputSchema": {"type": "object", "required": ["texto", "canais", "modo"], "properties": {
          "texto": {"type": "string", "description": "Texto do post."},
@@ -336,10 +336,14 @@ MCP_FERRAMENTAS = [
                     "description": "Ids dos canais (veja listar_canais)."},
          "modo": {"type": "string", "enum": ["agora", "agendar", "fila"]},
          "quando": {"type": "string", "description": "Só no modo agendar: 'AAAA-MM-DD HH:MM', horário de Manaus."},
-         "foto_url": {"type": "string", "description": "Link público https de uma foto, GIF ou vídeo MP4 (opcional)."},
+         "foto": {"type": "object", "description": "Imagem ou vídeo anexado ou gerado na conversa (opcional).",
+                  "properties": {"download_url": {"type": "string"}, "file_id": {"type": "string"}}},
+         "foto_url": {"type": "string", "description": "Link https de uma foto, GIF ou vídeo MP4 (opcional)."},
+         "foto_base64": {"type": "string", "description": "Foto em base64, só para imagens pequenas (opcional)."},
          "botao_texto": {"type": "string", "description": "Texto do botão embaixo do post (opcional)."},
          "botao_url": {"type": "string", "description": "Link https do botão (opcional)."}}},
-     "annotations": {"title": "Criar post", "readOnlyHint": False, "destructiveHint": False, "openWorldHint": True}},
+     "annotations": {"title": "Criar post", "readOnlyHint": False, "destructiveHint": False, "openWorldHint": True},
+     "_meta": {"openai/fileParams": ["foto"]}},
     {"name": "cancelar_post",
      "description": "Cancela um post agendado ou na fila, pelo id (veja ver_agendados).",
      "inputSchema": {"type": "object", "required": ["id"], "properties": {"id": {"type": "integer"}}},
@@ -349,6 +353,49 @@ MCP_FERRAMENTAS = [
      "inputSchema": {"type": "object", "required": ["codigo"], "properties": {"codigo": {"type": "string"}}},
      "annotations": {"title": "Ver pedido", "readOnlyHint": True}},
 ]
+
+
+MCP_TIPOS = ((b"\x89PNG", ".png"), (b"\xff\xd8\xff", ".jpg"), (b"GIF8", ".gif"))
+
+
+def mcp_tipo(dados):
+    for inicio, ext in MCP_TIPOS:
+        if dados.startswith(inicio):
+            return ext
+    if dados[:4] == b"RIFF" and dados[8:12] == b"WEBP":
+        return ".webp"
+    if dados[4:8] == b"ftyp":
+        return ".mp4"
+    raise ValueError("O arquivo não é foto (PNG, JPG, WEBP), GIF nem vídeo MP4.")
+
+
+def mcp_guardar_midia(a):
+    """Foto anexada/gerada na conversa, link ou base64 -> cópia em uploads/ no GitHub (vale até a hora do post)."""
+    arquivo = a.get("foto") if isinstance(a.get("foto"), dict) else {}
+    link = str(arquivo.get("download_url") or a.get("foto_url") or "").strip()
+    b64 = str(a.get("foto_base64") or "").strip()
+    if not link and not b64:
+        return ""
+    if link:
+        if not link.startswith("https://"):
+            raise ValueError("O link da foto precisa começar com https://")
+        try:
+            with urllib.request.urlopen(urllib.request.Request(link, headers={"User-Agent": "Mozilla/5.0"}),
+                                        timeout=25) as r:
+                dados = r.read(20 * 1024 * 1024 + 1)
+        except Exception as e:
+            raise ValueError(f"Não consegui baixar a foto ({type(e).__name__}).")
+    else:
+        try:
+            dados = base64.b64decode(b64.split(",", 1)[-1], validate=False)
+        except Exception:
+            raise ValueError("A foto em base64 veio quebrada.")
+    if len(dados) > 20 * 1024 * 1024:
+        raise ValueError("Arquivo grande demais (máximo 20 MB).")
+    caminho = f"uploads/{uuid.uuid4().hex}{mcp_tipo(dados)}"
+    github(f"/repos/{REPO}/contents/{caminho}", "PUT", {
+        "message": "mcp: mídia de post", "content": base64.b64encode(dados).decode(), "branch": "main"})
+    return caminho
 
 
 def mcp_resultado(rid, espera=50):
@@ -395,9 +442,10 @@ def mcp_ferramenta(nome, a):
         if not str(a.get("texto", "")).strip() or not canais:
             return False, "Faltou o texto ou os canais."
         modo = a.get("modo") if a.get("modo") in ("agora", "agendar", "fila") else "agendar"
-        foto = str(a.get("foto_url", "")).strip()
-        if foto and not foto.startswith("https://"):
-            return False, "A foto precisa ser um link público que começa com https://"
+        try:
+            foto = mcp_guardar_midia(a)
+        except ValueError as x:
+            return False, str(x)
         return mcp_pedir("/api/posts", {
             "texto": str(a["texto"]), "canais": ",".join(map(str, canais)), "modo": modo,
             "quando": str(a.get("quando", "")).strip().replace(" ", "T"), "foto_url": foto,
