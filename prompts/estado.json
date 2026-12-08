@@ -764,7 +764,8 @@
     "pp:mafia-boss-style-mens-fashion-portrait",
     "pp:mens-grey-suit-fashion-portrait",
     "pp:pale-green-floral-saree-oxidized-jewelry",
-    "pp:bw-cinematic-reflective-sunglasses-portrait"
+    "pp:bw-cinematic-reflective-sunglasses-portrait",
+    "pp:fisheye-top-down-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -780,7 +781,7 @@
     "inicio": "2026-12-08T00:46:43+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 8,
+    "feitos": 9,
     "meta": 12,
     "achados": 29,
     "msg": ""
