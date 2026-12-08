@@ -8779,5 +8779,30 @@
   "autor": "",
   "chave": "pp:moody-window-shadow-man-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>POSE &amp; BODY POSITION: The man stands with his back slightly angled toward the window, while his chest and upper torso are turned slightly toward the left side of the image. His shoulders are naturally positioned at an angle, not facing the camera directly. His body remains oriented away from the window, but he turns his head toward the right, looking outside through the window in a calm, serious, contemplative manner. Both hands are gently clasped together in front of his lower abdomen, positioned slightly toward the left side of the frame.\n\nBACKGROUND &amp; LIGHTING: A muted charcoal-grey, dark slate-blue wall behind him, subtly visible rather than completely black. The room has a dim, cool-toned atmosphere no lighting fall on walls. a black-framed jali-style lattice window with a dense grid of small square frosted-glass openings, casting hard, sharp-edged diagonal light-and-shadow stripes. Hard directional daylight enters through the small grid window on the right, creating sharp geometric strips of light and shadow across his face, neck, shoulder, chest, and textured black clothing. The light strongly illuminates parts of his face while leaving the opposite side in soft, deep shadow. The person is the clear main focus, tack sharp from face to cloth, with the window falling away into only a mild, natural blur. Cinematic, moderate depth of field (subject sharp, background softly blurred, not extreme). ar 4:5</pre><p>💡 Troque a cor da roupa em &quot;textured black clothing&quot; para mudar o visual.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261208-7-crie-sua-arte-estilo-anime-com",
+  "tipo": "prompt",
+  "titulo": "🎞️ Crie sua arte estilo anime com luz dramática",
+  "prompt": "A cinematic anime-style digital artwork of a uploaded young woman peeking from behind a black wall, only half of her face and body visible. She has long hair with warm golden rim lighting, big expressive eyes, soft blush on cheeks, and a cute expression. Her hands gently hold the edge of the wall. Deep black background, dramatic studio lighting, high contrast, ultra detailed hair strands, smooth skin, fantasy poster composition, dark aesthetic, realistic anime render, 4K quality.",
+  "prompt_en": "A cinematic anime-style digital artwork of a uploaded young woman peeking from behind a black wall, only half of her face and body visible. She has long hair with warm golden rim lighting, big expressive eyes, soft blush on cheeks, and a cute expression. Her hands gently hold the edge of the wall. Deep black background, dramatic studio lighting, high contrast, ultra detailed hair strands, smooth skin, fantasy poster composition, dark aesthetic, realistic anime render, 4K quality.",
+  "dica": "Troque \"black wall\" pela cor ou objeto que quiser no fundo.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "anime",
+   "cinema",
+   "avatar",
+   "ilustracao"
+  ],
+  "imagens": [
+   "img/261208-7-crie-sua-arte-estilo-anime-com.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/d0d8ff07-0c3b-40e1-958e-0b1a7abe54e1.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/anime-girl-peeking-wall/",
+  "autor": "",
+  "chave": "pp:anime-girl-peeking-wall",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A cinematic anime-style digital artwork of a uploaded young woman peeking from behind a black wall, only half of her face and body visible. She has long hair with warm golden rim lighting, big expressive eyes, soft blush on cheeks, and a cute expression. Her hands gently hold the edge of the wall. Deep black background, dramatic studio lighting, high contrast, ultra detailed hair strands, smooth skin, fantasy poster composition, dark aesthetic, realistic anime render, 4K quality.</pre><p>💡 Troque &quot;black wall&quot; pela cor ou objeto que quiser no fundo.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
