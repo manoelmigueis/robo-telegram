@@ -79,10 +79,11 @@
     "077-haircut-vocabulario-salao",
     "078-mini-aula-hear",
     "079-the-bathroom-vocabulario",
-    "080-bank-and-money"
+    "080-bank-and-money",
+    "081-pet-shop-animais"
   ],
-  "contador": 80,
-  "ultimo": "2026-12-08T13:00:46+00:00",
+  "contador": 81,
+  "ultimo": "2026-12-08T17:36:51+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -166,7 +167,8 @@
     "077-haircut-vocabulario-salao": "2026-12-07T13:01:24+00:00",
     "078-mini-aula-hear": "2026-12-07T17:02:50+00:00",
     "079-the-bathroom-vocabulario": "2026-12-07T23:00:56+00:00",
-    "080-bank-and-money": "2026-12-08T13:00:46+00:00"
+    "080-bank-and-money": "2026-12-08T13:00:46+00:00",
+    "081-pet-shop-animais": "2026-12-08T17:36:51+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -402,6 +404,9 @@
     ],
     "080-bank-and-money": [
       8633
+    ],
+    "081-pet-shop-animais": [
+      8638
     ]
   }
 }
