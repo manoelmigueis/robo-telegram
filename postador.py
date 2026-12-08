@@ -666,6 +666,18 @@ def proxima_hora():
     return next((h for h in todos if h > hora), todos[0] if todos else "")
 
 
+# painel da nuvem: quem quiser acompanhar a postagem canal por canal põe uma função aqui
+progresso = None
+
+
+def _progresso(total, feitos):
+    if progresso:
+        try:
+            progresso({"total": total, "canais": feitos})
+        except Exception as x:
+            print(f"[progresso] {x}")
+
+
 def publicar(pid, conferir=True, so_canais=None, so_gratis=False, forcar=False):
     """Publica o post nos canais dele (ou só em so_canais). Devolve quantos receberam.
     so_gratis: livro que saiu do grátis volta para o fim da fila em vez de ser postado.
@@ -723,7 +735,8 @@ def publicar(pid, conferir=True, so_canais=None, so_gratis=False, forcar=False):
             return 0
         expira_em = saida
     fixa = bool((p.get("dados") or {}).get("fixar"))
-    enviados, erros = 0, []
+    enviados, erros, feitos = 0, [], []
+    _progresso(len(alvos), feitos)
     criar_convites(p)
     textos = {c["id"]: metricas.links_rastreados(p, c, legenda_do_canal(p, c), p["botoes"]) for c in alvos}
 
@@ -751,6 +764,13 @@ def publicar(pid, conferir=True, so_canais=None, so_gratis=False, forcar=False):
             banco.sql("UPDATE envios SET fixado=1 WHERE id=?", (eid,))
         if aviso:
             erros.append(aviso)
+        feitos.append({"nome": canal["nome"], "ok": True, "aviso": aviso})
+        _progresso(len(alvos), feitos)
+
+    def _falhou(canal, e):
+        erros.append(f"{canal['nome']}: {e}")
+        feitos.append({"nome": canal["nome"], "ok": False, "erro": str(e)[:200]})
+        _progresso(len(alvos), feitos)
 
     resto = list(alvos)
     while resto and p.get("foto") and str(p["foto"]).startswith("uploads/"):
@@ -762,7 +782,7 @@ def publicar(pid, conferir=True, so_canais=None, so_gratis=False, forcar=False):
                 p["foto"] = res[1]
                 banco.mudar_post(pid, foto=res[1])
         except Exception as e:
-            erros.append(f"{canal['nome']}: {e}")
+            _falhou(canal, e)
     if resto:
         from concurrent.futures import ThreadPoolExecutor
         with ThreadPoolExecutor(max_workers=6) as grupo:
@@ -771,7 +791,7 @@ def publicar(pid, conferir=True, so_canais=None, so_gratis=False, forcar=False):
                 try:
                     _guardar(canal, fut.result())
                 except Exception as e:
-                    erros.append(f"{canal['nome']}: {e}")
+                    _falhou(canal, e)
     banco.mudar_post(pid, status="postado" if enviados else "erro", erro="; ".join(erros) or None)
     if enviados and p["origem"] == "livro":  # conta os grátis desde o último pago (regra 80/20)
         pago = (p["dados"].get("preco") or 0) > 0

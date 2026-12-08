@@ -11,8 +11,11 @@ on:
         required: false
         default: ""
 
+# Dois passos: a busca na Amazon (demora 20 a 30 minutos) roda SEM segurar a vez do robô,
+# assim os disparos e cliques do painel não ficam presos atrás dela. Só o passo curto de
+# guardar na fila espera a vez (grupo "robo"), porque mexe no robo.db.
 concurrency:
-  group: robo
+  group: garimpar
   cancel-in-progress: false
 
 permissions:
@@ -20,13 +23,13 @@ permissions:
   contents: write
 
 jobs:
-  garimpar:
+  buscar:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main  # sempre a fila mais nova, mesmo se esperou outro rodar
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
@@ -34,14 +37,53 @@ jobs:
           cache-dependency-path: requirements-nuvem.txt
       - run: pip install -r requirements-nuvem.txt
       - run: python -m playwright install --with-deps chromium
-      - name: Garimpar
+      - name: Buscar na Amazon
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PYTHONUTF8: "1"
-        run: python nuvem.py garimpar
+        run: python garimpeiro.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: garimpo
+          path: garimpo/
+          if-no-files-found: ignore
+          retention-days: 3
+
+  guardar:
+    needs: buscar
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: robo
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main  # sempre a fila mais nova, mesmo se esperou outro rodar
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: garimpo
+          path: garimpo/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements-nuvem.txt
+      - run: pip install -r requirements-nuvem.txt
+      - name: Encher a fila
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PYTHONUTF8: "1"
+        run: python nuvem.py encher
       - name: Atender a fila de cliques (bot e painel)
         if: always()
         env:

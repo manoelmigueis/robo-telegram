@@ -231,9 +231,28 @@ def resposta(rid: str):
     try:
         return json.loads(github(f"/repos/{REPO}/contents/respostas/{rid}.json?ref=painel-respostas", bruto=True))
     except urllib.error.HTTPError as e:
-        if e.code == 404:
-            return {"pronto": False}
-        raise
+        if e.code != 404:
+            raise
+    try:  # andamento da postagem, canal por canal (o robô grava enquanto posta)
+        progresso = json.loads(github(f"/repos/{REPO}/contents/progresso/{rid}.json?ref=painel-respostas", bruto=True))
+    except Exception:
+        progresso = None
+    return {"pronto": False, "progresso": progresso, "ocupado": [] if progresso else ocupado()}
+
+
+_ocupado = {"quando": 0.0, "lista": []}
+
+
+def ocupado():
+    """O que está rodando na nuvem agora (o pedido espera a vez atrás disso). Guardado por 15 segundos."""
+    if time.time() - _ocupado["quando"] > 15:
+        try:
+            runs = github(f"/repos/{REPO}/actions/runs?status=in_progress&per_page=20").get("workflow_runs", [])
+            _ocupado["lista"] = [{"nome": r.get("name"), "desde": r.get("run_started_at")} for r in runs]
+        except Exception:
+            _ocupado["lista"] = []
+        _ocupado["quando"] = time.time()
+    return _ocupado["lista"]
 
 
 # ---------- fazer (no GitHub Actions) ----------

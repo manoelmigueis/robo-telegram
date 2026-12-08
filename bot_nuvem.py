@@ -45,6 +45,26 @@ def ler_pedido(rid):
     return json.loads(base64.b64decode(r.json()["content"])), r.json()["sha"]
 
 
+def acompanhar(rid):
+    """Grava o andamento da postagem (canal por canal) para o painel mostrar a barra de progresso."""
+    import base64
+    import time
+    st = {"sha": None, "quando": 0.0}
+
+    def gravar(info):
+        if len(info["canais"]) < info["total"] and time.time() - st["quando"] < 2:
+            return
+        st["quando"] = time.time()
+        corpo = {"message": "painel: progresso", "branch": RAMO,
+                 "content": base64.b64encode(json.dumps(info, ensure_ascii=False).encode()).decode()}
+        if st["sha"]:
+            corpo["sha"] = st["sha"]
+        r = gh("PUT", f"/contents/progresso/{rid}.json", json=corpo)
+        if r.status_code in (200, 201):
+            st["sha"] = r.json()["content"]["sha"]
+    return gravar
+
+
 def preparar_postador():
     # aqui o programa termina depois do clique, então tudo roda até o fim, sem segundo plano
     postador.em_paralelo = lambda funcao, *args: funcao(*args)
@@ -100,6 +120,8 @@ def tratar_painel(carga):
             continue
         pedido = dados["pedido"]
         print("painel:", pedido["caminho"])
+        import postador
+        postador.progresso = acompanhar(rid)
         if pedido.get("form") is not None:
             r = cliente.post(pedido["caminho"], data=pedido["form"], headers=cab)
         else:

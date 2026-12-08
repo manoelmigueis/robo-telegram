@@ -494,6 +494,17 @@ body.quiz .enq-op .certa{display:inline-flex;gap:4px;align-items:center}
 
 #toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,10px);background:#0f1d33;color:#f3f7fd;padding:12px 18px;border-radius:16px;opacity:0;transition:opacity .2s,transform .2s var(--ease);pointer-events:none;max-width:calc(100% - 32px);z-index:50;font-weight:600;box-shadow:var(--shadow-pop)}
 #toast.on{opacity:1;transform:translate(-50%,0)}
+#andamento{position:fixed;right:20px;bottom:20px;width:min(360px,calc(100% - 32px));background:var(--glass-3);color:var(--ink);border:1px solid var(--line-2);border-radius:20px;padding:16px 18px;z-index:49;box-shadow:var(--shadow);font-size:14px}
+#andamento .an-t{display:flex;justify-content:space-between;gap:8px;font-weight:700;margin-bottom:8px}
+#andamento .an-x{background:none;border:0;color:var(--muted);font-size:18px;cursor:pointer;line-height:1}
+#andamento .an-bar{height:10px;border-radius:99px;background:var(--soft);overflow:hidden}
+#andamento .an-bar i{display:block;height:100%;width:0;background:var(--acento);border-radius:99px;transition:width .4s var(--ease)}
+#andamento .an-bar.solto i{width:35%;animation:an-vai 1.4s ease-in-out infinite}
+@keyframes an-vai{0%{transform:translateX(-100%)}100%{transform:translateX(300%)}}
+#andamento .an-sub{color:var(--muted);margin-top:8px}
+#andamento ul{list-style:none;margin:10px 0 0;padding:0;max-height:220px;overflow:auto}
+#andamento li{padding:3px 0;border-top:1px solid var(--line)}
+#andamento li small{display:block;color:var(--perigo)}
 .girando{width:16px;height:16px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;animation:gira .8s linear infinite;display:inline-block}
 @keyframes gira{to{transform:rotate(360deg)}}
 
@@ -1001,7 +1012,32 @@ async function api(caminho, corpo) {
 }
 // painel da nuvem: quem faz o trabalho é o GitHub; a página espera a resposta.
 // O pedido fica numa fila: se o robô estiver postando ou garimpando, ele é feito logo depois.
+// caixinha de andamento: barra de progresso canal por canal, ou quem está na frente na fila
+function andamento(html) {
+  let c = $("andamento");
+  if (!html) { if (c) c.remove(); return; }
+  if (!c) { c = document.createElement("div"); c.id = "andamento"; document.body.appendChild(c); }
+  c.innerHTML = html;
+}
+function htmlAndamento(j, passou) {
+  const fechar = `<button class="an-x" onclick="window.anFechou=1;andamento()" aria-label="Fechar">×</button>`;
+  const min = s => Math.max(1, Math.round((Date.now() - new Date(s)) / 60000));
+  const p = j.progresso;
+  if (p && p.total) {
+    const n = p.canais.length, erros = p.canais.filter(c => !c.ok).length;
+    return `<div class="an-t"><span>Postando: ${n} de ${p.total} canais</span>${fechar}</div>
+      <div class="an-bar"><i style="width:${Math.round(100 * n / p.total)}%"></i></div>
+      <div class="an-sub">${erros ? `${erros} com erro` : "Tudo certo até agora"}</div>
+      <ul>${p.canais.map(c => `<li>${c.ok ? "✅" : "❌"} ${esc(c.nome)}${c.ok ? (c.aviso ? `<small>${esc(c.aviso)}</small>` : "") : `<small>${esc(c.erro)}</small>`}</li>`).join("")}</ul>`;
+  }
+  const outros = (j.ocupado || []).filter(o => !/Botões e comandos/.test(o.nome || ""));
+  const sub = outros.length
+    ? `Na fila: o robô está em “${esc(outros[0].nome)}” há ${min(outros[0].desde)} min. Seu pedido sai logo depois.`
+    : (passou > 60000 ? "A nuvem está ligando. Já já começa." : "Preparando a nuvem...");
+  return `<div class="an-t"><span>⏳ Esperando a vez</span>${fechar}</div><div class="an-bar solto"><i></i></div><div class="an-sub">${sub}</div>`;
+}
 async function esperarNuvem(id) {
+  window.anFechou = 0;
   toast("⏳ Fazendo na nuvem. Leva de 30 segundos a 2 minutos...");
   const inicio = Date.now(); let empurrou = 0, avisou = Date.now();
   const cab = chave ? { "X-Painel": chave } : {};
@@ -1011,13 +1047,19 @@ async function esperarNuvem(id) {
     try { j = await (await fetch(`/api/resposta/${id}`, { headers: cab })).json(); } catch (e) { continue; }
     if (j.pronto) {
       const res = j.json || {};
-      if (j.status >= 400) { toast(res.erro || "Deu erro."); throw new Error(res.erro); }
+      const caixa = $("andamento");
+      if (caixa && caixa.querySelector("ul")) {  // fica o resultado final canal por canal por 15 segundos
+        caixa.querySelector(".an-sub").textContent = j.status >= 400 ? (res.erro || res.detail || "Deu erro.") : "✅ Terminou.";
+        setTimeout(() => andamento(), 15000);
+      } else andamento();
+      if (j.status >= 400) { toast(res.erro || res.detail || "Deu erro."); throw new Error(res.erro); }
       if (res.msg) toast("✅ " + res.msg);
       return res;
     }
     const passou = Date.now() - inicio;
+    if (!window.anFechou && (j.progresso || passou > 8000)) andamento(htmlAndamento(j, passou));
     if (passou > 75000 && Date.now() - empurrou > 150000) { empurrou = Date.now(); fetch(`/api/empurrar/${id}`, { method: "POST", headers: cab }).catch(() => {}); }
-    if (Date.now() - avisou > 20000) { avisou = Date.now(); toast(passou > 150000 ? "⏳ O robô está ocupado postando ou garimpando. Seu pedido está na fila e sai logo depois." : "⏳ Ainda fazendo na nuvem..."); }
+    if (!$("andamento") && Date.now() - avisou > 20000) { avisou = Date.now(); toast(passou > 150000 ? "⏳ O robô está ocupado postando ou garimpando. Seu pedido está na fila e sai logo depois." : "⏳ Ainda fazendo na nuvem..."); }
   }
   toast("Seu pedido está na fila e vai ser feito. Pode fechar o painel.");
   throw new Error("demorou");

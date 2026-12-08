@@ -1,7 +1,8 @@
 """Robô na nuvem (GitHub Actions): roda uma vez e termina.
 
     python nuvem.py postar    -> chamado toda hora cheia: agendados, validade e o post do horário
-    python nuvem.py garimpar  -> chamado de manhã: garimpa livros e ofertas e enche a fila
+    python nuvem.py garimpar  -> garimpa livros e ofertas e enche a fila
+    python nuvem.py encher    -> só enche a fila com o último garimpo (a busca rodou antes, sem segurar a vez)
 
 O token vem dos "secrets" do GitHub (TELEGRAM_BOT_TOKEN). No PC, vem do .env.
 Sem botões de aprovação aqui: na nuvem o robô posta direto.
@@ -13,10 +14,13 @@ import banco
 import postador
 
 
-def garimpar():
+def garimpar(buscar=True):
+    """buscar=False: a busca na Amazon já rodou em outro passo (garimpar.yml, sem segurar a vez do robô);
+    aqui só enche a fila com o que ela achou."""
     import garimpeiro
     postador.mudar_estado(ultimo_garimpo=banco.agora()[:10])
-    garimpeiro.garimpar_tudo()
+    if buscar:
+        garimpeiro.garimpar_tudo()
     n = postador.encher_fila()
     print(f"{n} posts novos na fila.")
     postador.avisar(f"☁️ Garimpo da nuvem: {n} posts novos na fila.")
@@ -112,4 +116,5 @@ if __name__ == "__main__":
         central.garantir_canais()
     except Exception as x:
         print(f"[canais] {x}")
-    {"postar": postar, "garimpar": garimpar, "relogio": relogio}[acao]()
+    {"postar": postar, "garimpar": garimpar, "relogio": relogio,
+     "encher": lambda: garimpar(buscar=False)}[acao]()
