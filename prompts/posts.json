@@ -8604,5 +8604,30 @@
   "autor": "",
   "chave": "pp:streetwear-mens-fashion-portrait-prompt",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create an ultra-realistic luxury men’s fashion portrait of a stylish man standing confidently outdoors in front of a sophisticated dark wooden building facade.\n\nSubject &amp; Face:\nA handsome man with neatly styled hair, with natural volume, and natural facial features. He is wearing black rectangular sunglasses and looking slightly to his right. Preserve natural skin texture, realistic pores, subtle facial details, and authentic proportions.\n\nOutfit:\nHe wears a premium black leather biker jacket with realistic leather texture, subtle highlights, visible stitching and metallic zippers. Underneath is a brown/taupe ribbed knitted cardigan with buttons, layered over a clean white crew-neck T-shirt. A soft gray wool scarf is wrapped naturally around his neck with both ends hanging down the front. Dark blue denim jeans complete the outfit.\n\nPose &amp; Composition:\nMedium-to-three-quarter portrait, photographed from approximately waist level. The man stands straight with a relaxed, confident posture, both hands naturally placed inside his jacket pockets. His body faces mostly toward the camera while his head turns slightly to the right. Centered composition, subject occupying most of the frame.\n\nBackground:\nElegant dark wooden architectural facade with large framed windows, warm neutral curtains visible behind the glass, and a subtle indoor plant with broad green leaves on the right side. Background softly blurred with natural depth and separation.\n\nLighting:\nSoft cinematic natural daylight, warm ambient highlights, gentle directional illumination across the face and leather jacket, realistic shadows, subtle contrast, premium editorial mood.\n\nCamera &amp; Quality:\nProfessional luxury fashion photography, 85mm portrait lens, f/1.8, shallow depth of field, sharp focus on the subject, realistic bokeh, natural color grading, high dynamic range, extremely detailed leather and wool textures, realistic skin, photorealistic, 8K ultra-detailed, cinematic editorial photography, crisp focus.\n\nAspect Ratio: 4:5 vertical.</pre><p>💡 Troque &quot;black leather biker jacket&quot; por outro tipo de casaco se quiser mudar a roupa.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261208-12-crie-uma-colagem-estilo-pinter",
+  "tipo": "prompt",
+  "titulo": "📓 Crie uma colagem estilo Pinterest com seu rosto",
+  "prompt": "Use my uploaded photo as the facial identity reference. Create a vertical aesthetic scrapbook collage with a photorealistic mid-body(head to knee) portrait of me standing confidently in the center, wearing a brown satin shirt, high-waisted wide-leg cream trousers and a brown belt. Surround me with 5 to 6 cute illustrated/cartoon versions of myself in playful poses—jumping, sitting with sunglasses, drinking a green smoothie, and making a peace sign. Add torn-paper edges, beige vintage paper textures, tape, small doodles, hearts, stars, and small handwritten notes. Stylish Pinterest collage aesthetic, clean detailed composition, 4:5.",
+  "prompt_en": "Use my uploaded photo as the facial identity reference. Create a vertical aesthetic scrapbook collage with a photorealistic mid-body(head to knee) portrait of me standing confidently in the center, wearing a brown satin shirt, high-waisted wide-leg cream trousers and a brown belt. Surround me with 5 to 6 cute illustrated/cartoon versions of myself in playful poses—jumping, sitting with sunglasses, drinking a green smoothie, and making a peace sign. Add torn-paper edges, beige vintage paper textures, tape, small doodles, hearts, stars, and small handwritten notes. Stylish Pinterest collage aesthetic, clean detailed composition, 4:5.",
+  "dica": "Mande sua foto junto com o prompt e troque \"brown satin shirt\" pela roupa que você quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "colagem",
+   "pinterest",
+   "scrapbook",
+   "retrato"
+  ],
+  "imagens": [
+   "img/261208-12-crie-uma-colagem-estilo-pinter.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/3dca0089-c9c1-4d15-8f27-2e3c52540420.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/vintage-scrapbook-aesthetic-girl-collage/",
+  "autor": "",
+  "chave": "pp:vintage-scrapbook-aesthetic-girl-collage",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Use my uploaded photo as the facial identity reference. Create a vertical aesthetic scrapbook collage with a photorealistic mid-body(head to knee) portrait of me standing confidently in the center, wearing a brown satin shirt, high-waisted wide-leg cream trousers and a brown belt. Surround me with 5 to 6 cute illustrated/cartoon versions of myself in playful poses—jumping, sitting with sunglasses, drinking a green smoothie, and making a peace sign. Add torn-paper edges, beige vintage paper textures, tape, small doodles, hearts, stars, and small handwritten notes. Stylish Pinterest collage aesthetic, clean detailed composition, 4:5.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;brown satin shirt&quot; pela roupa que você quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
