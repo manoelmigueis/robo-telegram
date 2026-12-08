@@ -8379,5 +8379,30 @@
   "autor": "",
   "chave": "pp:warm-lighting-studio-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create an ultra-realistic cinematic studio portrait of a handsome man, shown in a centered, straight-on close-up from the chest up. He has neatly styled look. Preserve realistic facial proportions, natural skin texture, subtle pores, and authentic hair strands.\nHe is wearing a black dress shirt underneath a tailored black blazer, creating a sophisticated luxury editorial appearance. His expression is calm, serious, confident, and composed, with direct eye contact toward the camera.\nLighting: dramatic warm cinematic lighting, with a strong amber/orange key light coming from the left side, illuminating left side of the face and creating a beautiful golden rim light along the hair, cheek, ear. The opposite side falls into deep soft shadow, producing a high-contrast chiaroscuro effect while retaining facial detail.\nBackground: Smooth seamless dark burnt-orange/brown studio background with a subtle gradient, soft atmospheric falloff, and a premium moody cinematic ambiance.\nCamera &amp; composition: Aspect ratio 4:5, eye-level camera, perfectly centered and symmetrical framing, head and shoulders/chest-up composition, subject facing directly toward the camera, shallow depth of field, background softly blurred. Shot with an 85mm portrait lens at approximately f/1.8, realistic optical rendering, natural perspective, sharp focus on the eyes and facial features.\nQuality: photorealistic, ultra-detailed, 8K, high dynamic range, realistic skin texture, individual hair strands, subtle natural imperfections, cinematic color grading, soft highlight roll-off, professional luxury fashion photography, studio-quality portrait, no CGI appearance, no plastic skin, no excessive retouching, no text, no watermark.</pre><p>💡 Troque &quot;handsome man&quot; por outra pessoa se quiser mudar o modelo.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261208-3-crie-seu-pster-de-filme-noir-c",
+  "tipo": "prompt",
+  "titulo": "🧥 Crie seu pôster de filme noir com corvos e seu rosto",
+  "prompt": "Full-length man (3/4), FaceID-based identity only; hair naturally styled, forehead & ears visible, neck hidden by shirt and coat collar. Front-body pose; eyes on crow, right gloved hand raised, crow gripping glove mid-air; one crow on shoulder touching cheek; swarm of crows & feathers swirling. Classic wool coat, suit, white shirt, slim tie, leather gloves. 35–50mm, eye-level, deep bokeh alley, noir smoke, b&w noir, film grain --ar 3:4",
+  "prompt_en": "Full-length man (3/4), FaceID-based identity only; hair naturally styled, forehead & ears visible, neck hidden by shirt and coat collar. Front-body pose; eyes on crow, right gloved hand raised, crow gripping glove mid-air; one crow on shoulder touching cheek; swarm of crows & feathers swirling. Classic wool coat, suit, white shirt, slim tie, leather gloves. 35–50mm, eye-level, deep bokeh alley, noir smoke, b&w noir, film grain --ar 3:4",
+  "dica": "Mande sua foto junto com o prompt e troque \"classic wool coat\" pela roupa que quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "noir",
+   "cinema",
+   "misterio"
+  ],
+  "imagens": [
+   "img/261208-3-crie-seu-pster-de-filme-noir-c.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/120aedc8-08b2-4063-aa63-fe363eb72502.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/bw-noir-portrait-crows/",
+  "autor": "",
+  "chave": "pp:bw-noir-portrait-crows",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Full-length man (3/4), FaceID-based identity only; hair naturally styled, forehead &amp; ears visible, neck hidden by shirt and coat collar. Front-body pose; eyes on crow, right gloved hand raised, crow gripping glove mid-air; one crow on shoulder touching cheek; swarm of crows &amp; feathers swirling. Classic wool coat, suit, white shirt, slim tie, leather gloves. 35–50mm, eye-level, deep bokeh alley, noir smoke, b&amp;w noir, film grain --ar 3:4</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;classic wool coat&quot; pela roupa que quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]

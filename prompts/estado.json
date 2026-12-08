@@ -793,7 +793,8 @@
     "pp:men-in-yellow-background",
     "pp:high-class-lifestyle-portrait-prompt",
     "pp:cinematic-male-portrait-with-rose",
-    "pp:warm-lighting-studio-portrait"
+    "pp:warm-lighting-studio-portrait",
+    "pp:bw-noir-portrait-crows"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -809,7 +810,7 @@
     "inicio": "2026-12-08T12:00:47+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 26,
     "msg": ""
