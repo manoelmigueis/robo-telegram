@@ -56,7 +56,8 @@
     "261125-11-crie-uma-pintura-com-efeito-do",
     "261126-2-crie-um-vestido-de-alta-costur",
     "261126-3-crie-uma-foto-de-estilo-urbano",
-    "261126-4-crie-uma-cena-de-caf-aconchega"
+    "261126-4-crie-uma-cena-de-caf-aconchega",
+    "261126-6-crie-fotos-detalhadas-de-ovos-"
   ],
   "pulados": [],
   "frente": [],
@@ -120,7 +121,8 @@
     "261125-11-crie-uma-pintura-com-efeito-do": "2026-12-07T01:05:34+00:00",
     "261126-2-crie-um-vestido-de-alta-costur": "2026-12-07T13:05:33+00:00",
     "261126-3-crie-uma-foto-de-estilo-urbano": "2026-12-07T17:05:36+00:00",
-    "261126-4-crie-uma-cena-de-caf-aconchega": "2026-12-07T22:05:35+00:00"
+    "261126-4-crie-uma-cena-de-caf-aconchega": "2026-12-07T22:05:35+00:00",
+    "261126-6-crie-fotos-detalhadas-de-ovos-": "2026-12-08T01:05:29+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -293,9 +295,12 @@
     ],
     "261126-4-crie-uma-cena-de-caf-aconchega": [
       118
+    ],
+    "261126-6-crie-fotos-detalhadas-de-ovos-": [
+      119
     ]
   },
-  "contador": 57,
+  "contador": 58,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -775,7 +780,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-07T22:05:35+00:00",
+  "ultimo": "2026-12-08T01:05:29+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
