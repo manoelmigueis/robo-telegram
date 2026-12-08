@@ -88,7 +88,8 @@
     "092-mec-lanca-curso",
     "093-caminhos-sebrae-para",
     "094-senar-abre-cursos",
-    "095-ifes-abre-vagas"
+    "095-ifes-abre-vagas",
+    "096-usp-abre-mil"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -166,8 +167,8 @@
     "instituto federal oferece curso de inteligência artificial para professores de t",
     "mec e ufpr oferecem 2 400 vagas em especialização a distância e 100 gratuita"
   ],
-  "contador": 89,
-  "ultimo": "2026-12-08T19:01:03+00:00",
+  "contador": 90,
+  "ultimo": "2026-12-08T23:01:25+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -260,7 +261,8 @@
     "092-mec-lanca-curso": "2026-12-07T16:00:46+00:00",
     "093-caminhos-sebrae-para": "2026-12-07T23:00:49+00:00",
     "094-senar-abre-cursos": "2026-12-08T12:00:58+00:00",
-    "095-ifes-abre-vagas": "2026-12-08T16:02:31+00:00"
+    "095-ifes-abre-vagas": "2026-12-08T16:02:31+00:00",
+    "096-usp-abre-mil": "2026-12-08T23:01:25+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -505,6 +507,9 @@
     ],
     "095-ifes-abre-vagas": [
       9122
+    ],
+    "096-usp-abre-mil": [
+      9129
     ]
   },
   "reais": [
