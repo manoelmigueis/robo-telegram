@@ -62,7 +62,8 @@
     "261126-9-crie-uma-foto-de-moda-de-terno",
     "261126-10-crie-um-retrato-de-moda-com-te",
     "261126-11-crie-um-retrato-de-moda-luxuos",
-    "261126-2-crie-um-retrato-de-moda-chique"
+    "261126-2-crie-um-retrato-de-moda-chique",
+    "261126-3-crie-um-retrato-elegante-em-pr"
   ],
   "pulados": [],
   "frente": [],
@@ -132,7 +133,8 @@
     "261126-9-crie-uma-foto-de-moda-de-terno": "2026-12-08T17:05:29+00:00",
     "261126-10-crie-um-retrato-de-moda-com-te": "2026-12-08T22:05:29+00:00",
     "261126-11-crie-um-retrato-de-moda-luxuos": "2026-12-09T01:05:35+00:00",
-    "261126-2-crie-um-retrato-de-moda-chique": "2026-12-09T13:05:35+00:00"
+    "261126-2-crie-um-retrato-de-moda-chique": "2026-12-09T13:05:35+00:00",
+    "261126-3-crie-um-retrato-elegante-em-pr": "2026-12-09T16:36:40+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -323,9 +325,12 @@
     ],
     "261126-2-crie-um-retrato-de-moda-chique": [
       128
+    ],
+    "261126-3-crie-um-retrato-elegante-em-pr": [
+      129
     ]
   },
-  "contador": 63,
+  "contador": 64,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -865,7 +870,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-09T13:05:35+00:00",
+  "ultimo": "2026-12-09T16:36:40+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
