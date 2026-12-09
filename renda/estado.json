@@ -89,7 +89,8 @@
     "093-caminhos-sebrae-para",
     "094-senar-abre-cursos",
     "095-ifes-abre-vagas",
-    "096-usp-abre-mil"
+    "096-usp-abre-mil",
+    "097-passos-sebrae-para"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -168,8 +169,8 @@
     "mec e ufpr oferecem 2 400 vagas em especialização a distância e 100 gratuita",
     "google e kaggle abrem curso gratuito de avaliação de ia"
   ],
-  "contador": 90,
-  "ultimo": "2026-12-08T23:01:25+00:00",
+  "contador": 91,
+  "ultimo": "2026-12-09T12:00:56+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -263,7 +264,8 @@
     "093-caminhos-sebrae-para": "2026-12-07T23:00:49+00:00",
     "094-senar-abre-cursos": "2026-12-08T12:00:58+00:00",
     "095-ifes-abre-vagas": "2026-12-08T16:02:31+00:00",
-    "096-usp-abre-mil": "2026-12-08T23:01:25+00:00"
+    "096-usp-abre-mil": "2026-12-08T23:01:25+00:00",
+    "097-passos-sebrae-para": "2026-12-09T12:00:56+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -511,6 +513,9 @@
     ],
     "096-usp-abre-mil": [
       9129
+    ],
+    "097-passos-sebrae-para": [
+      9132
     ]
   },
   "reais": [
