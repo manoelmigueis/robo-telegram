@@ -848,7 +848,8 @@
     "pc:cmxfsovh5000hlb0803h24lsb",
     "pp:handsome-man-with-flowers-editorial-shoot",
     "pc:cmxfso6ik000dlb086efye19o",
-    "pp:casual-mens-fashion-nature-background"
+    "pp:casual-mens-fashion-nature-background",
+    "pc:cmxfsl6mj0009lb089qyg7amg"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -864,7 +865,7 @@
     "inicio": "2026-12-09T11:40:38+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 29,
     "msg": ""
