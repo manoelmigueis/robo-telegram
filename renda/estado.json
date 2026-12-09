@@ -91,7 +91,8 @@
     "095-ifes-abre-vagas",
     "096-usp-abre-mil",
     "097-passos-sebrae-para",
-    "098-ministerio-saude-abre"
+    "098-ministerio-saude-abre",
+    "099-stefanini-abre-vaga"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -173,8 +174,8 @@
     "datasebrae conquista dois prêmios nacionais por excelência em informação e inova",
     "senac oferece seis cursos gratuitos e on line na área de games"
   ],
-  "contador": 92,
-  "ultimo": "2026-12-09T19:01:51+00:00",
+  "contador": 93,
+  "ultimo": "2026-12-09T23:01:11+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -270,7 +271,8 @@
     "095-ifes-abre-vagas": "2026-12-08T16:02:31+00:00",
     "096-usp-abre-mil": "2026-12-08T23:01:25+00:00",
     "097-passos-sebrae-para": "2026-12-09T12:00:56+00:00",
-    "098-ministerio-saude-abre": "2026-12-09T16:02:52+00:00"
+    "098-ministerio-saude-abre": "2026-12-09T16:02:52+00:00",
+    "099-stefanini-abre-vaga": "2026-12-09T23:01:11+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -524,6 +526,9 @@
     ],
     "098-ministerio-saude-abre": [
       9139
+    ],
+    "099-stefanini-abre-vaga": [
+      9146
     ]
   },
   "reais": [
