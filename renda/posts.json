@@ -3001,5 +3001,26 @@
   "imagens": [
    "img/103.jpg"
   ]
+ },
+ {
+  "id": "104-dados-sebrae-ajudam",
+  "tipo": "lista",
+  "titulo": "📈 Dados do Sebrae ajudam a planejar seu negócio grátis",
+  "corpo": "Quer abrir um negócio ou melhorar suas vendas com base em dados reais do mercado?<br/><br/><b>1.</b> O DataSebrae reúne mais de 800 estudos e pesquisas sobre o empreendedorismo no Brasil.<br/><b>2.</b> A plataforma oferece painéis interativos e infográficos gratuitos para consulta.<br/><b>3.</b> O novo assistente virtual SebrAI responde dúvidas usando dados da Receita Federal e do Caged.<br/><b>4.</b> Você pode acompanhar dados de abertura de empresas, cenário de crédito e geração de empregos.<br/><b>5.</b> Todo o conteúdo é gratuito e acessível para orientar suas decisões de negócio.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse o portal DataSebrae para usar as ferramentas gratuitas de inteligência de mercado no seu planejamento.</p></details><br/>Salve este post ou mande para quem quer empreender com segurança!",
+  "tags": [
+   "rendaextra",
+   "sebrae",
+   "negocios",
+   "empreendedorismo"
+  ],
+  "arte": {
+   "titulo": "Dados do Sebrae grátis"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/inovacao-e-tecnologia/datasebrae-conquista-dois-premios-nacionais-por-excelencia-em-informacao-e-inovacao-digital/",
+  "materia": "DataSebrae conquista dois prêmios nacionais por excelência em informação e inovação digital",
+  "imagens": [
+   "img/104.jpg"
+  ]
  }
 ]
