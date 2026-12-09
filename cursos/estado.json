@@ -107,12 +107,12 @@
     "engenharia-de-grafos-com-claude-na-pratica",
     "iso-45001-implementacao-passo-a-passo-com-modelos",
     "como-crear-una-campana-de-email-marketing-efectiva",
-    "tecnicas-de-practica-de-ingles-con-chatgpt-escrito-y-oral"
+    "tecnicas-de-practica-de-ingles-con-chatgpt-escrito-y-oral",
+    "pki-e-certificados-na-pratica-x509-tls-e-cas"
   ],
-  "ultimo": "2026-12-08T22:00:40+00:00",
+  "ultimo": "2026-12-09T01:00:40+00:00",
   "idiomas": [
     "Inglês",
-    "Inglês",
     "Espanhol",
     "Inglês",
     "Espanhol",
@@ -140,6 +140,7 @@
     "Português",
     "Português",
     "Espanhol",
-    "Espanhol"
+    "Espanhol",
+    "Português"
   ]
 }
