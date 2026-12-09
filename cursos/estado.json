@@ -108,11 +108,11 @@
     "iso-45001-implementacao-passo-a-passo-com-modelos",
     "como-crear-una-campana-de-email-marketing-efectiva",
     "tecnicas-de-practica-de-ingles-con-chatgpt-escrito-y-oral",
-    "pki-e-certificados-na-pratica-x509-tls-e-cas"
+    "pki-e-certificados-na-pratica-x509-tls-e-cas",
+    "securing-genai-systems"
   ],
-  "ultimo": "2026-12-09T01:00:40+00:00",
+  "ultimo": "2026-12-09T13:00:39+00:00",
   "idiomas": [
-    "Inglês",
     "Espanhol",
     "Inglês",
     "Espanhol",
@@ -141,6 +141,7 @@
     "Português",
     "Espanhol",
     "Espanhol",
-    "Português"
+    "Português",
+    "Inglês"
   ]
 }
