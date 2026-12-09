@@ -2979,5 +2979,27 @@
   "imagens": [
    "img/102.jpg"
   ]
+ },
+ {
+  "id": "103-usp-abre-cursos",
+  "tipo": "lista",
+  "titulo": "🎓 USP abre 6 cursos grátis online com certificado",
+  "corpo": "Quer dar um gás no currículo sem gastar nada e estudando de casa? A Escola Superior de Agricultura Luiz de Queiroz (Esalq), da USP, abriu inscrições para seis minicursos gratuitos e totalmente online.<br/><br/><b>1.</b> São oferecidas formações em áreas como tecnologia, gestão de projetos, finanças e programação.<br/><b>2.</b> Entre os destaques está o minicurso de Python para Análise de Dados, ministrado pelo professor Wilson Tarantin Junior.<br/><b>3.</b> O curso de Python não exige graduação ou experiência anterior e ensina a usar ferramentas como Pandas e Matplotlib.<br/><b>4.</b> Há também uma formação focada em inteligência artificial aplicada à gestão de projetos e inovação.<br/><b>5.</b> Outro tema disponível é a reforma tributária, voltado para entender impactos na precificação e fluxo de caixa.<br/><b>6.</b> As aulas acontecem entre janeiro e março de 2027 e contam com emissão de certificado digital gratuito.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse a plataforma de minicursos do MBA USP/Esalq, escolha a sua formação e faça o cadastro antes da primeira aula para conseguir interagir com os professores.</p></details><br/>Curtiu a dica? Salve o post ou mande para aquele amigo que quer aprender novas habilidades em 2027.",
+  "tags": [
+   "rendaextra",
+   "cursosgratuitos",
+   "usp",
+   "qualificacao",
+   "trabalho"
+  ],
+  "arte": {
+   "titulo": "6 cursos grátis da USP"
+  },
+  "fonte": "Portal G",
+  "link": "https://www.portalg.com.br/2026/12/usp-cursos-gratuitos-online-com-certificado.html",
+  "materia": "USP abre inscrições para 6 cursos gratuitos online com aulas de tecnologia, gestão e finanças",
+  "imagens": [
+   "img/103.jpg"
+  ]
  }
 ]
