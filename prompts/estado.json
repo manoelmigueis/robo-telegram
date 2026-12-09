@@ -852,7 +852,8 @@
     "pc:cmxfsl6mj0009lb089qyg7amg",
     "pp:aesthetic-mirror-selfie-outfit-portrait",
     "pp:golden-hour-floral-portrait",
-    "pp:cinematic-3-frame-film-strip-portrait"
+    "pp:cinematic-3-frame-film-strip-portrait",
+    "pp:cinematic-ducati-motorcycle-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -868,7 +869,7 @@
     "inicio": "2026-12-09T11:40:38+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 29,
     "msg": ""
