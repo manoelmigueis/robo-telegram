@@ -9179,5 +9179,30 @@
   "autor": "",
   "chave": "pp:golden-hour-floral-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Use the uploaded image strictly ONLY for face and identity reference.\nCreate an ultra-realistic, soft sunlit dreamy outdoor portrait of a person leaning gently against a textured stone wall covered with vibrant blooming bougainvillea flowers in shades of orange, pink, and magenta. The subject is positioned slightly angled toward the camera, with a relaxed posture and shoulders lightly touching the wall.\nFace &amp; Expression:\nNatural, warm smile with a calm, approachable expression. Eyes softly engaged with the camera. Maintain natural skin texture, no over-smoothing.\nHair:\nLoose, naturally flowing hair with subtle movement, softly illuminated by backlighting, creating a gentle golden rim light along the edges.\nOutfit:\nLight beige knitted sweater with soft texture, minimal styling, cozy and casual aesthetic.\nComposition &amp; Framing:\nVertical portrait (4:5), medium framing (from mid-torso to above head). Subject slightly right of center, with floral elements filling the upper background. Balanced negative space on the left side with depth.\nLighting:\nGolden hour natural sunlight from behind and slightly to the side, creating a warm glow and soft highlights on hair and face. Gentle shadow falloff across the face, no harsh contrast. Subtle lens warmth and cinematic tone.\nBackground:\nShallow depth of field with creamy bokeh. Stone wall texture visible on the right. Colorful flowers cascading across the top and fading into blur toward the distance.\nCamera &amp; Technical Details:\n85mm lens, eye-level angle, f/1.8 aperture for strong subject-background separation, ultra-detailed, sharp focus on face, natural color grading, 8K resolution.\nStyle:\nCinematic lifestyle photography, soft romantic tone, natural color palette, warm highlights, dreamy atmosphere.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;bougainvillea&quot; por outra flor na cor que quiser</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261209-11-crie-seu-tira-de-filme-cinemat",
+  "tipo": "prompt",
+  "titulo": "🎞️ Crie seu tira de filme cinematográfica com seu rosto",
+  "prompt": "Using the uploaded photo as facial identity only; ignore its original pose, clothing, hairstyle, framing and background. Recreate the person as a cinematic character shown in a vertical 3-frame film strip. Keep the face recognizable and natural. Show slightly different poses or expressions in each frame with dramatic lighting, subtle film grain, rich contrast, and an authentic analog movie-still look.",
+  "prompt_en": "Using the uploaded photo as facial identity only; ignore its original pose, clothing, hairstyle, framing and background. Recreate the person as a cinematic character shown in a vertical 3-frame film strip. Keep the face recognizable and natural. Show slightly different poses or expressions in each frame with dramatic lighting, subtle film grain, rich contrast, and an authentic analog movie-still look.",
+  "dica": "Mande sua foto junto com o prompt e mude a palavra 'cinematic' se quiser outro estilo.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "cinema",
+   "filme",
+   "vintage"
+  ],
+  "imagens": [
+   "img/261209-11-crie-seu-tira-de-filme-cinemat.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/4f859c42-c7e0-4b20-bdd3-7b3bd05e545a.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/cinematic-3-frame-film-strip-portrait/",
+  "autor": "",
+  "chave": "pp:cinematic-3-frame-film-strip-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Using the uploaded photo as facial identity only; ignore its original pose, clothing, hairstyle, framing and background. Recreate the person as a cinematic character shown in a vertical 3-frame film strip. Keep the face recognizable and natural. Show slightly different poses or expressions in each frame with dramatic lighting, subtle film grain, rich contrast, and an authentic analog movie-still look.</pre><p>💡 Mande sua foto junto com o prompt e mude a palavra &#x27;cinematic&#x27; se quiser outro estilo.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
