@@ -841,7 +841,8 @@
     "pp:lifestyle-portrait-man-with-coffee",
     "pp:smiling-woman-in-red-gown",
     "pp:man-grey-suit-executive-headshot",
-    "pp:cinematic-cyberpunk-street-photography"
+    "pp:cinematic-cyberpunk-street-photography",
+    "pp:businessman-portrait-studio-headshot"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -857,7 +858,7 @@
     "inicio": "2026-12-09T11:40:38+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 29,
     "msg": ""
