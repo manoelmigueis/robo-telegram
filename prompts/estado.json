@@ -843,7 +843,8 @@
     "pp:man-grey-suit-executive-headshot",
     "pp:cinematic-cyberpunk-street-photography",
     "pp:businessman-portrait-studio-headshot",
-    "pc:cmxfyp3mp0005l608ih23noev"
+    "pc:cmxfyp3mp0005l608ih23noev",
+    "pc:cmxfynxl40001l608oi0iswt6"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -859,7 +860,7 @@
     "inicio": "2026-12-09T11:40:38+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 29,
     "msg": ""
