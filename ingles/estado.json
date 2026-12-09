@@ -82,10 +82,11 @@
     "080-bank-and-money",
     "081-pet-shop-animais",
     "082-mini-aula-bring",
-    "083-movie-night-vocabulario"
+    "083-movie-night-vocabulario",
+    "084-tools-ferramentas-reparos"
   ],
-  "contador": 83,
-  "ultimo": "2026-12-09T13:01:03+00:00",
+  "contador": 84,
+  "ultimo": "2026-12-09T17:00:53+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -172,7 +173,8 @@
     "080-bank-and-money": "2026-12-08T13:00:46+00:00",
     "081-pet-shop-animais": "2026-12-08T17:36:51+00:00",
     "082-mini-aula-bring": "2026-12-08T23:01:22+00:00",
-    "083-movie-night-vocabulario": "2026-12-09T13:01:03+00:00"
+    "083-movie-night-vocabulario": "2026-12-09T13:01:03+00:00",
+    "084-tools-ferramentas-reparos": "2026-12-09T17:00:53+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -417,6 +419,9 @@
     ],
     "083-movie-night-vocabulario": [
       8645
+    ],
+    "084-tools-ferramentas-reparos": [
+      8651
     ]
   }
 }
