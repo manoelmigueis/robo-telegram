@@ -944,7 +944,8 @@
     "pc:cmxh8pn8g000lk008t7py5dgl",
     "pp:80s-style-fashion-editorial-prompt",
     "pc:cmxh8ofrg000hk00881fd0hm9",
-    "pp:80s-womens-red-blazer-portrait"
+    "pp:80s-womens-red-blazer-portrait",
+    "pc:cmxh8mflh000dk008ry58kbca"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -960,7 +961,7 @@
     "inicio": "2026-12-10T11:40:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 29,
     "msg": ""
