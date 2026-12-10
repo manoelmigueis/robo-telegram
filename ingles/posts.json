@@ -1376,5 +1376,20 @@
     "imagens": [
       "img/090.png"
     ]
+  },
+  {
+    "id": "091-the-beach-vocabulario",
+    "tipo": "palavra",
+    "titulo": "🏖️ At the beach: vocabulário de praia em inglês",
+    "corpo": "<p>Vai curtir um dia na praia e quer saber como falar sobre isso em inglês? Veja palavras essenciais para o seu dia de sol:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Sunscreen.</td><td>Protetor solar.</td></tr><tr><td>✅ Sand.</td><td>Areia.</td></tr><tr><td>✅ Waves.</td><td>Ondas.</td></tr><tr><td>✅ Towel.</td><td>Toalha.</td></tr><tr><td>✅ Sunglasses.</td><td>Óculos de sol.</td></tr><tr><td>✅ Seashell.</td><td>Concha do mar.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que ama ir à praia!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles",
+      "atthebeach"
+    ],
+    "imagens": [
+      "img/091.png"
+    ]
   }
 ]
