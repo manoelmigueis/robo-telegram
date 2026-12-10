@@ -885,7 +885,8 @@
     "pp:monochrome-mens-fashion-studio-portrait",
     "pp:pensive-man-window-portrait-prompt",
     "lk:26f6e1f69a7015",
-    "pp:stunning-brunette-coastal-sunset-portrait"
+    "pp:stunning-brunette-coastal-sunset-portrait",
+    "pp:realistic-man-studying-window-light"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -901,7 +902,7 @@
     "inicio": "2026-12-10T01:44:23+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 25,
     "msg": ""
