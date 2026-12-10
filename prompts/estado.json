@@ -949,7 +949,8 @@
     "pp:instagrams-80s-trend",
     "pc:cmxh1d0j30005lc08rp0om6cx",
     "pp:1980s-ai-photo-trend-girl-woman",
-    "pp:80s-mens-vintage-car-portrait"
+    "pp:80s-mens-vintage-car-portrait",
+    "pp:saree-woman-pencil-sketch-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -965,7 +966,7 @@
     "inicio": "2026-12-10T11:40:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 10,
+    "feitos": 11,
     "meta": 12,
     "achados": 29,
     "msg": ""
