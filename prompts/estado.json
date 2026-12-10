@@ -936,7 +936,9 @@
     "pp:80s-best-friends-studio-photo",
     "pp:80s-vintage-couple-portrait",
     "pp:80s-womens-vintage-car-photo",
-    "pp:casual-mens-fashion-mountain-prompt"
+    "pp:casual-mens-fashion-mountain-prompt",
+    "pp:romantic-indian-couple-portrait-prompt",
+    "pp:remove-object-from-photo"
   ],
   "imagens": {
     "dia": "2026-11-25",
