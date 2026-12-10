@@ -880,7 +880,8 @@
     "pp:romantic-beach-couple-watercolor-art-prompt",
     "pp:low-angle-summer-selfie-prompt",
     "pp:3d-autumn-name-avatar",
-    "pp:monochrome-blue-pen-art-male-portrait"
+    "pp:monochrome-blue-pen-art-male-portrait",
+    "pp:formal-attire-male-portrait-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -896,7 +897,7 @@
     "inicio": "2026-12-10T01:44:23+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 25,
     "msg": ""
