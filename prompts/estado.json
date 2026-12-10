@@ -943,7 +943,8 @@
     "pp:baggy-outfit-fashion-editorial-prompt",
     "pc:cmxh8pn8g000lk008t7py5dgl",
     "pp:80s-style-fashion-editorial-prompt",
-    "pc:cmxh8ofrg000hk00881fd0hm9"
+    "pc:cmxh8ofrg000hk00881fd0hm9",
+    "pp:80s-womens-red-blazer-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -959,7 +960,7 @@
     "inicio": "2026-12-10T11:40:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 29,
     "msg": ""

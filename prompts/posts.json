@@ -9654,5 +9654,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmxh8ofrg000hk00881fd0hm9",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic architectural photograph of a quiet courtyard inside a traditional Moroccan riad in the late morning. In the center stands a low octagonal fountain covered in handmade zellige tiles: small glazed pieces in deep green, cobalt blue, white and ochre set in an eight-pointed star pattern, each tile slightly uneven so the glaze catches the light in different ways. A thin stream of water rises from a simple brass spout and falls into a shallow basin, with a few floating orange blossoms on the surface.\n\nAround the fountain, the floor is laid with matte white and green tiles in a checkered pattern. Two small orange trees in large terracotta pots stand on either side, with a few ripe oranges among the dark green leaves. The courtyard walls are warm sand-colored tadelakt plaster; on the ground floor, horseshoe arches with finely carved white stucco lead into shaded rooms; above, a carved cedar-wood gallery with a simple wooden railing runs around the second floor. A patch of open blue sky is visible at the top of the frame.\n\nLighting: soft late-morning sunlight falling from above into one side of the courtyard, bright on the upper walls and the gallery, gentle bounce light on the fountain, cool shadows in the arches.\n\nCamera: standing height at one corner of the courtyard, 24 mm lens with straight verticals, f/8, everything sharp from the fountain tiles to the carved gallery. Calm, cool and timeless mood with green, blue, white, ochre and warm sand tones.\n\nNo people, no animals, no readable text, calligraphy, signs, inscriptions or logos anywhere. Portrait 3:4.</pre><p>💡 Troque &quot;orange trees&quot; por outras plantas como &quot;lemon trees&quot; ou mude as cores em &quot;deep green, cobalt blue&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261210-6-crie-seu-retrato-vintage-com-s",
+  "tipo": "prompt",
+  "titulo": "📹 Crie seu retrato vintage com seu rosto nos anos 80",
+  "prompt": "Use the uploaded image as the face reference. Create an ultra-realistic 1980s vintage portrait of the same woman with voluminous feathered hair, bold gold hoop earrings, soft winged eyeliner and muted berry lipstick. She wears a deep pink/red oversized padded-shoulder blazer over a black top with a vintage pendant necklace, posing in a confident three-quarter profile while looking to the side. Warm cinematic lighting, 35mm analog film, soft focus, faded colors, subtle grain, dust and scratches, authentic nostalgic 1980s photography.",
+  "prompt_en": "Use the uploaded image as the face reference. Create an ultra-realistic 1980s vintage portrait of the same woman with voluminous feathered hair, bold gold hoop earrings, soft winged eyeliner and muted berry lipstick. She wears a deep pink/red oversized padded-shoulder blazer over a black top with a vintage pendant necklace, posing in a confident three-quarter profile while looking to the side. Warm cinematic lighting, 35mm analog film, soft focus, faded colors, subtle grain, dust and scratches, authentic nostalgic 1980s photography.",
+  "dica": "Mande sua foto junto com o prompt e troque \"deep pink/red\" pela cor da roupa que preferir",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "vintage",
+   "anos80",
+   "fotorrealista"
+  ],
+  "imagens": [
+   "img/261210-6-crie-seu-retrato-vintage-com-s.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/c363d17c-ea40-4d53-b0d6-b6cf55ac6f5e.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/80s-womens-red-blazer-portrait/",
+  "autor": "",
+  "chave": "pp:80s-womens-red-blazer-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Use the uploaded image as the face reference. Create an ultra-realistic 1980s vintage portrait of the same woman with voluminous feathered hair, bold gold hoop earrings, soft winged eyeliner and muted berry lipstick. She wears a deep pink/red oversized padded-shoulder blazer over a black top with a vintage pendant necklace, posing in a confident three-quarter profile while looking to the side. Warm cinematic lighting, 35mm analog film, soft focus, faded colors, subtle grain, dust and scratches, authentic nostalgic 1980s photography.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;deep pink/red&quot; pela cor da roupa que preferir</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
