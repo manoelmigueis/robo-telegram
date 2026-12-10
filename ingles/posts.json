@@ -1406,5 +1406,20 @@
     "imagens": [
       "img/092.png"
     ]
+  },
+  {
+    "id": "093-remote-work-vocabulario",
+    "tipo": "lista",
+    "titulo": "💻 Remote work: vocabulário para quem trabalha de casa em inglês",
+    "corpo": "<p>Trabalha remoto ou quer falar sobre sua rotina profissional? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Laptop</td><td>Notebook</td></tr><tr><td>Keyboard</td><td>Teclado</td></tr><tr><td>Headset</td><td>Fone com microfone</td></tr><tr><td>Meeting</td><td>Reunião</td></tr><tr><td>Deadline</td><td>Prazo de entrega</td></tr><tr><td>Schedule</td><td>Agenda ou horário</td></tr><tr><td>Mute</td><td>Mutado / sem som</td></tr><tr><td>Screen share</td><td>Compartilhamento de tela</td></tr></table><details><summary>👀 Como pedir para repetir algo na reunião?</summary><p>Para pedir que alguém repita algo porque a conexão falhou, os americanos dizem <b>Could you repeat that, please?</b> de forma bem natural.</p></details><p>🔁 Mande para aquele amigo que trabalha home office.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "businessenglish"
+    ],
+    "imagens": [
+      "img/093.png"
+    ]
   }
 ]
