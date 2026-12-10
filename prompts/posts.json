@@ -9429,5 +9429,30 @@
   "autor": "",
   "chave": "pp:cinematic-street-photography-woman-coffee",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic cinematic street portrait of a woman standing outside a cozy urban café during golden hour, holding a takeaway coffee cup in both hands. She has long, naturally dark hair with loose strands framing her face, soft natural facial features, subtle makeup, and a calm, slightly dreamy expression while looking off to the side. She is wearing a light beige oversized trench coat over a black top, with a black leather shoulder bag hanging from her shoulder. Delicate rings and a minimal necklace add subtle elegance.\nShe is positioned in the foreground in a medium-to-three-quarter portrait, body slightly angled while her face turns gently toward the side. One hand comfortably supports the coffee cup while the other rests around it naturally. The takeaway cup is white with a black lid and no visible branding.\nThe background shows a stylish European-style city street and intimate café storefront, warm glowing hanging lights, illuminated windows, outdoor wooden seating and tables, pedestrians softly blurred in the distance, and subtle reflections on the street. Create a strong cinematic shallow depth of field, with beautiful warm circular bokeh lights behind the subject.\nLighting: soft natural golden-hour light mixed with warm café practical lighting, warm highlights on her hair and face, gentle shadows, realistic skin tones, subtle atmospheric glow, cinematic contrast.\nCamera: eye-level perspective, 50mm portrait lens, f/1.8 aperture, shallow depth of field, realistic optical bokeh, sharp focus on the eyes and face, natural perspective.\nStyle: ultra-realistic professional lifestyle photography, luxury fashion editorial aesthetic, authentic skin texture, visible fine hair strands, realistic fabric details, natural hands and fingers, cinematic color grading, warm earthy tones, soft filmic atmosphere, high dynamic range, highly detailed, 8K.\nComposition: Subject centered, natural street environment visible around her, balanced framing, realistic proportions, candid editorial photography.\nAspect ratio 4:5</pre><p>💡 Troque &quot;woman&quot; por &quot;man&quot; no texto para mudar a pessoa.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261209-9-volte-no-tempo-com-seu-amigo-n",
+  "tipo": "prompt",
+  "titulo": "📸 Volte no tempo com seu amigo numa foto dos anos 80",
+  "prompt": "Using the uploaded photo as the identity reference for all people, ignore its original pose, clothing, hairstyle, framing and background. Recreate us as best friends in the 1980s. Keep every face recognizable, give us authentic 80s hair and fashion, and show us standing together in a vintage studio photoshoot. Use warm analog colors, subtle film grain, soft vintage lighting, and a real 1980s photo feel.",
+  "prompt_en": "Using the uploaded photo as the identity reference for all people, ignore its original pose, clothing, hairstyle, framing and background. Recreate us as best friends in the 1980s. Keep every face recognizable, give us authentic 80s hair and fashion, and show us standing together in a vintage studio photoshoot. Use warm analog colors, subtle film grain, soft vintage lighting, and a real 1980s photo feel.",
+  "dica": "Mande sua foto junto com o prompt e troque \"best friends\" por quem mais quiser colocar.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "anos80",
+   "vintage",
+   "amigos",
+   "fotografia"
+  ],
+  "imagens": [
+   "img/261209-9-volte-no-tempo-com-seu-amigo-n.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/98f2db7b-7e52-4556-bb65-f6b0d2121546.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/80s-best-friends-studio-photo/",
+  "autor": "",
+  "chave": "pp:80s-best-friends-studio-photo",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Using the uploaded photo as the identity reference for all people, ignore its original pose, clothing, hairstyle, framing and background. Recreate us as best friends in the 1980s. Keep every face recognizable, give us authentic 80s hair and fashion, and show us standing together in a vintage studio photoshoot. Use warm analog colors, subtle film grain, soft vintage lighting, and a real 1980s photo feel.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;best friends&quot; por quem mais quiser colocar.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
