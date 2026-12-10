@@ -9229,5 +9229,30 @@
   "autor": "",
   "chave": "pp:cinematic-ducati-motorcycle-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Use the uploaded photo strictly as the facial identity reference only. Ignore the original pose, clothing, framing, lighting and background. Preserve the person’s natural facial identity and likeness.\nCreate a hyper-realistic cinematic vertical 4:5 full-body portrait of a stylish man sitting confidently on a modern customized Ducati XDiavel V4-style motorcycle.\nShow the bike in a around three-quarter angle, with the entire motorcycle fully visible. The motorcycle must have a white / metallic-gray / black body with a clearly visible red trellis frame in the center section, plus black wheels and subtle red rim accents. Keep the bike aggressive, premium and true to Ducati-style proportions.\nThe man is seated naturally on the saddle with both feet on the ground, torso slightly leaning forward, and both forearms resting casually on a glossy black full-face helmet placed on the fuel tank.\nOutfit: muted khaki/taupe fitted hoodie, slim black pants, clean white low-top sneakers, black rectangular sunglasses. Expression calm, confident, slightly serious, looking directly at the camera.\nEnvironment: modern upscale urban plaza with dark charcoal-gray rectangular stone pavement, contemporary glass-and-concrete buildings in the background, softly blurred but still recognizable, and a few warm amber streetlights creating subtle bokeh.\nLighting: soft late-overcast afternoon light, just before dusk, with enough daylight to clearly illuminate the subject and motorcycle. Keep the rider and bike slightly brighter than the background. Maintain soft shadows, visible detail in the black clothing and dark mechanical parts, and soft controlled highlights on the metallic motorcycle surfaces.\nColor palette: cool gray, blue-gray, black, metallic gray, muted taupe, with warm amber streetlights and the distinct red trellis frame as an important visual feature.\nCamera: eye-level, 70–85mm portrait perspective, moderate shallow depth of field. Keep the rider and bike sharp, background softly separated.\nAvoid: underexposed subject, crushed blacks, pale pavement, excessive blur, bright daylight look, strong warm cast, generic bike design, missing red trellis frame, warped motorcycle parts, duplicate mirrors/handlebars, extra fingers, floating helmet, or cropped wheels.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;hoodie&quot; pela roupa que preferir</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261209-1-crie-seu-personagem-3d-fofo-se",
+  "tipo": "prompt",
+  "titulo": "🎃 Crie seu personagem 3D fofo sentado em abóbora gigante",
+  "prompt": "A 3D illustration of a cute chibi character sitting casually on a giant autumn pumpkin. The character is wearing a cozy, oversized knit hoodie and trendy sneakers. Behind the character, the name \"NAME\" is written in capital, vibrant, glowing orange and cyan dual-tone neon typography. The background is a dark, moody autumn forest with falling maple leaves. Cinematic chiaroscuro lighting, 8k resolution, highly detailed.\n\nNegative Prompt:\nwhite sticker outline, die-cut border, ugly, blurry, deformed, poorly drawn, watermark, extra limbs, low quality, bad lighting, dull facial details.",
+  "prompt_en": "A 3D illustration of a cute chibi character sitting casually on a giant autumn pumpkin. The character is wearing a cozy, oversized knit hoodie and trendy sneakers. Behind the character, the name \"NAME\" is written in capital, vibrant, glowing orange and cyan dual-tone neon typography. The background is a dark, moody autumn forest with falling maple leaves. Cinematic chiaroscuro lighting, 8k resolution, highly detailed.\n\nNegative Prompt:\nwhite sticker outline, die-cut border, ugly, blurry, deformed, poorly drawn, watermark, extra limbs, low quality, bad lighting, dull facial details.",
+  "dica": "troque \"NAME\" pelo seu nome no prompt",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "chibi",
+   "3d",
+   "outono",
+   "avatar"
+  ],
+  "imagens": [
+   "img/261209-1-crie-seu-personagem-3d-fofo-se.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/03e66fb6-33ca-490b-8dc2-251c0be5ca87.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/3d-autumn-name-avatar/",
+  "autor": "",
+  "chave": "pp:3d-autumn-name-avatar",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A 3D illustration of a cute chibi character sitting casually on a giant autumn pumpkin. The character is wearing a cozy, oversized knit hoodie and trendy sneakers. Behind the character, the name &quot;NAME&quot; is written in capital, vibrant, glowing orange and cyan dual-tone neon typography. The background is a dark, moody autumn forest with falling maple leaves. Cinematic chiaroscuro lighting, 8k resolution, highly detailed.\n\nNegative Prompt:\nwhite sticker outline, die-cut border, ugly, blurry, deformed, poorly drawn, watermark, extra limbs, low quality, bad lighting, dull facial details.</pre><p>💡 troque &quot;NAME&quot; pelo seu nome no prompt</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
