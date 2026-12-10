@@ -1391,5 +1391,20 @@
     "imagens": [
       "img/091.png"
     ]
+  },
+  {
+    "id": "092-animals-animais-ingles",
+    "tipo": "lista",
+    "titulo": "🐾 Animals: animais em inglês",
+    "corpo": "<p>Precisa falar sobre os bichinhos ou expandir seu vocabulário? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Dog</td><td>Cachorro</td></tr><tr><td>Cat</td><td>Gato</td></tr><tr><td>Bird</td><td>Pássaro</td></tr><tr><td>Rabbit</td><td>Coelho</td></tr><tr><td>Turtle</td><td>Tartaruga</td></tr><tr><td>Horse</td><td>Cavalo</td></tr><tr><td>Monkey</td><td>Macaco</td></tr><tr><td>Lion</td><td>Leão</td></tr></table><details><summary>👀 Como perguntar qual é o animal favorito de alguém?</summary><p>Para saber qual bicho a pessoa mais gosta, os americanos dizem <b>What's your favorite animal?</b> de forma bem natural.</p></details><p>🔁 Mande para aquele amigo que ama animais.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "animais"
+    ],
+    "imagens": [
+      "img/092.png"
+    ]
   }
 ]
