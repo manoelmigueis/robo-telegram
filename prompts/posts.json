@@ -9529,5 +9529,30 @@
   "autor": "",
   "chave": "pp:casual-mens-fashion-mountain-prompt",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a photorealistic luxury travel-fashion portrait of a handsome man sitting casually on a rustic wooden mountain-view railing. He has naturally styled hair, and wears sleek black rectangular sunglasses.\nHe is dressed in a loose-fit crisp white linen button-up shirt with the sleeves casually rolled to the forearms, paired with loose-fit cream/off-white linen trousers and clean white sneakers. The shirt is slightly open at the collar for a relaxed, sophisticated look.\nPose &amp; Composition:\nThe man sits casually on the horizontal wooden railing, facing slightly toward the camera with a relaxed, confident posture. His left hand rests naturally beside his thigh on the railing, while his right hand rests loosely near his thigh. One leg hangs naturally downward while the other is bent and positioned slightly forward, He has a calm, confident expression, looking directly at the camera, creating a stylish relaxed pose. Full-body composition, centered subject, eye-level camera angle.\nBackground:\nA breathtaking alpine mountain landscape with lush green rolling slopes, distant rugged mountain peaks, winding hiking trails, and soft white clouds drifting through the valleys. Natural atmospheric mist creates depth between the foreground and distant mountains. Rustic wooden railing in the foreground.\nLighting &amp; Style:\nSoft natural daylight filtered through clouds, gentle highlights on the subject, realistic skin texture, subtle shadows, natural colors, cinematic depth, premium luxury travel editorial aesthetic, realistic fabric texture, crisp details, shallow depth of field while keeping the mountain landscape recognizable.\nCamera:\n85mm lens, f/2.8, natural perspective, high dynamic range, ultra-realistic photography, professional fashion-travel campaign, 8K detail, vertical 4:5 composition.</pre><p>💡 Troque &quot;handsome man&quot; por sua descrição ou mande sua foto junto com o prompt para colocar seu rosto</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261210-1-crie-uma-cena-de-desenho-anima",
+  "tipo": "prompt",
+  "titulo": "📼 Crie uma cena de desenho animado retrô",
+  "prompt": "Retro cel animation style, [subject] in a [setting], hand-painted background, visible cel lines, muted [color1] and [color2] palette, soft grain, gentle lighting, expressive character design, vintage animation frame aesthetic",
+  "prompt_en": "Retro cel animation style, [subject] in a [setting], hand-painted background, visible cel lines, muted [color1] and [color2] palette, soft grain, gentle lighting, expressive character design, vintage animation frame aesthetic",
+  "dica": "Troque [subject] pelo personagem, [setting] pelo cenário e mude [color1] e [color2] para suas cores favoritas.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "prompts",
+   "animacao",
+   "retro",
+   "desenho"
+  ],
+  "imagens": [
+   "img/261210-1-crie-uma-cena-de-desenho-anima.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1796897012874-t5baxv.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxhe38hs0005l807dec28h1j_retro-cel-animation-frame-fill-in-template-for-any-subject-and-setting",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxhe38hs0005l807dec28h1j",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Retro cel animation style, [subject] in a [setting], hand-painted background, visible cel lines, muted [color1] and [color2] palette, soft grain, gentle lighting, expressive character design, vintage animation frame aesthetic</pre><p>💡 Troque [subject] pelo personagem, [setting] pelo cenário e mude [color1] e [color2] para suas cores favoritas.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
