@@ -882,7 +882,8 @@
     "pp:3d-autumn-name-avatar",
     "pp:monochrome-blue-pen-art-male-portrait",
     "pp:formal-attire-male-portrait-prompt",
-    "pp:monochrome-mens-fashion-studio-portrait"
+    "pp:monochrome-mens-fashion-studio-portrait",
+    "pp:pensive-man-window-portrait-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -898,7 +899,7 @@
     "inicio": "2026-12-10T01:44:23+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 25,
     "msg": ""
