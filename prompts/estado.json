@@ -950,7 +950,8 @@
     "pc:cmxh1d0j30005lc08rp0om6cx",
     "pp:1980s-ai-photo-trend-girl-woman",
     "pp:80s-mens-vintage-car-portrait",
-    "pp:saree-woman-pencil-sketch-prompt"
+    "pp:saree-woman-pencil-sketch-prompt",
+    "pp:dramatic-smoke-male-fashion-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -966,7 +967,7 @@
     "inicio": "2026-12-10T11:40:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 29,
     "msg": ""
