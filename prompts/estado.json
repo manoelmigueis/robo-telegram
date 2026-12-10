@@ -890,7 +890,8 @@
     "pp:cinematic-street-photography-woman-coffee",
     "pp:80s-best-friends-studio-photo",
     "pp:80s-vintage-couple-portrait",
-    "pp:80s-womens-vintage-car-photo"
+    "pp:80s-womens-vintage-car-photo",
+    "pp:casual-mens-fashion-mountain-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -906,7 +907,7 @@
     "inicio": "2026-12-10T01:44:23+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 25,
     "msg": ""
