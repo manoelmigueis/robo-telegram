@@ -92,7 +92,8 @@
     "096-usp-abre-mil",
     "097-passos-sebrae-para",
     "098-ministerio-saude-abre",
-    "099-stefanini-abre-vaga"
+    "099-stefanini-abre-vaga",
+    "100-usp-abre-curso"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -175,8 +176,8 @@
     "senac oferece seis cursos gratuitos e on line na área de games",
     "mec oferece curso gratuito de inteligência artificial para professores com 180 h"
   ],
-  "contador": 93,
-  "ultimo": "2026-12-09T23:01:11+00:00",
+  "contador": 94,
+  "ultimo": "2026-12-10T12:00:57+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -273,7 +274,8 @@
     "096-usp-abre-mil": "2026-12-08T23:01:25+00:00",
     "097-passos-sebrae-para": "2026-12-09T12:00:56+00:00",
     "098-ministerio-saude-abre": "2026-12-09T16:02:52+00:00",
-    "099-stefanini-abre-vaga": "2026-12-09T23:01:11+00:00"
+    "099-stefanini-abre-vaga": "2026-12-09T23:01:11+00:00",
+    "100-usp-abre-curso": "2026-12-10T12:00:57+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -530,6 +532,9 @@
     ],
     "099-stefanini-abre-vaga": [
       9146
+    ],
+    "100-usp-abre-curso": [
+      9149
     ]
   },
   "reais": [
