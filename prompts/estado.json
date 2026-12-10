@@ -941,7 +941,8 @@
     "pp:remove-object-from-photo",
     "pc:cmxhe38hs0005l807dec28h1j",
     "pp:baggy-outfit-fashion-editorial-prompt",
-    "pc:cmxh8pn8g000lk008t7py5dgl"
+    "pc:cmxh8pn8g000lk008t7py5dgl",
+    "pp:80s-style-fashion-editorial-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -957,7 +958,7 @@
     "inicio": "2026-12-10T11:40:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 3,
+    "feitos": 4,
     "meta": 12,
     "achados": 29,
     "msg": ""
