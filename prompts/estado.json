@@ -69,7 +69,8 @@
     "261126-7-melhore-e-recupere-a-nitidez-d",
     "261126-6-transforme-sua-foto-em-um-bone",
     "261126-1-crie-um-retrato-congelado-na-n",
-    "261126-10-crie-um-retrato-close-com-luz-"
+    "261126-10-crie-um-retrato-close-com-luz-",
+    "261126-5-crie-um-avatar-profissional-em"
   ],
   "pulados": [],
   "frente": [],
@@ -146,7 +147,8 @@
     "261126-7-melhore-e-recupere-a-nitidez-d": "2026-12-10T02:09:48+00:00",
     "261126-6-transforme-sua-foto-em-um-bone": "2026-12-10T02:09:54+00:00",
     "261126-1-crie-um-retrato-congelado-na-n": "2026-12-10T02:09:59+00:00",
-    "261126-10-crie-um-retrato-close-com-luz-": "2026-12-10T02:10:02+00:00"
+    "261126-10-crie-um-retrato-close-com-luz-": "2026-12-10T02:10:02+00:00",
+    "261126-5-crie-um-avatar-profissional-em": "2026-12-10T02:10:05+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -358,9 +360,12 @@
     ],
     "261126-10-crie-um-retrato-close-com-luz-": [
       135
+    ],
+    "261126-5-crie-um-avatar-profissional-em": [
+      136
     ]
   },
-  "contador": 70,
+  "contador": 71,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -918,7 +923,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-10T02:10:02+00:00",
+  "ultimo": "2026-12-10T02:10:05+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
