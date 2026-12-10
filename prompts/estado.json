@@ -75,7 +75,8 @@
     "261129-4-crie-um-retrato-de-moda-elegan",
     "261129-3-crie-uma-foto-estilosa-de-inve",
     "261202-11-crie-um-retrato-de-moda-mascul",
-    "261126-8-transforme-sua-foto-em-hq-esti"
+    "261126-8-transforme-sua-foto-em-hq-esti",
+    "261126-9-crie-um-retrato-de-moda-luxuos"
   ],
   "pulados": [],
   "frente": [],
@@ -158,7 +159,8 @@
     "261129-4-crie-um-retrato-de-moda-elegan": "2026-12-10T02:10:33+00:00",
     "261129-3-crie-uma-foto-estilosa-de-inve": "2026-12-10T02:10:42+00:00",
     "261202-11-crie-um-retrato-de-moda-mascul": "2026-12-10T02:10:56+00:00",
-    "261126-8-transforme-sua-foto-em-hq-esti": "2026-12-10T13:05:35+00:00"
+    "261126-8-transforme-sua-foto-em-hq-esti": "2026-12-10T13:05:35+00:00",
+    "261126-9-crie-um-retrato-de-moda-luxuos": "2026-12-10T17:05:38+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -388,9 +390,12 @@
     ],
     "261126-8-transforme-sua-foto-em-hq-esti": [
       143
+    ],
+    "261126-9-crie-um-retrato-de-moda-luxuos": [
+      144
     ]
   },
-  "contador": 76,
+  "contador": 77,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -963,7 +968,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-10T13:05:35+00:00",
+  "ultimo": "2026-12-10T17:05:38+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
