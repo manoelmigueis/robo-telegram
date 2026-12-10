@@ -84,10 +84,11 @@
     "082-mini-aula-bring",
     "083-movie-night-vocabulario",
     "084-tools-ferramentas-reparos",
-    "085-art-and-stationery"
+    "085-art-and-stationery",
+    "086-mini-aula-make"
   ],
-  "contador": 85,
-  "ultimo": "2026-12-09T23:01:27+00:00",
+  "contador": 86,
+  "ultimo": "2026-12-10T13:01:03+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -176,7 +177,8 @@
     "082-mini-aula-bring": "2026-12-08T23:01:22+00:00",
     "083-movie-night-vocabulario": "2026-12-09T13:01:03+00:00",
     "084-tools-ferramentas-reparos": "2026-12-09T17:00:53+00:00",
-    "085-art-and-stationery": "2026-12-09T23:01:27+00:00"
+    "085-art-and-stationery": "2026-12-09T23:01:27+00:00",
+    "086-mini-aula-make": "2026-12-10T13:01:03+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -427,6 +429,9 @@
     ],
     "085-art-and-stationery": [
       8655
+    ],
+    "086-mini-aula-make": [
+      8658
     ]
   }
 }
