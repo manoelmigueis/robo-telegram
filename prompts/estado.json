@@ -67,7 +67,8 @@
     "261126-4-crie-um-retrato-cinematogrfico",
     "261126-5-vire-pssaros-voando-em-foto-pr",
     "261126-7-melhore-e-recupere-a-nitidez-d",
-    "261126-6-transforme-sua-foto-em-um-bone"
+    "261126-6-transforme-sua-foto-em-um-bone",
+    "261126-1-crie-um-retrato-congelado-na-n"
   ],
   "pulados": [],
   "frente": [],
@@ -142,7 +143,8 @@
     "261126-4-crie-um-retrato-cinematogrfico": "2026-12-09T22:05:32+00:00",
     "261126-5-vire-pssaros-voando-em-foto-pr": "2026-12-10T01:05:31+00:00",
     "261126-7-melhore-e-recupere-a-nitidez-d": "2026-12-10T02:09:48+00:00",
-    "261126-6-transforme-sua-foto-em-um-bone": "2026-12-10T02:09:54+00:00"
+    "261126-6-transforme-sua-foto-em-um-bone": "2026-12-10T02:09:54+00:00",
+    "261126-1-crie-um-retrato-congelado-na-n": "2026-12-10T02:09:59+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -348,9 +350,12 @@
     ],
     "261126-6-transforme-sua-foto-em-um-bone": [
       133
+    ],
+    "261126-1-crie-um-retrato-congelado-na-n": [
+      134
     ]
   },
-  "contador": 68,
+  "contador": 69,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -908,7 +913,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-10T02:09:54+00:00",
+  "ultimo": "2026-12-10T02:09:59+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
