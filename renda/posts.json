@@ -3044,5 +3044,26 @@
   "imagens": [
    "img/105.jpg"
   ]
+ },
+ {
+  "id": "106-vagas-gratis-cursos",
+  "tipo": "lista",
+  "titulo": "🤖 Vagas grátis em cursos de IA no Senai e Senac",
+  "corpo": "A inteligência artificial está mudando o mercado de trabalho, e você pode aprender de graça para melhorar o seu currículo.<br/><br/><b>1.</b> Senai-DF e Senac-DF oferecem 212 vagas gratuitas em cursos de inteligência artificial.<br/><b>2.</b> As turmas têm início programado entre 11 de janeiro e 9 de março de 2027.<br/><b>3.</b> No Senac-DF, as inscrições terminam no dia 10 de janeiro de 2027.<br/><b>4.</b> No Senai-DF, o prazo de cadastro para as vagas vai até 15 de março.<br/><b>5.</b> Há opções como o curso de ChatGPT na Prática e Operador de Computador com IA.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>A Escola Virtual de Governo (Serpro) mantém aberto o curso online 'IA - Aplicações no Governo Federal', com 8 horas de duração e inscrição gratuita a qualquer momento pela internet.</p></details><br/>Salve este post e envie para quem quer aprender sobre inteligência artificial.",
+  "tags": [
+   "rendaextra",
+   "cursosgratis",
+   "inteligenciaartificial",
+   "vagas"
+  ],
+  "arte": {
+   "titulo": "Vagas em cursos de IA"
+  },
+  "fonte": "soubrasilia.com",
+  "link": "https://soubrasilia.com/cursos-gratuitos-inteligencia-artificial-df-senai-senac/",
+  "materia": "Senai-DF e Senac-DF têm 212 vagas gratuitas em cursos de IA para o início de 2027",
+  "imagens": [
+   "img/106.jpg"
+  ]
  }
 ]
