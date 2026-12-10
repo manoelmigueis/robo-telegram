@@ -9704,5 +9704,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmxh8mflh000dk008ry58kbca",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic food photograph of freshly baked Swedish saffron buns (lussekatter) on a dark December morning, the way they are served on St. Lucia Day. About a dozen glossy golden-yellow buns lie on a worn round metal baking tray lined with parchment, each one twisted into the classic S shape with both ends curled into tight spirals and a single dark raisin pressed into the center of each curl. The tops shine with egg wash, a few edges are a little darker from the oven, and one bun at the front is torn open to show a soft, deep-yellow crumb.\n\nAround the tray on a scrubbed pale wooden kitchen table: a small bowl of extra raisins, a few loose saffron threads on the wood, a folded red-and-white checked linen cloth, two white enamel mugs of hot coffee with gentle steam, and a simple wreath of lingonberry twigs and green leaves with four white candles burning in it at the upper left. Behind, a frosted window shows the deep blue of early morning.\n\nLighting: warm candlelight from the upper left as the main light, a soft cool blue glow from the window behind, gentle shadows and bright highlights on the glazed buns.\n\nCamera: three-quarter overhead angle, 50 mm lens, f/4, the front buns and the torn bun tack-sharp, the candles and mugs in soft focus. Cozy, quiet, festive Scandinavian mood with golden yellow, warm white, red and deep blue tones.\n\nNo people, no hands, no faces, no readable text, labels, packaging or logos anywhere. Square 1:1.</pre><p>💡 Troque &quot;Swedish saffron buns (lussekatter)&quot; pelo seu doce favorito, como &quot;cinnamon rolls&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261210-8-volte-no-tempo-com-sua-foto-no",
+  "tipo": "prompt",
+  "titulo": "📼 Volte no tempo com sua foto nos anos 80",
+  "prompt": "Using the uploaded photo as the identity reference, recreate the person as they might have looked in the 1980s. Keep the facial identity recognizable and realistic. Give them an authentic voluminous 80s hairstyle and era-appropriate casual fashion. Place them in a cozy retro 1980s room with vintage posters, a boombox/cassette player, warm lamp lighting and subtle period details. Use warm analog colors, soft flash, fine film grain, slightly faded tones and a worn vintage photo-print texture. The result should look like a genuine candid 1980s photograph, not a modern image with a retro filter.",
+  "prompt_en": "Using the uploaded photo as the identity reference, recreate the person as they might have looked in the 1980s. Keep the facial identity recognizable and realistic. Give them an authentic voluminous 80s hairstyle and era-appropriate casual fashion. Place them in a cozy retro 1980s room with vintage posters, a boombox/cassette player, warm lamp lighting and subtle period details. Use warm analog colors, soft flash, fine film grain, slightly faded tones and a worn vintage photo-print texture. The result should look like a genuine candid 1980s photograph, not a modern image with a retro filter.",
+  "dica": "Mande sua foto junto com o prompt e troque \"cosy retro 1980s room\" para mudar o cenário.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "anos80",
+   "vintage",
+   "retrato",
+   "fotografia"
+  ],
+  "imagens": [
+   "img/261210-8-volte-no-tempo-com-sua-foto-no.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/15127de9-87ad-41f7-b285-aa2103379572.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/instagrams-80s-trend/",
+  "autor": "",
+  "chave": "pp:instagrams-80s-trend",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Using the uploaded photo as the identity reference, recreate the person as they might have looked in the 1980s. Keep the facial identity recognizable and realistic. Give them an authentic voluminous 80s hairstyle and era-appropriate casual fashion. Place them in a cozy retro 1980s room with vintage posters, a boombox/cassette player, warm lamp lighting and subtle period details. Use warm analog colors, soft flash, fine film grain, slightly faded tones and a worn vintage photo-print texture. The result should look like a genuine candid 1980s photograph, not a modern image with a retro filter.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;cosy retro 1980s room&quot; para mudar o cenário.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
