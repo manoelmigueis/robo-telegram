@@ -71,7 +71,8 @@
     "261126-1-crie-um-retrato-congelado-na-n",
     "261126-10-crie-um-retrato-close-com-luz-",
     "261126-5-crie-um-avatar-profissional-em",
-    "261126-11-crie-um-retrato-de-moda-com-lu"
+    "261126-11-crie-um-retrato-de-moda-com-lu",
+    "261129-4-crie-um-retrato-de-moda-elegan"
   ],
   "pulados": [],
   "frente": [],
@@ -150,7 +151,8 @@
     "261126-1-crie-um-retrato-congelado-na-n": "2026-12-10T02:09:59+00:00",
     "261126-10-crie-um-retrato-close-com-luz-": "2026-12-10T02:10:02+00:00",
     "261126-5-crie-um-avatar-profissional-em": "2026-12-10T02:10:05+00:00",
-    "261126-11-crie-um-retrato-de-moda-com-lu": "2026-12-10T02:10:15+00:00"
+    "261126-11-crie-um-retrato-de-moda-com-lu": "2026-12-10T02:10:15+00:00",
+    "261129-4-crie-um-retrato-de-moda-elegan": "2026-12-10T02:10:33+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -368,9 +370,12 @@
     ],
     "261126-11-crie-um-retrato-de-moda-com-lu": [
       137
+    ],
+    "261129-4-crie-um-retrato-de-moda-elegan": [
+      138
     ]
   },
-  "contador": 72,
+  "contador": 73,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -928,7 +933,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-10T02:10:15+00:00",
+  "ultimo": "2026-12-10T02:10:33+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
