@@ -3022,5 +3022,27 @@
   "imagens": [
    "img/104.jpg"
   ]
+ },
+ {
+  "id": "105-mec-abre-curso",
+  "tipo": "lista",
+  "titulo": "🤖 MEC abre curso grátis de IA de 180h com certificado",
+  "corpo": "<p>Se você atua na educação, essa é uma ótima chance de atualizar o currículo com inteligência artificial sem gastar nada.</p><p><b>1. Formação oficial:</b> curso disponibilizado pelo MEC diretamente no Ambiente Virtual de Aprendizagem (AVAMEC).<br/><b>2. Carga horária de peso:</b> são 180 horas de conteúdo distribuídas em 11 módulos de estudo.<br/><b>3. Estudo no seu ritmo:</b> aulas 100% online e autoinstrucionais, sem necessidade de acompanhar transmissões ao vivo.<br/><b>4. Quem pode fazer:</b> foco em professores e gestores da Educação Infantil, Fundamental, Médio e EJA (redes pública e privada).<br/><b>5. Certificado garantido:</b> emitido direto pela plataforma para quem alcançar nota mínima de 60% nas avaliações.</p><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse o portal do AVAMEC, pesquise pelo curso \"Formação para Professores em Inteligência Artificial\" e confira a disponibilidade de vagas para iniciar sua inscrição imediata.</p></details><p>Salve esta dica e compartilhe com colegas da educação que querem dominar novas ferramentas!</p>",
+  "tags": [
+   "rendaextra",
+   "mec",
+   "cursosgratuitos",
+   "inteligenciaartificial",
+   "educacao"
+  ],
+  "arte": {
+   "titulo": "MEC: curso grátis de IA com 180h"
+  },
+  "fonte": "Varginha Digital",
+  "link": "https://varginhadigital.com.br/educacao/mec-curso-gratuito-inteligencia-artificial-professores/",
+  "materia": "MEC oferece curso gratuito de Inteligência Artificial para professores com 180 horas e certificado",
+  "imagens": [
+   "img/105.jpg"
+  ]
  }
 ]
