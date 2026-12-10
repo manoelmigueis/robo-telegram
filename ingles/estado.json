@@ -85,10 +85,11 @@
     "083-movie-night-vocabulario",
     "084-tools-ferramentas-reparos",
     "085-art-and-stationery",
-    "086-mini-aula-make"
+    "086-mini-aula-make",
+    "087-rainy-day-vocabulario"
   ],
-  "contador": 86,
-  "ultimo": "2026-12-10T13:01:03+00:00",
+  "contador": 87,
+  "ultimo": "2026-12-10T17:01:00+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -178,7 +179,8 @@
     "083-movie-night-vocabulario": "2026-12-09T13:01:03+00:00",
     "084-tools-ferramentas-reparos": "2026-12-09T17:00:53+00:00",
     "085-art-and-stationery": "2026-12-09T23:01:27+00:00",
-    "086-mini-aula-make": "2026-12-10T13:01:03+00:00"
+    "086-mini-aula-make": "2026-12-10T13:01:03+00:00",
+    "087-rainy-day-vocabulario": "2026-12-10T17:01:00+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -432,6 +434,9 @@
     ],
     "086-mini-aula-make": [
       8658
+    ],
+    "087-rainy-day-vocabulario": [
+      8663
     ]
   }
 }
