@@ -97,7 +97,8 @@
     "101-ifto-abre-curso",
     "102-google-kaggle-abrem",
     "103-usp-abre-cursos",
-    "104-dados-sebrae-ajudam"
+    "104-dados-sebrae-ajudam",
+    "105-mec-abre-curso"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -187,8 +188,8 @@
     "a voz de milhões escreve um novo capítulo na constituição",
     "instituto federal encerra inscrições hoje para 1720 vagas em curso de extensão e"
   ],
-  "contador": 98,
-  "ultimo": "2026-12-11T19:01:05+00:00",
+  "contador": 99,
+  "ultimo": "2026-12-11T23:00:55+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -290,7 +291,8 @@
     "101-ifto-abre-curso": "2026-12-10T16:01:06+00:00",
     "102-google-kaggle-abrem": "2026-12-10T23:01:00+00:00",
     "103-usp-abre-cursos": "2026-12-11T12:00:55+00:00",
-    "104-dados-sebrae-ajudam": "2026-12-11T17:01:38+00:00"
+    "104-dados-sebrae-ajudam": "2026-12-11T17:01:38+00:00",
+    "105-mec-abre-curso": "2026-12-11T23:00:55+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -562,6 +564,9 @@
     ],
     "104-dados-sebrae-ajudam": [
       9175
+    ],
+    "105-mec-abre-curso": [
+      9180
     ]
   },
   "reais": [
