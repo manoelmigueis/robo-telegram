@@ -975,7 +975,8 @@
     "pp:casual-menswear-studio-portrait-prompt",
     "pp:luxury-suit-men-fashion-photography-prompt",
     "pp:3d-quilling-paper-art-portrait-man",
-    "pp:graphite-color-female-sketch-ai-art"
+    "pp:graphite-color-female-sketch-ai-art",
+    "pp:winking-3d-man-peace-sign-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -991,7 +992,7 @@
     "inicio": "2026-12-11T04:45:18+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 24,
     "msg": ""
