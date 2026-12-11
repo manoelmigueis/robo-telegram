@@ -3087,5 +3087,26 @@
   "imagens": [
    "img/107.jpg"
   ]
+ },
+ {
+  "id": "108-senai-abre-200",
+  "tipo": "lista",
+  "titulo": "🤖 Senai abre 200 vagas em curso grátis de IA em Goiânia",
+  "corpo": "Quem busca se qualificar em tecnologia tem uma nova chance de estudar de graça e aprender inteligência artificial.<br/><br/><b>1.</b> São 200 vagas gratuitas para o curso de Assistente de Desenvolvimento de Inteligência Artificial.<br/><b>2.</b> A formação é oferecida pela Faculdade Senai Fatesg, localizada no Setor Leste Universitário.<br/><b>3.</b> As aulas serão presenciais aos sábados, das 8h às 17h, com início previsto para 25 de janeiro de 2027.<br/><b>4.</b> Os requisitos são ter pelo menos 14 anos, ter concluído o 9º ano do ensino fundamental e comprovar baixa renda.<br/><b>5.</b> O processo faz parte da Trilha de Qualificação Profissional em Inteligência Artificial Aplicada em parceria com o CEIA-UFG.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Faça sua pré-inscrição pela internet até o dia 18 de janeiro de 2027 e prepare documentos como RG, CPF e comprovante de baixa renda.</p></details><br/>Salve para não esquecer e compartilhe com quem quer aprender tecnologia em 2027.",
+  "tags": [
+   "rendaextra",
+   "curso",
+   "tecnologia",
+   "vagas"
+  ],
+  "arte": {
+   "titulo": "Senai abre 200 vagas em curso de IA"
+  },
+  "fonte": "G1",
+  "link": "https://g1.globo.com/go/goias/noticia/2026/12/10/senai-abre-inscricoes-para-curso-de-inteligencia-artificial-de-graca-em-goiania-saiba-como-participar.ghtml",
+  "materia": "Senai abre inscrições para curso de inteligência artificial de graça em Goiânia; saiba como participar",
+  "imagens": [
+   "img/108.jpg"
+  ]
  }
 ]
