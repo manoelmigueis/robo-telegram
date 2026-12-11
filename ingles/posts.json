@@ -1421,5 +1421,20 @@
     "imagens": [
       "img/093.png"
     ]
+  },
+  {
+    "id": "094-mini-aula-win",
+    "tipo": "aula",
+    "titulo": "📘 Mini-aula: WIN ou EARN?",
+    "corpo": "<p>Em português usamos o verbo <b>ganhar</b> para quase tudo, mas em inglês você precisa escolher entre <b>win</b> e <b>earn</b>.</p><table><tr><th>🏆 WIN: vencer disputa, sorte ou prêmio</th><th>💼 EARN: receber por trabalho ou esforço</th></tr><tr><td>win a game (ganhar um jogo)</td><td>earn money (ganhar dinheiro trabalhando)</td></tr><tr><td>win the lottery (ganhar na loteria)</td><td>earn a salary (receber um salário)</td></tr><tr><td>win a medal (ganhar uma medalha)</td><td>earn respect (conquistar respeito)</td></tr></table><p>💡 <b>Regra prática:</b> use <b>win</b> quando houver uma competição, aposta ou sorteio. Use <b>earn</b> quando você ganha algo pelo seu próprio mérito ou esforço no trabalho.</p><details><summary>🧠 Desafio: \"She worked hard to ___ that money.\" É win ou earn?</summary><p><b>Earn</b>. Ela trabalhou para receber aquele dinheiro, fruto do próprio esforço. Salve este post e compartilhe com um amigo que estuda inglês!</p></details>",
+    "tags": [
+      "ingles",
+      "gramaticainglesa",
+      "aprenderingles",
+      "dicasdeingles"
+    ],
+    "imagens": [
+      "img/094.png"
+    ]
   }
 ]
