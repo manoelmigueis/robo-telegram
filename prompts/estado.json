@@ -977,7 +977,8 @@
     "pp:3d-quilling-paper-art-portrait-man",
     "pp:graphite-color-female-sketch-ai-art",
     "pp:winking-3d-man-peace-sign-prompt",
-    "pp:man-holding-camera-garden-prompt"
+    "pp:man-holding-camera-garden-prompt",
+    "pp:black-white-gym-bench-photoshoot"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -993,7 +994,7 @@
     "inicio": "2026-12-11T04:45:18+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 24,
     "msg": ""
