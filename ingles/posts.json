@@ -1451,5 +1451,20 @@
     "imagens": [
       "img/095.png"
     ]
+  },
+  {
+    "id": "096-gardening-vocabulario-jardinagem",
+    "tipo": "lista",
+    "titulo": "🌱 Gardening: vocabulário de jardinagem em inglês",
+    "corpo": "<p>Gosta de cuidar de plantas ou quer aprender palavras novas? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Plant</td><td>Planta</td></tr><tr><td>Flower</td><td>Flor</td></tr><tr><td>Tree</td><td>Árvore</td></tr><tr><td>Soil</td><td>Terra / solo</td></tr><tr><td>Watering can</td><td>Regador</td></tr><tr><td>Pot</td><td>Vaso</td></tr><tr><td>Seed</td><td>Semente</td></tr><tr><td>Grass</td><td>Grama</td></tr></table><details><summary>👀 Como dizer que você gosta de cuidar de plantas?</summary><p>Para falar que você gosta de jardinagem, os americanos dizem <b>I love gardening</b> de forma bem natural.</p></details><p>🔁 Mande para aquele amigo que ama plantas.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "natureza"
+    ],
+    "imagens": [
+      "img/096.png"
+    ]
   }
 ]
