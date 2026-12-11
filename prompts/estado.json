@@ -984,7 +984,8 @@
     "pp:moody-orange-light-studio-portrait",
     "pc:cmxitmjcr0001kz08ulhp08bj",
     "pp:casual-winter-fashion-male-portrait",
-    "pc:cmxioeiqm000xl5086j1xhtxn"
+    "pc:cmxioeiqm000xl5086j1xhtxn",
+    "pp:handsome-man-studio-photography"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1000,7 +1001,7 @@
     "inicio": "2026-12-11T11:40:30+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 28,
     "msg": ""
