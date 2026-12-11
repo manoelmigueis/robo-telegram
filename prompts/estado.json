@@ -985,7 +985,8 @@
     "pc:cmxitmjcr0001kz08ulhp08bj",
     "pp:casual-winter-fashion-male-portrait",
     "pc:cmxioeiqm000xl5086j1xhtxn",
-    "pp:handsome-man-studio-photography"
+    "pp:handsome-man-studio-photography",
+    "pc:cmxiodm11000tl508m01gux7v"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1001,7 +1002,7 @@
     "inicio": "2026-12-11T11:40:30+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 28,
     "msg": ""
