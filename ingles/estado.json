@@ -89,10 +89,11 @@
     "087-rainy-day-vocabulario",
     "088-house-cleaning-produtos",
     "089-weather-forecast-clima",
-    "090-mini-aula-remember"
+    "090-mini-aula-remember",
+    "091-the-beach-vocabulario"
   ],
-  "contador": 90,
-  "ultimo": "2026-12-11T17:00:55+00:00",
+  "contador": 91,
+  "ultimo": "2026-12-11T23:01:06+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -186,7 +187,8 @@
     "087-rainy-day-vocabulario": "2026-12-10T17:01:00+00:00",
     "088-house-cleaning-produtos": "2026-12-10T23:00:52+00:00",
     "089-weather-forecast-clima": "2026-12-11T13:00:50+00:00",
-    "090-mini-aula-remember": "2026-12-11T17:00:55+00:00"
+    "090-mini-aula-remember": "2026-12-11T17:00:55+00:00",
+    "091-the-beach-vocabulario": "2026-12-11T23:01:06+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -452,6 +454,9 @@
     ],
     "090-mini-aula-remember": [
       8675
+    ],
+    "091-the-beach-vocabulario": [
+      8680
     ]
   }
 }
