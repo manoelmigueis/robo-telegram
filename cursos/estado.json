@@ -118,11 +118,11 @@
     "iso-140012026-lead-implementer-construa-um-sga-g",
     "como-crear-correos-corporativos-con-dominio-propio-en-gmail",
     "como-crear-una-pagina-web-con-wordpress-para-principiantes",
-    "claude-para-o-juridico-contratos-pesquisa-e-governanca"
+    "claude-para-o-juridico-contratos-pesquisa-e-governanca",
+    "ia-para-profissionais-de-contabilidade"
   ],
-  "ultimo": "2026-12-11T01:01:32+00:00",
+  "ultimo": "2026-12-11T13:02:13+00:00",
   "idiomas": [
-    "Inglês",
     "Espanhol",
     "Inglês",
     "Espanhol",
@@ -151,6 +151,7 @@
     "Português",
     "Espanhol",
     "Espanhol",
+    "Português",
     "Português"
   ]
 }
