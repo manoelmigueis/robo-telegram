@@ -88,10 +88,11 @@
     "086-mini-aula-make",
     "087-rainy-day-vocabulario",
     "088-house-cleaning-produtos",
-    "089-weather-forecast-clima"
+    "089-weather-forecast-clima",
+    "090-mini-aula-remember"
   ],
-  "contador": 89,
-  "ultimo": "2026-12-11T13:00:50+00:00",
+  "contador": 90,
+  "ultimo": "2026-12-11T17:00:55+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -184,7 +185,8 @@
     "086-mini-aula-make": "2026-12-10T13:01:03+00:00",
     "087-rainy-day-vocabulario": "2026-12-10T17:01:00+00:00",
     "088-house-cleaning-produtos": "2026-12-10T23:00:52+00:00",
-    "089-weather-forecast-clima": "2026-12-11T13:00:50+00:00"
+    "089-weather-forecast-clima": "2026-12-11T13:00:50+00:00",
+    "090-mini-aula-remember": "2026-12-11T17:00:55+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -447,6 +449,9 @@
     ],
     "089-weather-forecast-clima": [
       8670
+    ],
+    "090-mini-aula-remember": [
+      8675
     ]
   }
 }
