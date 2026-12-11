@@ -980,7 +980,8 @@
     "pp:man-holding-camera-garden-prompt",
     "pp:black-white-gym-bench-photoshoot",
     "pp:gym-to-dark-studio-photo-filter",
-    "pc:cmxitnjwh0005kz08yfa0hc8g"
+    "pc:cmxitnjwh0005kz08yfa0hc8g",
+    "pp:moody-orange-light-studio-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -996,7 +997,7 @@
     "inicio": "2026-12-11T11:40:30+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 28,
     "msg": ""
