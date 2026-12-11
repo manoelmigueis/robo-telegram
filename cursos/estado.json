@@ -121,11 +121,11 @@
     "claude-para-o-juridico-contratos-pesquisa-e-governanca",
     "ia-para-profissionais-de-contabilidade",
     "shadow-ai-governe-detecte-e-audite-a-ia-nao-autorizada",
-    "ai-supply-chain-security-models-data-tools-and-vendors"
+    "ai-supply-chain-security-models-data-tools-and-vendors",
+    "respuesta-a-incidentes-de-ia-fallos-de-llm-y-agentes"
   ],
-  "ultimo": "2026-12-11T19:00:54+00:00",
+  "ultimo": "2026-12-11T22:01:19+00:00",
   "idiomas": [
-    "Espanhol",
     "Inglês",
     "Espanhol",
     "Espanhol",
@@ -154,6 +154,7 @@
     "Português",
     "Português",
     "Português",
-    "Inglês"
+    "Inglês",
+    "Espanhol"
   ]
 }
