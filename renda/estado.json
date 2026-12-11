@@ -95,7 +95,8 @@
     "099-stefanini-abre-vaga",
     "100-usp-abre-curso",
     "101-ifto-abre-curso",
-    "102-google-kaggle-abrem"
+    "102-google-kaggle-abrem",
+    "103-usp-abre-cursos"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -182,8 +183,8 @@
     "2 institutos federais e mec têm inscrições abertas para cursos de inteligência a",
     "senai abre inscrições para curso de inteligência artificial de graça em goiânia "
   ],
-  "contador": 96,
-  "ultimo": "2026-12-10T23:01:00+00:00",
+  "contador": 97,
+  "ultimo": "2026-12-11T12:00:55+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -283,7 +284,8 @@
     "099-stefanini-abre-vaga": "2026-12-09T23:01:11+00:00",
     "100-usp-abre-curso": "2026-12-10T12:00:57+00:00",
     "101-ifto-abre-curso": "2026-12-10T16:01:06+00:00",
-    "102-google-kaggle-abrem": "2026-12-10T23:01:00+00:00"
+    "102-google-kaggle-abrem": "2026-12-10T23:01:00+00:00",
+    "103-usp-abre-cursos": "2026-12-11T12:00:55+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -549,6 +551,9 @@
     ],
     "102-google-kaggle-abrem": [
       9163
+    ],
+    "103-usp-abre-cursos": [
+      9166
     ]
   },
   "reais": [
