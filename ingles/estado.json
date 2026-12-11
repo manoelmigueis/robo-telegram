@@ -87,10 +87,11 @@
     "085-art-and-stationery",
     "086-mini-aula-make",
     "087-rainy-day-vocabulario",
-    "088-house-cleaning-produtos"
+    "088-house-cleaning-produtos",
+    "089-weather-forecast-clima"
   ],
-  "contador": 88,
-  "ultimo": "2026-12-10T23:00:52+00:00",
+  "contador": 89,
+  "ultimo": "2026-12-11T13:00:50+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -182,7 +183,8 @@
     "085-art-and-stationery": "2026-12-09T23:01:27+00:00",
     "086-mini-aula-make": "2026-12-10T13:01:03+00:00",
     "087-rainy-day-vocabulario": "2026-12-10T17:01:00+00:00",
-    "088-house-cleaning-produtos": "2026-12-10T23:00:52+00:00"
+    "088-house-cleaning-produtos": "2026-12-10T23:00:52+00:00",
+    "089-weather-forecast-clima": "2026-12-11T13:00:50+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -442,6 +444,9 @@
     ],
     "088-house-cleaning-produtos": [
       8667
+    ],
+    "089-weather-forecast-clima": [
+      8670
     ]
   }
 }
