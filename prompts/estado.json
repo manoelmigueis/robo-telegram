@@ -991,7 +991,8 @@
     "pc:cmxiobtru000pl50822f2ipiv",
     "pp:sunlit-male-portrait-photography",
     "pp:confident-woman-blue-suit-portrait",
-    "pp:3d-cartoon-couple-selfie"
+    "pp:3d-cartoon-couple-selfie",
+    "pp:high-contrast-male-portrait-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1007,7 +1008,7 @@
     "inicio": "2026-12-11T11:40:30+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 28,
     "msg": ""
