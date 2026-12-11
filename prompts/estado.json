@@ -992,11 +992,11 @@
   ],
   "garimpo": {
     "inicio": "2026-12-11T04:45:18+00:00",
-    "fim": null,
-    "fase": "escrevendo",
+    "fim": "2026-12-11T04:47:25+00:00",
+    "fase": "pronto",
     "feitos": 3,
     "meta": 12,
     "achados": 24,
-    "msg": ""
+    "msg": "3 prompt(s) novo(s) entraram."
   }
 }
