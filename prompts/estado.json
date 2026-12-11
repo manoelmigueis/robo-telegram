@@ -987,7 +987,8 @@
     "pc:cmxioeiqm000xl5086j1xhtxn",
     "pp:handsome-man-studio-photography",
     "pc:cmxiodm11000tl508m01gux7v",
-    "pp:woman-reading-autumn-portrait"
+    "pp:woman-reading-autumn-portrait",
+    "pc:cmxiobtru000pl50822f2ipiv"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1003,7 +1004,7 @@
     "inicio": "2026-12-11T11:40:30+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 28,
     "msg": ""
