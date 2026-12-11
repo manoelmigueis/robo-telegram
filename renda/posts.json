@@ -3129,5 +3129,26 @@
   "imagens": [
    "img/109.jpg"
   ]
+ },
+ {
+  "id": "110-fim-escala-6x1",
+  "tipo": "lista",
+  "titulo": "⏰ Fim da escala 6x1: veja as novas regras e datas",
+  "corpo": "<p>A mudança na jornada de trabalho traz novas regras para trabalhadores e donos de pequenos negócios no Brasil.</p><p><b>1. Nova escala 5x2:</b> a partir de 16 de dezembro de 2026, serão cinco dias de trabalho e dois de descanso por semana.<br/><b>2. Salário mantido:</b> a redução da jornada semanal será feita sem nenhum corte nos salários dos trabalhadores.<br/><b>3. Cronograma de horas:</b> em dezembro de 2027, o teto semanal de trabalho cai de 42 para 40 horas.<br/><b>4. Adaptação com tecnologia:</b> negócios usam ferramentas digitais, inteligência artificial e autoatendimento para manter a produtividade.<br/><b>5. Suporte para empreendedores:</b> o Sebrae disponibiliza orientações e ferramentas para pequenas empresas reorganizarem suas rotinas.</p><details><summary>👀 Toque para ver a dica de ouro</summary><p>Se você tem um pequeno negócio, comece a testar ferramentas de gestão e automação para agilizar tarefas do dia a dia e preparar sua equipe com calma.</p></details><p>Salve este post para não esquecer os prazos e envie para os seus colegas de trabalho.</p>",
+  "tags": [
+   "rendaextra",
+   "trabalho",
+   "empreendedorismo",
+   "sebrae"
+  ],
+  "arte": {
+   "titulo": "Fim da escala 6x1: veja datas e mudanças"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/cultura-empreendedora/a-voz-de-milhoes-escreve-um-novo-capitulo-na-constituicao/",
+  "materia": "A voz de milhões escreve um novo capítulo na Constituição",
+  "imagens": [
+   "img/110.jpg"
+  ]
  }
 ]
