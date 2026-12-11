@@ -981,7 +981,8 @@
     "pp:black-white-gym-bench-photoshoot",
     "pp:gym-to-dark-studio-photo-filter",
     "pc:cmxitnjwh0005kz08yfa0hc8g",
-    "pp:moody-orange-light-studio-portrait"
+    "pp:moody-orange-light-studio-portrait",
+    "pc:cmxitmjcr0001kz08ulhp08bj"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -997,7 +998,7 @@
     "inicio": "2026-12-11T11:40:30+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 28,
     "msg": ""
