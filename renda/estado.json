@@ -96,7 +96,8 @@
     "100-usp-abre-curso",
     "101-ifto-abre-curso",
     "102-google-kaggle-abrem",
-    "103-usp-abre-cursos"
+    "103-usp-abre-cursos",
+    "104-dados-sebrae-ajudam"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -184,8 +185,8 @@
     "senai abre inscrições para curso de inteligência artificial de graça em goiânia ",
     "demanda por cuidados com pets nas férias abre oportunidades para empreendedores"
   ],
-  "contador": 97,
-  "ultimo": "2026-12-11T12:00:55+00:00",
+  "contador": 98,
+  "ultimo": "2026-12-11T17:01:38+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -286,7 +287,8 @@
     "100-usp-abre-curso": "2026-12-10T12:00:57+00:00",
     "101-ifto-abre-curso": "2026-12-10T16:01:06+00:00",
     "102-google-kaggle-abrem": "2026-12-10T23:01:00+00:00",
-    "103-usp-abre-cursos": "2026-12-11T12:00:55+00:00"
+    "103-usp-abre-cursos": "2026-12-11T12:00:55+00:00",
+    "104-dados-sebrae-ajudam": "2026-12-11T17:01:38+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -555,6 +557,9 @@
     ],
     "103-usp-abre-cursos": [
       9166
+    ],
+    "104-dados-sebrae-ajudam": [
+      9175
     ]
   },
   "reais": [
