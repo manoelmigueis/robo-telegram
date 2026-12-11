@@ -80,7 +80,8 @@
     "261126-12-crie-um-retrato-de-moda-mascul",
     "261126-2-crie-um-retrato-de-moda-estilo",
     "261126-3-crie-um-retrato-em-painis-divi",
-    "261126-4-crie-uma-foto-realista-lendo-n"
+    "261126-4-crie-uma-foto-realista-lendo-n",
+    "261126-6-crie-sua-foto-com-terno-colori"
   ],
   "pulados": [],
   "frente": [],
@@ -168,7 +169,8 @@
     "261126-12-crie-um-retrato-de-moda-mascul": "2026-12-10T22:05:32+00:00",
     "261126-2-crie-um-retrato-de-moda-estilo": "2026-12-11T01:05:31+00:00",
     "261126-3-crie-um-retrato-em-painis-divi": "2026-12-11T13:05:37+00:00",
-    "261126-4-crie-uma-foto-realista-lendo-n": "2026-12-11T17:05:33+00:00"
+    "261126-4-crie-uma-foto-realista-lendo-n": "2026-12-11T17:05:33+00:00",
+    "261126-6-crie-sua-foto-com-terno-colori": "2026-12-11T22:05:38+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -413,9 +415,12 @@
     ],
     "261126-4-crie-uma-foto-realista-lendo-n": [
       151
+    ],
+    "261126-6-crie-sua-foto-com-terno-colori": [
+      152
     ]
   },
-  "contador": 81,
+  "contador": 82,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1009,7 +1014,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-11T17:05:33+00:00",
+  "ultimo": "2026-12-11T22:05:38+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
