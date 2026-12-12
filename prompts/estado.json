@@ -1029,7 +1029,8 @@
     "pc:cmxk8s3qu0009jv08mwhkttq5",
     "pp:blue-suit-fashion-walking-photography",
     "pc:cmxk8q9su0005jv088vke06ed",
-    "pp:man-sunglasses-warm-tone-studio-portrait"
+    "pp:man-sunglasses-warm-tone-studio-portrait",
+    "pc:cmxk3jukw000tjs08nyoiwp8b"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1045,7 +1046,7 @@
     "inicio": "2026-12-12T11:40:30+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 29,
     "msg": ""
