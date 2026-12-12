@@ -10504,5 +10504,30 @@
   "autor": "",
   "chave": "pp:blue-suit-fashion-walking-photography",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic full-body fashion walking portrait of a stylish man striding confidently along the street in front of a grand Neoclassical building, set in a sophisticated city environment. He is wearing a perfectly tailored royal-blue three-piece suit with a matching waistcoat and trousers, black shoes, crisp white dress shirt, elegant silver-gray textured tie, and a luxury metal wristwatch. He has neatly styled hair, and black rectangular sunglasses. He walks mid-stride toward the right, with his left hand relaxed naturally by his side while his right hand slightly adjusts his sunglasses. He maintains a calm, confident expression while looking directly at the camera, creating a charismatic and self-assured pose. Large classical stone columns and wide architectural steps behind him, with elegant historic buildings in the background. Warm natural sunlight creates strong directional highlights and realistic shadows, cinematic depth of field, creamy blurred background, premium luxury fashion editorial aesthetic. Eye-level camera angle, full-body composition, ultra-realistic skin and fabric textures, natural colors, cinematic color grading, 85mm lens, f/1.8, shallow depth of field, HDR, 8K resolution, highly detailed, photorealistic. Aspect ratio 4:5</pre><p>💡 Troque &quot;royal-blue&quot; pela cor que preferir para o terno, como &quot;black&quot; ou &quot;beige&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261212-4-crie-uma-folha-de-personagem-e",
+  "tipo": "prompt",
+  "titulo": "🎨 Crie uma folha de personagem em estilo mangá",
+  "prompt": "Character sheet sketch of a [subject], featuring multiple angles and expressive facial variations, drawn in pencil and ballpoint pen on a clean white background. Soft pastel color palette, sharp linework, high contrast, hand-drawn manga style.",
+  "prompt_en": "Character sheet sketch of a [subject], featuring multiple angles and expressive facial variations, drawn in pencil and ballpoint pen on a clean white background. Soft pastel color palette, sharp linework, high contrast, hand-drawn manga style.",
+  "dica": "Troque \"[subject]\" pelo seu personagem (ex.: \"cyberpunk girl\" ou \"young wizard\").",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "prompts",
+   "manga",
+   "desenho",
+   "personagem"
+  ],
+  "imagens": [
+   "img/261212-4-crie-uma-folha-de-personagem-e.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1797069393047-ni3vri.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxk8q9su0005jv088vke06ed_pencil-ballpoint-manga-character-sheet-fill-in-template-for-any-subject",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxk8q9su0005jv088vke06ed",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Character sheet sketch of a [subject], featuring multiple angles and expressive facial variations, drawn in pencil and ballpoint pen on a clean white background. Soft pastel color palette, sharp linework, high contrast, hand-drawn manga style.</pre><p>💡 Troque &quot;[subject]&quot; pelo seu personagem (ex.: &quot;cyberpunk girl&quot; ou &quot;young wizard&quot;).</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
