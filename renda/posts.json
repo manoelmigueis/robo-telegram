@@ -3171,5 +3171,26 @@
   "imagens": [
    "img/111.jpg"
   ]
+ },
+ {
+  "id": "112-acate-cisco-abrem",
+  "tipo": "lista",
+  "titulo": "💻 ACATE e Cisco abrem cursos grátis de tecnologia",
+  "corpo": "Quer entrar na área de tecnologia e melhorar suas chances de ganhar dinheiro no próximo ano?<br/><br/><b>1.</b> Inscrições abertas até 30 de dezembro para cursos online e gratuitos oferecidos pela ACATE em parceria com a Cisco.<br/><b>2.</b> São quatro formações nas áreas de inteligência artificial, cibersegurança, ciência de dados e Internet das Coisas.<br/><b>3.</b> Cada curso tem duração de 6 horas e você pode estudar no seu próprio ritmo para encaixar na rotina.<br/><b>4.</b> Ao terminar os estudos, você recebe certificado e distintivo digital verificados pela Cisco.<br/><b>5.</b> A oportunidade é aberta para interessados de todo o Brasil que querem dar o primeiro passo na carreira.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse o site da ACATE e faça sua inscrição gratuita até 30 de dezembro para garantir sua formação com certificado.</p></details><br/>Salve esta dica ou mande para quem quer aprender tecnologia em 2027.",
+  "tags": [
+   "rendaextra",
+   "cursosgratis",
+   "tecnologia",
+   "trabalho"
+  ],
+  "arte": {
+   "titulo": "4 cursos grátis de tecnologia"
+  },
+  "fonte": "Deolhonailha",
+  "link": "https://www.deolhonailha.com.br/florianopolis/noticias/acate-cisco-cursos-gratuitos-tecnologia-ia-ciberseguranca-inscricoes/",
+  "materia": "ACATE e Cisco oferecem quatro cursos gratuitos de tecnologia, com inscrições até 30 de dezembro",
+  "imagens": [
+   "img/112.jpg"
+  ]
  }
 ]
