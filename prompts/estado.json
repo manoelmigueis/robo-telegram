@@ -102,7 +102,8 @@
     "261202-1-crie-uma-foto-cinematogrfica-n",
     "261202-12-crie-um-retrato-de-alta-costur",
     "261202-3-crie-uma-foto-realista-no-espe",
-    "261202-10-crie-um-pster-catico-com-sua-c"
+    "261202-10-crie-um-pster-catico-com-sua-c",
+    "261202-5-crie-uma-foto-de-rico-em-um-ja"
   ],
   "pulados": [],
   "frente": [],
@@ -212,7 +213,8 @@
     "261202-1-crie-uma-foto-cinematogrfica-n": "2026-12-12T17:33:13+00:00",
     "261202-12-crie-um-retrato-de-alta-costur": "2026-12-12T17:33:24+00:00",
     "261202-3-crie-uma-foto-realista-no-espe": "2026-12-12T17:33:32+00:00",
-    "261202-10-crie-um-pster-catico-com-sua-c": "2026-12-12T17:33:34+00:00"
+    "261202-10-crie-um-pster-catico-com-sua-c": "2026-12-12T17:33:34+00:00",
+    "261202-5-crie-uma-foto-de-rico-em-um-ja": "2026-12-12T17:33:36+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -523,9 +525,12 @@
     ],
     "261202-10-crie-um-pster-catico-com-sua-c": [
       176
+    ],
+    "261202-5-crie-uma-foto-de-rico-em-um-ja": [
+      177
     ]
   },
-  "contador": 103,
+  "contador": 104,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1144,7 +1149,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-12T17:33:34+00:00",
+  "ultimo": "2026-12-12T17:33:36+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
