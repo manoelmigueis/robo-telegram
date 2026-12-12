@@ -10529,5 +10529,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmxk8q9su0005jv088vke06ed",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Character sheet sketch of a [subject], featuring multiple angles and expressive facial variations, drawn in pencil and ballpoint pen on a clean white background. Soft pastel color palette, sharp linework, high contrast, hand-drawn manga style.</pre><p>💡 Troque &quot;[subject]&quot; pelo seu personagem (ex.: &quot;cyberpunk girl&quot; ou &quot;young wizard&quot;).</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261212-5-crie-um-retrato-de-estdio-em-t",
+  "tipo": "prompt",
+  "titulo": "🤎 Crie um retrato de estúdio em tons terrosos",
+  "prompt": "Create an image of a stylish man in a plain camel-tan crewneck knit sweater and glossy black round-frame sunglasses, chest-up upward portrait, shoulders relaxed, slight lean toward camera-left, head turned about 20° to 30° to the left with a subtle upward tilt, gaze off-camera to the side, naturally styled hair, well-groomed appearance, composed confident \"aura\" calm\n\nset a seamless warm caramel-to-deep chocolate brown studio backdrop with smooth vignette gradient falloff, brighter behind the head, darker at the edges\n\nlight with cinematic studio lighting: strong soft key at 45° camera-right slightly above eye level, minimal fill to keep the shadow side rich, subtle rim light camera-left for separation on the hair and shoulder, add clean specular highlights on the lenses and frame\n\nuse a refined monochromatic palette of camel, caramel, and dark chocolate brown with natural warm skin tones\n\nshoot at eye level on a full-frame camera, 85mm lens, f/2.2, crisp knit and skin texture detail, hair texture, shallow depth of field, comfortable headroom, balanced negative space.\n\n4:5 aspect ratio.",
+  "prompt_en": "Create an image of a stylish man in a plain camel-tan crewneck knit sweater and glossy black round-frame sunglasses, chest-up upward portrait, shoulders relaxed, slight lean toward camera-left, head turned about 20° to 30° to the left with a subtle upward tilt, gaze off-camera to the side, naturally styled hair, well-groomed appearance, composed confident \"aura\" calm\n\nset a seamless warm caramel-to-deep chocolate brown studio backdrop with smooth vignette gradient falloff, brighter behind the head, darker at the edges\n\nlight with cinematic studio lighting: strong soft key at 45° camera-right slightly above eye level, minimal fill to keep the shadow side rich, subtle rim light camera-left for separation on the hair and shoulder, add clean specular highlights on the lenses and frame\n\nuse a refined monochromatic palette of camel, caramel, and dark chocolate brown with natural warm skin tones\n\nshoot at eye level on a full-frame camera, 85mm lens, f/2.2, crisp knit and skin texture detail, hair texture, shallow depth of field, comfortable headroom, balanced negative space.\n\n4:5 aspect ratio.",
+  "dica": "Troque \"stylish man\" por \"stylish woman\" para criar a versão feminina.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "moda",
+   "estudio",
+   "fotografia"
+  ],
+  "imagens": [
+   "img/261212-5-crie-um-retrato-de-estdio-em-t.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/c17aa688-f268-4f57-b997-7680a5beb9ff.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/man-sunglasses-warm-tone-studio-portrait/",
+  "autor": "",
+  "chave": "pp:man-sunglasses-warm-tone-studio-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create an image of a stylish man in a plain camel-tan crewneck knit sweater and glossy black round-frame sunglasses, chest-up upward portrait, shoulders relaxed, slight lean toward camera-left, head turned about 20° to 30° to the left with a subtle upward tilt, gaze off-camera to the side, naturally styled hair, well-groomed appearance, composed confident &quot;aura&quot; calm\n\nset a seamless warm caramel-to-deep chocolate brown studio backdrop with smooth vignette gradient falloff, brighter behind the head, darker at the edges\n\nlight with cinematic studio lighting: strong soft key at 45° camera-right slightly above eye level, minimal fill to keep the shadow side rich, subtle rim light camera-left for separation on the hair and shoulder, add clean specular highlights on the lenses and frame\n\nuse a refined monochromatic palette of camel, caramel, and dark chocolate brown with natural warm skin tones\n\nshoot at eye level on a full-frame camera, 85mm lens, f/2.2, crisp knit and skin texture detail, hair texture, shallow depth of field, comfortable headroom, balanced negative space.\n\n4:5 aspect ratio.</pre><p>💡 Troque &quot;stylish man&quot; por &quot;stylish woman&quot; para criar a versão feminina.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
