@@ -3150,5 +3150,26 @@
   "imagens": [
    "img/110.jpg"
   ]
+ },
+ {
+  "id": "111-mec-abre-mil",
+  "tipo": "lista",
+  "titulo": "💻 MEC abre 35 mil vagas em 7 cursos grátis de educação digital",
+  "corpo": "<p>Se você quer atualizar seu currículo sem pagar nada, o Ministério da Educação abriu milhares de vagas em formações online com certificado oficial.</p><p><b>1. 7 opções de qualificação:</b> temas como Inteligência Artificial na Educação, Recursos Educacionais Digitais e Conectividade nas Escolas.<br/><b>2. Carga horária:</b> cada curso tem 45 horas de duração, divididas em 3 módulos de 15 horas.<br/><b>3. Estudo no seu ritmo:</b> formação autoinstrucional no ambiente virtual com textos, vídeos e podcasts.<br/><b>4. Certificado gratuito:</b> emitido para quem atingir nota mínima de 5,0 na avaliação final (com chance de refazer a prova).<br/><b>5. Inscrições abertas:</b> são 5.000 vagas por curso na plataforma AVAMEC, com prazo até 31 de dezembro de 2026.</p><details><summary>👀 Toque para ver a dica de ouro</summary><p>O tempo mínimo para concluir cada curso é de 15 dias, então você pode se inscrever na trilha e garantir vários certificados organizando sua rotina de estudos.</p></details><p>Salve este post para não perder o prazo e compartilhe com quem trabalha na área de educação!</p>",
+  "tags": [
+   "rendaextra",
+   "cursosgratuitos",
+   "mec",
+   "educacaodigital"
+  ],
+  "arte": {
+   "titulo": "7 cursos grátis do MEC com certificado"
+  },
+  "fonte": "PEBSP",
+  "link": "https://www.pebsp.com/mec-oferta-35-mil-vagas-em-7-cursos-gratuitos-em-educacao-digital-dcs/",
+  "materia": "MEC oferta 35 mil vagas em 7 cursos gratuitos em Educação Digital",
+  "imagens": [
+   "img/111.jpg"
+  ]
  }
 ]
