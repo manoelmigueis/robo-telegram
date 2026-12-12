@@ -99,7 +99,8 @@
     "103-usp-abre-cursos",
     "104-dados-sebrae-ajudam",
     "105-mec-abre-curso",
-    "106-vagas-gratis-cursos"
+    "106-vagas-gratis-cursos",
+    "107-senai-abre-200"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -191,8 +192,8 @@
     "mec oferta 35 mil vagas em 7 cursos gratuitos em educação digital",
     "acate e cisco oferecem quatro cursos gratuitos de tecnologia com inscrições até "
   ],
-  "contador": 100,
-  "ultimo": "2026-12-12T12:00:54+00:00",
+  "contador": 101,
+  "ultimo": "2026-12-12T16:00:58+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -296,7 +297,8 @@
     "103-usp-abre-cursos": "2026-12-11T12:00:55+00:00",
     "104-dados-sebrae-ajudam": "2026-12-11T17:01:38+00:00",
     "105-mec-abre-curso": "2026-12-11T23:00:55+00:00",
-    "106-vagas-gratis-cursos": "2026-12-12T12:00:54+00:00"
+    "106-vagas-gratis-cursos": "2026-12-12T12:00:54+00:00",
+    "107-senai-abre-200": "2026-12-12T16:00:58+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -574,6 +576,9 @@
     ],
     "106-vagas-gratis-cursos": [
       9185
+    ],
+    "107-senai-abre-200": [
+      9193
     ]
   },
   "reais": [
