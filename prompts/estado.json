@@ -96,7 +96,8 @@
     "261128-10-crie-um-retrato-de-moda-ao-sol",
     "261129-6-crie-um-retrato-executivo-em-p",
     "261129-7-crie-uma-foto-realista-de-feir",
-    "261129-11-crie-um-retrato-de-moda-tropic"
+    "261129-11-crie-um-retrato-de-moda-tropic",
+    "261130-3-crie-um-boneco-3d-tocando-viol"
   ],
   "pulados": [],
   "frente": [],
@@ -200,7 +201,8 @@
     "261128-10-crie-um-retrato-de-moda-ao-sol": "2026-12-12T17:32:21+00:00",
     "261129-6-crie-um-retrato-executivo-em-p": "2026-12-12T17:32:34+00:00",
     "261129-7-crie-uma-foto-realista-de-feir": "2026-12-12T17:32:35+00:00",
-    "261129-11-crie-um-retrato-de-moda-tropic": "2026-12-12T17:32:49+00:00"
+    "261129-11-crie-um-retrato-de-moda-tropic": "2026-12-12T17:32:49+00:00",
+    "261130-3-crie-um-boneco-3d-tocando-viol": "2026-12-12T17:33:06+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -493,9 +495,12 @@
     ],
     "261129-11-crie-um-retrato-de-moda-tropic": [
       170
+    ],
+    "261130-3-crie-um-boneco-3d-tocando-viol": [
+      171
     ]
   },
-  "contador": 97,
+  "contador": 98,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1114,7 +1119,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-12T17:32:49+00:00",
+  "ultimo": "2026-12-12T17:33:06+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
