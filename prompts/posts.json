@@ -10229,5 +10229,30 @@
   "autor": "",
   "chave": "pp:ink-and-watercolor-illustration-ai-prompt",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create an elegant, highly detailed watercolor and ink cartoon portrait illustration of a man with a neatly groomed, look, wearing a black high-neck turtleneck sweater. Use the uploaded photo only for facial identity reference, preserving the original facial structure, proportions, eyes, nose, ears, with accurate likeness.\n\nComposition &amp; Pose: A centered, three-quarter chest-up portrait, with the body facing slightly to the left while the subject looks directly at the camera. Relaxed, natural posture with no unnatural head tilt and a subtle, friendly smile.\n\nFacial Details: Smooth, expressive deep eyes, naturally defined eyebrows, realistic ears, and a natural hair with fine individual hair strokes. Maintain subtle facial contours and natural skin shading.\n\nOutfit: A simple black turtleneck sweater with a thick folded neckline, realistic fabric folds, soft charcoal-gray highlights, and hand-painted textural details.\n\nArt Style: Beautiful hand-drawn cartoon illustration combined with delicate watercolor painting and fine black ink outlines. Soft peach and beige watercolor washes for skin tones, subtle transparent color layering, expressive pencil strokes, delicate facial linework, and textured charcoal-gray shading on the beard and clothing. Maintain a sophisticated semi-realistic cartoon aesthetic rather than a 3D render.\n\nBackground: Minimalist warm off-white textured watercolor paper background with subtle natural paper grain and plenty of negative space.\n\nLighting &amp; Colors: Soft, evenly diffused studio lighting, gentle highlights on the forehead, cheeks, and nose, with delicate shadows defining the facial structure. Muted beige, peach, warm gray, black, and charcoal color palette.\n\nTechnical Details: 16K high-resolution illustration, intricate hand-drawn details, refined watercolor blending, fine pencil textures, clean composition, premium editorial cartoon portrait aesthetic, vertical 3:4 aspect ratio.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;black high-neck turtleneck sweater&quot; pela roupa que você quiser</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261212-2-crie-sua-foto-de-formatura-com",
+  "tipo": "prompt",
+  "titulo": "🎓 Crie sua foto de formatura com beca acadêmica",
+  "prompt": "Create a convocation picture for me wearing Kwasu convocation gown \nAnd a nice background",
+  "prompt_en": "Create a convocation picture for me wearing Kwasu convocation gown \nAnd a nice background",
+  "dica": "Mande sua foto junto com o prompt e troque \"Kwasu convocation gown\" pela roupa de sua escolha.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "formatura",
+   "beca",
+   "retrato",
+   "universidade"
+  ],
+  "imagens": [
+   "img/261212-2-crie-sua-foto-de-formatura-com.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1797022122211-1aeoma.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxjgnygx0001jy08e818arbf_convocation-pictures",
+  "autor": "Emmanuel OlaoluT",
+  "chave": "pc:cmxjgnygx0001jy08e818arbf",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a convocation picture for me wearing Kwasu convocation gown \nAnd a nice background</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;Kwasu convocation gown&quot; pela roupa de sua escolha.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
