@@ -100,7 +100,8 @@
     "261130-3-crie-um-boneco-3d-tocando-viol",
     "261130-9-crie-um-retrato-de-perfil-com-",
     "261202-1-crie-uma-foto-cinematogrfica-n",
-    "261202-12-crie-um-retrato-de-alta-costur"
+    "261202-12-crie-um-retrato-de-alta-costur",
+    "261202-3-crie-uma-foto-realista-no-espe"
   ],
   "pulados": [],
   "frente": [],
@@ -208,7 +209,8 @@
     "261130-3-crie-um-boneco-3d-tocando-viol": "2026-12-12T17:33:06+00:00",
     "261130-9-crie-um-retrato-de-perfil-com-": "2026-12-12T17:33:08+00:00",
     "261202-1-crie-uma-foto-cinematogrfica-n": "2026-12-12T17:33:13+00:00",
-    "261202-12-crie-um-retrato-de-alta-costur": "2026-12-12T17:33:24+00:00"
+    "261202-12-crie-um-retrato-de-alta-costur": "2026-12-12T17:33:24+00:00",
+    "261202-3-crie-uma-foto-realista-no-espe": "2026-12-12T17:33:32+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -513,9 +515,12 @@
     ],
     "261202-12-crie-um-retrato-de-alta-costur": [
       174
+    ],
+    "261202-3-crie-uma-foto-realista-no-espe": [
+      175
     ]
   },
-  "contador": 101,
+  "contador": 102,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1134,7 +1139,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-12T17:33:24+00:00",
+  "ultimo": "2026-12-12T17:33:32+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
