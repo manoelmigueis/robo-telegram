@@ -105,7 +105,8 @@
     "261202-10-crie-um-pster-catico-com-sua-c",
     "261202-5-crie-uma-foto-de-rico-em-um-ja",
     "261203-4-crie-um-retrato-corporativo-de",
-    "261203-2-crie-um-desenho-minimalista-es"
+    "261203-2-crie-um-desenho-minimalista-es",
+    "261203-6-crie-sua-foto-de-campanha-de-m"
   ],
   "pulados": [],
   "frente": [],
@@ -218,7 +219,8 @@
     "261202-10-crie-um-pster-catico-com-sua-c": "2026-12-12T17:33:34+00:00",
     "261202-5-crie-uma-foto-de-rico-em-um-ja": "2026-12-12T17:33:36+00:00",
     "261203-4-crie-um-retrato-corporativo-de": "2026-12-12T17:33:49+00:00",
-    "261203-2-crie-um-desenho-minimalista-es": "2026-12-12T17:33:49+00:00"
+    "261203-2-crie-um-desenho-minimalista-es": "2026-12-12T17:33:49+00:00",
+    "261203-6-crie-sua-foto-de-campanha-de-m": "2026-12-12T17:33:52+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -538,9 +540,12 @@
     ],
     "261203-2-crie-um-desenho-minimalista-es": [
       179
+    ],
+    "261203-6-crie-sua-foto-de-campanha-de-m": [
+      180
     ]
   },
-  "contador": 106,
+  "contador": 107,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1159,7 +1164,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-12T17:33:49+00:00",
+  "ultimo": "2026-12-12T17:33:52+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
