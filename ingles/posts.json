@@ -1481,5 +1481,20 @@
     "imagens": [
       "img/097.png"
     ]
+  },
+  {
+    "id": "098-mini-aula-meet",
+    "tipo": "aula",
+    "titulo": "📘 Mini-aula: MEET ou KNOW?",
+    "corpo": "<p>Em português usamos o verbo <b>conhecer</b> para quase tudo, mas em inglês você precisa escolher entre <b>meet</b> e <b>know</b>.</p><table><tr><th>🤝 MEET: conhecer pela 1ª vez ou encontrar</th><th>🧠 KNOW: já conhecer alguém ou saber algo</th></tr><tr><td>nice to meet you (prazer em te conhecer)</td><td>I know him well (eu conheço ele bem)</td></tr><tr><td>let's meet at 7 pm (vamos nos encontrar às 19h)</td><td>do you know my sister? (você conhece a minha irmã?)</td></tr><tr><td>I met her yesterday (eu conheci ela ontem)</td><td>I know this city very well (eu conheço muito bem esta cidade)</td></tr></table><p>💡 <b>Regra prática:</b> use <b>meet</b> no momento em que você é apresentado a alguém ou quando marca de se encontrar. Use <b>know</b> quando a pessoa ou o assunto já faz parte da sua vida.</p><details><summary>🧠 Desafio: \"I would like you to ___ my friend Lucas.\" É meet ou know?</summary><p><b>Meet</b>. Você está apresentando alguém pela primeira vez. Salve este post e mande para um amigo que estuda inglês!</p></details>",
+    "tags": [
+      "ingles",
+      "gramaticainglesa",
+      "aprenderingles",
+      "dicasdeingles"
+    ],
+    "imagens": [
+      "img/098.png"
+    ]
   }
 ]
