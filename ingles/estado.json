@@ -90,10 +90,11 @@
     "088-house-cleaning-produtos",
     "089-weather-forecast-clima",
     "090-mini-aula-remember",
-    "091-the-beach-vocabulario"
+    "091-the-beach-vocabulario",
+    "092-animals-animais-ingles"
   ],
-  "contador": 91,
-  "ultimo": "2026-12-11T23:01:06+00:00",
+  "contador": 92,
+  "ultimo": "2026-12-12T13:01:00+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -188,7 +189,8 @@
     "088-house-cleaning-produtos": "2026-12-10T23:00:52+00:00",
     "089-weather-forecast-clima": "2026-12-11T13:00:50+00:00",
     "090-mini-aula-remember": "2026-12-11T17:00:55+00:00",
-    "091-the-beach-vocabulario": "2026-12-11T23:01:06+00:00"
+    "091-the-beach-vocabulario": "2026-12-11T23:01:06+00:00",
+    "092-animals-animais-ingles": "2026-12-12T13:01:00+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -457,6 +459,9 @@
     ],
     "091-the-beach-vocabulario": [
       8680
+    ],
+    "092-animals-animais-ingles": [
+      8683
     ]
   }
 }
