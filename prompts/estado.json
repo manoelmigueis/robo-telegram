@@ -1018,7 +1018,8 @@
     "pp:smart-casual-menswear-studio-portrait-prompt",
     "pp:woman-full-body-autumn-fashion-studio-prompt",
     "pp:woman-in-fleece-jacket-studio-prompt",
-    "pp:european-street-style-man-photoshoot"
+    "pp:european-street-style-man-photoshoot",
+    "pp:big-head-pencil-caricature-illustration"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1034,7 +1035,7 @@
     "inicio": "2026-12-12T04:30:44+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 25,
     "msg": ""
