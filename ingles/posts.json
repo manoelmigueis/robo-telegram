@@ -1496,5 +1496,20 @@
     "imagens": [
       "img/098.png"
     ]
+  },
+  {
+    "id": "099-clothes-vocabulario-roupas",
+    "tipo": "palavra",
+    "titulo": "👗 Clothes: vocabulário de roupas em inglês",
+    "corpo": "<p>Quer aprender a falar as peças de roupa mais comuns em inglês? Veja esta lista prática para o seu dia a dia:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Shirt.</td><td>Camisa.</td></tr><tr><td>✅ Pants.</td><td>Calça.</td></tr><tr><td>✅ Dress.</td><td>Vestido.</td></tr><tr><td>✅ Jacket.</td><td>Jaqueta.</td></tr><tr><td>✅ Shoes.</td><td>Sapatos.</td></tr><tr><td>✅ Socks.</td><td>Meias.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que adora comprar roupas!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles",
+      "clothes"
+    ],
+    "imagens": [
+      "img/099.png"
+    ]
   }
 ]
