@@ -1466,5 +1466,20 @@
     "imagens": [
       "img/096.png"
     ]
+  },
+  {
+    "id": "097-public-transit-vocabulario",
+    "tipo": "lista",
+    "titulo": "🚇 Public transit: vocabulário de transporte público em inglês",
+    "corpo": "<p>Vai viajar ou quer aprender a se locomover na cidade? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Subway</td><td>Metrô</td></tr><tr><td>Bus stop</td><td>Ponto de ônibus</td></tr><tr><td>Ticket</td><td>Passagem / bilhete</td></tr><tr><td>Fare</td><td>Tarifa</td></tr><tr><td>Platform</td><td>Plataforma</td></tr><tr><td>Schedule</td><td>Horário</td></tr><tr><td>Route</td><td>Linha / itinerário</td></tr><tr><td>Transfer</td><td>Baldeação</td></tr></table><details><summary>👀 Como perguntar para onde o ônibus vai?</summary><p>Para perguntar o destino de forma natural, os americanos dizem <b>Does this bus go downtown?</b> (Esse ônibus vai para o centro?).</p></details><p>🔁 Mande para aquele amigo que está planejando uma viagem.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "viagem"
+    ],
+    "imagens": [
+      "img/097.png"
+    ]
   }
 ]
