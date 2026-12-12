@@ -1025,7 +1025,8 @@
     "pp:millionaire-lifestyle-luxury-lifestyle-portrait",
     "pp:man-brown-studio-portrait",
     "pp:cinematic-studio-portrait",
-    "pp:rain-photography-portrait-prompt"
+    "pp:rain-photography-portrait-prompt",
+    "pc:cmxk8s3qu0009jv08mwhkttq5"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1041,7 +1042,7 @@
     "inicio": "2026-12-12T11:40:30+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 29,
     "msg": ""

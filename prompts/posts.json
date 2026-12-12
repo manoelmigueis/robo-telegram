@@ -10454,5 +10454,30 @@
   "autor": "",
   "chave": "pp:rain-photography-portrait-prompt",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic cinematic portrait of a handsome man standing on a rainy city street at night, shown in a close-up three-quarter profile. He has naturally, wet hair falling loosely over his forehead, defined facial features, and a calm, serious, and intense expression while looking directly toward the camera. His face and skin are covered with realistic rain droplets.\nHe is wearing a black leather jacket, completely wet and glossy from the rain, with subtle reflections across the shoulders and collar. Warm orange streetlights illuminate the scene from behind and the left side, creating dramatic rim lighting on his wet hair, face, and jacket. The background is a busy urban street at night with heavy rainfall, warm orange glowing street lamps, colorful traffic lights, and blurred city lights creating beautiful circular bokeh. Wet pavement reflects the warm orange and red lights, adding depth and atmosphere.\nComposition: tight chest-up portrait, subject positioned slightly left of center, eye-level camera angle, shallow depth of field, strong subject separation. Lighting: cinematic warm tungsten/orange lighting, soft highlights, deep shadows, realistic reflections, atmospheric rain. Camera: 85mm lens, f/1.4, shallow depth of field, natural perspective, high dynamic range. Style: ultra-realistic photography, cinematic color grading, ultra-detailed skin texture, realistic wet hair and fabric, moody nighttime atmosphere, 8K resolution, vertical 4:5 composition, no identity change, no anatomy error, realistic anatomy, no distortion, no extra fingers, no text, no watermark.</pre><p>💡 Troque &quot;handsome man&quot; por &quot;beautiful woman&quot; para fazer com uma mulher ou mude a cor de &quot;black leather jacket&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261212-2-crie-uma-foto-conceitual-com-j",
+  "tipo": "prompt",
+  "titulo": "📰 Crie uma foto conceitual com jornal em chamas",
+  "prompt": "A vertical conceptual editorial photograph on a solid warm terracotta-peach studio backdrop with soft natural shadows. A person with curly dark hair wearing a textured cream knit sweater, dark charcoal relaxed trousers, and white sneakers sits on a rustic wooden barstool, holding open a large broadsheet newspaper with bold headlines in front of their face. The right edge of the newspaper is burning with delicate flames and curling smoke, disintegrating into floating paper scraps and ash particles drifting into the air on the right. Clean modern sans-serif typography integrated into the negative space: \"Embrace the UNSEEN\" on the left and \"Release the KNOWN\" on the right, with a subtle small star emblem in the bottom right corner. Crisp studio lighting, hyper-detailed textures, minimalist composition, 9:16 aspect ratio.",
+  "prompt_en": "A vertical conceptual editorial photograph on a solid warm terracotta-peach studio backdrop with soft natural shadows. A person with curly dark hair wearing a textured cream knit sweater, dark charcoal relaxed trousers, and white sneakers sits on a rustic wooden barstool, holding open a large broadsheet newspaper with bold headlines in front of their face. The right edge of the newspaper is burning with delicate flames and curling smoke, disintegrating into floating paper scraps and ash particles drifting into the air on the right. Clean modern sans-serif typography integrated into the negative space: \"Embrace the UNSEEN\" on the left and \"Release the KNOWN\" on the right, with a subtle small star emblem in the bottom right corner. Crisp studio lighting, hyper-detailed textures, minimalist composition, 9:16 aspect ratio.",
+  "dica": "Troque as frases entre aspas pelo seu texto e mude \"terracotta-peach\" para outra cor de fundo.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "editorial",
+   "fotografia",
+   "jornal",
+   "estudio"
+  ],
+  "imagens": [
+   "img/261212-2-crie-uma-foto-conceitual-com-j.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1797069429438-piada7.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxk8s3qu0009jv08mwhkttq5_burning-newspaper-conceptual-editorial-poster-embrace-the-unseen-release-the-known-916",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxk8s3qu0009jv08mwhkttq5",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A vertical conceptual editorial photograph on a solid warm terracotta-peach studio backdrop with soft natural shadows. A person with curly dark hair wearing a textured cream knit sweater, dark charcoal relaxed trousers, and white sneakers sits on a rustic wooden barstool, holding open a large broadsheet newspaper with bold headlines in front of their face. The right edge of the newspaper is burning with delicate flames and curling smoke, disintegrating into floating paper scraps and ash particles drifting into the air on the right. Clean modern sans-serif typography integrated into the negative space: &quot;Embrace the UNSEEN&quot; on the left and &quot;Release the KNOWN&quot; on the right, with a subtle small star emblem in the bottom right corner. Crisp studio lighting, hyper-detailed textures, minimalist composition, 9:16 aspect ratio.</pre><p>💡 Troque as frases entre aspas pelo seu texto e mude &quot;terracotta-peach&quot; para outra cor de fundo.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
