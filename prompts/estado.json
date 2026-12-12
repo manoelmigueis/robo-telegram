@@ -109,7 +109,8 @@
     "261203-6-crie-sua-foto-de-campanha-de-m",
     "261205-10-crie-uma-selfie-de-luxo-no-esp",
     "261207-5-crie-sua-foto-com-o-fantasma-d",
-    "261208-5-crie-seu-retrato-profissional-"
+    "261208-5-crie-seu-retrato-profissional-",
+    "261126-10-crie-um-retrato-de-estilo-urba"
   ],
   "pulados": [],
   "frente": [],
@@ -226,7 +227,8 @@
     "261203-6-crie-sua-foto-de-campanha-de-m": "2026-12-12T17:33:52+00:00",
     "261205-10-crie-uma-selfie-de-luxo-no-esp": "2026-12-12T17:34:11+00:00",
     "261207-5-crie-sua-foto-com-o-fantasma-d": "2026-12-12T17:34:27+00:00",
-    "261208-5-crie-seu-retrato-profissional-": "2026-12-12T17:34:46+00:00"
+    "261208-5-crie-seu-retrato-profissional-": "2026-12-12T17:34:46+00:00",
+    "261126-10-crie-um-retrato-de-estilo-urba": "2026-12-12T22:05:34+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -558,9 +560,12 @@
     ],
     "261208-5-crie-seu-retrato-profissional-": [
       183
+    ],
+    "261126-10-crie-um-retrato-de-estilo-urba": [
+      187
     ]
   },
-  "contador": 110,
+  "contador": 111,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1179,7 +1184,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-12T17:34:46+00:00",
+  "ultimo": "2026-12-12T22:05:34+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
