@@ -88,7 +88,8 @@
     "261126-12-crie-sua-verso-em-miniatura-3d",
     "261127-2-crie-um-pster-de-moda-em-preto",
     "261127-3-crie-um-retrato-de-moda-urbano",
-    "261127-11-crie-um-pster-artstico-mistura"
+    "261127-11-crie-um-pster-artstico-mistura",
+    "261127-6-crie-seu-retrato-profissional-"
   ],
   "pulados": [],
   "frente": [],
@@ -184,7 +185,8 @@
     "261126-12-crie-sua-verso-em-miniatura-3d": "2026-12-12T17:31:41+00:00",
     "261127-2-crie-um-pster-de-moda-em-preto": "2026-12-12T17:31:47+00:00",
     "261127-3-crie-um-retrato-de-moda-urbano": "2026-12-12T17:31:54+00:00",
-    "261127-11-crie-um-pster-artstico-mistura": "2026-12-12T17:32:01+00:00"
+    "261127-11-crie-um-pster-artstico-mistura": "2026-12-12T17:32:01+00:00",
+    "261127-6-crie-seu-retrato-profissional-": "2026-12-12T17:32:09+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -453,9 +455,12 @@
     ],
     "261127-11-crie-um-pster-artstico-mistura": [
       162
+    ],
+    "261127-6-crie-seu-retrato-profissional-": [
+      163
     ]
   },
-  "contador": 89,
+  "contador": 90,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1074,7 +1079,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-12T17:32:01+00:00",
+  "ultimo": "2026-12-12T17:32:09+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
