@@ -1184,7 +1184,8 @@
     "pp:monochrome-mountain-road-fashion-portrait",
     "pp:italian-summer-lifestyle-lake-view-portrait",
     "pp:maple-leaf-paper-cut-couple-portrait",
-    "pp:ink-splash-gentleman-illustration"
+    "pp:ink-splash-gentleman-illustration",
+    "pp:new-year-portrait-glow"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1200,7 +1201,7 @@
     "inicio": "2026-12-13T03:18:11+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 25,
     "msg": ""
