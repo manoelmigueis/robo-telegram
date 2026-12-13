@@ -1202,7 +1202,8 @@
     "pp:hand-drawn-pencil-sketch-portrait",
     "pp:radha-krishna-theme-girl-mythological-portrait",
     "pc:cmxlj56kw000dlc08otzcd04w",
-    "pp:man-listening-music-outdoor-portrait"
+    "pp:man-listening-music-outdoor-portrait",
+    "pc:cmxlj46sz0009lc08np4dhntq"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1218,7 +1219,7 @@
     "inicio": "2026-12-13T11:40:32+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 27,
     "msg": ""
