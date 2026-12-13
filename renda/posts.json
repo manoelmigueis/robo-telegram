@@ -3255,5 +3255,26 @@
   "imagens": [
    "img/115.jpg"
   ]
+ },
+ {
+  "id": "116-sus-abre-curso",
+  "tipo": "lista",
+  "titulo": "🌿 SUS abre curso grátis de Aromaterapia de 100h com certificado",
+  "corpo": "<p>Quer somar uma qualificação na área de bem-estar e saúde sem gastar nada?</p><p><b>1.</b> Curso 100% online voltado para Práticas Integrativas e Complementares em Saúde.<br/><b>2.</b> Foco prático no aprendizado e uso da Aromaterapia.<br/><b>3.</b> Carga horária ampla de 100 horas de capacitação.<br/><b>4.</b> Certificado gratuito garantido para todos os estudantes aprovados.<br/><b>5.</b> Inscrições abertas e disponibilizadas pela plataforma AVASUS da UFRN.<br/></p><details><summary>👀 Toque para ver a dica de ouro</summary><p>Entre direto no site avasus.ufrn.br/enrol/index.php?id=672, faça seu cadastro e comece as aulas hoje mesmo para garantir seu certificado.</p></details><p>Salve esta dica e compartilhe com quem quer aprender uma nova habilidade!</p>",
+  "tags": [
+   "rendaextra",
+   "cursosgratuitos",
+   "aromaterapia",
+   "qualificacao"
+  ],
+  "arte": {
+   "titulo": "Curso grátis de Aromaterapia do SUS"
+  },
+  "fonte": "InfoEducação",
+  "link": "https://infoeducacao.com.br/aromaterapia-e-o-tema-do-curso-gratuito-online-do-sus-com-carga-horaria-de-100h-e-certificado-inscricoes-abertas/",
+  "materia": "Aromaterapia é o tema do curso gratuito online do SUS com carga horária de 100h e certificado; inscrições abertas",
+  "imagens": [
+   "img/116.jpg"
+  ]
  }
 ]
