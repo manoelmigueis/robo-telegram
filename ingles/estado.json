@@ -93,10 +93,11 @@
     "091-the-beach-vocabulario",
     "092-animals-animais-ingles",
     "093-remote-work-vocabulario",
-    "094-mini-aula-win"
+    "094-mini-aula-win",
+    "095-the-bedroom-vocabulario"
   ],
-  "contador": 94,
-  "ultimo": "2026-12-12T23:00:54+00:00",
+  "contador": 95,
+  "ultimo": "2026-12-13T13:00:57+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -194,7 +195,8 @@
     "091-the-beach-vocabulario": "2026-12-11T23:01:06+00:00",
     "092-animals-animais-ingles": "2026-12-12T13:01:00+00:00",
     "093-remote-work-vocabulario": "2026-12-12T17:00:50+00:00",
-    "094-mini-aula-win": "2026-12-12T23:00:54+00:00"
+    "094-mini-aula-win": "2026-12-12T23:00:54+00:00",
+    "095-the-bedroom-vocabulario": "2026-12-13T13:00:57+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -472,6 +474,9 @@
     ],
     "094-mini-aula-win": [
       8700
+    ],
+    "095-the-bedroom-vocabulario": [
+      8705
     ]
   }
 }
