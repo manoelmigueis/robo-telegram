@@ -1205,7 +1205,8 @@
     "pp:man-listening-music-outdoor-portrait",
     "pc:cmxlj46sz0009lc08np4dhntq",
     "pp:urban-businessman-sports-car-photo-portrait",
-    "pc:cmxlj34bg0005lc08fkd8qtwu"
+    "pc:cmxlj34bg0005lc08fkd8qtwu",
+    "pp:stylish-menswear-monochrome-shoot"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1221,7 +1222,7 @@
     "inicio": "2026-12-13T11:40:32+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 27,
     "msg": ""
