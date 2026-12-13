@@ -95,10 +95,11 @@
     "093-remote-work-vocabulario",
     "094-mini-aula-win",
     "095-the-bedroom-vocabulario",
-    "096-gardening-vocabulario-jardinagem"
+    "096-gardening-vocabulario-jardinagem",
+    "097-public-transit-vocabulario"
   ],
-  "contador": 96,
-  "ultimo": "2026-12-13T17:00:56+00:00",
+  "contador": 97,
+  "ultimo": "2026-12-13T23:01:01+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -198,7 +199,8 @@
     "093-remote-work-vocabulario": "2026-12-12T17:00:50+00:00",
     "094-mini-aula-win": "2026-12-12T23:00:54+00:00",
     "095-the-bedroom-vocabulario": "2026-12-13T13:00:57+00:00",
-    "096-gardening-vocabulario-jardinagem": "2026-12-13T17:00:56+00:00"
+    "096-gardening-vocabulario-jardinagem": "2026-12-13T17:00:56+00:00",
+    "097-public-transit-vocabulario": "2026-12-13T23:01:01+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -482,6 +484,9 @@
     ],
     "096-gardening-vocabulario-jardinagem": [
       8712
+    ],
+    "097-public-transit-vocabulario": [
+      8725
     ]
   }
 }
