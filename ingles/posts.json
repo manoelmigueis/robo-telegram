@@ -1526,5 +1526,20 @@
     "imagens": [
       "img/100.png"
     ]
+  },
+  {
+    "id": "101-the-airport-vocabulario",
+    "tipo": "lista",
+    "titulo": "✈️ At the airport: vocabulário de aeroporto em inglês",
+    "corpo": "<p>Vai viajar de avião ou quer desenrolar na sua próxima viagem? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Flight</td><td>Voo</td></tr><tr><td>Boarding pass</td><td>Cartão de embarque</td></tr><tr><td>Gate</td><td>Portão de embarque</td></tr><tr><td>Luggage</td><td>Mala / bagagem</td></tr><tr><td>Carry-on bag</td><td>Bagagem de mão</td></tr><tr><td>Boarding</td><td>Embarque</td></tr><tr><td>Customs</td><td>Alfândega</td></tr><tr><td>Delay</td><td>Atraso</td></tr></table><details><summary>👀 Como perguntar onde fica o seu portão?</summary><p>Para perguntar onde fica o portão de forma simples e natural, diga <b>Where is gate 12?</b> (Onde fica o portão 12?).</p></details><p>🔁 Mande para aquele amigo que sonha em viajar para o exterior.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "viagem",
+      "vocabulario"
+    ],
+    "imagens": [
+      "img/101.png"
+    ]
   }
 ]
