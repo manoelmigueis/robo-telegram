@@ -1541,5 +1541,20 @@
     "imagens": [
       "img/101.png"
     ]
+  },
+  {
+    "id": "102-mini-aula-wait",
+    "tipo": "aula",
+    "titulo": "📘 Mini-aula: WAIT ou HOPE?",
+    "corpo": "<p>Em português usamos o verbo <b>esperar</b> para tudo, mas em inglês você precisa escolher entre <b>wait</b> e <b>hope</b>.</p><table><tr><th>⏳ WAIT: esperar a passagem do tempo</th><th>🤞 HOPE: esperar no sentido de torcer ou desejar</th></tr><tr><td>wait for the bus (esperar o ônibus)</td><td>hope for the best (torcer pelo melhor)</td></tr><tr><td>wait a minute (espere um minuto)</td><td>I hope so (espero que sim / tomara)</td></tr><tr><td>can you wait here? (você pode esperar aqui?)</td><td>I hope you get better (espero que você melhore)</td></tr></table><p>💡 <b>Regra prática:</b> use <b>wait</b> quando envolver tempo ou ficar no aguardo de alguém ou algo. Use <b>hope</b> quando o sentido for desejar, torcer ou ter esperança.</p><details><summary>🧠 Desafio: \"I ___ you have a great weekend!\" É wait ou hope?</summary><p><b>Hope</b>. Aqui o sentido é torcer ou desejar um bom fim de semana. Salve este post e mande para um amigo que estuda inglês!</p></details>",
+    "tags": [
+      "ingles",
+      "gramaticainglesa",
+      "aprenderingles",
+      "dicasdeingles"
+    ],
+    "imagens": [
+      "img/102.png"
+    ]
   }
 ]
