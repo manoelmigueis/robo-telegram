@@ -10879,5 +10879,30 @@
   "autor": "",
   "chave": "pp:urban-red-neon-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Hyper-realistic digital chest-up portrait of a young man with a naturally styled slightly messy hair, wearing sunglasses on his head, an unbuttoned black shirt over a white t-shirt, and a circular silver pendant necklace. Intense cinematic lighting with strong red neon backlighting creating rim light on his hair and shoulders. Dark, gritty cyberpunk background with blurred vertical red neon signage. low angle, hero perspective.</pre><p>💡 Troque &quot;young man&quot; por &quot;young woman&quot; ou mude a cor em &quot;red neon&quot; para a sua favorita.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261212-7-crie-um-retrato-estilo-anos-90",
+  "tipo": "prompt",
+  "titulo": "🎞️ Crie um retrato estilo anos 90 com luz de fim de tarde",
+  "prompt": "Create a photorealistic vintage cinematic portrait with a bright, dreamy 90s film aesthetic. Vertical 4:5, medium-full shot from above the knees to slightly above the head, centered with balanced negative space and no head crop.\nRelaxed standing pose, right hand holding a small bouquet of white and yellow wildflowers at chest level, left hand naturally by the side. Calm dreamy expression, looking off-camera to the right.\nWear a cream/ivory tailored suit with blazer draped over the shoulders, white T-shirt, and pleated trousers.\nWarm golden-hour side lighting with glowing skin, soft shadows, bright slightly overexposed highlights. Deep matte black #051414 studio background with subtle floating petals and gentle wind in the hair.\n85mm lens, shallow depth of field, realistic skin texture, soft focus edges, fine film grain, slight fade, warm tones, soft contrast, subtle halation, and authentic 90s analog-film imperfections.",
+  "prompt_en": "Create a photorealistic vintage cinematic portrait with a bright, dreamy 90s film aesthetic. Vertical 4:5, medium-full shot from above the knees to slightly above the head, centered with balanced negative space and no head crop.\nRelaxed standing pose, right hand holding a small bouquet of white and yellow wildflowers at chest level, left hand naturally by the side. Calm dreamy expression, looking off-camera to the right.\nWear a cream/ivory tailored suit with blazer draped over the shoulders, white T-shirt, and pleated trousers.\nWarm golden-hour side lighting with glowing skin, soft shadows, bright slightly overexposed highlights. Deep matte black #051414 studio background with subtle floating petals and gentle wind in the hair.\n85mm lens, shallow depth of field, realistic skin texture, soft focus edges, fine film grain, slight fade, warm tones, soft contrast, subtle halation, and authentic 90s analog-film imperfections.",
+  "dica": "Troque \"cream/ivory tailored suit\" pela roupa que quiser e \"wildflowers\" pelas flores que preferir.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "vintage",
+   "anos90",
+   "fotorrealista"
+  ],
+  "imagens": [
+   "img/261212-7-crie-um-retrato-estilo-anos-90.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/2afb94c7-f68d-40f8-9e44-bd26afe236f2.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/retro-vintage/",
+  "autor": "",
+  "chave": "pp:retro-vintage",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a photorealistic vintage cinematic portrait with a bright, dreamy 90s film aesthetic. Vertical 4:5, medium-full shot from above the knees to slightly above the head, centered with balanced negative space and no head crop.\nRelaxed standing pose, right hand holding a small bouquet of white and yellow wildflowers at chest level, left hand naturally by the side. Calm dreamy expression, looking off-camera to the right.\nWear a cream/ivory tailored suit with blazer draped over the shoulders, white T-shirt, and pleated trousers.\nWarm golden-hour side lighting with glowing skin, soft shadows, bright slightly overexposed highlights. Deep matte black #051414 studio background with subtle floating petals and gentle wind in the hair.\n85mm lens, shallow depth of field, realistic skin texture, soft focus edges, fine film grain, slight fade, warm tones, soft contrast, subtle halation, and authentic 90s analog-film imperfections.</pre><p>💡 Troque &quot;cream/ivory tailored suit&quot; pela roupa que quiser e &quot;wildflowers&quot; pelas flores que preferir.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
