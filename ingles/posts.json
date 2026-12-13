@@ -1511,5 +1511,20 @@
     "imagens": [
       "img/099.png"
     ]
+  },
+  {
+    "id": "100-smartphone-vocabulario-celular",
+    "tipo": "lista",
+    "titulo": "📱 Smartphone: vocabulário do celular em inglês",
+    "corpo": "<p>Usa o celular o dia todo e quer aprender as palavras do dia a dia? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Screen</td><td>Tela</td></tr><tr><td>Battery</td><td>Bateria</td></tr><tr><td>Charger</td><td>Carregador</td></tr><tr><td>App</td><td>Aplicativo</td></tr><tr><td>Settings</td><td>Configurações</td></tr><tr><td>Password</td><td>Senha</td></tr><tr><td>Notification</td><td>Notificação</td></tr><tr><td>Message</td><td>Mensagem</td></tr></table><details><summary>👀 Como falar que a bateria acabou?</summary><p>Para dizer que seu celular ficou sem bateria, os americanos dizem <b>My phone died</b> de forma bem natural.</p></details><p>🔁 Mande para aquele amigo que vive grudado no celular.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "tecnologia"
+    ],
+    "imagens": [
+      "img/100.png"
+    ]
   }
 ]
