@@ -1192,7 +1192,8 @@
     "pp:cinematic-orange-teal-portrait",
     "pp:urban-red-neon-portrait",
     "pp:retro-vintage",
-    "pp:stylish-guy-mirror-selfie-photography"
+    "pp:stylish-guy-mirror-selfie-photography",
+    "pp:indian-woman-purple-saree-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1208,7 +1209,7 @@
     "inicio": "2026-12-13T03:18:11+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 8,
+    "feitos": 9,
     "meta": 12,
     "achados": 25,
     "msg": ""
