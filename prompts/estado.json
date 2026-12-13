@@ -112,7 +112,8 @@
     "261208-5-crie-seu-retrato-profissional-",
     "261126-10-crie-um-retrato-de-estilo-urba",
     "261127-1-vire-personagem-de-gibi-em-est",
-    "261127-3-crie-uma-paisagem-de-inverno-c"
+    "261127-3-crie-uma-paisagem-de-inverno-c",
+    "261127-4-crie-uma-foto-sua-na-cachoeira"
   ],
   "pulados": [],
   "frente": [],
@@ -232,7 +233,8 @@
     "261208-5-crie-seu-retrato-profissional-": "2026-12-12T17:34:46+00:00",
     "261126-10-crie-um-retrato-de-estilo-urba": "2026-12-12T22:05:34+00:00",
     "261127-1-vire-personagem-de-gibi-em-est": "2026-12-13T01:05:34+00:00",
-    "261127-3-crie-uma-paisagem-de-inverno-c": "2026-12-13T13:05:36+00:00"
+    "261127-3-crie-uma-paisagem-de-inverno-c": "2026-12-13T13:05:36+00:00",
+    "261127-4-crie-uma-foto-sua-na-cachoeira": "2026-12-13T17:05:36+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -573,9 +575,12 @@
     ],
     "261127-3-crie-uma-paisagem-de-inverno-c": [
       193
+    ],
+    "261127-4-crie-uma-foto-sua-na-cachoeira": [
+      194
     ]
   },
-  "contador": 113,
+  "contador": 114,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1223,7 +1228,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-13T13:05:36+00:00",
+  "ultimo": "2026-12-13T17:05:36+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
