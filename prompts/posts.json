@@ -10854,5 +10854,30 @@
   "autor": "",
   "chave": "pp:cinematic-orange-teal-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Hyper-realistic cinematic studio portrait of a well-groomed man wearing a plain matte-black crewneck sweatshirt. Tight chest-up composition, centered, with the face occupying about half the frame. Shoulders slightly angled; head turned only 15–20° to one side while the face remains mostly visible, eyes looking off-camera in the same direction. Calm, serious, self-assured expression.\n\nNaturally styled hair with natural texture and individual defined strands, well groomed appearance.\n\nLighting: soft warm-neutral key light from slightly above and front to preserve natural skin tones and sculpt the face; strong golden-orange rim/kicker from behind on camera-left, outlining the hair, ear, cheek and shoulder; subtle deep teal-green rim light from behind on camera-right, visible mainly along the hair, temple, jaw and neck. Do not wash the entire face in orange or green — colored light should remain mostly on the edges.\n\nPure seamless black background with deep blacks and strong subject separation. Natural skin pores, fine hair detail, sharp eyes, controlled highlights, deep dimensional shadows, cinematic contrast, no beauty smoothing or artificial HDR look. 85mm portrait lens, eye-level, shallow depth of field, professional editorial studio photography. Vertical 4:5.</pre><p>💡 Troque &quot;man&quot; por &quot;woman&quot; para mudar a pessoa, ou altere as cores da iluminação trocando &quot;golden-orange&quot; e &quot;teal-green&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261212-6-crie-um-retrato-cyberpunk-com-",
+  "tipo": "prompt",
+  "titulo": "🔴 Crie um retrato cyberpunk com neon e ângulo heroico",
+  "prompt": "Hyper-realistic digital chest-up portrait of a young man with a naturally styled slightly messy hair, wearing sunglasses on his head, an unbuttoned black shirt over a white t-shirt, and a circular silver pendant necklace. Intense cinematic lighting with strong red neon backlighting creating rim light on his hair and shoulders. Dark, gritty cyberpunk background with blurred vertical red neon signage. low angle, hero perspective.",
+  "prompt_en": "Hyper-realistic digital chest-up portrait of a young man with a naturally styled slightly messy hair, wearing sunglasses on his head, an unbuttoned black shirt over a white t-shirt, and a circular silver pendant necklace. Intense cinematic lighting with strong red neon backlighting creating rim light on his hair and shoulders. Dark, gritty cyberpunk background with blurred vertical red neon signage. low angle, hero perspective.",
+  "dica": "Troque \"young man\" por \"young woman\" ou mude a cor em \"red neon\" para a sua favorita.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "prompts",
+   "cyberpunk",
+   "retrato",
+   "neon"
+  ],
+  "imagens": [
+   "img/261212-6-crie-um-retrato-cyberpunk-com-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/6436b078-406e-4313-a756-950eb4ffecdd.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/urban-red-neon-portrait/",
+  "autor": "",
+  "chave": "pp:urban-red-neon-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Hyper-realistic digital chest-up portrait of a young man with a naturally styled slightly messy hair, wearing sunglasses on his head, an unbuttoned black shirt over a white t-shirt, and a circular silver pendant necklace. Intense cinematic lighting with strong red neon backlighting creating rim light on his hair and shoulders. Dark, gritty cyberpunk background with blurred vertical red neon signage. low angle, hero perspective.</pre><p>💡 Troque &quot;young man&quot; por &quot;young woman&quot; ou mude a cor em &quot;red neon&quot; para a sua favorita.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
