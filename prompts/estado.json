@@ -1199,7 +1199,8 @@
     "pp:red-velvet-blazer-streetwear",
     "pc:cmxlody0u0001jt08fj54uyv3",
     "pp:scrapbook-collage-girl-wooden-frames",
-    "pp:hand-drawn-pencil-sketch-portrait"
+    "pp:hand-drawn-pencil-sketch-portrait",
+    "pp:radha-krishna-theme-girl-mythological-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1215,7 +1216,7 @@
     "inicio": "2026-12-13T11:40:32+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 27,
     "msg": ""
