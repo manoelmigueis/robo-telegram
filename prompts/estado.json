@@ -1239,7 +1239,8 @@
     "pp:blue-and-orange-lighting-studio-portrait-prompt",
     "pp:new-year-2027-poster-style-photo-prompt",
     "pp:cozy-christmas-ai-photo-editing-prompt",
-    "pp:stylish-man-sports-car-autumn-portrait"
+    "pp:stylish-man-sports-car-autumn-portrait",
+    "pp:businessman-working-office-photo-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1255,7 +1256,7 @@
     "inicio": "2026-12-14T02:39:30+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 24,
     "msg": ""
