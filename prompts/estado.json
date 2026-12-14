@@ -1250,7 +1250,8 @@
     "pp:golden-hour-cafe-lifestyle-photography",
     "pp:split-frame-black-and-white-portrait",
     "pp:roman-emperor-marble-bust-sculpture",
-    "pc:cmxn3rndi0001jr08pzel9jg1"
+    "pc:cmxn3rndi0001jr08pzel9jg1",
+    "pp:handsome-man-outdoor-garden-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1266,7 +1267,7 @@
     "inicio": "2026-12-14T11:40:41+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 29,
     "msg": ""
