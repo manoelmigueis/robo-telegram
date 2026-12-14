@@ -116,7 +116,8 @@
     "261127-4-crie-uma-foto-sua-na-cachoeira",
     "261127-5-crie-uma-foto-area-de-lagoas-d",
     "261127-6-crie-uma-foto-de-estilo-luxuos",
-    "261127-7-crie-uma-foto-realista-de-caqu"
+    "261127-7-crie-uma-foto-realista-de-caqu",
+    "261127-8-crie-uma-foto-sua-com-cabea-de"
   ],
   "pulados": [],
   "frente": [],
@@ -240,7 +241,8 @@
     "261127-4-crie-uma-foto-sua-na-cachoeira": "2026-12-13T17:05:36+00:00",
     "261127-5-crie-uma-foto-area-de-lagoas-d": "2026-12-13T22:05:35+00:00",
     "261127-6-crie-uma-foto-de-estilo-luxuos": "2026-12-14T01:05:46+00:00",
-    "261127-7-crie-uma-foto-realista-de-caqu": "2026-12-14T13:05:36+00:00"
+    "261127-7-crie-uma-foto-realista-de-caqu": "2026-12-14T13:05:36+00:00",
+    "261127-8-crie-uma-foto-sua-com-cabea-de": "2026-12-14T17:05:42+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -593,9 +595,12 @@
     ],
     "261127-7-crie-uma-foto-realista-de-caqu": [
       199
+    ],
+    "261127-8-crie-uma-foto-sua-com-cabea-de": [
+      200
     ]
   },
-  "contador": 117,
+  "contador": 118,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1271,7 +1276,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-14T13:05:36+00:00",
+  "ultimo": "2026-12-14T17:05:42+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
