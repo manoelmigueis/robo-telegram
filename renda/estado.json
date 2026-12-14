@@ -104,7 +104,8 @@
     "108-senai-abre-200",
     "109-mercado-pet-alta",
     "110-fim-escala-6x1",
-    "111-mec-abre-mil"
+    "111-mec-abre-mil",
+    "112-acate-cisco-abrem"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -203,8 +204,8 @@
     "usp oferece curso a distância em tecnologia e ia com 5 mil vagas gratuitas",
     "sus recebe inscrições para curso gratuito online de 140 horas com certificado"
   ],
-  "contador": 105,
-  "ultimo": "2026-12-13T23:00:55+00:00",
+  "contador": 106,
+  "ultimo": "2026-12-14T12:01:15+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -313,7 +314,8 @@
     "108-senai-abre-200": "2026-12-12T23:00:55+00:00",
     "109-mercado-pet-alta": "2026-12-13T12:01:24+00:00",
     "110-fim-escala-6x1": "2026-12-13T16:00:57+00:00",
-    "111-mec-abre-mil": "2026-12-13T23:00:55+00:00"
+    "111-mec-abre-mil": "2026-12-13T23:00:55+00:00",
+    "112-acate-cisco-abrem": "2026-12-14T12:01:15+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -606,6 +608,9 @@
     ],
     "111-mec-abre-mil": [
       9222
+    ],
+    "112-acate-cisco-abrem": [
+      9225
     ]
   },
   "reais": [
