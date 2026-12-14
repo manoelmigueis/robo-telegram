@@ -3297,5 +3297,27 @@
   "imagens": [
    "img/117.jpg"
   ]
+ },
+ {
+  "id": "118-nova-nota-fiscal",
+  "tipo": "lista",
+  "titulo": "🧾 Nova nota fiscal: veja regras do Simples Nacional",
+  "corpo": "Quem tem pequeno negócio no Simples Nacional precisa conhecer o novo sistema unificado de notas de serviço.<br/><br/><b>1.</b> Desde novembro, o uso do portal único federal substituiu os sites antigos das prefeituras.<br/><b>2.</b> Acesse o ambiente nacional no site nfse.gov.br com sua conta gov.br ou certificado.<br/><b>3.</b> Empresas do Simples Nacional não devem preencher dados de IBS e CBS agora.<br/><b>4.</b> Marque \"Não\" no campo de IBS e CBS se você não usa o regime híbrido de recolhimento.<br/><b>5.</b> Informe a data real em que o serviço foi prestado na data de competência.<br/><b>6.</b> Deixe o campo de série e número em branco ao emitir pelo portal oficial.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Se sua empresa não é MEI, use a opção de emissão completa no portal do governo e preencha o perfil como prestador antes de avançar.</p></details><br/>Salve para consultar na hora de emitir sua nota ou mande para um parceiro de negócio.<br/><br/>#simplesnacional #notafiscal #empreendedor #negocios #rendaextra",
+  "tags": [
+   "simplesnacional",
+   "notafiscal",
+   "empreendedor",
+   "negocios",
+   "rendaextra"
+  ],
+  "arte": {
+   "titulo": "5 regras da nova nota fiscal"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/economia-e-politica/emissao-da-nfs-e-conheca-as-orientacoes-para-optantes-do-simples-nacional/",
+  "materia": "Emissão da NFS-e: conheça as orientações para optantes do Simples Nacional",
+  "imagens": [
+   "img/118.jpg"
+  ]
  }
 ]
