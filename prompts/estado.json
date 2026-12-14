@@ -1241,7 +1241,8 @@
     "pp:cozy-christmas-ai-photo-editing-prompt",
     "pp:stylish-man-sports-car-autumn-portrait",
     "pp:businessman-working-office-photo-prompt",
-    "pp:casual-suit-style-portrait-photography"
+    "pp:casual-suit-style-portrait-photography",
+    "pp:colored-glasses-bw-portrait-portrait-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1257,7 +1258,7 @@
     "inicio": "2026-12-14T02:39:30+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 8,
+    "feitos": 9,
     "meta": 12,
     "achados": 24,
     "msg": ""
