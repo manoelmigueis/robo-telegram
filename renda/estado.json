@@ -106,7 +106,8 @@
     "110-fim-escala-6x1",
     "111-mec-abre-mil",
     "112-acate-cisco-abrem",
-    "113-caminhos-sebrae-para"
+    "113-caminhos-sebrae-para",
+    "114-ministerio-cultura-abre"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -208,8 +209,8 @@
     "usp abre 55 vagas gratuitas em mestrado doutorado e doutorado direto em educação",
     "projeto oferece formação online com certificado"
   ],
-  "contador": 107,
-  "ultimo": "2026-12-14T19:01:51+00:00",
+  "contador": 108,
+  "ultimo": "2026-12-14T23:00:59+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -320,7 +321,8 @@
     "110-fim-escala-6x1": "2026-12-13T16:00:57+00:00",
     "111-mec-abre-mil": "2026-12-13T23:00:55+00:00",
     "112-acate-cisco-abrem": "2026-12-14T12:01:15+00:00",
-    "113-caminhos-sebrae-para": "2026-12-14T16:01:02+00:00"
+    "113-caminhos-sebrae-para": "2026-12-14T16:01:02+00:00",
+    "114-ministerio-cultura-abre": "2026-12-14T23:00:59+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -619,6 +621,9 @@
     ],
     "113-caminhos-sebrae-para": [
       9232
+    ],
+    "114-ministerio-cultura-abre": [
+      9241
     ]
   },
   "reais": [
