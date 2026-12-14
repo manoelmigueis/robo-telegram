@@ -1571,5 +1571,20 @@
     "imagens": [
       "img/103.png"
     ]
+  },
+  {
+    "id": "104-supermarket-vocabulario-supermercado",
+    "tipo": "lista",
+    "titulo": "🛒 Supermarket: vocabulário de supermercado em inglês",
+    "corpo": "<p>Vai fazer compras no exterior ou quer aprender os nomes dos produtos? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Cart</td><td>Carrinho de compras</td></tr><tr><td>Basket</td><td>Cestinha</td></tr><tr><td>Aisle</td><td>Corredor</td></tr><tr><td>Cashier</td><td>Caixa</td></tr><tr><td>Receipt</td><td>Recibo / cupom fiscal</td></tr><tr><td>Produce</td><td>Seção de hortifrúti</td></tr><tr><td>Grocery</td><td>Mantimentos / compras</td></tr><tr><td>Sale</td><td>Promoção</td></tr></table><details><summary>👀 Como perguntar onde fica o caixa?</summary><p>Para perguntar onde pagar suas compras, os americanos dizem <b>Where is the checkout?</b> ou <b>Where is the cashier?</b> de forma bem natural.</p></details><p>🔁 Mande para aquele amigo que adora fazer compras em supermercado.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "supermercado"
+    ],
+    "imagens": [
+      "img/104.png"
+    ]
   }
 ]
