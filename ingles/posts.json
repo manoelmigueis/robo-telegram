@@ -1586,5 +1586,20 @@
     "imagens": [
       "img/104.png"
     ]
+  },
+  {
+    "id": "105-office-work-vocabulario",
+    "tipo": "lista",
+    "titulo": "🖥️ Office work: vocabulário do escritório em inglês",
+    "corpo": "<p>Trabalha em escritório ou quer aprender termos corporativos? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Desk</td><td>Escrivaninha / mesa</td></tr><tr><td>Meeting</td><td>Reunião</td></tr><tr><td>Printer</td><td>Impressora</td></tr><tr><td>Stapler</td><td>Grampeador</td></tr><tr><td>Folder</td><td>Pasta</td></tr><tr><td>Keyboard</td><td>Teclado</td></tr><tr><td>Screen</td><td>Tela</td></tr><tr><td>Coworker</td><td>Colega de trabalho</td></tr></table><details><summary>👀 Como dizer que vai participar de uma reunião?</summary><p>Para dizer que tem uma reunião agendada, diga <b>I have a meeting at 2 PM</b> (Eu tenho uma reunião às 14h).</p></details><p>🔁 Mande para aquele amigo que trabalha em escritório.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "businessenglish"
+    ],
+    "imagens": [
+      "img/105.png"
+    ]
   }
 ]
