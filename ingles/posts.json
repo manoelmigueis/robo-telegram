@@ -1556,5 +1556,20 @@
     "imagens": [
       "img/102.png"
     ]
+  },
+  {
+    "id": "103-the-garden-vocabulario",
+    "tipo": "palavra",
+    "titulo": "🌳 In the garden: vocabulário do jardim em inglês",
+    "corpo": "<p>Quer aprender a falar sobre plantas e elementos do jardim em inglês? Confira estas palavras essenciais para o dia a dia:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Flower.</td><td>Flor.</td></tr><tr><td>✅ Tree.</td><td>Árvore.</td></tr><tr><td>✅ Grass.</td><td>Grama.</td></tr><tr><td>✅ Plant.</td><td>Planta.</td></tr><tr><td>✅ Soil.</td><td>Terra / Solo.</td></tr><tr><td>✅ Watering can.</td><td>Regador.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que ama cuidar das plantas!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles",
+      "garden"
+    ],
+    "imagens": [
+      "img/103.png"
+    ]
   }
 ]
