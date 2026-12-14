@@ -3341,5 +3341,26 @@
   "imagens": [
    "img/119.jpg"
   ]
+ },
+ {
+  "id": "120-ifto-encerra-inscricoes",
+  "tipo": "lista",
+  "titulo": "🤖 IFTO encerra inscrições para curso grátis de IA EAD",
+  "corpo": "<p>Quer usar inteligência no trabalho e não sabe por onde começar?</p><b>1.</b> Curso 100% online do IFTO para educadores.<br/><b>2.</b> Formação gratuita com 280 horas de carga horária.<br/><b>3.</b> Aprenda a planejar aulas e criar materiais com IA.<br/><b>4.</b> Uso ético e seguro de ferramentas digitais gratuitas.<br/><b>5.</b> Aulas pelo Moodle com encontros noturnos ao vivo.<br/><b>6.</b> Ganhe certificado emitido pelo instituto federal.<br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Profissionais da educação de qualquer região do Brasil podem participar, desde que tenham ensino médio completo. Acesse o portal oficial do IFTO para preencher o formulário de inscrição.</p></details><br><p>Salve esta dica e compartilhe com quem quer aprender IA.</p>",
+  "tags": [
+   "rendaextra",
+   "cursogratis",
+   "inteligenciaartificial",
+   "educacao"
+  ],
+  "arte": {
+   "titulo": "IFTO encerra inscrição em curso grátis de IA"
+  },
+  "fonte": "PEBSP",
+  "link": "https://www.pebsp.com/ifto-encerra-hoje-inscricoes-para-curso-de-inteligencia-artificial-ead/",
+  "materia": "IFTO encerra hoje inscrições para Curso de Inteligência Artificial EAD",
+  "imagens": [
+   "img/120.jpg"
+  ]
  }
 ]
