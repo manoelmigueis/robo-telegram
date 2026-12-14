@@ -1255,7 +1255,8 @@
     "pc:cmxmypvca0011l508qt3b066s",
     "pp:modern-interior-mens-fashion-shoot",
     "pc:cmxmyp1u3000xl508zx0ds6qq",
-    "pp:smart-casual-mens-street-style-fashion-look"
+    "pp:smart-casual-mens-street-style-fashion-look",
+    "pc:cmxmyod1l000tl508or7oh5ev"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1271,7 +1272,7 @@
     "inicio": "2026-12-14T11:40:41+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 29,
     "msg": ""
