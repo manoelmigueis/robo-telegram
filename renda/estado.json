@@ -105,7 +105,8 @@
     "109-mercado-pet-alta",
     "110-fim-escala-6x1",
     "111-mec-abre-mil",
-    "112-acate-cisco-abrem"
+    "112-acate-cisco-abrem",
+    "113-caminhos-sebrae-para"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -205,8 +206,8 @@
     "sus recebe inscrições para curso gratuito online de 140 horas com certificado",
     "emissão da nfs e conheça as orientações para optantes do simples nacional"
   ],
-  "contador": 106,
-  "ultimo": "2026-12-14T12:01:15+00:00",
+  "contador": 107,
+  "ultimo": "2026-12-14T16:01:02+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -316,7 +317,8 @@
     "109-mercado-pet-alta": "2026-12-13T12:01:24+00:00",
     "110-fim-escala-6x1": "2026-12-13T16:00:57+00:00",
     "111-mec-abre-mil": "2026-12-13T23:00:55+00:00",
-    "112-acate-cisco-abrem": "2026-12-14T12:01:15+00:00"
+    "112-acate-cisco-abrem": "2026-12-14T12:01:15+00:00",
+    "113-caminhos-sebrae-para": "2026-12-14T16:01:02+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -612,6 +614,9 @@
     ],
     "112-acate-cisco-abrem": [
       9225
+    ],
+    "113-caminhos-sebrae-para": [
+      9232
     ]
   },
   "reais": [
