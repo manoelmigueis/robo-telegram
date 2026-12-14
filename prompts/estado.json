@@ -1249,7 +1249,8 @@
     "pp:wedding-dress-fashion-photography",
     "pp:golden-hour-cafe-lifestyle-photography",
     "pp:split-frame-black-and-white-portrait",
-    "pp:roman-emperor-marble-bust-sculpture"
+    "pp:roman-emperor-marble-bust-sculpture",
+    "pc:cmxn3rndi0001jr08pzel9jg1"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1265,7 +1266,7 @@
     "inicio": "2026-12-14T11:40:41+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 29,
     "msg": ""

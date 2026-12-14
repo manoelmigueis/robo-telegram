@@ -11655,5 +11655,30 @@
   "autor": "",
   "chave": "pp:roman-emperor-marble-bust-sculpture",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Photorealistic portrait of a classical Roman marble bust of [SUBJECT], carved in the veristic style. The face is rendered with hyperreal human detail — natural pores, deep forehead furrows, crow&#x27;s feet, faint stubble — while the entire surface reads unmistakably as aged marble: fine craquelure, hairline fissures, mineral veining, and chipped edges along the shoulder. Thick sculpted hair. Head turned three-quarters, chin slightly raised, gaze directed off-frame toward an upper light source; expression resolute and severe. Draped toga carved in deep, heavy folds over one shoulder, fastened with a large circular bronze medallion embossed with a lion&#x27;s head and a ring of Latin lettering; scale-armor pauldron visible beneath. Bust terminates on a round marble plinth at the bottom of the frame.\nLighting: single dramatic warm key light from upper left, deep chiaroscuro, strong falloff into shadow. Background is an abstract swirling nebula of dark umber and smoke, glowing faintly behind the silhouette, no architecture or horizon. Monochrome sepia palette throughout — burnt umber, bronze, warm ivory — heavy vignette, subtle film grain, low overall saturation.\nShot as if with an 85mm lens at f/2.8, shallow depth of field, museum-catalogue framing with the head in the upper third. Ultra-detailed, 8K, cinematic.\nAspect ratio 4:5.\nNegative: color, blue tones, flat even lighting, plastic or CGI skin, cartoon, text watermark, modern clothing, full body, multiple figures.</pre><p>💡 Troque &quot;[SUBJECT]&quot; por quem você quer ver esculpido (ex: &quot;a modern man&quot; ou &quot;an elderly warrior&quot;).</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261214-2-crie-um-desenho-minimalista-e-",
+  "tipo": "prompt",
+  "titulo": "🖋️ Crie um desenho minimalista e elegante a tinta",
+  "prompt": "Minimalist black ink line drawing of a [subject] [simple action], wearing [clothing/accessories], rendered with clean expressive brushstrokes and varied line thickness, relaxed natural posture, simplified facial features, selective solid black areas, minimal surrounding objects suggesting the activity, elegant hand-drawn character illustration, generous negative space, no shading, monochrome black ink on an off-white background",
+  "prompt_en": "Minimalist black ink line drawing of a [subject] [simple action], wearing [clothing/accessories], rendered with clean expressive brushstrokes and varied line thickness, relaxed natural posture, simplified facial features, selective solid black areas, minimal surrounding objects suggesting the activity, elegant hand-drawn character illustration, generous negative space, no shading, monochrome black ink on an off-white background",
+  "dica": "Troque [subject] pelo personagem e [simple action] pelo que ele está fazendo (como \"reading a book\").",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "prompts",
+   "desenho",
+   "minimalista",
+   "ilustracao"
+  ],
+  "imagens": [
+   "img/261214-2-crie-um-desenho-minimalista-e-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1797242470990-f6gsjh.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxn3rndi0001jr08pzel9jg1_quiet-ink-moments-minimalist-black-ink-line-drawing-character-template",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxn3rndi0001jr08pzel9jg1",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Minimalist black ink line drawing of a [subject] [simple action], wearing [clothing/accessories], rendered with clean expressive brushstrokes and varied line thickness, relaxed natural posture, simplified facial features, selective solid black areas, minimal surrounding objects suggesting the activity, elegant hand-drawn character illustration, generous negative space, no shading, monochrome black ink on an off-white background</pre><p>💡 Troque [subject] pelo personagem e [simple action] pelo que ele está fazendo (como &quot;reading a book&quot;).</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
