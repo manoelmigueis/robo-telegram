@@ -1234,7 +1234,8 @@
     "pp:minimalist-male-fashion-photoshoot",
     "pp:double-exposure-man-with-violin-ai-prompt",
     "pp:dark-cinematic-male-portrait",
-    "pp:epic-fantasy-dragon-warrior-portrait"
+    "pp:epic-fantasy-dragon-warrior-portrait",
+    "pp:executive-dark-suit-man-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1250,7 +1251,7 @@
     "inicio": "2026-12-14T02:39:30+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 24,
     "msg": ""
