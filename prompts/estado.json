@@ -1253,7 +1253,8 @@
     "pc:cmxn3rndi0001jr08pzel9jg1",
     "pp:handsome-man-outdoor-garden-portrait",
     "pc:cmxmypvca0011l508qt3b066s",
-    "pp:modern-interior-mens-fashion-shoot"
+    "pp:modern-interior-mens-fashion-shoot",
+    "pc:cmxmyp1u3000xl508zx0ds6qq"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1269,7 +1270,7 @@
     "inicio": "2026-12-14T11:40:41+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 29,
     "msg": ""
