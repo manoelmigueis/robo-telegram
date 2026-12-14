@@ -11329,5 +11329,30 @@
   "autor": "",
   "chave": "pp:minimalist-male-fashion-photoshoot",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a photorealistic luxury fashion portrait of a man, centered in a tight chest-up composition, facing directly toward the camera with a calm, confident, neutral expression. His hair is style neatly. He wears thick off-white/cream rectangular vintage sunglasses with dark amber-brown tinted lenses and a structured black tailored blazer with a deep open neckline.\nComposition: symmetrical front-facing portrait, head and shoulders centered, minimal negative space, straight-on camera angle, eye-level framing.\nBackground: seamless warm chocolate-brown studio backdrop with a subtle gradient, clean and distraction-free.\nLighting: dramatic soft studio lighting, warm directional key light from the front/upper side, gentle shadows sculpting the face, subtle highlights on the sunglasses and skin, cinematic contrast.\nDetails: realistic skin texture, natural facial proportions, highly detailed hair strands, realistic fabric texture, premium editorial fashion aesthetic, understated luxury, sharp facial details, shallow depth of field.\nCamera: professional full-frame camera, 85mm lens, f/1.8, shallow depth of field, cinematic color grading, HDR, natural skin tones, ultra-photorealistic, 8K resolution, high dynamic range, crisp focus, vertical portrait, 4:5 aspect ratio.\nNegative prompt: distorted face, altered facial proportions, extra limbs, bad anatomy, deformed sunglasses, asymmetrical eyes, blurry face, plastic skin, oversmoothing, excessive retouching, text, logo, watermark, background distortion.</pre><p>💡 Troque &quot;a man&quot; por &quot;a woman&quot; e mude a cor das lentes em &quot;dark amber-brown&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261213-1-crie-seu-retrato-pico-com-drag",
+  "tipo": "prompt",
+  "titulo": "🐉 Crie seu retrato épico com dragão e seu rosto",
+  "prompt": "The person from the reference photo stands centered in the frame, wearing a dark leather and fabric fantasy coat with metallic accents and shoulder armor, exuding a regal and formidable presence. A long black cloak drapes over their shoulder with natural folds and texture. Their posture is upright and commanding—one hand relaxed at their side, the other resting against the cloak. Behind them looms a colossal dragon, its face dominating the background with hyper-detailed scales, glowing orange eyes, and a fierce, menacing expression. The atmosphere is engulfed in warm tones, with embers and sparks drifting through the smoky air, illuminated by the fiery glow at the bottom of the composition. The lighting and composition create a dramatic, cinematic feel reminiscent of epic fantasy narratives.",
+  "prompt_en": "The person from the reference photo stands centered in the frame, wearing a dark leather and fabric fantasy coat with metallic accents and shoulder armor, exuding a regal and formidable presence. A long black cloak drapes over their shoulder with natural folds and texture. Their posture is upright and commanding—one hand relaxed at their side, the other resting against the cloak. Behind them looms a colossal dragon, its face dominating the background with hyper-detailed scales, glowing orange eyes, and a fierce, menacing expression. The atmosphere is engulfed in warm tones, with embers and sparks drifting through the smoky air, illuminated by the fiery glow at the bottom of the composition. The lighting and composition create a dramatic, cinematic feel reminiscent of epic fantasy narratives.",
+  "dica": "Mande sua foto junto com o prompt e troque \"colossal dragon\" por outra criatura se quiser mudar o monstro.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "dragao",
+   "fantasia",
+   "cinematografico",
+   "retrato"
+  ],
+  "imagens": [
+   "img/261213-1-crie-seu-retrato-pico-com-drag.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/e130d2c0-0a4c-4f0b-833f-b3b97062ec0c.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/epic-fantasy-dragon-warrior-portrait/",
+  "autor": "",
+  "chave": "pp:epic-fantasy-dragon-warrior-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>The person from the reference photo stands centered in the frame, wearing a dark leather and fabric fantasy coat with metallic accents and shoulder armor, exuding a regal and formidable presence. A long black cloak drapes over their shoulder with natural folds and texture. Their posture is upright and commanding—one hand relaxed at their side, the other resting against the cloak. Behind them looms a colossal dragon, its face dominating the background with hyper-detailed scales, glowing orange eyes, and a fierce, menacing expression. The atmosphere is engulfed in warm tones, with embers and sparks drifting through the smoky air, illuminated by the fiery glow at the bottom of the composition. The lighting and composition create a dramatic, cinematic feel reminiscent of epic fantasy narratives.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;colossal dragon&quot; por outra criatura se quiser mudar o monstro.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
