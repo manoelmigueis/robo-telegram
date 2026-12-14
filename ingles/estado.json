@@ -97,10 +97,11 @@
     "095-the-bedroom-vocabulario",
     "096-gardening-vocabulario-jardinagem",
     "097-public-transit-vocabulario",
-    "098-mini-aula-meet"
+    "098-mini-aula-meet",
+    "099-clothes-vocabulario-roupas"
   ],
-  "contador": 98,
-  "ultimo": "2026-12-14T13:01:43+00:00",
+  "contador": 99,
+  "ultimo": "2026-12-14T17:42:56+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -202,7 +203,8 @@
     "095-the-bedroom-vocabulario": "2026-12-13T13:00:57+00:00",
     "096-gardening-vocabulario-jardinagem": "2026-12-13T17:00:56+00:00",
     "097-public-transit-vocabulario": "2026-12-13T23:01:01+00:00",
-    "098-mini-aula-meet": "2026-12-14T13:01:43+00:00"
+    "098-mini-aula-meet": "2026-12-14T13:01:43+00:00",
+    "099-clothes-vocabulario-roupas": "2026-12-14T17:42:56+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -492,6 +494,9 @@
     ],
     "098-mini-aula-meet": [
       8728
+    ],
+    "099-clothes-vocabulario-roupas": [
+      8733
     ]
   }
 }
