@@ -1243,7 +1243,8 @@
     "pp:businessman-working-office-photo-prompt",
     "pp:casual-suit-style-portrait-photography",
     "pp:colored-glasses-bw-portrait-portrait-prompt",
-    "pp:woman-in-graphic-tshirt-portrait"
+    "pp:woman-in-graphic-tshirt-portrait",
+    "pp:trendy-gen-z-outfit-mirror-selfie"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1259,7 +1260,7 @@
     "inicio": "2026-12-14T02:39:30+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 10,
+    "feitos": 11,
     "meta": 12,
     "achados": 24,
     "msg": ""
