@@ -12006,5 +12006,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmxods1gy000hl2088j8s3jcs",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A traditional Persian miniature painting of a family gathering on Yalda Night, the longest night of the year, painted in fine detail with opaque gouache and gold leaf on aged cream paper. Seen from a slightly raised, flattened perspective typical of Persian miniatures, a richly patterned room opens onto a night garden through a pointed arch. On a red and indigo carpet with intricate floral borders, a low cloth called a sofreh holds bowls of glowing red pomegranate seeds, a sliced watermelon, dried fruits and nuts, a tall candle and an open book of poetry. Around it sit a grandmother in a white headscarf reading aloud, two parents and three children in colourful robes, their faces small, serene and stylised. Outside the arch, a deep lapis-blue sky full of gold stars, a thin crescent moon, cypress trees and a tiled pool. Ornate tile patterns, delicate floral margins and gold details frame the scene. Warm candlelight tones of crimson, saffron and turquoise against the night blue. Peaceful, warm, celebratory mood. Portrait 3:4. No calligraphy, letters, readable text, signatures, watermarks or logos.</pre><p>💡 Troque &quot;grandmother&quot; ou &quot;parents&quot; pelos membros da família que você quiser no prompt.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261215-5-crie-uma-foto-macro-realista-d",
+  "tipo": "prompt",
+  "titulo": "💧 Crie uma foto macro realista de libélula com orvalho",
+  "prompt": "A photorealistic macro photograph of a dragonfly resting motionless on a thin green reed stem beside a quiet pond at dawn, its body and wings completely covered in tiny round dew drops. The four transparent wings are spread flat and perfectly symmetrical, their fine black vein network sharp and clearly visible, each dew drop on the wings acting like a small lens that catches a point of warm light. The slender body is a deep metallic turquoise-blue with fine black segment rings, and the large compound eyes glow emerald green with a subtle honeycomb texture. The reed rises diagonally from the lower right; a few other reeds stand soft and out of focus behind it. Background: a smooth, creamy bokeh of pale golden mist rising off the water, with the low early sun behind on the left giving a soft warm backlight that makes the dew drops sparkle and the wing edges glow, against cool green-blue shadows. 100 mm macro lens, f/5.6, shallow depth of field, focus on the eyes and the front wing, natural colors, crisp fine detail, no over-sharpening. Calm, fresh, delicate morning mood. Landscape 4:3. No people, hands, other insects, text, watermarks or logos.",
+  "prompt_en": "A photorealistic macro photograph of a dragonfly resting motionless on a thin green reed stem beside a quiet pond at dawn, its body and wings completely covered in tiny round dew drops. The four transparent wings are spread flat and perfectly symmetrical, their fine black vein network sharp and clearly visible, each dew drop on the wings acting like a small lens that catches a point of warm light. The slender body is a deep metallic turquoise-blue with fine black segment rings, and the large compound eyes glow emerald green with a subtle honeycomb texture. The reed rises diagonally from the lower right; a few other reeds stand soft and out of focus behind it. Background: a smooth, creamy bokeh of pale golden mist rising off the water, with the low early sun behind on the left giving a soft warm backlight that makes the dew drops sparkle and the wing edges glow, against cool green-blue shadows. 100 mm macro lens, f/5.6, shallow depth of field, focus on the eyes and the front wing, natural colors, crisp fine detail, no over-sharpening. Calm, fresh, delicate morning mood. Landscape 4:3. No people, hands, other insects, text, watermarks or logos.",
+  "dica": "No prompt, troque \"turquoise-blue\" pela cor que quiser para o corpo da libélula.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "libelula",
+   "macro",
+   "natureza",
+   "fotorrealista"
+  ],
+  "imagens": [
+   "img/261215-5-crie-uma-foto-macro-realista-d.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1797319707263-8navzu.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxodr2tt000dl208se310s43_dew-covered-dragonfly-resting-on-a-reed-at-dawn",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxodr2tt000dl208se310s43",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic macro photograph of a dragonfly resting motionless on a thin green reed stem beside a quiet pond at dawn, its body and wings completely covered in tiny round dew drops. The four transparent wings are spread flat and perfectly symmetrical, their fine black vein network sharp and clearly visible, each dew drop on the wings acting like a small lens that catches a point of warm light. The slender body is a deep metallic turquoise-blue with fine black segment rings, and the large compound eyes glow emerald green with a subtle honeycomb texture. The reed rises diagonally from the lower right; a few other reeds stand soft and out of focus behind it. Background: a smooth, creamy bokeh of pale golden mist rising off the water, with the low early sun behind on the left giving a soft warm backlight that makes the dew drops sparkle and the wing edges glow, against cool green-blue shadows. 100 mm macro lens, f/5.6, shallow depth of field, focus on the eyes and the front wing, natural colors, crisp fine detail, no over-sharpening. Calm, fresh, delicate morning mood. Landscape 4:3. No people, hands, other insects, text, watermarks or logos.</pre><p>💡 No prompt, troque &quot;turquoise-blue&quot; pela cor que quiser para o corpo da libélula.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
