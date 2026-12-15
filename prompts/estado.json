@@ -1284,7 +1284,8 @@
     "pp:stylish-man-white-suv-panda-portrait",
     "pp:playful-black-and-white-family-portrait-stacked-pose",
     "pp:black-and-white-man-portrait",
-    "pp:man-green-overshirt-cafe-portrait"
+    "pp:man-green-overshirt-cafe-portrait",
+    "pp:vector-portrait-man-yellow-pop-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1300,7 +1301,7 @@
     "inicio": "2026-12-15T08:56:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 27,
     "msg": ""
