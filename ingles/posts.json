@@ -1616,5 +1616,20 @@
     "imagens": [
       "img/106.png"
     ]
+  },
+  {
+    "id": "107-coffee-shop-vocabulario",
+    "tipo": "palavra",
+    "titulo": "☕ Coffee shop: vocabulário para pedir café em inglês",
+    "corpo": "<p>Quer aprender a pedir seu café favorito como um nativo? Confira estas palavras essenciais para usar na cafeteria:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Coffee.</td><td>Café.</td></tr><tr><td>✅ Mug.</td><td>Caneca.</td></tr><tr><td>✅ Cup.</td><td>Copo / Xícara.</td></tr><tr><td>✅ Straw.</td><td>Canudo.</td></tr><tr><td>✅ Napkin.</td><td>Guardanapo.</td></tr><tr><td>✅ Receipt.</td><td>Recibo / Comprovante.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que ama café!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles",
+      "coffeeshop"
+    ],
+    "imagens": [
+      "img/107.png"
+    ]
   }
 ]
