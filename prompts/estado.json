@@ -120,7 +120,8 @@
     "261127-8-crie-uma-foto-sua-com-cabea-de",
     "261127-9-crie-um-retrato-gtico-de-bruxa",
     "261127-10-crie-um-retrato-de-moda-com-su",
-    "261127-11-crie-uma-foto-de-moda-masculin"
+    "261127-11-crie-uma-foto-de-moda-masculin",
+    "261127-12-crie-um-retrato-em-preto-e-bra"
   ],
   "pulados": [],
   "frente": [],
@@ -248,7 +249,8 @@
     "261127-8-crie-uma-foto-sua-com-cabea-de": "2026-12-14T17:05:42+00:00",
     "261127-9-crie-um-retrato-gtico-de-bruxa": "2026-12-14T22:05:49+00:00",
     "261127-10-crie-um-retrato-de-moda-com-su": "2026-12-15T01:05:39+00:00",
-    "261127-11-crie-uma-foto-de-moda-masculin": "2026-12-15T13:05:38+00:00"
+    "261127-11-crie-uma-foto-de-moda-masculin": "2026-12-15T13:05:38+00:00",
+    "261127-12-crie-um-retrato-em-preto-e-bra": "2026-12-15T16:47:01+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -613,9 +615,12 @@
     ],
     "261127-11-crie-uma-foto-de-moda-masculin": [
       207
+    ],
+    "261127-12-crie-um-retrato-em-preto-e-bra": [
+      208
     ]
   },
-  "contador": 121,
+  "contador": 122,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1319,7 +1324,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-15T13:05:38+00:00",
+  "ultimo": "2026-12-15T16:47:01+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
