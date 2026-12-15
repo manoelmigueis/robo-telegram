@@ -1290,7 +1290,8 @@
     "pp:man-paris-eiffel-tower-portrait-prompt",
     "pc:cmxods1gy000hl2088j8s3jcs",
     "pc:cmxodr2tt000dl208se310s43",
-    "pp:cinematic-male-businessman-red-vintage-car-portrait"
+    "pp:cinematic-male-businessman-red-vintage-car-portrait",
+    "pp:elegant-gentleman-gold-watch-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1306,7 +1307,7 @@
     "inicio": "2026-12-15T08:56:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 27,
     "msg": ""
