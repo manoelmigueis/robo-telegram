@@ -1297,7 +1297,8 @@
     "pp:men-street-style-outfit-pink-wall-portrait",
     "pp:man-walking-suitcase-airport-photography",
     "pp:checkered-sweater-vest-studio-portrait",
-    "pc:cmxojdikv0009k108syry62i6"
+    "pc:cmxojdikv0009k108syry62i6",
+    "pp:chalk-wings-graffiti-portrait-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1313,7 +1314,7 @@
     "inicio": "2026-12-15T11:42:34+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 25,
     "msg": ""
