@@ -3383,5 +3383,27 @@
   "imagens": [
    "img/121.jpg"
   ]
+ },
+ {
+  "id": "122-mei-pode-vender",
+  "tipo": "lista",
+  "titulo": "📈 MEI já pode vender para o governo direto pelo WhatsApp",
+  "corpo": "<p>Quer expandir o seu negócio e fechar contratos com órgãos públicos?</p><br/><b>1.</b> O cadastro para MEI agora pode ser feito pelo Chat GOV.BR no WhatsApp.<br/><b>2.</b> O número oficial para iniciar a conversa é o (61) 3207-3332.<br/><b>3.</b> A plataforma Contrata+Brasil conecta pequenos negócios a órgãos públicos.<br/><b>4.</b> Já são mais de 280 atividades econômicas com oportunidades abertas.<br/><b>5.</b> O Sebrae oferece um curso online e gratuito para ajudar no processo.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse o WhatsApp oficial (61) 3207-3332 para realizar seu cadastro na plataforma Contrata+Brasil e conhecer as oportunidades.</p></details><br/>Salve esta dica ou mande para aquele amigo que é MEI.",
+  "tags": [
+   "rendaextra",
+   "mei",
+   "sebrae",
+   "negocios",
+   "vendas"
+  ],
+  "arte": {
+   "titulo": "3. Passos para o MEI vender para o governo"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/cultura-empreendedora/mei-pode-se-cadastrar-pelo-whatsapp-para-oferecer-servicos-para-o-governo/",
+  "materia": "MEI pode se cadastrar pelo WhatsApp para oferecer serviços para o governo",
+  "imagens": [
+   "img/122.jpg"
+  ]
  }
 ]
