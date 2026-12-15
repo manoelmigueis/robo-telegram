@@ -3362,5 +3362,26 @@
   "imagens": [
    "img/120.jpg"
   ]
+ },
+ {
+  "id": "121-google-libera-gratuita",
+  "tipo": "lista",
+  "titulo": "🤖 Google libera IA gratuita para caixas de som no Brasil",
+  "corpo": "<p>Se você tem aparelhos inteligentes em casa, o Google começou a liberar nesta terça-feira (15) o acesso antecipado ao Gemini para Home no Brasil, permitindo usar inteligência artificial de graça em português.</p><br/><b>1.</b> Funções básicas sem custo para controlar dispositivos e organizar tarefas.<br/><b>2.</b> A atualização vale para caixas de som e telas inteligentes compatíveis.<br/><b>3.</b> Aparelhos mais antigos também recebem o recurso, exceto o Gemini Live.<br/><b>4.</b> O assistente entende linguagem cotidiana e conversas contínuas.<br/><b>5.</b> A migração é feita pelo aplicativo Google Home e não tem volta.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Abra o aplicativo Google Home no seu celular para verificar se a notificação de atualização já está disponível para os seus dispositivos.</p></details><p>Salve este post ou compartilhe com quem usa tecnologia em casa!</p>",
+  "tags": [
+   "rendaextra",
+   "tecnologia",
+   "google",
+   "inteligenciaartificial"
+  ],
+  "arte": {
+   "titulo": "Google libera IA gratuita"
+  },
+  "fonte": "CPG Click Petróleo e Gás",
+  "link": "https://clickpetroleoegas.com.br/caixas-nest-comecam-a-trocar-o-antigo-assistente-pelo-gemini-em-portugues-mas-a-liberacao-no-brasil-sera-por-etapas-afch/",
+  "materia": "Google prevê desligar seu Assistente em caixas de som inteligentes e começa a liberar seu substituto no Brasil, com funções básicas gratuitas em português",
+  "imagens": [
+   "img/121.jpg"
+  ]
  }
 ]
