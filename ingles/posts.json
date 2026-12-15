@@ -1631,5 +1631,20 @@
     "imagens": [
       "img/107.png"
     ]
+  },
+  {
+    "id": "108-fast-food-vocabulario",
+    "tipo": "lista",
+    "titulo": "🍔 Fast food: vocabulário de lanchonete em inglês",
+    "corpo": "<p>Vai pedir um lanche fora ou quer aprender os nomes dos pedidos mais comuns? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Drive-thru</td><td>Drive-thru / retirada no carro</td></tr><tr><td>Combo</td><td>Combo / refeição completa</td></tr><tr><td>Fries</td><td>Batatas fritas</td></tr><tr><td>Soda</td><td>Refrigerante</td></tr><tr><td>Straw</td><td>Canudinho</td></tr><tr><td>Napkin</td><td>Guardanapo</td></tr><tr><td>Sauce</td><td>Molho</td></tr><tr><td>Receipt</td><td>Recibo / comprovante</td></tr></table><details><summary>👀 Como pedir um lanche sem gelo?</summary><p>Para pedir uma bebida sem gelo, os americanos dizem <b>No ice, please</b> de forma bem natural e rápida.</p></details><p>🔁 Mande para aquele amigo que ama fast food.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "fastfood"
+    ],
+    "imagens": [
+      "img/108.png"
+    ]
   }
 ]
