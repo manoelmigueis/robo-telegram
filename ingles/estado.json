@@ -100,10 +100,11 @@
     "098-mini-aula-meet",
     "099-clothes-vocabulario-roupas",
     "100-smartphone-vocabulario-celular",
-    "101-the-airport-vocabulario"
+    "101-the-airport-vocabulario",
+    "102-mini-aula-wait"
   ],
-  "contador": 101,
-  "ultimo": "2026-12-15T13:01:03+00:00",
+  "contador": 102,
+  "ultimo": "2026-12-15T17:01:46+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -208,7 +209,8 @@
     "098-mini-aula-meet": "2026-12-14T13:01:43+00:00",
     "099-clothes-vocabulario-roupas": "2026-12-14T17:42:56+00:00",
     "100-smartphone-vocabulario-celular": "2026-12-14T23:01:04+00:00",
-    "101-the-airport-vocabulario": "2026-12-15T13:01:03+00:00"
+    "101-the-airport-vocabulario": "2026-12-15T13:01:03+00:00",
+    "102-mini-aula-wait": "2026-12-15T17:01:46+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -507,6 +509,9 @@
     ],
     "101-the-airport-vocabulario": [
       8742
+    ],
+    "102-mini-aula-wait": [
+      8745
     ]
   }
 }
