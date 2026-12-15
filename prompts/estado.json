@@ -1303,7 +1303,8 @@
     "pp:trendy-menswear-studio-photo-prompt",
     "pp:city-street-fashion-portrait-idea",
     "pp:rainy-street-cafe-window-portrait",
-    "pp:gentleman-reading-newspaper-prompt"
+    "pp:gentleman-reading-newspaper-prompt",
+    "pp:luxury-mirror-reflection-photo-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1319,7 +1320,7 @@
     "inicio": "2026-12-15T11:42:34+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 8,
+    "feitos": 9,
     "meta": 12,
     "achados": 25,
     "msg": ""
