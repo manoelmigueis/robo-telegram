@@ -1300,7 +1300,8 @@
     "pc:cmxojdikv0009k108syry62i6",
     "pp:chalk-wings-graffiti-portrait-prompt",
     "pp:monochrome-portrait-man-crossed-arms",
-    "pp:trendy-menswear-studio-photo-prompt"
+    "pp:trendy-menswear-studio-photo-prompt",
+    "pp:city-street-fashion-portrait-idea"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1316,7 +1317,7 @@
     "inicio": "2026-12-15T11:42:34+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 25,
     "msg": ""
