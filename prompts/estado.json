@@ -1299,7 +1299,8 @@
     "pp:checkered-sweater-vest-studio-portrait",
     "pc:cmxojdikv0009k108syry62i6",
     "pp:chalk-wings-graffiti-portrait-prompt",
-    "pp:monochrome-portrait-man-crossed-arms"
+    "pp:monochrome-portrait-man-crossed-arms",
+    "pp:trendy-menswear-studio-photo-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1315,7 +1316,7 @@
     "inicio": "2026-12-15T11:42:34+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 25,
     "msg": ""
