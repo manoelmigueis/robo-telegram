@@ -1298,7 +1298,8 @@
     "pp:man-walking-suitcase-airport-photography",
     "pp:checkered-sweater-vest-studio-portrait",
     "pc:cmxojdikv0009k108syry62i6",
-    "pp:chalk-wings-graffiti-portrait-prompt"
+    "pp:chalk-wings-graffiti-portrait-prompt",
+    "pp:monochrome-portrait-man-crossed-arms"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1314,7 +1315,7 @@
     "inicio": "2026-12-15T11:42:34+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 3,
+    "feitos": 4,
     "meta": 12,
     "achados": 25,
     "msg": ""
