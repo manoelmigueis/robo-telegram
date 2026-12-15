@@ -107,7 +107,8 @@
     "111-mec-abre-mil",
     "112-acate-cisco-abrem",
     "113-caminhos-sebrae-para",
-    "114-ministerio-cultura-abre"
+    "114-ministerio-cultura-abre",
+    "115-ifrs-abre-cursos"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -210,8 +211,8 @@
     "projeto oferece formação online com certificado",
     "ifto encerra hoje inscrições para curso de inteligência artificial ead"
   ],
-  "contador": 108,
-  "ultimo": "2026-12-14T23:00:59+00:00",
+  "contador": 109,
+  "ultimo": "2026-12-15T12:01:06+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -323,7 +324,8 @@
     "111-mec-abre-mil": "2026-12-13T23:00:55+00:00",
     "112-acate-cisco-abrem": "2026-12-14T12:01:15+00:00",
     "113-caminhos-sebrae-para": "2026-12-14T16:01:02+00:00",
-    "114-ministerio-cultura-abre": "2026-12-14T23:00:59+00:00"
+    "114-ministerio-cultura-abre": "2026-12-14T23:00:59+00:00",
+    "115-ifrs-abre-cursos": "2026-12-15T12:01:06+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -625,6 +627,9 @@
     ],
     "114-ministerio-cultura-abre": [
       9241
+    ],
+    "115-ifrs-abre-cursos": [
+      9244
     ]
   },
   "reais": [
