@@ -109,7 +109,8 @@
     "113-caminhos-sebrae-para",
     "114-ministerio-cultura-abre",
     "115-ifrs-abre-cursos",
-    "116-sus-abre-curso"
+    "116-sus-abre-curso",
+    "117-sus-abre-curso"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -215,8 +216,8 @@
     "mei pode se cadastrar pelo whatsapp para oferecer serviços para o governo",
     "suzano abre 13 vagas de operador mecânico motorista e ajudante em cinco cidades "
   ],
-  "contador": 110,
-  "ultimo": "2026-12-15T19:01:34+00:00",
+  "contador": 111,
+  "ultimo": "2026-12-15T23:01:05+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -330,7 +331,8 @@
     "113-caminhos-sebrae-para": "2026-12-14T16:01:02+00:00",
     "114-ministerio-cultura-abre": "2026-12-14T23:00:59+00:00",
     "115-ifrs-abre-cursos": "2026-12-15T12:01:06+00:00",
-    "116-sus-abre-curso": "2026-12-15T16:01:09+00:00"
+    "116-sus-abre-curso": "2026-12-15T16:01:09+00:00",
+    "117-sus-abre-curso": "2026-12-15T23:01:05+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -638,6 +640,9 @@
     ],
     "116-sus-abre-curso": [
       9249
+    ],
+    "117-sus-abre-curso": [
+      9251
     ]
   },
   "reais": [
