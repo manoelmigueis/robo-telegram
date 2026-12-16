@@ -1348,7 +1348,8 @@
     "pp:men-walking-pose-fashion-prompt",
     "pp:men-grey-flannel-studio-portrait",
     "pp:urban-biker-portrait",
-    "pp:sad-boy-rain-photo"
+    "pp:sad-boy-rain-photo",
+    "pp:neon-studio-portrait-men-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1364,7 +1365,7 @@
     "inicio": "2026-12-16T11:40:32+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 29,
     "msg": ""
