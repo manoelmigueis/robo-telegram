@@ -1333,7 +1333,8 @@
     "pp:blue-fedora-noir-man-portrait",
     "pp:vintage-christmas-card-couple-ai-prompt",
     "pp:man-black-shirt-balcony-night-portrait",
-    "pp:mens-spring-fashion-photography"
+    "pp:mens-spring-fashion-photography",
+    "pp:santa-new-year-2027-photoshoot"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1349,7 +1350,7 @@
     "inicio": "2026-12-16T05:13:43+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 24,
     "msg": ""
