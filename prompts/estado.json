@@ -1386,7 +1386,8 @@
     "pp:male-fashion-editorial-portrait-bw",
     "pp:cinematic-portrait-lighting-prompt",
     "pp:5-newlywed-indian-couple-portrait-prompt",
-    "pp:professional-man-turtleneck-drawing"
+    "pp:professional-man-turtleneck-drawing",
+    "pp:white-suit-man-dark-hooded-crowd"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1402,7 +1403,7 @@
     "inicio": "2026-12-16T20:25:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 24,
     "msg": ""
