@@ -1646,5 +1646,20 @@
     "imagens": [
       "img/108.png"
     ]
+  },
+  {
+    "id": "109-hotel-check-vocabulario",
+    "tipo": "lista",
+    "titulo": "🏨 Hotel check-in: vocabulário de hotelaria em inglês",
+    "corpo": "<p>Vai viajar e precisa fazer o check-in ou pedir informações no hotel? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Front desk</td><td>Recepção</td></tr><tr><td>Key card</td><td>Cartão magnético / chave</td></tr><tr><td>Single room</td><td>Quarto de solteiro</td></tr><tr><td>Double room</td><td>Quarto de casal</td></tr><tr><td>Elevator</td><td>Elevador</td></tr><tr><td>Towels</td><td>Toalhas</td></tr><tr><td>Ice machine</td><td>Máquina de gelo</td></tr><tr><td>Checkout</td><td>Saída / encerramento da estadia</td></tr></table><details><summary>👀 Como pedir a senha do Wi-Fi na recepção?</summary><p>Para pedir o acesso à internet, diga <b>What is the Wi-Fi password?</b> de forma bem educada.</p></details><p>🔁 Mande para aquele amigo que adora viajar.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "viagem"
+    ],
+    "imagens": [
+      "img/109.png"
+    ]
   }
 ]
