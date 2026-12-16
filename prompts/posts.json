@@ -12881,5 +12881,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmxpt6xpm000tjn07ry4k25o6",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A traditional Chinese gongbi bird-and-flower painting on aged silk: two golden pheasants among blooming winter camellias beside a weathered scholar&#x27;s rock. The male stands on the rock in profile, his golden-yellow crest, orange-and-black striped cape, scarlet breast, green upper back and long, gracefully arched, finely barred tail rendered with meticulous fine-line brushwork and layered mineral pigments; the duller brown female rests below him among the leaves. Camellia branches rise from the lower left with glossy dark green leaves and full red and white blossoms with golden stamens, a few petals fallen on the ground, a few buds still closed. A light dusting of snow on the rock and leaves suggests deep winter. Thin, even ink outlines filled with flat, softly graded washes of cinnabar, malachite green, azurite blue and gold ochre; delicate feather-by-feather detail; generous empty silk background in pale warm beige with a soft wash of grey sky at the top. Elegant, calm, auspicious mood, museum-quality hanging scroll composition. Portrait 3:4. No calligraphy, seals, signatures, letters, readable text, borders, watermarks or logos.</pre><p>💡 No prompt, você pode trocar &quot;golden pheasants&quot; por outros animais ou &quot;winter camellias&quot; por outras flores.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261216-8-crie-uma-foto-macro-de-caracol",
+  "tipo": "prompt",
+  "titulo": "🐌 Crie uma foto macro de caracol no cogumelo",
+  "prompt": "A photorealistic macro photograph of a garden snail crawling slowly across the rounded cap of a wild brown mushroom on a forest floor just after rain. The snail's spiral shell is glossy amber and caramel with dark chocolate bands, every growth line crisp; its soft grey-olive body glistens with moisture, with a thin shining slime trail behind it. Its two upper eye tentacles are fully extended and curved forward toward the camera, small dark eyes at the tips sharp. The mushroom cap is wet and beaded with clear raindrops; a few drops hang from the edge of the cap, and pale gills show underneath. Around the stem: green moss, a curled fallen oak leaf and tiny fern fronds. Background: a smooth, deep green and brown bokeh of the forest with a few soft circular highlights from wet leaves, lit by gentle diffuse light after rain with a soft rim light catching the shell and the tentacles. 100 mm macro lens, f/4, shallow depth of field, focus on the eye tentacles and the front of the shell, natural colors, crisp fine detail, no over-sharpening. Quiet, fresh, curious mood. Landscape 4:3. No people, hands, other animals, text, watermarks or logos.",
+  "prompt_en": "A photorealistic macro photograph of a garden snail crawling slowly across the rounded cap of a wild brown mushroom on a forest floor just after rain. The snail's spiral shell is glossy amber and caramel with dark chocolate bands, every growth line crisp; its soft grey-olive body glistens with moisture, with a thin shining slime trail behind it. Its two upper eye tentacles are fully extended and curved forward toward the camera, small dark eyes at the tips sharp. The mushroom cap is wet and beaded with clear raindrops; a few drops hang from the edge of the cap, and pale gills show underneath. Around the stem: green moss, a curled fallen oak leaf and tiny fern fronds. Background: a smooth, deep green and brown bokeh of the forest with a few soft circular highlights from wet leaves, lit by gentle diffuse light after rain with a soft rim light catching the shell and the tentacles. 100 mm macro lens, f/4, shallow depth of field, focus on the eye tentacles and the front of the shell, natural colors, crisp fine detail, no over-sharpening. Quiet, fresh, curious mood. Landscape 4:3. No people, hands, other animals, text, watermarks or logos.",
+  "dica": "Troque \"garden snail\" por \"ladybug\" para mudar o caracol para uma joaninha.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "prompts",
+   "fotomacro",
+   "natureza",
+   "caracol"
+  ],
+  "imagens": [
+   "img/261216-8-crie-uma-foto-macro-de-caracol.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1797406057335-gjn13m.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxpt5yra000pjn07o8y05bn9_photoreal-macro-of-a-garden-snail-crawling-over-a-rain-wet-mushroom-cap",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxpt5yra000pjn07o8y05bn9",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic macro photograph of a garden snail crawling slowly across the rounded cap of a wild brown mushroom on a forest floor just after rain. The snail&#x27;s spiral shell is glossy amber and caramel with dark chocolate bands, every growth line crisp; its soft grey-olive body glistens with moisture, with a thin shining slime trail behind it. Its two upper eye tentacles are fully extended and curved forward toward the camera, small dark eyes at the tips sharp. The mushroom cap is wet and beaded with clear raindrops; a few drops hang from the edge of the cap, and pale gills show underneath. Around the stem: green moss, a curled fallen oak leaf and tiny fern fronds. Background: a smooth, deep green and brown bokeh of the forest with a few soft circular highlights from wet leaves, lit by gentle diffuse light after rain with a soft rim light catching the shell and the tentacles. 100 mm macro lens, f/4, shallow depth of field, focus on the eye tentacles and the front of the shell, natural colors, crisp fine detail, no over-sharpening. Quiet, fresh, curious mood. Landscape 4:3. No people, hands, other animals, text, watermarks or logos.</pre><p>💡 Troque &quot;garden snail&quot; por &quot;ladybug&quot; para mudar o caracol para uma joaninha.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
