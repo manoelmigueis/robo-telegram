@@ -1337,7 +1337,8 @@
     "pp:santa-new-year-2027-photoshoot",
     "pp:cinematic-underwater-mirror-reflection-portrait",
     "pp:black-white-man-white-tuxedo-ai-prompt",
-    "pp:modern-corporate-male-portrait-prompt"
+    "pp:modern-corporate-male-portrait-prompt",
+    "pp:woman-white-cat-window-portrait-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1353,7 +1354,7 @@
     "inicio": "2026-12-16T05:13:43+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 24,
     "msg": ""
