@@ -1378,7 +1378,8 @@
     "pp:men-attitude-status-image-prompt",
     "pp:black-and-white-studio-portrait-woman-ai-prompt",
     "pp:luxury-resort-balcony-man-ai-photo-prompt",
-    "pp:fisheye-christmas-santa-claus-portrait"
+    "pp:fisheye-christmas-santa-claus-portrait",
+    "pp:corporate-office-suit-man-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1394,7 +1395,7 @@
     "inicio": "2026-12-16T20:25:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 3,
+    "feitos": 4,
     "meta": 12,
     "achados": 24,
     "msg": ""
