@@ -3448,5 +3448,26 @@
   "imagens": [
    "img/124.jpg"
   ]
+ },
+ {
+  "id": "125-sebrae-oferece-cursos",
+  "tipo": "lista",
+  "titulo": "📈 Sebrae-ES oferece cursos e atendimento grátis para quem empreende",
+  "corpo": "Quer organizar seu negócio ou aprender uma habilidade nova sem gastar? O Sebrae-ES reúne atendimento e capacitação para quem quer crescer.<br/><br/><b>1.</b> Central de Relacionamento gratuita pelo telefone 0800 570 0800, com atendimento 24 horas.<br/><b>2.</b> Atendimento individual grátis por videochamada com especialistas em gestão, finanças e vendas.<br/><b>3.</b> Cursos online autoinstrucionais gratuitos, como 'Aprender a empreender' e 'Atendimento ao cliente'.<br/><b>4.</b> Masterclass e palestras online sobre inteligência artificial, abordando ChatGPT, Gemini e ferramentas de apoio.<br/><b>5.</b> Escritórios regionais presenciais em Vitória, Linhares, São Mateus, Guarapari e Cachoeiro.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Ligue para o 0800 do Sebrae ou acesse a Loja Sebrae-ES para encontrar o curso ou consultoria ideal para o seu momento atual.</p></details><br/>Salve este post ou mande para um amigo que quer empreender.",
+  "tags": [
+   "sebrae",
+   "cursosgratuitos",
+   "empreendedorismo",
+   "rendaextra"
+  ],
+  "arte": {
+   "titulo": "5 caminhos do Sebrae para crescer"
+  },
+  "fonte": "Capixaba da Gema",
+  "link": "https://capixabadagema.com.br/sebrae-es/",
+  "materia": "Sebrae-ES: cursos gratuitos, agenda de eventos e oportunidades para quem empreende no Espírito Santo",
+  "imagens": [
+   "img/125.jpg"
+  ]
  }
 ]
