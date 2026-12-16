@@ -1382,7 +1382,8 @@
     "pp:corporate-office-suit-man-portrait",
     "pp:anime-style-streetwear-boy-portrait",
     "pp:man-standing-sea-waves-fashion",
-    "pp:neon-backdrop-studio-portrait-prompt"
+    "pp:neon-backdrop-studio-portrait-prompt",
+    "pp:male-fashion-editorial-portrait-bw"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1398,7 +1399,7 @@
     "inicio": "2026-12-16T20:25:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 24,
     "msg": ""
