@@ -1351,7 +1351,8 @@
     "pp:sad-boy-rain-photo",
     "pp:neon-studio-portrait-men-prompt",
     "pc:cmxpypzvo0009l908qlehrcp9",
-    "pp:crown-queen-couple-art-prompt"
+    "pp:crown-queen-couple-art-prompt",
+    "pc:cmxpyoqqg0005l908yhgmxkfd"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1367,7 +1368,7 @@
     "inicio": "2026-12-16T11:40:32+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 3,
+    "feitos": 4,
     "meta": 12,
     "achados": 29,
     "msg": ""
