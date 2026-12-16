@@ -1335,7 +1335,8 @@
     "pp:man-black-shirt-balcony-night-portrait",
     "pp:mens-spring-fashion-photography",
     "pp:santa-new-year-2027-photoshoot",
-    "pp:cinematic-underwater-mirror-reflection-portrait"
+    "pp:cinematic-underwater-mirror-reflection-portrait",
+    "pp:black-white-man-white-tuxedo-ai-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1351,7 +1352,7 @@
     "inicio": "2026-12-16T05:13:43+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 24,
     "msg": ""
