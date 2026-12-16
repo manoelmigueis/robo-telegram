@@ -1676,5 +1676,20 @@
     "imagens": [
       "img/110.png"
     ]
+  },
+  {
+    "id": "111-luggage-vocabulario-malas",
+    "tipo": "palavra",
+    "titulo": "✈️ Luggage: vocabulário de malas e viagem em inglês",
+    "corpo": "<p>Vai viajar e precisa arrumar a mala? Confira estas palavras essenciais sobre bagagem para usar no aeroporto:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Suitcase.</td><td>Mala.</td></tr><tr><td>✅ Backpack.</td><td>Mochila.</td></tr><tr><td>✅ Passport.</td><td>Passaporte.</td></tr><tr><td>✅ Ticket.</td><td>Passagem.</td></tr><tr><td>✅ Tag.</td><td>Etiqueta.</td></tr><tr><td>✅ Scale.</td><td>Balança.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que ama viajar!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles",
+      "travel"
+    ],
+    "imagens": [
+      "img/111.png"
+    ]
   }
 ]
