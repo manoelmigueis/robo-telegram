@@ -12631,5 +12631,30 @@
   "autor": "",
   "chave": "pp:digital-art-man-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a clean, high-quality vector-style digital illustration of a handsome man, with the subject occupying most of the frame, filling approximately 85–90% of the canvas, shown in a centered head-and-shoulders portrait. He has natural hair with detailed strand definition. Maintain natural facial proportions and a confident, neutral expression.\nUse bold black comic-style outlines, layered cel-shading, warm skin tones, and carefully rendered highlights and shadows for a polished modern illustration. The man wears a simple black crew-neck T-shirt.\nPlace an irregular mustard-yellow paint-brush stroke behind the head and shoulders on a clean white background, creating strong graphic contrast. Front-facing eye-level camera angle, symmetrical composition, straight head position with no tilt, close-up framing, crisp edges, minimal background, professional avatar/profile-picture aesthetic.\nStyle: premium vector art, semi-realistic comic illustration, detailed facial features, clean linework, smooth cel shading, high contrast, sharp contours, polished digital artwork, 8K quality, distortion-free, no extra elements, no text, no watermark.\nAspect ratio 4:5.</pre><p>💡 Troque &quot;black crew-neck T-shirt&quot; pela roupa que você quiser usar.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261216-10-crie-um-retrato-de-moda-urbana",
+  "tipo": "prompt",
+  "titulo": "🖤 Crie um retrato de moda urbana com luz de LED",
+  "prompt": "\"Studio portrait of a young man, wearing [round reflective sunglasses] and a [navy-and-black raglan graphic sweatshirt with bold 'BREAK THE RULES' streetwear print and blue paint-splatter design], plus a [black smartwatch]. Subject posed at a slight angle, arms crossed casually, head tilted upward with a confident smile, looking off-camera.\nLighting & background: pitch-black studio backdrop with a large glowing white circular LED ring light positioned directly behind the subject's head like a halo, creating soft rim lighting on hair and shoulders. Clean, moody, high-contrast look.\nCamera & style: shot on [85mm lens, f/2.8], sharp focus on face, professional fashion/streetwear editorial style, vertical 4:5 crop, rich blacks, subtle warm skin tones, crisp fabric detail, Instagram-ready aesthetic.\"",
+  "prompt_en": "\"Studio portrait of a young man, wearing [round reflective sunglasses] and a [navy-and-black raglan graphic sweatshirt with bold 'BREAK THE RULES' streetwear print and blue paint-splatter design], plus a [black smartwatch]. Subject posed at a slight angle, arms crossed casually, head tilted upward with a confident smile, looking off-camera.\nLighting & background: pitch-black studio backdrop with a large glowing white circular LED ring light positioned directly behind the subject's head like a halo, creating soft rim lighting on hair and shoulders. Clean, moody, high-contrast look.\nCamera & style: shot on [85mm lens, f/2.8], sharp focus on face, professional fashion/streetwear editorial style, vertical 4:5 crop, rich blacks, subtle warm skin tones, crisp fabric detail, Instagram-ready aesthetic.\"",
+  "dica": "Troque \"navy-and-black raglan graphic sweatshirt\" pela blusa que você quiser e \"BREAK THE RULES\" pelo texto da estampa.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "estudio",
+   "moda",
+   "urbano"
+  ],
+  "imagens": [
+   "img/261216-10-crie-um-retrato-de-moda-urbana.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/92a356b2-e973-4298-9586-cebf22cbde12.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/boy-neon-ring-light-profile-picture/",
+  "autor": "",
+  "chave": "pp:boy-neon-ring-light-profile-picture",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>&quot;Studio portrait of a young man, wearing [round reflective sunglasses] and a [navy-and-black raglan graphic sweatshirt with bold &#x27;BREAK THE RULES&#x27; streetwear print and blue paint-splatter design], plus a [black smartwatch]. Subject posed at a slight angle, arms crossed casually, head tilted upward with a confident smile, looking off-camera.\nLighting &amp; background: pitch-black studio backdrop with a large glowing white circular LED ring light positioned directly behind the subject&#x27;s head like a halo, creating soft rim lighting on hair and shoulders. Clean, moody, high-contrast look.\nCamera &amp; style: shot on [85mm lens, f/2.8], sharp focus on face, professional fashion/streetwear editorial style, vertical 4:5 crop, rich blacks, subtle warm skin tones, crisp fabric detail, Instagram-ready aesthetic.&quot;</pre><p>💡 Troque &quot;navy-and-black raglan graphic sweatshirt&quot; pela blusa que você quiser e &quot;BREAK THE RULES&quot; pelo texto da estampa.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
