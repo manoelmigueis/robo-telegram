@@ -112,7 +112,8 @@
     "116-sus-abre-curso",
     "117-sus-abre-curso",
     "118-nova-nota-fiscal",
-    "119-usp-abre-vagas"
+    "119-usp-abre-vagas",
+    "120-ifto-encerra-inscricoes"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -222,8 +223,8 @@
     "sebrae es cursos gratuitos agenda de eventos e oportunidades para quem empreende",
     "instituto federal oferece curso gratuito online de assistente administrativo com"
   ],
-  "contador": 113,
-  "ultimo": "2026-12-16T19:00:58+00:00",
+  "contador": 114,
+  "ultimo": "2026-12-16T23:01:06+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -340,7 +341,8 @@
     "116-sus-abre-curso": "2026-12-15T16:01:09+00:00",
     "117-sus-abre-curso": "2026-12-15T23:01:05+00:00",
     "118-nova-nota-fiscal": "2026-12-16T12:01:03+00:00",
-    "119-usp-abre-vagas": "2026-12-16T16:01:27+00:00"
+    "119-usp-abre-vagas": "2026-12-16T16:01:27+00:00",
+    "120-ifto-encerra-inscricoes": "2026-12-16T23:01:06+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -657,6 +659,9 @@
     ],
     "119-usp-abre-vagas": [
       9253
+    ],
+    "120-ifto-encerra-inscricoes": [
+      9255
     ]
   },
   "reais": [
