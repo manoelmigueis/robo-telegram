@@ -12531,5 +12531,30 @@
   "autor": "",
   "chave": "pp:woman-white-cat-window-portrait-prompt",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create an ultra-realistic, photorealistic cinematic portrait of a woman sitting beside a charming rustic wooden window, gently posing with a fluffy white cat.\n\nComposition &amp; Pose: Vertical 9:16 portrait, medium close-up framing. The woman is seated near the open wooden window, leaning slightly forward with her left elbow resting on the wooden windowsill. Her left hand gently supports her cheek, with her fingers naturally touching the side of her face. She looks directly into the camera with a soft, warm, relaxed smile. A fluffy white cat with beautiful pale blue eyes sits comfortably beside her on the windowsill, facing the camera with its front paws resting together.\n\nAppearance &amp; Hairstyle: naturally flowing hair. Natural-looking makeup, subtle rosy cheeks, softly defined eyes, and naturally pink lips.\n\nOutfit: Wearing a casual blue denim jacket with rolled-up sleeves over a simple white top. Realistic denim texture, natural folds, and a relaxed fit.\n\nCat Details: An adorable fluffy white long-haired cat with striking pale blue eyes, soft clean fur, pink nose, upright ears, and a calm, gentle expression.\n\nBackground &amp; Environment: A beautiful rustic wooden window frame with aged natural wood textures. Soft greenery and potted plants visible outside the window, with a softly blurred indoor background featuring a dark wooden bookshelf. A cozy, peaceful home atmosphere.\n\nLighting: Warm golden-hour sunlight entering from the upper left side, softly illuminating the woman&#x27;s face, hair, and the cat&#x27;s fur. Beautiful natural highlights, gentle shadows, subtle backlighting around the hair, and tiny floating dust particles visible in the sunbeams.\n\nCamera &amp; Photography: Eye-level camera angle, intimate portrait composition, 85mm portrait lens, f/1.8 aperture, shallow depth of field, beautifully blurred background, sharp focus on the woman&#x27;s eyes and the cat&#x27;s face.\n\nTechnical Details: Ultra-realistic skin texture, natural facial details, individually detailed hair strands, highly realistic fluffy cat fur, professional lifestyle photography, warm cinematic color grading, soft natural contrast, HDR, 8K resolution, photorealistic quality.\n\nNegative Prompt: Cartoon, illustration, CGI, artificial skin, excessive retouching, distorted facial features, extra fingers, deformed hands, unnatural cat anatomy, blurry faces, harsh lighting, oversaturation, text, logo, watermark.</pre><p>💡 Troque &quot;woman&quot; por &quot;man&quot; ou &quot;cat&quot; por &quot;dog&quot; se quiser mudar os personagens.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261216-6-crie-seu-retrato-em-preto-e-br",
+  "tipo": "prompt",
+  "titulo": "🖤 Crie seu retrato em preto e branco com fumaça e seu rosto",
+  "prompt": "A striking high-contrast black-and-white surreal close-up portrait of a subject [using the uploaded face as a reference, with head tilted back, eyes closed, and parted lips], isolated against a pitch-black void. From the cheeks and bridge of the nose upward, the head and hair dissolve completely into turbulent, luminous tendrils of white smoke. Formal outfit: white shirt, black blazer and tie. Background separation, 3:4.",
+  "prompt_en": "A striking high-contrast black-and-white surreal close-up portrait of a subject [using the uploaded face as a reference, with head tilted back, eyes closed, and parted lips], isolated against a pitch-black void. From the cheeks and bridge of the nose upward, the head and hair dissolve completely into turbulent, luminous tendrils of white smoke. Formal outfit: white shirt, black blazer and tie. Background separation, 3:4.",
+  "dica": "Mande sua foto junto com o prompt para usar seu rosto, e troque \"white shirt, black blazer\" pelas roupas que preferir",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "pretoebranco",
+   "fumaca",
+   "surreal"
+  ],
+  "imagens": [
+   "img/261216-6-crie-seu-retrato-em-preto-e-br.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/3c5ad9c0-da9e-4cb0-b465-601994dfca80.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/head-dissolving-into-smoke-portrait/",
+  "autor": "",
+  "chave": "pp:head-dissolving-into-smoke-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A striking high-contrast black-and-white surreal close-up portrait of a subject [using the uploaded face as a reference, with head tilted back, eyes closed, and parted lips], isolated against a pitch-black void. From the cheeks and bridge of the nose upward, the head and hair dissolve completely into turbulent, luminous tendrils of white smoke. Formal outfit: white shirt, black blazer and tie. Background separation, 3:4.</pre><p>💡 Mande sua foto junto com o prompt para usar seu rosto, e troque &quot;white shirt, black blazer&quot; pelas roupas que preferir</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]

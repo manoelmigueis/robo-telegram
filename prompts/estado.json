@@ -1338,7 +1338,8 @@
     "pp:cinematic-underwater-mirror-reflection-portrait",
     "pp:black-white-man-white-tuxedo-ai-prompt",
     "pp:modern-corporate-male-portrait-prompt",
-    "pp:woman-white-cat-window-portrait-prompt"
+    "pp:woman-white-cat-window-portrait-prompt",
+    "pp:head-dissolving-into-smoke-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1354,7 +1355,7 @@
     "inicio": "2026-12-16T05:13:43+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 24,
     "msg": ""
