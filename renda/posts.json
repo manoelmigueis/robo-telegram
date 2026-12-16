@@ -3405,5 +3405,26 @@
   "imagens": [
    "img/122.jpg"
   ]
+ },
+ {
+  "id": "123-sebrae-governo-lancam",
+  "tipo": "lista",
+  "titulo": "🧀 Sebrae e governo lançam projeto para rastrear queijos e mel",
+  "corpo": "<p>Quer valorizar seus produtos rurais e alcançar novos mercados?</p><br/><b>1.</b> Parceria reúne Sebrae, CNA, ABDI e MDIC para apoiar produtores.<br/><b>2.</b> Projeto foca em 15 Indicações Geográficas de queijos, mel e própolis.<br/><b>3.</b> Plataforma unificada traz digitalização e rastreabilidade para os itens.<br/><b>4.</b> Iniciativa cria módulos de controle, inteligência e comunicação.<br/><b>5.</b> Meta é agregar valor aos produtos e gerar mais renda no campo.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acompanhe o projeto até 2028 para usar os módulos de controle e rastreabilidade e dar mais destaque ao seu produto no mercado.</p></details><br/><p>Salve este post ou mande para um produtor rural!</p>",
+  "tags": [
+   "rendaextra",
+   "sebrae",
+   "agro",
+   "negocios"
+  ],
+  "arte": {
+   "titulo": "Rastreabilidade para queijo e mel"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/cultura-empreendedora/queijo-mel-e-propolis-produtos-com-indicacao-geografica-terao-rastreabilidade-para-acessar-novos-mercados/",
+  "materia": "Queijo, mel e própolis: produtos com indicação geográfica terão rastreabilidade para acessar novos mercados",
+  "imagens": [
+   "img/123.jpg"
+  ]
  }
 ]
