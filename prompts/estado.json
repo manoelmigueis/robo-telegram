@@ -124,7 +124,8 @@
     "261127-12-crie-um-retrato-em-preto-e-bra",
     "261127-1-crie-um-retrato-romntico-em-pr",
     "261127-2-transforme-sua-foto-em-um-retr",
-    "261127-4-crie-uma-foto-luxuosa-na-pisci"
+    "261127-4-crie-uma-foto-luxuosa-na-pisci",
+    "261127-5-transforme-sua-foto-em-desenho"
   ],
   "pulados": [],
   "frente": [],
@@ -256,7 +257,8 @@
     "261127-12-crie-um-retrato-em-preto-e-bra": "2026-12-15T16:47:01+00:00",
     "261127-1-crie-um-retrato-romntico-em-pr": "2026-12-15T22:05:52+00:00",
     "261127-2-transforme-sua-foto-em-um-retr": "2026-12-16T01:05:38+00:00",
-    "261127-4-crie-uma-foto-luxuosa-na-pisci": "2026-12-16T13:05:41+00:00"
+    "261127-4-crie-uma-foto-luxuosa-na-pisci": "2026-12-16T13:05:41+00:00",
+    "261127-5-transforme-sua-foto-em-desenho": "2026-12-16T17:05:48+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -633,9 +635,12 @@
     ],
     "261127-4-crie-uma-foto-luxuosa-na-pisci": [
       212
+    ],
+    "261127-5-transforme-sua-foto-em-desenho": [
+      213
     ]
   },
-  "contador": 125,
+  "contador": 126,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1373,7 +1378,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-16T13:05:41+00:00",
+  "ultimo": "2026-12-16T17:05:48+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
