@@ -1375,7 +1375,8 @@
     "pp:cinematic-fantasy-villain-ai-photo-prompt",
     "pp:woman-twirling-in-white-lace-gown-ai-prompt",
     "pp:indian-husband-wife-traditional-portrait",
-    "pp:men-attitude-status-image-prompt"
+    "pp:men-attitude-status-image-prompt",
+    "pp:black-and-white-studio-portrait-woman-ai-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1391,7 +1392,7 @@
     "inicio": "2026-12-16T20:25:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 24,
     "msg": ""
