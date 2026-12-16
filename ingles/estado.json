@@ -103,10 +103,11 @@
     "101-the-airport-vocabulario",
     "102-mini-aula-wait",
     "103-the-garden-vocabulario",
-    "104-supermarket-vocabulario-supermercado"
+    "104-supermarket-vocabulario-supermercado",
+    "105-office-work-vocabulario"
   ],
-  "contador": 104,
-  "ultimo": "2026-12-16T13:01:02+00:00",
+  "contador": 105,
+  "ultimo": "2026-12-16T17:01:06+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -214,7 +215,8 @@
     "101-the-airport-vocabulario": "2026-12-15T13:01:03+00:00",
     "102-mini-aula-wait": "2026-12-15T17:01:46+00:00",
     "103-the-garden-vocabulario": "2026-12-15T23:00:57+00:00",
-    "104-supermarket-vocabulario-supermercado": "2026-12-16T13:01:02+00:00"
+    "104-supermarket-vocabulario-supermercado": "2026-12-16T13:01:02+00:00",
+    "105-office-work-vocabulario": "2026-12-16T17:01:06+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -522,6 +524,9 @@
     ],
     "104-supermarket-vocabulario-supermercado": [
       8748
+    ],
+    "105-office-work-vocabulario": [
+      8749
     ]
   }
 }
