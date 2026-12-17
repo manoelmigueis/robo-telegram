@@ -1399,7 +1399,8 @@
     "pp:professional-man-turtleneck-drawing",
     "pp:white-suit-man-dark-hooded-crowd",
     "pc:cmxr6atvn0001l908pxd5ni0b",
-    "pp:sunset-street-style-portrait"
+    "pp:sunset-street-style-portrait",
+    "pp:blue-ballpoint-pen-scribble-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1415,7 +1416,7 @@
     "inicio": "2026-12-17T11:40:35+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 29,
     "msg": ""
