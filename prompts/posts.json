@@ -13481,5 +13481,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmxr8e90w000dle08q66p6042",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic underwater portrait of a pale pink leucistic axolotl resting on fine sand among aquarium plants, seen almost head-on at eye level. Its wide head shows a gentle, curious &quot;smile&quot;, tiny dark eyes and three feathery coral-red gills on each side, every gill filament fanned out and softly translucent in the water. Its smooth, slightly glossy skin has faint peach tones, its four small limbs with delicate fingers rest on the sand, and its long finned tail curves behind it. Around it: bright green Java fern, soft moss on a dark piece of driftwood, a few smooth pebbles and tiny rising air bubbles. Clear, still, slightly blue-green water with soft light from above creating gentle caustic ripples on the sand. Background: a smooth dark teal bokeh of plants. 60 mm macro lens, f/5.6, focus on the eyes and the front gills, natural colors, crisp fine detail, no over-sharpening. Calm, charming, curious mood. Square 1:1. No people, hands, fish, other animals, glass reflections, text, watermarks or logos.</pre><p>💡 Troque &quot;pale pink&quot; por &quot;golden&quot; para mudar a cor do axolote.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261217-9-crie-um-ensaio-romntico-de-cas",
+  "tipo": "prompt",
+  "titulo": "🏖️ Crie um ensaio romântico de casal na praia",
+  "prompt": "A romantic couple photoshoot on an overcast, moody beach. A young couple walks barefoot hand-in-hand along the wet shoreline toward the camera. The woman, on the left, wears a flowing white maxi dress with thin spaghetti straps, holding the skirt lightly with her free hand as it billows in the wind; her naturally wavy hair blows across her shoulder as she smiles softly, looking down. The man, on the right, wears a relaxed white linen shirt with sleeves rolled to the forearms, top buttons open, and loose white linen trousers; he gazes tenderly at her, natural hair tousled by the breeze, wearing a wristwatch.\nBackground: misty grey ocean with gentle white waves, fog-shrouded green mountains fading into haze, dark wet rocks along the right side of the shore. Soft diffused overcast lighting, muted grey and white color palette, wet reflective sand mirroring the couple's figures. Cinematic, editorial fashion photography style, shallow depth of field, high contrast, full-body shot, natural candid movement, serene and intimate mood. Shot on 85mm lens, 8k, high resolution.\nAspect ratio: 4:5",
+  "prompt_en": "A romantic couple photoshoot on an overcast, moody beach. A young couple walks barefoot hand-in-hand along the wet shoreline toward the camera. The woman, on the left, wears a flowing white maxi dress with thin spaghetti straps, holding the skirt lightly with her free hand as it billows in the wind; her naturally wavy hair blows across her shoulder as she smiles softly, looking down. The man, on the right, wears a relaxed white linen shirt with sleeves rolled to the forearms, top buttons open, and loose white linen trousers; he gazes tenderly at her, natural hair tousled by the breeze, wearing a wristwatch.\nBackground: misty grey ocean with gentle white waves, fog-shrouded green mountains fading into haze, dark wet rocks along the right side of the shore. Soft diffused overcast lighting, muted grey and white color palette, wet reflective sand mirroring the couple's figures. Cinematic, editorial fashion photography style, shallow depth of field, high contrast, full-body shot, natural candid movement, serene and intimate mood. Shot on 85mm lens, 8k, high resolution.\nAspect ratio: 4:5",
+  "dica": "Troque \"white maxi dress\" e \"white linen shirt\" pelas roupas ou cores que preferir.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "casal",
+   "praia",
+   "ensaio",
+   "romantico"
+  ],
+  "imagens": [
+   "img/261217-9-crie-um-ensaio-romntico-de-cas.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/0cd0e80a-16d9-41bf-a49a-4932ab149ebb.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/romantic-couple-beach-walk-photo/",
+  "autor": "",
+  "chave": "pp:romantic-couple-beach-walk-photo",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A romantic couple photoshoot on an overcast, moody beach. A young couple walks barefoot hand-in-hand along the wet shoreline toward the camera. The woman, on the left, wears a flowing white maxi dress with thin spaghetti straps, holding the skirt lightly with her free hand as it billows in the wind; her naturally wavy hair blows across her shoulder as she smiles softly, looking down. The man, on the right, wears a relaxed white linen shirt with sleeves rolled to the forearms, top buttons open, and loose white linen trousers; he gazes tenderly at her, natural hair tousled by the breeze, wearing a wristwatch.\nBackground: misty grey ocean with gentle white waves, fog-shrouded green mountains fading into haze, dark wet rocks along the right side of the shore. Soft diffused overcast lighting, muted grey and white color palette, wet reflective sand mirroring the couple&#x27;s figures. Cinematic, editorial fashion photography style, shallow depth of field, high contrast, full-body shot, natural candid movement, serene and intimate mood. Shot on 85mm lens, 8k, high resolution.\nAspect ratio: 4:5</pre><p>💡 Troque &quot;white maxi dress&quot; e &quot;white linen shirt&quot; pelas roupas ou cores que preferir.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
