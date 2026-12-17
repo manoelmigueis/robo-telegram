@@ -1427,7 +1427,8 @@
     "pp:mens-burgundy-suit-portrait-ai-prompt",
     "pp:smart-casual-menswear-portrait-prompt",
     "pp:stylish-woman-city-street-shoot",
-    "pp:professional-boss-dark-wood-room"
+    "pp:professional-boss-dark-wood-room",
+    "pp:dark-green-background-male-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1443,7 +1444,7 @@
     "inicio": "2026-12-17T17:20:36+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 24,
     "msg": ""
