@@ -114,7 +114,8 @@
     "118-nova-nota-fiscal",
     "119-usp-abre-vagas",
     "120-ifto-encerra-inscricoes",
-    "121-google-libera-gratuita"
+    "121-google-libera-gratuita",
+    "122-mei-pode-vender"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -226,8 +227,8 @@
     "inclusão sebrae realiza atendimentos e palestras durante a expocatadores 2026",
     "usp abre inscrições para curso gratuito online de neurociência e oferece certifi"
   ],
-  "contador": 115,
-  "ultimo": "2026-12-17T12:01:15+00:00",
+  "contador": 116,
+  "ultimo": "2026-12-17T16:01:08+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -346,7 +347,8 @@
     "118-nova-nota-fiscal": "2026-12-16T12:01:03+00:00",
     "119-usp-abre-vagas": "2026-12-16T16:01:27+00:00",
     "120-ifto-encerra-inscricoes": "2026-12-16T23:01:06+00:00",
-    "121-google-libera-gratuita": "2026-12-17T12:01:15+00:00"
+    "121-google-libera-gratuita": "2026-12-17T12:01:15+00:00",
+    "122-mei-pode-vender": "2026-12-17T16:01:08+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -669,6 +671,9 @@
     ],
     "121-google-libera-gratuita": [
       9256
+    ],
+    "122-mei-pode-vender": [
+      9257
     ]
   },
   "reais": [
