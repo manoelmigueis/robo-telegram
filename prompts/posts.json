@@ -13456,5 +13456,30 @@
   "autor": "",
   "chave": "pp:red-neon-outline-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>&quot;Ultra-detailed studio portrait of [SUBJECT], shot straight-on from the chest up, centered symmetrical composition. Black-and-white/desaturated skin tones with a dramatic red rim light outlining the hair, ears, jawline, and shoulders. Subject wears a black turtleneck under a black tailored blazer, blending into a near-black background with a subtle deep-red glow behind the head. Serious, confident, direct-to-camera expression with chin slightly lifted. Moody cinematic lighting: soft frontal key light on the face, strong red backlight/edge light creating a glowing halo effect on hair strands. Sharp focus on the face, crisp skin texture and detail, editorial magazine cover quality, high contrast, 4:5 vertical framing, shot on medium format camera, 85mm lens look.&quot;</pre><p>💡 Troque [SUBJECT] por quem você quer retratar e mude a cor trocando &#x27;red&#x27; por &#x27;blue&#x27; ou &#x27;green&#x27;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261217-8-crie-uma-foto-realista-de-axol",
+  "tipo": "prompt",
+  "titulo": "🦎 Crie uma foto realista de axolote no aquário",
+  "prompt": "A photorealistic underwater portrait of a pale pink leucistic axolotl resting on fine sand among aquarium plants, seen almost head-on at eye level. Its wide head shows a gentle, curious \"smile\", tiny dark eyes and three feathery coral-red gills on each side, every gill filament fanned out and softly translucent in the water. Its smooth, slightly glossy skin has faint peach tones, its four small limbs with delicate fingers rest on the sand, and its long finned tail curves behind it. Around it: bright green Java fern, soft moss on a dark piece of driftwood, a few smooth pebbles and tiny rising air bubbles. Clear, still, slightly blue-green water with soft light from above creating gentle caustic ripples on the sand. Background: a smooth dark teal bokeh of plants. 60 mm macro lens, f/5.6, focus on the eyes and the front gills, natural colors, crisp fine detail, no over-sharpening. Calm, charming, curious mood. Square 1:1. No people, hands, fish, other animals, glass reflections, text, watermarks or logos.",
+  "prompt_en": "A photorealistic underwater portrait of a pale pink leucistic axolotl resting on fine sand among aquarium plants, seen almost head-on at eye level. Its wide head shows a gentle, curious \"smile\", tiny dark eyes and three feathery coral-red gills on each side, every gill filament fanned out and softly translucent in the water. Its smooth, slightly glossy skin has faint peach tones, its four small limbs with delicate fingers rest on the sand, and its long finned tail curves behind it. Around it: bright green Java fern, soft moss on a dark piece of driftwood, a few smooth pebbles and tiny rising air bubbles. Clear, still, slightly blue-green water with soft light from above creating gentle caustic ripples on the sand. Background: a smooth dark teal bokeh of plants. 60 mm macro lens, f/5.6, focus on the eyes and the front gills, natural colors, crisp fine detail, no over-sharpening. Calm, charming, curious mood. Square 1:1. No people, hands, fish, other animals, glass reflections, text, watermarks or logos.",
+  "dica": "Troque \"pale pink\" por \"golden\" para mudar a cor do axolote.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "axolote",
+   "aquario",
+   "macro",
+   "fotorrealista"
+  ],
+  "imagens": [
+   "img/261217-8-crie-uma-foto-realista-de-axol.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1797492096917-dq1n29.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxr8e90w000dle08q66p6042_photoreal-underwater-portrait-of-a-pink-axolotl-among-aquarium-plants",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxr8e90w000dle08q66p6042",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic underwater portrait of a pale pink leucistic axolotl resting on fine sand among aquarium plants, seen almost head-on at eye level. Its wide head shows a gentle, curious &quot;smile&quot;, tiny dark eyes and three feathery coral-red gills on each side, every gill filament fanned out and softly translucent in the water. Its smooth, slightly glossy skin has faint peach tones, its four small limbs with delicate fingers rest on the sand, and its long finned tail curves behind it. Around it: bright green Java fern, soft moss on a dark piece of driftwood, a few smooth pebbles and tiny rising air bubbles. Clear, still, slightly blue-green water with soft light from above creating gentle caustic ripples on the sand. Background: a smooth dark teal bokeh of plants. 60 mm macro lens, f/5.6, focus on the eyes and the front gills, natural colors, crisp fine detail, no over-sharpening. Calm, charming, curious mood. Square 1:1. No people, hands, fish, other animals, glass reflections, text, watermarks or logos.</pre><p>💡 Troque &quot;pale pink&quot; por &quot;golden&quot; para mudar a cor do axolote.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
