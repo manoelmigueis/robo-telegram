@@ -1400,7 +1400,8 @@
     "pp:white-suit-man-dark-hooded-crowd",
     "pc:cmxr6atvn0001l908pxd5ni0b",
     "pp:sunset-street-style-portrait",
-    "pp:blue-ballpoint-pen-scribble-portrait"
+    "pp:blue-ballpoint-pen-scribble-portrait",
+    "pc:cmxre0d0n0001lb08jiszkb96"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1416,7 +1417,7 @@
     "inicio": "2026-12-17T11:40:35+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 29,
     "msg": ""

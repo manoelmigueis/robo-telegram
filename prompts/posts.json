@@ -13306,5 +13306,30 @@
   "autor": "",
   "chave": "pp:blue-ballpoint-pen-scribble-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a bold, expressive blue ballpoint pen scribble portrait of a woman using the uploaded photo as her facial identity reference. Preserve her natural facial features.\n\nSUBJECT &amp; POSE: Centered head-and-shoulders portrait, nearly front-facing with a slight head tilt, relaxed shoulders, direct eye contact, and a soft, natural smile. Natural length, thick, voluminous wavy hair with a side part, small stud earrings, and a simple dark top.\n\nMOOD &amp; EXPRESSION: Warm, charming, confident, effortlessly elegant, and naturally relaxed.\n\nARTISTIC STYLE: Authentic freehand royal-blue ballpoint pen scribble art featuring bold overlapping strokes, chaotic circular loops, sweeping curves, irregular cross-hatching, and spontaneous linework. Dark, densely scribbled hair with loose loops extending beyond the silhouette. Expressive facial contours with generous untouched ivory paper highlights. Clothing and shoulders dissolve into energetic, unfinished scribbles.\n\nINK &amp; CONTRAST: Rich royal-blue and deep navy-blue ink tones created through varied pen pressure and overlapping strokes. Strong contrast, crisp individual lines, natural ink buildup, and authentic handmade imperfections.\n\nCOMPOSITION &amp; SETTING: Large portrait occupying 75–80% of a white sketchbook page, lying on a light-gray tabletop. Subtle left binding visible. A small transparent blue ballpoint pen rests diagonally near the bottom-right corner.\n\nLIGHTING &amp; QUALITY: Soft natural daylight, overhead flat-lay photography, realistic paper grain, sharp ink details, high-resolution finish.\n\nSTYLE KEYWORDS: Expressive Scribble Art, Blue Ballpoint Pen Illustration, Chaotic Linework, Bold Ink Contrast, Continuous Line Drawing, Gestural Sketching, Organic Cross-Hatching, Hand-Drawn Editorial Portrait, Unfinished Sketch Aesthetic.\n\nAVOID: Realistic pencil shading, uniform fine hatching, neat hair strands, exaggerated smile, detailed clothing, muted ink, digital painting, text, and watermarks.\n\nAspect Ratio: 4:5 vertical.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;blue&quot; por &quot;black&quot; se preferir o traço em caneta preta.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261217-2-crie-bonecos-fofos-de-feltro-n",
+  "tipo": "prompt",
+  "titulo": "🧶 Crie bonecos fofos de feltro no estilo stop motion",
+  "prompt": "A felted wool figure of a [subject], handcrafted with soft fibers, uneven stitching, and visible textures. Set within a miniature diorama of layered fabrics and pastel props, the scene radiates cozy, storybook charm like a still from a tactile, stop-motion fairytale made entirely of felt and thread.",
+  "prompt_en": "A felted wool figure of a [subject], handcrafted with soft fibers, uneven stitching, and visible textures. Set within a miniature diorama of layered fabrics and pastel props, the scene radiates cozy, storybook charm like a still from a tactile, stop-motion fairytale made entirely of felt and thread.",
+  "dica": "Troque a palavra \"subject\" pelo que você quer criar, como \"cat\" ou \"astronaut\".",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "feltro",
+   "artesanato",
+   "miniatura",
+   "stopmotion"
+  ],
+  "imagens": [
+   "img/261217-2-crie-bonecos-fofos-de-feltro-n.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1797501527136-kvy4xd.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxre0d0n0001lb08jiszkb96_felted-wool-storybook-diorama-fill-in-template-for-any-subject",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxre0d0n0001lb08jiszkb96",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A felted wool figure of a [subject], handcrafted with soft fibers, uneven stitching, and visible textures. Set within a miniature diorama of layered fabrics and pastel props, the scene radiates cozy, storybook charm like a still from a tactile, stop-motion fairytale made entirely of felt and thread.</pre><p>💡 Troque a palavra &quot;subject&quot; pelo que você quer criar, como &quot;cat&quot; ou &quot;astronaut&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
