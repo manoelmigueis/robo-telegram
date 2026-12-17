@@ -13406,5 +13406,30 @@
   "autor": "",
   "chave": "pp:couple-bokeh-lights-photography",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A romantic outdoor couple photoshoot at night in a resort park. A young uploaded couple sits together on a brick-paved pathway, both smiling warmly at the camera. The man sits behind and slightly to the right, with one arm draped affectionately over the woman&#x27;s shoulder. He has naturally styled hair and a well-groomed appearance, wearing an open white button-down shirt with sleeves rolled to the elbows over a black t-shirt, black slim-fit jeans, white sneakers, and a black wristwatch. The woman leans back against him with naturally wavy hair, soft glam makeup, wearing an oversized white sweatshirt, black skinny jeans, and white sneakers, hands resting on her knee.\nBackground: a tree-lined pathway with warm golden fairy lights wrapped around tree trunks, glowing street lamps, and soft bokeh from distant lights. Shallow depth of field, subjects in sharp focus, dreamy blurred background. Warm cinematic color grading, professional portrait photography, shot at eye level, 4:5 vertical, full-body composition, 85mm lens look, high resolution, accurate facial details, photorealistic.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;resort park&quot; por outro cenário, como &quot;city street&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261217-6-crie-uma-arte-clssica-de-teatr",
+  "tipo": "prompt",
+  "titulo": "🎭 Crie uma arte clássica de teatro de sombras",
+  "prompt": "A traditional Turkish Karagöz shadow theatre scene seen from the audience side: a white cotton screen stretched in a carved dark wooden frame, lit warmly from behind by an oil lamp so the screen glows soft cream and amber. On the screen, two classic flat puppet figures made of translucent painted camel leather face each other in lively conversation: on the left, the round-bearded, cheerful Karagöz in a red and green patterned costume with a tall hat; on the right, the slim, pointed-bearded Hacivat in a blue and gold robe and turban. The light shines through the leather, making their reds, greens, blues and ochres glow like stained glass, with the dark outlines and small punched holes of the leather crisp. In the lower corners, a stylised flat leather tree and a small Ottoman house with a dome, also translucent and colourful. The edges of the screen fall into warm shadow; a faint silhouette of the frame and a heavy red velvet curtain at the sides. Rich, nostalgic, playful mood, fine detail, natural film grain. Landscape 4:3. No real people, hands, sticks in front of the screen, letters, writing, calligraphy, text, watermarks or logos.",
+  "prompt_en": "A traditional Turkish Karagöz shadow theatre scene seen from the audience side: a white cotton screen stretched in a carved dark wooden frame, lit warmly from behind by an oil lamp so the screen glows soft cream and amber. On the screen, two classic flat puppet figures made of translucent painted camel leather face each other in lively conversation: on the left, the round-bearded, cheerful Karagöz in a red and green patterned costume with a tall hat; on the right, the slim, pointed-bearded Hacivat in a blue and gold robe and turban. The light shines through the leather, making their reds, greens, blues and ochres glow like stained glass, with the dark outlines and small punched holes of the leather crisp. In the lower corners, a stylised flat leather tree and a small Ottoman house with a dome, also translucent and colourful. The edges of the screen fall into warm shadow; a faint silhouette of the frame and a heavy red velvet curtain at the sides. Rich, nostalgic, playful mood, fine detail, natural film grain. Landscape 4:3. No real people, hands, sticks in front of the screen, letters, writing, calligraphy, text, watermarks or logos.",
+  "dica": "Troque \"a small Ottoman house\" por outro elemento como \"a small castle\" para mudar o cenário dos bonecos.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "teatrodesombras",
+   "bonecos",
+   "vintage",
+   "oriental"
+  ],
+  "imagens": [
+   "img/261217-6-crie-uma-arte-clssica-de-teatr.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1797492135384-wfvsz7.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxr8f0ig000hle08ambtdjdg_turkish-karagz-shadow-puppets-glowing-behind-a-backlit-screen",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxr8f0ig000hle08ambtdjdg",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A traditional Turkish Karagöz shadow theatre scene seen from the audience side: a white cotton screen stretched in a carved dark wooden frame, lit warmly from behind by an oil lamp so the screen glows soft cream and amber. On the screen, two classic flat puppet figures made of translucent painted camel leather face each other in lively conversation: on the left, the round-bearded, cheerful Karagöz in a red and green patterned costume with a tall hat; on the right, the slim, pointed-bearded Hacivat in a blue and gold robe and turban. The light shines through the leather, making their reds, greens, blues and ochres glow like stained glass, with the dark outlines and small punched holes of the leather crisp. In the lower corners, a stylised flat leather tree and a small Ottoman house with a dome, also translucent and colourful. The edges of the screen fall into warm shadow; a faint silhouette of the frame and a heavy red velvet curtain at the sides. Rich, nostalgic, playful mood, fine detail, natural film grain. Landscape 4:3. No real people, hands, sticks in front of the screen, letters, writing, calligraphy, text, watermarks or logos.</pre><p>💡 Troque &quot;a small Ottoman house&quot; por outro elemento como &quot;a small castle&quot; para mudar o cenário dos bonecos.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
