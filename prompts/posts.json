@@ -13331,5 +13331,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmxre0d0n0001lb08jiszkb96",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A felted wool figure of a [subject], handcrafted with soft fibers, uneven stitching, and visible textures. Set within a miniature diorama of layered fabrics and pastel props, the scene radiates cozy, storybook charm like a still from a tactile, stop-motion fairytale made entirely of felt and thread.</pre><p>💡 Troque a palavra &quot;subject&quot; pelo que você quer criar, como &quot;cat&quot; ou &quot;astronaut&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261217-3-crie-um-retrato-de-moda-com-du",
+  "tipo": "prompt",
+  "titulo": "✨ Crie um retrato de moda com dupla exposição",
+  "prompt": "A high-fashion cinematic double-exposure portrait of a beautiful young woman with naturally wavy hair, glowing natural skin, and soft confident expression. The composition features a massive semi-transparent close-up portrait in the background wearing stylish black round sunglasses, softly looking sideways with dramatic golden rim lighting. In the foreground, a full-body pose of the same woman standing confidently on a subtle floating platform, wearing a dusty rose oversized button-down shirt with rolled sleeves, elegant white high-waisted trousers, and clean white sneakers. Moody dark background with warm cinematic orange highlights, floating dust particles, soft smoke atmosphere, ultra-realistic lighting, luxury editorial fashion photography, shallow depth of field, studio-quality sharp details, rich shadows, glowing highlights, Instagram aesthetic, 85mm lens, ultra-detailed 8K, vertical, photorealistic, premium color grading, cinematic composition, high contrast, soft hair movement, elegant and modern fashion magazine style.",
+  "prompt_en": "A high-fashion cinematic double-exposure portrait of a beautiful young woman with naturally wavy hair, glowing natural skin, and soft confident expression. The composition features a massive semi-transparent close-up portrait in the background wearing stylish black round sunglasses, softly looking sideways with dramatic golden rim lighting. In the foreground, a full-body pose of the same woman standing confidently on a subtle floating platform, wearing a dusty rose oversized button-down shirt with rolled sleeves, elegant white high-waisted trousers, and clean white sneakers. Moody dark background with warm cinematic orange highlights, floating dust particles, soft smoke atmosphere, ultra-realistic lighting, luxury editorial fashion photography, shallow depth of field, studio-quality sharp details, rich shadows, glowing highlights, Instagram aesthetic, 85mm lens, ultra-detailed 8K, vertical, photorealistic, premium color grading, cinematic composition, high contrast, soft hair movement, elegant and modern fashion magazine style.",
+  "dica": "Troque \"dusty rose\" por outra cor para mudar o tom da camisa.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "duplaexposicao",
+   "fotodemoda",
+   "editorial",
+   "cinematografico"
+  ],
+  "imagens": [
+   "img/261217-3-crie-um-retrato-de-moda-com-du.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/4e6962ba-bdb3-4dc9-8ade-132969389ecc.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/instagram-girl-double-exposure-portrait/",
+  "autor": "",
+  "chave": "pp:instagram-girl-double-exposure-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A high-fashion cinematic double-exposure portrait of a beautiful young woman with naturally wavy hair, glowing natural skin, and soft confident expression. The composition features a massive semi-transparent close-up portrait in the background wearing stylish black round sunglasses, softly looking sideways with dramatic golden rim lighting. In the foreground, a full-body pose of the same woman standing confidently on a subtle floating platform, wearing a dusty rose oversized button-down shirt with rolled sleeves, elegant white high-waisted trousers, and clean white sneakers. Moody dark background with warm cinematic orange highlights, floating dust particles, soft smoke atmosphere, ultra-realistic lighting, luxury editorial fashion photography, shallow depth of field, studio-quality sharp details, rich shadows, glowing highlights, Instagram aesthetic, 85mm lens, ultra-detailed 8K, vertical, photorealistic, premium color grading, cinematic composition, high contrast, soft hair movement, elegant and modern fashion magazine style.</pre><p>💡 Troque &quot;dusty rose&quot; por outra cor para mudar o tom da camisa.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
