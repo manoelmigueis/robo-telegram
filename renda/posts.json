@@ -3512,5 +3512,27 @@
   "imagens": [
    "img/127.jpg"
   ]
+ },
+ {
+  "id": "128-sebrae-adiciona-busca",
+  "tipo": "lista",
+  "titulo": "🤖 Sebrae adiciona busca com IA para achar startups",
+  "corpo": "Procurar parcerias ou ideias de negócios ficou um pouco mais fácil para quem empreende.<br/><br/><b>1.</b> A nova Vitrine Sebrae Startups agora conta com busca guiada por inteligência artificial.<br/><b>2.</b> A base de dados reúne mais de 18 mil startups e projetos cadastrados em todo o país.<br/><b>3.</b> Empresas e investidores podem filtrar os resultados por segmento, estado e estágio de maturidade.<br/><b>4.</b> A plataforma divide os negócios em oito grandes setores, como finanças, varejo e educação.<br/><b>5.</b> O cadastro de novas startups é gratuito pelo próprio programa do Sebrae para ganhar visibilidade.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse a Vitrine Sebrae Startups para pesquisar soluções por setor ou teste a busca com perguntas diretas sobre o problema que você quer resolver.</p></details><br/>Salve este post ou mande para quem busca oportunidades de negócios!",
+  "tags": [
+   "rendaextra",
+   "sebrae",
+   "startups",
+   "ia",
+   "negocios"
+  ],
+  "arte": {
+   "titulo": "4 fatos sobre a Vitrine com IA do Sebrae"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/inovacao-e-tecnologia/sebrae-startups-adiciona-busca-com-ia-a-vitrine-que-reune-mais-de-18-mil-startups-e-projetos/",
+  "materia": "Sebrae Startups adiciona busca com IA à Vitrine, que reúne mais de 18 mil startups e projetos",
+  "imagens": [
+   "img/128.jpg"
+  ]
  }
 ]
