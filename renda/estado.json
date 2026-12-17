@@ -113,7 +113,8 @@
     "117-sus-abre-curso",
     "118-nova-nota-fiscal",
     "119-usp-abre-vagas",
-    "120-ifto-encerra-inscricoes"
+    "120-ifto-encerra-inscricoes",
+    "121-google-libera-gratuita"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -224,8 +225,8 @@
     "instituto federal oferece curso gratuito online de assistente administrativo com",
     "inclusão sebrae realiza atendimentos e palestras durante a expocatadores 2026"
   ],
-  "contador": 114,
-  "ultimo": "2026-12-16T23:01:06+00:00",
+  "contador": 115,
+  "ultimo": "2026-12-17T12:01:15+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -343,7 +344,8 @@
     "117-sus-abre-curso": "2026-12-15T23:01:05+00:00",
     "118-nova-nota-fiscal": "2026-12-16T12:01:03+00:00",
     "119-usp-abre-vagas": "2026-12-16T16:01:27+00:00",
-    "120-ifto-encerra-inscricoes": "2026-12-16T23:01:06+00:00"
+    "120-ifto-encerra-inscricoes": "2026-12-16T23:01:06+00:00",
+    "121-google-libera-gratuita": "2026-12-17T12:01:15+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -663,6 +665,9 @@
     ],
     "120-ifto-encerra-inscricoes": [
       9255
+    ],
+    "121-google-libera-gratuita": [
+      9256
     ]
   },
   "reais": [
