@@ -1428,7 +1428,8 @@
     "pp:smart-casual-menswear-portrait-prompt",
     "pp:stylish-woman-city-street-shoot",
     "pp:professional-boss-dark-wood-room",
-    "pp:dark-green-background-male-portrait"
+    "pp:dark-green-background-male-portrait",
+    "pp:moody-portrait-photography-men"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1444,7 +1445,7 @@
     "inicio": "2026-12-17T17:20:36+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 24,
     "msg": ""
