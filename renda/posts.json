@@ -3469,5 +3469,26 @@
   "imagens": [
    "img/125.jpg"
   ]
+ },
+ {
+  "id": "126-caminhos-sebrae-para",
+  "tipo": "lista",
+  "titulo": "📈 4 caminhos do Sebrae para quem trabalha com reciclagem",
+  "corpo": "<p>Quer melhorar o faturamento do seu negócio de coleta e reciclagem? O projeto Pró-Catadores do Sebrae investiu mais de R$ 29 milhões para apoiar cooperativas e associações em todo o país.</p><br/><b>1.</b> Apoio para abrir novos mercados e crescer a receita da sua cooperativa.<br/><b>2.</b> Atendimento para formalização e emissão de notas fiscais no estande.<br/><b>3.</b> Ajuda com registro em sistemas governamentais de gestão de resíduos.<br/><b>4.</b> Rodada de negócios para conectar catadores a empresas compradoras de recicláveis.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Procure o atendimento do Sebrae para colocar a gestão da sua associação em dia e emitir notas fiscais corretamente.</p></details><br/><p>Salve este post ou mande para quem trabalha com reciclagem!</p>",
+  "tags": [
+   "rendaextra",
+   "reciclagem",
+   "sebrae",
+   "cooperativa"
+  ],
+  "arte": {
+   "titulo": "4 caminhos do Sebrae para reciclagem"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/cultura-empreendedora/inclusao-sebrae-realiza-atendimentos-e-palestras-durante-a-expocatadores-2026/",
+  "materia": "Inclusão: Sebrae realiza atendimentos e palestras durante a ExpoCatadores 2026",
+  "imagens": [
+   "img/126.jpg"
+  ]
  }
 ]
