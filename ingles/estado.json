@@ -106,10 +106,11 @@
     "104-supermarket-vocabulario-supermercado",
     "105-office-work-vocabulario",
     "106-mini-aula-say",
-    "107-coffee-shop-vocabulario"
+    "107-coffee-shop-vocabulario",
+    "108-fast-food-vocabulario"
   ],
-  "contador": 107,
-  "ultimo": "2026-12-17T13:01:00+00:00",
+  "contador": 108,
+  "ultimo": "2026-12-17T17:01:42+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -220,7 +221,8 @@
     "104-supermarket-vocabulario-supermercado": "2026-12-16T13:01:02+00:00",
     "105-office-work-vocabulario": "2026-12-16T17:01:06+00:00",
     "106-mini-aula-say": "2026-12-16T23:01:03+00:00",
-    "107-coffee-shop-vocabulario": "2026-12-17T13:01:00+00:00"
+    "107-coffee-shop-vocabulario": "2026-12-17T13:01:00+00:00",
+    "108-fast-food-vocabulario": "2026-12-17T17:01:42+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -537,6 +539,9 @@
     ],
     "107-coffee-shop-vocabulario": [
       8753
+    ],
+    "108-fast-food-vocabulario": [
+      8754
     ]
   }
 }
