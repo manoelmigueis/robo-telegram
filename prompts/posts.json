@@ -13431,5 +13431,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmxr8f0ig000hle08ambtdjdg",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A traditional Turkish Karagöz shadow theatre scene seen from the audience side: a white cotton screen stretched in a carved dark wooden frame, lit warmly from behind by an oil lamp so the screen glows soft cream and amber. On the screen, two classic flat puppet figures made of translucent painted camel leather face each other in lively conversation: on the left, the round-bearded, cheerful Karagöz in a red and green patterned costume with a tall hat; on the right, the slim, pointed-bearded Hacivat in a blue and gold robe and turban. The light shines through the leather, making their reds, greens, blues and ochres glow like stained glass, with the dark outlines and small punched holes of the leather crisp. In the lower corners, a stylised flat leather tree and a small Ottoman house with a dome, also translucent and colourful. The edges of the screen fall into warm shadow; a faint silhouette of the frame and a heavy red velvet curtain at the sides. Rich, nostalgic, playful mood, fine detail, natural film grain. Landscape 4:3. No real people, hands, sticks in front of the screen, letters, writing, calligraphy, text, watermarks or logos.</pre><p>💡 Troque &quot;a small Ottoman house&quot; por outro elemento como &quot;a small castle&quot; para mudar o cenário dos bonecos.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261217-7-crie-um-retrato-editorial-com-",
+  "tipo": "prompt",
+  "titulo": "🔴 Crie um retrato editorial com luz vermelha",
+  "prompt": "\"Ultra-detailed studio portrait of [SUBJECT], shot straight-on from the chest up, centered symmetrical composition. Black-and-white/desaturated skin tones with a dramatic red rim light outlining the hair, ears, jawline, and shoulders. Subject wears a black turtleneck under a black tailored blazer, blending into a near-black background with a subtle deep-red glow behind the head. Serious, confident, direct-to-camera expression with chin slightly lifted. Moody cinematic lighting: soft frontal key light on the face, strong red backlight/edge light creating a glowing halo effect on hair strands. Sharp focus on the face, crisp skin texture and detail, editorial magazine cover quality, high contrast, 4:5 vertical framing, shot on medium format camera, 85mm lens look.\"",
+  "prompt_en": "\"Ultra-detailed studio portrait of [SUBJECT], shot straight-on from the chest up, centered symmetrical composition. Black-and-white/desaturated skin tones with a dramatic red rim light outlining the hair, ears, jawline, and shoulders. Subject wears a black turtleneck under a black tailored blazer, blending into a near-black background with a subtle deep-red glow behind the head. Serious, confident, direct-to-camera expression with chin slightly lifted. Moody cinematic lighting: soft frontal key light on the face, strong red backlight/edge light creating a glowing halo effect on hair strands. Sharp focus on the face, crisp skin texture and detail, editorial magazine cover quality, high contrast, 4:5 vertical framing, shot on medium format camera, 85mm lens look.\"",
+  "dica": "Troque [SUBJECT] por quem você quer retratar e mude a cor trocando 'red' por 'blue' ou 'green'.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "editorial",
+   "estudio",
+   "iluminacao"
+  ],
+  "imagens": [
+   "img/261217-7-crie-um-retrato-editorial-com-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/a5e79a18-d516-412e-97f9-a2cc9d4ca2d7.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/red-neon-outline-portrait/",
+  "autor": "",
+  "chave": "pp:red-neon-outline-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>&quot;Ultra-detailed studio portrait of [SUBJECT], shot straight-on from the chest up, centered symmetrical composition. Black-and-white/desaturated skin tones with a dramatic red rim light outlining the hair, ears, jawline, and shoulders. Subject wears a black turtleneck under a black tailored blazer, blending into a near-black background with a subtle deep-red glow behind the head. Serious, confident, direct-to-camera expression with chin slightly lifted. Moody cinematic lighting: soft frontal key light on the face, strong red backlight/edge light creating a glowing halo effect on hair strands. Sharp focus on the face, crisp skin texture and detail, editorial magazine cover quality, high contrast, 4:5 vertical framing, shot on medium format camera, 85mm lens look.&quot;</pre><p>💡 Troque [SUBJECT] por quem você quer retratar e mude a cor trocando &#x27;red&#x27; por &#x27;blue&#x27; ou &#x27;green&#x27;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
