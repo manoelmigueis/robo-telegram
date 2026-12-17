@@ -1691,5 +1691,20 @@
     "imagens": [
       "img/111.png"
     ]
+  },
+  {
+    "id": "112-breakfast-vocabulario-cafe",
+    "tipo": "lista",
+    "titulo": "🍳 Breakfast: vocabulário de café da manhã em inglês",
+    "corpo": "<p>Vai tomar café da manhã fora ou quer aprender os nomes dos alimentos mais comuns? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Scrambled eggs</td><td>Ovos mexidos</td></tr><tr><td>Toast</td><td>Torrada</td></tr><tr><td>Butter</td><td>Manteiga</td></tr><tr><td>Jelly</td><td>Geleia</td></tr><tr><td>Pancakes</td><td>Panquecas</td></tr><tr><td>Bacon</td><td>Bacon</td></tr><tr><td>Cereal</td><td>Cereal</td></tr><tr><td>Mug</td><td>Caneca</td></tr></table><details><summary>👀 Como pedir café com leite?</summary><p>Para pedir um café com leite de forma natural, os americanos dizem <b>Coffee with milk</b> ou pedem um <b>Latte</b>.</p></details><p>🔁 Mande para aquele amigo que ama café da manhã.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "breakfast"
+    ],
+    "imagens": [
+      "img/112.png"
+    ]
   }
 ]
