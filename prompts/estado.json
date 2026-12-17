@@ -1408,7 +1408,8 @@
     "pc:cmxr8f0ig000hle08ambtdjdg",
     "pp:red-neon-outline-portrait",
     "pc:cmxr8e90w000dle08q66p6042",
-    "pp:romantic-couple-beach-walk-photo"
+    "pp:romantic-couple-beach-walk-photo",
+    "pp:handsome-man-suit-oil-painting-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1424,7 +1425,7 @@
     "inicio": "2026-12-17T11:40:35+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 9,
+    "feitos": 10,
     "meta": 12,
     "achados": 29,
     "msg": ""
