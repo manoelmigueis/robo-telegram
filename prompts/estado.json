@@ -1432,7 +1432,8 @@
     "pp:moody-portrait-photography-men",
     "pp:mens-linen-shirt-summer-fashion-portrait",
     "pp:cinematic-portrait-dual-lighting",
-    "pp:man-city-reflection-sunglasses-portrait"
+    "pp:man-city-reflection-sunglasses-portrait",
+    "pp:black-and-white-woman-plaid-suit-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1448,7 +1449,7 @@
     "inicio": "2026-12-17T17:20:36+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 10,
+    "feitos": 11,
     "meta": 12,
     "achados": 24,
     "msg": ""
