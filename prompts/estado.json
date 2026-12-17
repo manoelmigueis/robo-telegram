@@ -1424,7 +1424,8 @@
     "pp:woman-outdoor-lifestyle-photo-prompt",
     "pp:happy-couple-doodle-art",
     "pp:christmas-portrait-ai-prompt-man-holding-gift",
-    "pp:mens-burgundy-suit-portrait-ai-prompt"
+    "pp:mens-burgundy-suit-portrait-ai-prompt",
+    "pp:smart-casual-menswear-portrait-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1440,7 +1441,7 @@
     "inicio": "2026-12-17T17:20:36+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 24,
     "msg": ""
