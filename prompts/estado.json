@@ -1422,7 +1422,8 @@
     "pp:handsome-man-suit-oil-painting-portrait",
     "pc:cmxqmphac0001jv07w3x46f95",
     "pp:woman-outdoor-lifestyle-photo-prompt",
-    "pp:happy-couple-doodle-art"
+    "pp:happy-couple-doodle-art",
+    "pp:christmas-portrait-ai-prompt-man-holding-gift"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1438,7 +1439,7 @@
     "inicio": "2026-12-17T17:20:36+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 24,
     "msg": ""
