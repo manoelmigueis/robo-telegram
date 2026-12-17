@@ -1402,7 +1402,8 @@
     "pp:sunset-street-style-portrait",
     "pp:blue-ballpoint-pen-scribble-portrait",
     "pc:cmxre0d0n0001lb08jiszkb96",
-    "pp:instagram-girl-double-exposure-portrait"
+    "pp:instagram-girl-double-exposure-portrait",
+    "pc:cmxr8fpwi000lle088hb52sed"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1418,7 +1419,7 @@
     "inicio": "2026-12-17T11:40:35+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 3,
+    "feitos": 4,
     "meta": 12,
     "achados": 29,
     "msg": ""

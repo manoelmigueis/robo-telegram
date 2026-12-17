@@ -13356,5 +13356,30 @@
   "autor": "",
   "chave": "pp:instagram-girl-double-exposure-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A high-fashion cinematic double-exposure portrait of a beautiful young woman with naturally wavy hair, glowing natural skin, and soft confident expression. The composition features a massive semi-transparent close-up portrait in the background wearing stylish black round sunglasses, softly looking sideways with dramatic golden rim lighting. In the foreground, a full-body pose of the same woman standing confidently on a subtle floating platform, wearing a dusty rose oversized button-down shirt with rolled sleeves, elegant white high-waisted trousers, and clean white sneakers. Moody dark background with warm cinematic orange highlights, floating dust particles, soft smoke atmosphere, ultra-realistic lighting, luxury editorial fashion photography, shallow depth of field, studio-quality sharp details, rich shadows, glowing highlights, Instagram aesthetic, 85mm lens, ultra-detailed 8K, vertical, photorealistic, premium color grading, cinematic composition, high contrast, soft hair movement, elegant and modern fashion magazine style.</pre><p>💡 Troque &quot;dusty rose&quot; por outra cor para mudar o tom da camisa.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261217-4-crie-uma-foto-realista-de-faro",
+  "tipo": "prompt",
+  "titulo": "🌊 Crie uma foto realista de farol na tempestade",
+  "prompt": "A photorealistic landscape photograph of a white stone lighthouse with a red lantern room standing on a dark rocky headland at dusk, as a winter storm sweeps in from the sea. Huge grey-green waves roll in from the left and break against the black rocks below the lighthouse, throwing tall white spray and foam into the air; streams of white water pour back down over the rocks into the churning sea. The lantern room glows warm yellow with a steady light. Above, low heavy storm clouds in slate grey and deep blue fill the sky, with a thin band of fading orange light on the horizon behind the clouds. The lighthouse is small and stands in the right third of the frame, with no other buildings, no people, no birds, no boats, no paths or fences. Wet rocks glisten in the last light. 35 mm lens, f/8, fast shutter so the spray is crisp, sharp detail from the foreground rocks to the lighthouse, natural colors. Dramatic, wild, lonely mood. Landscape 16:9. No text, signs, watermarks or logos.",
+  "prompt_en": "A photorealistic landscape photograph of a white stone lighthouse with a red lantern room standing on a dark rocky headland at dusk, as a winter storm sweeps in from the sea. Huge grey-green waves roll in from the left and break against the black rocks below the lighthouse, throwing tall white spray and foam into the air; streams of white water pour back down over the rocks into the churning sea. The lantern room glows warm yellow with a steady light. Above, low heavy storm clouds in slate grey and deep blue fill the sky, with a thin band of fading orange light on the horizon behind the clouds. The lighthouse is small and stands in the right third of the frame, with no other buildings, no people, no birds, no boats, no paths or fences. Wet rocks glisten in the last light. 35 mm lens, f/8, fast shutter so the spray is crisp, sharp detail from the foreground rocks to the lighthouse, natural colors. Dramatic, wild, lonely mood. Landscape 16:9. No text, signs, watermarks or logos.",
+  "dica": "Troque \"winter storm\" por \"sunny day\" para transformar a tempestade em um dia de sol.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "farol",
+   "paisagem",
+   "tempestade",
+   "fotorrealista"
+  ],
+  "imagens": [
+   "img/261217-4-crie-uma-foto-realista-de-faro.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1797492171559-cpu83k.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxr8fpwi000lle088hb52sed_lighthouse-on-a-rocky-headland-as-storm-waves-crash-at-dusk",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxr8fpwi000lle088hb52sed",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic landscape photograph of a white stone lighthouse with a red lantern room standing on a dark rocky headland at dusk, as a winter storm sweeps in from the sea. Huge grey-green waves roll in from the left and break against the black rocks below the lighthouse, throwing tall white spray and foam into the air; streams of white water pour back down over the rocks into the churning sea. The lantern room glows warm yellow with a steady light. Above, low heavy storm clouds in slate grey and deep blue fill the sky, with a thin band of fading orange light on the horizon behind the clouds. The lighthouse is small and stands in the right third of the frame, with no other buildings, no people, no birds, no boats, no paths or fences. Wet rocks glisten in the last light. 35 mm lens, f/8, fast shutter so the spray is crisp, sharp detail from the foreground rocks to the lighthouse, natural colors. Dramatic, wild, lonely mood. Landscape 16:9. No text, signs, watermarks or logos.</pre><p>💡 Troque &quot;winter storm&quot; por &quot;sunny day&quot; para transformar a tempestade em um dia de sol.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
