@@ -1429,7 +1429,8 @@
     "pp:stylish-woman-city-street-shoot",
     "pp:professional-boss-dark-wood-room",
     "pp:dark-green-background-male-portrait",
-    "pp:moody-portrait-photography-men"
+    "pp:moody-portrait-photography-men",
+    "pp:mens-linen-shirt-summer-fashion-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1445,7 +1446,7 @@
     "inicio": "2026-12-17T17:20:36+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 24,
     "msg": ""
