@@ -1751,5 +1751,21 @@
     "imagens": [
       "img/115.png"
     ]
+  },
+  {
+    "id": "116-gym-vocabulario-academia",
+    "tipo": "lista",
+    "titulo": "🏋️ Gym: vocabulário de academia em inglês",
+    "corpo": "<p>Treina musculação ou quer entender os termos de treino em inglês? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Workout</td><td>Treino</td></tr><tr><td>Treadmill</td><td>Esteira</td></tr><tr><td>Dumbbell</td><td>Haltere</td></tr><tr><td>Warm-up</td><td>Aquecimento</td></tr><tr><td>Set</td><td>Série</td></tr><tr><td>Reps</td><td>Repetições</td></tr><tr><td>Stretching</td><td>Alongamento</td></tr><tr><td>Locker room</td><td>Vestiário</td></tr></table><details><summary>👀 Como dizer \"fazer musculação\"?</summary><p>Para falar sobre musculação de forma natural, os americanos usam a expressão <b>lift weights</b>.</p></details><p>🔁 Mande para aquele amigo que não perde um dia de treino.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "gym",
+      "fitness"
+    ],
+    "imagens": [
+      "img/116.png"
+    ]
   }
 ]
