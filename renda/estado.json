@@ -118,7 +118,8 @@
     "122-mei-pode-vender",
     "123-sebrae-governo-lancam",
     "124-ufpr-abre-curso",
-    "125-sebrae-oferece-cursos"
+    "125-sebrae-oferece-cursos",
+    "126-caminhos-sebrae-para"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -236,8 +237,8 @@
     "reforma tributária sistema já permite cadastro de cnpj técnico para pessoas físi",
     "usp oferece curso de férias gratuito e online de programação para meninas inscri"
   ],
-  "contador": 119,
-  "ultimo": "2026-12-18T19:45:06+00:00",
+  "contador": 120,
+  "ultimo": "2026-12-18T23:01:01+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -360,7 +361,8 @@
     "122-mei-pode-vender": "2026-12-17T16:01:08+00:00",
     "123-sebrae-governo-lancam": "2026-12-17T23:01:32+00:00",
     "124-ufpr-abre-curso": "2026-12-18T12:00:58+00:00",
-    "125-sebrae-oferece-cursos": "2026-12-18T16:01:07+00:00"
+    "125-sebrae-oferece-cursos": "2026-12-18T16:01:07+00:00",
+    "126-caminhos-sebrae-para": "2026-12-18T23:01:01+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -695,6 +697,9 @@
     ],
     "125-sebrae-oferece-cursos": [
       9261
+    ],
+    "126-caminhos-sebrae-para": [
+      9267
     ]
   },
   "reais": [
