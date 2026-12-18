@@ -3576,5 +3576,26 @@
   "imagens": [
    "img/130.jpg"
   ]
+ },
+ {
+  "id": "131-receita-federal-libera",
+  "tipo": "lista",
+  "titulo": "🧾 Receita Federal libera cadastro de CNPJ técnico para pessoas físicas",
+  "corpo": "Trabalha por conta própria e precisa emitir notas fiscais para clientes? A Receita Federal já liberou o cadastro do CNPJ técnico para pessoas físicas.<br/><br/><b>1.</b> O sistema vale a partir de 2027 para apurar IBS e CBS.<br/><b>2.</b> A inscrição é gratuita e fica vinculada direto ao seu CPF.<br/><b>3.</b> Autônomos e profissionais liberais devem usar a natureza 413-8.<br/><b>4.</b> Produtores rurais usam o código específico 412-0.<br/><b>5.</b> Quem fatura até 50% do MEI e o próprio MEI estão dispensados.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse o site da Receita Federal hoje mesmo para conferir as regras e verificar se a sua atividade exige o novo cadastro técnico.</p></details><br/>Salve este post ou mande para aquele amigo autônomo que precisa saber disso!",
+  "tags": [
+   "rendaextra",
+   "receitafederal",
+   "autonomo",
+   "trabalho"
+  ],
+  "arte": {
+   "titulo": "CNPJ técnico para autônomos"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-sistema-ja-permite-cadastro-de-cnpj-tecnico-para-pessoas-fisicas/",
+  "materia": "Reforma Tributária: sistema já permite cadastro de ‘CNPJ técnico’ para pessoas físicas",
+  "imagens": [
+   "img/131.jpg"
+  ]
  }
 ]
