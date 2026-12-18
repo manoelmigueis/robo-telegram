@@ -109,10 +109,11 @@
     "107-coffee-shop-vocabulario",
     "108-fast-food-vocabulario",
     "109-hotel-check-vocabulario",
-    "110-mini-aula-borrow"
+    "110-mini-aula-borrow",
+    "111-luggage-vocabulario-malas"
   ],
-  "contador": 110,
-  "ultimo": "2026-12-18T13:01:06+00:00",
+  "contador": 111,
+  "ultimo": "2026-12-18T17:01:28+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -226,7 +227,8 @@
     "107-coffee-shop-vocabulario": "2026-12-17T13:01:00+00:00",
     "108-fast-food-vocabulario": "2026-12-17T17:01:42+00:00",
     "109-hotel-check-vocabulario": "2026-12-17T23:01:40+00:00",
-    "110-mini-aula-borrow": "2026-12-18T13:01:06+00:00"
+    "110-mini-aula-borrow": "2026-12-18T13:01:06+00:00",
+    "111-luggage-vocabulario-malas": "2026-12-18T17:01:28+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -552,6 +554,9 @@
     ],
     "110-mini-aula-borrow": [
       8756
+    ],
+    "111-luggage-vocabulario-malas": [
+      8757
     ]
   }
 }
