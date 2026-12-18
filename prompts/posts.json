@@ -14081,5 +14081,30 @@
   "autor": "",
   "chave": "pp:man-pink-shirt-studio-photoshoot",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>&quot;A professional high-fashion editorial portrait of a stylish young man with a well-groomed appearance, sitting relaxed on a minimalist beige concrete cube/step structure. He is wearing a dusty pink linen full-sleeve shirt (sleeves slightly rolled up), unbuttoned at the top, tucked into beige tailored trousers, paired with white sneakers featuring pink accents. One leg is bent and resting on a raised step, the other leg extended down, hand resting casually on the knee, head turned slightly to the side with a confident, thoughtful gaze — not looking at the camera. Soft diffused studio lighting creating a soft shadow on the plain warm beige wall behind him. Clean minimal studio background in soft dusty pink (#D8A1A8) and beige (#EADBC8) tones. Shot on a professional camera, 85mm lens, shallow depth of field, ultra-realistic skin texture, natural sunlight-style softbox lighting, magazine editorial photography style, 8K resolution, ultra high detail, sharp focus, sharp facial details, premium fashion campaign aesthetic, cinematic color grading. Avoid identity change, face change, ai generated face look, bad anatomy.&quot;\n\n--- Aspect ratio 4:5</pre><p>💡 Troque &quot;dusty pink linen full-sleeve shirt&quot; pela cor ou peça que preferir.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261218-11-crie-uma-foto-elegante-de-noiv",
+  "tipo": "prompt",
+  "titulo": "🤵 Crie uma foto elegante de noivo em smoking",
+  "prompt": "\"A professional editorial-style portrait of a young man wearing a classic black tuxedo with satin peak lapels, white pleated dress shirt, and black bow tie. He has naturally styled hair and well groomed appearance. He is adjusting his cufflink on his left wrist with his right hand, looking downward with a calm, focused expression. A white rose boutonniere with delicate baby's breath and greenery is pinned to his lapel, paired with a black pocket square. Background features a soft, blurred neutral cream wall with a large vintage-style round wall clock with black rim and Roman/Arabic numerals partially visible behind him, plus a rustic dark wooden wall shelf on the left side, out of focus. Warm, soft natural window lighting from the side creating gentle shadows, shallow depth of field (bokeh background), shot on a full-frame camera with 85mm lens, f/1.8 aperture. Wedding photography style, cinematic, warm and moody tones, high resolution, ultra-realistic, professional groom portrait, 4K quality.\"\n\n---\n\n**Negative prompt:**\n\"blurry face, distorted hands, extra fingers, low resolution, cartoonish, overexposed, flat lighting, plastic skin texture\"\n\nAspect ratio 4:5",
+  "prompt_en": "\"A professional editorial-style portrait of a young man wearing a classic black tuxedo with satin peak lapels, white pleated dress shirt, and black bow tie. He has naturally styled hair and well groomed appearance. He is adjusting his cufflink on his left wrist with his right hand, looking downward with a calm, focused expression. A white rose boutonniere with delicate baby's breath and greenery is pinned to his lapel, paired with a black pocket square. Background features a soft, blurred neutral cream wall with a large vintage-style round wall clock with black rim and Roman/Arabic numerals partially visible behind him, plus a rustic dark wooden wall shelf on the left side, out of focus. Warm, soft natural window lighting from the side creating gentle shadows, shallow depth of field (bokeh background), shot on a full-frame camera with 85mm lens, f/1.8 aperture. Wedding photography style, cinematic, warm and moody tones, high resolution, ultra-realistic, professional groom portrait, 4K quality.\"\n\n---\n\n**Negative prompt:**\n\"blurry face, distorted hands, extra fingers, low resolution, cartoonish, overexposed, flat lighting, plastic skin texture\"\n\nAspect ratio 4:5",
+  "dica": "Troque \"black tuxedo\" por outra cor de terno, como \"navy blue tuxedo\".",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "prompts",
+   "noivo",
+   "casamento",
+   "smoking"
+  ],
+  "imagens": [
+   "img/261218-11-crie-uma-foto-elegante-de-noiv.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/d9a0d313-a2b0-4135-94f0-b3cce3241f3e.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/groom-tuxedo-boutonniere-portrait/",
+  "autor": "",
+  "chave": "pp:groom-tuxedo-boutonniere-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>&quot;A professional editorial-style portrait of a young man wearing a classic black tuxedo with satin peak lapels, white pleated dress shirt, and black bow tie. He has naturally styled hair and well groomed appearance. He is adjusting his cufflink on his left wrist with his right hand, looking downward with a calm, focused expression. A white rose boutonniere with delicate baby&#x27;s breath and greenery is pinned to his lapel, paired with a black pocket square. Background features a soft, blurred neutral cream wall with a large vintage-style round wall clock with black rim and Roman/Arabic numerals partially visible behind him, plus a rustic dark wooden wall shelf on the left side, out of focus. Warm, soft natural window lighting from the side creating gentle shadows, shallow depth of field (bokeh background), shot on a full-frame camera with 85mm lens, f/1.8 aperture. Wedding photography style, cinematic, warm and moody tones, high resolution, ultra-realistic, professional groom portrait, 4K quality.&quot;\n\n---\n\n**Negative prompt:**\n&quot;blurry face, distorted hands, extra fingers, low resolution, cartoonish, overexposed, flat lighting, plastic skin texture&quot;\n\nAspect ratio 4:5</pre><p>💡 Troque &quot;black tuxedo&quot; por outra cor de terno, como &quot;navy blue tuxedo&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
