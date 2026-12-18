@@ -1476,7 +1476,8 @@
     "pp:cinematic-night-street-portrait",
     "pp:custom-birthday-calendar-collage-photo",
     "pp:handsome-man-copper-shirt-ai-prompt",
-    "pp:cinematic-dual-tone-lighting-male-portrait"
+    "pp:cinematic-dual-tone-lighting-male-portrait",
+    "pp:romantic-couple-watercolor-portrait-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1492,7 +1493,7 @@
     "inicio": "2026-12-18T16:55:30+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 24,
     "msg": ""
