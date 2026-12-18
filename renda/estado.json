@@ -117,7 +117,8 @@
     "121-google-libera-gratuita",
     "122-mei-pode-vender",
     "123-sebrae-governo-lancam",
-    "124-ufpr-abre-curso"
+    "124-ufpr-abre-curso",
+    "125-sebrae-oferece-cursos"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -233,8 +234,8 @@
     "presidente do sebrae é homenageado na expocatadores em são paulo",
     "férias das crianças trabalho dos pais pequenos negócios levam recreação aos cond"
   ],
-  "contador": 118,
-  "ultimo": "2026-12-18T12:00:58+00:00",
+  "contador": 119,
+  "ultimo": "2026-12-18T16:01:07+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -356,7 +357,8 @@
     "121-google-libera-gratuita": "2026-12-17T12:01:15+00:00",
     "122-mei-pode-vender": "2026-12-17T16:01:08+00:00",
     "123-sebrae-governo-lancam": "2026-12-17T23:01:32+00:00",
-    "124-ufpr-abre-curso": "2026-12-18T12:00:58+00:00"
+    "124-ufpr-abre-curso": "2026-12-18T12:00:58+00:00",
+    "125-sebrae-oferece-cursos": "2026-12-18T16:01:07+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -688,6 +690,9 @@
     ],
     "124-ufpr-abre-curso": [
       9260
+    ],
+    "125-sebrae-oferece-cursos": [
+      9261
     ]
   },
   "reais": [
