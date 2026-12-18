@@ -1458,7 +1458,8 @@
     "pp:scrapbook-style-couple-portrait",
     "pc:cmxstfpzg0001i60703vqruho",
     "pp:mafia-boss-portrait-ai-illustration-prompt",
-    "pc:cmxso6mys000xl0082ov1h8at"
+    "pc:cmxso6mys000xl0082ov1h8at",
+    "pp:chiaroscuro-studio-bw-portrait-ai-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1474,7 +1475,7 @@
     "inicio": "2026-12-18T11:40:43+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 3,
+    "feitos": 4,
     "meta": 12,
     "achados": 29,
     "msg": ""
