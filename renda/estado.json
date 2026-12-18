@@ -116,7 +116,8 @@
     "120-ifto-encerra-inscricoes",
     "121-google-libera-gratuita",
     "122-mei-pode-vender",
-    "123-sebrae-governo-lancam"
+    "123-sebrae-governo-lancam",
+    "124-ufpr-abre-curso"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -231,8 +232,8 @@
     "usp oferece mil vagas em curso gratuito online com python e inteligência artific",
     "presidente do sebrae é homenageado na expocatadores em são paulo"
   ],
-  "contador": 117,
-  "ultimo": "2026-12-17T23:01:32+00:00",
+  "contador": 118,
+  "ultimo": "2026-12-18T12:00:58+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -353,7 +354,8 @@
     "120-ifto-encerra-inscricoes": "2026-12-16T23:01:06+00:00",
     "121-google-libera-gratuita": "2026-12-17T12:01:15+00:00",
     "122-mei-pode-vender": "2026-12-17T16:01:08+00:00",
-    "123-sebrae-governo-lancam": "2026-12-17T23:01:32+00:00"
+    "123-sebrae-governo-lancam": "2026-12-17T23:01:32+00:00",
+    "124-ufpr-abre-curso": "2026-12-18T12:00:58+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -682,6 +684,9 @@
     ],
     "123-sebrae-governo-lancam": [
       9259
+    ],
+    "124-ufpr-abre-curso": [
+      9260
     ]
   },
   "reais": [
