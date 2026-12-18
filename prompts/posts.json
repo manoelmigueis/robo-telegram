@@ -13831,5 +13831,30 @@
   "autor": "",
   "chave": "pp:luxury-lifestyle-vintage-car-street-photography",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create an ultra-realistic luxury editorial fashion photograph of a man standing casually against the hood of a classic black vintage Porsche 356 on a quiet European city street. He is wearing a crisp white linen button-down shirt with the sleeves slightly rolled up, tailored off-white trousers, a black leather belt, and black-and-white designer-style sneakers. Preserve the exact facial features, and identity of the reference image.\nComposition: Full-body framing, subject positioned slightly right of center, casually leaning against the car with both hands in his trouser pockets and one leg crossed naturally over the other. The vintage Porsche occupies the lower-left and center of the frame.\nExpression: Relaxed, confident, looking directly toward the camera.\nBackground: Elegant European/Parisian-style stone architecture, tall windows with metal bars, clean sidewalks, zebra crossing, quiet asphalt street, sophisticated urban atmosphere.\nLighting: Soft warm late-afternoon sunlight, natural directional light, subtle reflections on the car, cinematic shadows, warm highlights, realistic ambient light.\nCamera &amp; Technical: High-angle shot, camera positioned approximately 15–25 degrees above the subject, looking downward at a natural elevated perspective, 50mm lens, f/2, shallow depth of field, cinematic perspective, realistic proportions, ultra-detailed skin texture, detailed fabric, realistic car reflections, HDR, ultra-photorealistic, 8K resolution, premium luxury editorial color grading, distortion-free anatomy, no extra people, no extra car, no text, no watermark, aspect ratio 4:5.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;black vintage Porsche 356&quot; pelo carro que preferir</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261218-1-crie-um-beb-fofo-em-estilo-car",
+  "tipo": "prompt",
+  "titulo": "👶 Crie um bebê fofo em estilo caricatura 3D",
+  "prompt": "Hyperrealistic baby [subject] in a caricature style, with exaggerated facial features, finely detailed skin texture, meticulously styled hair, cinematic lighting, vibrant color grading, dynamic shadows and highlights, whimsical atmosphere, rendered with photo-real depth and rich composition",
+  "prompt_en": "Hyperrealistic baby [subject] in a caricature style, with exaggerated facial features, finely detailed skin texture, meticulously styled hair, cinematic lighting, vibrant color grading, dynamic shadows and highlights, whimsical atmosphere, rendered with photo-real depth and rich composition",
+  "dica": "troque a palavra \"baby\" por outro animal ou personagem e mude a palavra \"subject\"",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "bebe",
+   "caricatura",
+   "3d",
+   "fofo"
+  ],
+  "imagens": [
+   "img/261218-1-crie-um-beb-fofo-em-estilo-car.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1797587916645-0regzt.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxstfpzg0001i60703vqruho_hyperrealistic-baby-caricature-portrait-fill-in-template-for-any-subject",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxstfpzg0001i60703vqruho",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Hyperrealistic baby [subject] in a caricature style, with exaggerated facial features, finely detailed skin texture, meticulously styled hair, cinematic lighting, vibrant color grading, dynamic shadows and highlights, whimsical atmosphere, rendered with photo-real depth and rich composition</pre><p>💡 troque a palavra &quot;baby&quot; por outro animal ou personagem e mude a palavra &quot;subject&quot;</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
