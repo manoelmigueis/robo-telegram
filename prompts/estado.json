@@ -1464,7 +1464,8 @@
     "pc:cmxso5124000pl008766w90qt",
     "pp:cozy-christmas-pajamas-woman-portrait",
     "pc:cmxru37dw0001jp08cg15gi1r",
-    "pp:new-year-2027-gold-woman-portrait"
+    "pp:new-year-2027-gold-woman-portrait",
+    "pp:serious-man-black-suit-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1480,7 +1481,7 @@
     "inicio": "2026-12-18T11:40:43+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 8,
+    "feitos": 9,
     "meta": 12,
     "achados": 29,
     "msg": ""
