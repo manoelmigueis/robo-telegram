@@ -1736,5 +1736,20 @@
     "imagens": [
       "img/114.png"
     ]
+  },
+  {
+    "id": "115-car-dashboard-vocabulario",
+    "tipo": "palavra",
+    "titulo": "🚗 Car dashboard: vocabulário do painel do carro em inglês",
+    "corpo": "<p>Vai dirigir ou alugar um carro na gringa? Confira estas palavras essenciais sobre o painel e os comandos do veículo:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Steering wheel.</td><td>Volante.</td></tr><tr><td>✅ Seatbelt.</td><td>Cinto de segurança.</td></tr><tr><td>✅ Dashboard.</td><td>Painel.</td></tr><tr><td>✅ Speedometer.</td><td>Velocimetro.</td></tr><tr><td>✅ Windshield wiper.</td><td>Limpador de parabrisa.</td></tr><tr><td>✅ Gear shift.</td><td>Alavanca de cambio.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que adora carros!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles",
+      "driving"
+    ],
+    "imagens": [
+      "img/115.png"
+    ]
   }
 ]
