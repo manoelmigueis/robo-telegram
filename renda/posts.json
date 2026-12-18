@@ -3534,5 +3534,26 @@
   "imagens": [
    "img/128.jpg"
   ]
+ },
+ {
+  "id": "129-caminhos-sebrae-para",
+  "tipo": "lista",
+  "titulo": "♻️ 4 caminhos do Sebrae para quem trabalha com reciclagem",
+  "corpo": "Trabalhar com coleta e reciclagem traz sustento para milhares de famílias no país. Veja como buscar apoio para o seu negócio:<br/><br/><b>1.</b> Conheça o Projeto Pró-Catadores do Sebrae, que investiu mais de R$ 29 milhões para dar apoio técnico e elevar a renda do setor.<br/><b>2.</b> Busque orientação para formar ou participar de cooperativas, o que ajuda a negociar direto com grandes empresas e fugir de atravessadores.<br/><b>3.</b> Participe de rodadas de negócio promovidas pelo Sebrae para negociar com marcas como Coca-Cola, Tetra Pak e Fundação Banco do Brasil.<br/><b>4.</b> Acesse o livro gratuito 'Do lixo à cidadania', distribuído pelo Sebrae, que serve como guia prático para a gestão de cooperativas.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Organize-se em cooperativa com outros profissionais da sua região. A união facilita o acesso a grandes compradores e melhora o poder de barganha na venda de materiais.</p></details><br/>Salve este post ou compartilhe com quem trabalha com reciclagem!<br/><br/>#rendaextra #reciclagem #sebrae #cooperativa",
+  "tags": [
+   "rendaextra",
+   "reciclagem",
+   "sebrae",
+   "cooperativa"
+  ],
+  "arte": {
+   "titulo": "4 caminhos na reciclagem"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/cultura-empreendedora/presidente-do-sebrae-e-homenageado-na-expocatadores-em-sao-paulo/",
+  "materia": "Presidente do Sebrae é homenageado na ExpoCatadores, em São Paulo",
+  "imagens": [
+   "img/129.jpg"
+  ]
  }
 ]
