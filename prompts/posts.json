@@ -14106,5 +14106,30 @@
   "autor": "",
   "chave": "pp:groom-tuxedo-boutonniere-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>&quot;A professional editorial-style portrait of a young man wearing a classic black tuxedo with satin peak lapels, white pleated dress shirt, and black bow tie. He has naturally styled hair and well groomed appearance. He is adjusting his cufflink on his left wrist with his right hand, looking downward with a calm, focused expression. A white rose boutonniere with delicate baby&#x27;s breath and greenery is pinned to his lapel, paired with a black pocket square. Background features a soft, blurred neutral cream wall with a large vintage-style round wall clock with black rim and Roman/Arabic numerals partially visible behind him, plus a rustic dark wooden wall shelf on the left side, out of focus. Warm, soft natural window lighting from the side creating gentle shadows, shallow depth of field (bokeh background), shot on a full-frame camera with 85mm lens, f/1.8 aperture. Wedding photography style, cinematic, warm and moody tones, high resolution, ultra-realistic, professional groom portrait, 4K quality.&quot;\n\n---\n\n**Negative prompt:**\n&quot;blurry face, distorted hands, extra fingers, low resolution, cartoonish, overexposed, flat lighting, plastic skin texture&quot;\n\nAspect ratio 4:5</pre><p>💡 Troque &quot;black tuxedo&quot; por outra cor de terno, como &quot;navy blue tuxedo&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261218-12-crie-um-ensaio-masculino-notur",
+  "tipo": "prompt",
+  "titulo": "🌃 Crie um ensaio masculino noturno na cidade",
+  "prompt": "A stylish young man standing outdoors at night, looking slightly to the side with a confident, thoughtful expression. He is wearing round vintage sunglasses, a black t-shirt under an oversized washed grey denim jacket with sleeves slightly rolled, and a silver wristwatch. He is holding a smartphone in one hand at chest level, looking away from it thoughtfully. He has naturally stylish hair and a well-groomed appearance. Background is a blurred city street at night with warm bokeh lights (golden, orange, blue tones) creating a soft dreamy glow, shallow depth of field, subject in sharp focus. Cinematic portrait photography, shot on 85mm lens, f/1.8 aperture, moody warm lighting, high detail skin texture, professional color grading, ultra realistic, 8k quality, Instagram aesthetic photoshoot style.\nAspect ratio 4:5",
+  "prompt_en": "A stylish young man standing outdoors at night, looking slightly to the side with a confident, thoughtful expression. He is wearing round vintage sunglasses, a black t-shirt under an oversized washed grey denim jacket with sleeves slightly rolled, and a silver wristwatch. He is holding a smartphone in one hand at chest level, looking away from it thoughtfully. He has naturally stylish hair and a well-groomed appearance. Background is a blurred city street at night with warm bokeh lights (golden, orange, blue tones) creating a soft dreamy glow, shallow depth of field, subject in sharp focus. Cinematic portrait photography, shot on 85mm lens, f/1.8 aperture, moody warm lighting, high detail skin texture, professional color grading, ultra realistic, 8k quality, Instagram aesthetic photoshoot style.\nAspect ratio 4:5",
+  "dica": "Troque \"washed grey denim jacket\" por outra roupa, como \"black leather jacket\".",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "prompts",
+   "retratomasculino",
+   "fotografiaurbana",
+   "noite"
+  ],
+  "imagens": [
+   "img/261218-12-crie-um-ensaio-masculino-notur.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/5fbb3885-00b6-4bf8-ad63-0ff28aacdb3a.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/cinematic-night-street-portrait/",
+  "autor": "",
+  "chave": "pp:cinematic-night-street-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A stylish young man standing outdoors at night, looking slightly to the side with a confident, thoughtful expression. He is wearing round vintage sunglasses, a black t-shirt under an oversized washed grey denim jacket with sleeves slightly rolled, and a silver wristwatch. He is holding a smartphone in one hand at chest level, looking away from it thoughtfully. He has naturally stylish hair and a well-groomed appearance. Background is a blurred city street at night with warm bokeh lights (golden, orange, blue tones) creating a soft dreamy glow, shallow depth of field, subject in sharp focus. Cinematic portrait photography, shot on 85mm lens, f/1.8 aperture, moody warm lighting, high detail skin texture, professional color grading, ultra realistic, 8k quality, Instagram aesthetic photoshoot style.\nAspect ratio 4:5</pre><p>💡 Troque &quot;washed grey denim jacket&quot; por outra roupa, como &quot;black leather jacket&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
