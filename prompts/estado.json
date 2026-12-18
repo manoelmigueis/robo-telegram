@@ -131,7 +131,8 @@
     "261127-9-crie-um-retrato-gravado-estilo",
     "261127-10-crie-um-retrato-indiano-com-lu",
     "261127-12-crie-retratos-divertidos-de-ad",
-    "261128-1-crie-um-retrato-artstico-com-e"
+    "261128-1-crie-um-retrato-artstico-com-e",
+    "261128-2-crie-um-retrato-aconchegante-c"
   ],
   "pulados": [],
   "frente": [],
@@ -270,7 +271,8 @@
     "261127-9-crie-um-retrato-gravado-estilo": "2026-12-17T13:05:39+00:00",
     "261127-10-crie-um-retrato-indiano-com-lu": "2026-12-17T17:05:48+00:00",
     "261127-12-crie-retratos-divertidos-de-ad": "2026-12-17T22:05:41+00:00",
-    "261128-1-crie-um-retrato-artstico-com-e": "2026-12-18T01:05:41+00:00"
+    "261128-1-crie-um-retrato-artstico-com-e": "2026-12-18T01:05:41+00:00",
+    "261128-2-crie-um-retrato-aconchegante-c": "2026-12-18T14:05:58+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -668,9 +670,12 @@
     ],
     "261128-1-crie-um-retrato-artstico-com-e": [
       219
+    ],
+    "261128-2-crie-um-retrato-aconchegante-c": [
+      220
     ]
   },
-  "contador": 132,
+  "contador": 133,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1475,7 +1480,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-18T01:05:41+00:00",
+  "ultimo": "2026-12-18T14:05:58+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
