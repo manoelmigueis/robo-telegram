@@ -121,7 +121,8 @@
     "125-sebrae-oferece-cursos",
     "126-caminhos-sebrae-para",
     "127-usp-abre-curso",
-    "128-sebrae-adiciona-busca"
+    "128-sebrae-adiciona-busca",
+    "129-caminhos-sebrae-para"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -243,8 +244,8 @@
     "ifms abre inscrições para 20 vagas de tutores ead de curso a distância",
     "senai alagoas oferece 335 vagas gratuitas em cursos de aperfeiçoamento em maceió"
   ],
-  "contador": 122,
-  "ultimo": "2026-12-19T19:01:20+00:00",
+  "contador": 123,
+  "ultimo": "2026-12-19T23:01:22+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -370,7 +371,8 @@
     "125-sebrae-oferece-cursos": "2026-12-18T16:01:07+00:00",
     "126-caminhos-sebrae-para": "2026-12-18T23:01:01+00:00",
     "127-usp-abre-curso": "2026-12-19T12:01:00+00:00",
-    "128-sebrae-adiciona-busca": "2026-12-19T16:01:11+00:00"
+    "128-sebrae-adiciona-busca": "2026-12-19T16:01:11+00:00",
+    "129-caminhos-sebrae-para": "2026-12-19T23:01:22+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -714,6 +716,9 @@
     ],
     "128-sebrae-adiciona-busca": [
       9274
+    ],
+    "129-caminhos-sebrae-para": [
+      9278
     ]
   },
   "reais": [
