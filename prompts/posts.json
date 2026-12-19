@@ -14456,5 +14456,30 @@
   "autor": "",
   "chave": "pp:traditional-indian-beauty-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a photorealistic studio portrait of an elegant woman seated gracefully on the smooth dark floor, wearing a luxurious black saree with a matching black blouse. She has naturally long, softly styled hair, a small black bindi, traditional jhumka earrings, and stacked green-and-gold bangles. She rests one hand gently against her cheek while the other rests naturally on her knee, with a warm, natural smile and natural posture.\nComposition: full-body seated portrait, subject positioned slightly right of center, with a large monochrome close-up head-and-shoulder portrait of the same woman softly blended into the background on the left, with calm expression, creating a sophisticated double-exposure editorial effect. Background: deep black seamless studio backdrop with subtle gradients and cinematic depth. Lighting: soft diffused key light on the subject, gentle rim lighting, controlled shadows, dramatic high-contrast monochrome background. Camera angle: eye-level, slightly elevated perspective. 85mm lens, shallow depth of field, cinematic color grading, ultra-detailed skin and fabric texture, realistic hands and anatomy, photorealistic, 8K resolution, premium fashion editorial photography, vertical composition, aspect ratio 4:5. No text, no watermark, no distortion, no anatomy error.</pre><p>💡 Troque &quot;black saree&quot; pela roupa que preferir, como &quot;red evening gown&quot;, para mudar o visual.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261219-1-crie-um-retrato-em-ilustrao-ge",
+  "tipo": "prompt",
+  "titulo": "🎨 Crie um retrato em ilustração geométrica moderna",
+  "prompt": "Create a stylized close-up digital portrait of a man with natural textured hair, and neutral confident expression. He wears a simple off-white crew-neck shirt. Front-facing head-and-shoulders composition, perfectly centered, direct eye contact, clean symmetrical framing. Bold geometric vector-style illustration with thin layered angular shapes, simplified facial planes, crisp edges, subtle tonal gradients, and realistic yet artistic skin shading. Warm beige and tan skin tones contrasted against a vivid solid red rectangular background, with a thin soft white outer background. Strong directional lighting creates graphic highlights and deep stylized shadows, especially around the face, neck, cheekbones, and hair. Premium editorial poster aesthetic, minimalist composition,  ultra-high-detail digital artwork, clean contours, sophisticated color palette, sharp focus, no text, no watermark, distortion-free anatomy, aspect ratio 4:5.",
+  "prompt_en": "Create a stylized close-up digital portrait of a man with natural textured hair, and neutral confident expression. He wears a simple off-white crew-neck shirt. Front-facing head-and-shoulders composition, perfectly centered, direct eye contact, clean symmetrical framing. Bold geometric vector-style illustration with thin layered angular shapes, simplified facial planes, crisp edges, subtle tonal gradients, and realistic yet artistic skin shading. Warm beige and tan skin tones contrasted against a vivid solid red rectangular background, with a thin soft white outer background. Strong directional lighting creates graphic highlights and deep stylized shadows, especially around the face, neck, cheekbones, and hair. Premium editorial poster aesthetic, minimalist composition,  ultra-high-detail digital artwork, clean contours, sophisticated color palette, sharp focus, no text, no watermark, distortion-free anatomy, aspect ratio 4:5.",
+  "dica": "troque \"off-white crew-neck shirt\" para mudar a roupa e \"solid red\" para mudar a cor do fundo",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "vetor",
+   "minimalista",
+   "ilustracao"
+  ],
+  "imagens": [
+   "img/261219-1-crie-um-retrato-em-ilustrao-ge.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/43b227ff-5be6-424c-8f82-9d015e4f064d.jpeg",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/handsome-man-graphic-art/",
+  "autor": "",
+  "chave": "pp:handsome-man-graphic-art",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a stylized close-up digital portrait of a man with natural textured hair, and neutral confident expression. He wears a simple off-white crew-neck shirt. Front-facing head-and-shoulders composition, perfectly centered, direct eye contact, clean symmetrical framing. Bold geometric vector-style illustration with thin layered angular shapes, simplified facial planes, crisp edges, subtle tonal gradients, and realistic yet artistic skin shading. Warm beige and tan skin tones contrasted against a vivid solid red rectangular background, with a thin soft white outer background. Strong directional lighting creates graphic highlights and deep stylized shadows, especially around the face, neck, cheekbones, and hair. Premium editorial poster aesthetic, minimalist composition,  ultra-high-detail digital artwork, clean contours, sophisticated color palette, sharp focus, no text, no watermark, distortion-free anatomy, aspect ratio 4:5.</pre><p>💡 troque &quot;off-white crew-neck shirt&quot; para mudar a roupa e &quot;solid red&quot; para mudar a cor do fundo</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
