@@ -14481,5 +14481,30 @@
   "autor": "",
   "chave": "pp:handsome-man-graphic-art",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a stylized close-up digital portrait of a man with natural textured hair, and neutral confident expression. He wears a simple off-white crew-neck shirt. Front-facing head-and-shoulders composition, perfectly centered, direct eye contact, clean symmetrical framing. Bold geometric vector-style illustration with thin layered angular shapes, simplified facial planes, crisp edges, subtle tonal gradients, and realistic yet artistic skin shading. Warm beige and tan skin tones contrasted against a vivid solid red rectangular background, with a thin soft white outer background. Strong directional lighting creates graphic highlights and deep stylized shadows, especially around the face, neck, cheekbones, and hair. Premium editorial poster aesthetic, minimalist composition,  ultra-high-detail digital artwork, clean contours, sophisticated color palette, sharp focus, no text, no watermark, distortion-free anatomy, aspect ratio 4:5.</pre><p>💡 troque &quot;off-white crew-neck shirt&quot; para mudar a roupa e &quot;solid red&quot; para mudar a cor do fundo</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261219-2-crie-uma-foto-masculina-de-ter",
+  "tipo": "prompt",
+  "titulo": "👔 Crie uma foto masculina de terno cinza em estúdio",
+  "prompt": "Ultra-realistic professional studio portrait a stylish man, well-groomed appearance, wearing a small wristwatch. He is dressed in a perfectly tailored light grey three-piece tweed-textured suit (blazer, waistcoat, and trousers), paired with a crisp white dress shirt and a slim dark grey/charcoal necktie.\nHe leans slightly against a plain textured grey concrete wall, body angled in a three-quarter view, head turned to gaze off to the side with a calm, confident expression. Both hands are raised near the chest, fingers adjusting the blazer.\nLighting & Technical: Soft, even studio lighting highlighting fabric texture and natural skin tone. Shallow depth of field with sharp focus on the face. Shot on a full-frame DSLR, 85mm lens, f/1.8 aperture. Natural skin texture, hyper-detailed, 8K quality.\nStyle & Composition: High-resolution luxury fashion editorial photography style, premium menswear catalog aesthetic, muted grey monochrome color palette throughout, vertical portrait orientation, balanced headroom, sharp facial details, professional photography.\nAspect ratio: 4:5",
+  "prompt_en": "Ultra-realistic professional studio portrait a stylish man, well-groomed appearance, wearing a small wristwatch. He is dressed in a perfectly tailored light grey three-piece tweed-textured suit (blazer, waistcoat, and trousers), paired with a crisp white dress shirt and a slim dark grey/charcoal necktie.\nHe leans slightly against a plain textured grey concrete wall, body angled in a three-quarter view, head turned to gaze off to the side with a calm, confident expression. Both hands are raised near the chest, fingers adjusting the blazer.\nLighting & Technical: Soft, even studio lighting highlighting fabric texture and natural skin tone. Shallow depth of field with sharp focus on the face. Shot on a full-frame DSLR, 85mm lens, f/1.8 aperture. Natural skin texture, hyper-detailed, 8K quality.\nStyle & Composition: High-resolution luxury fashion editorial photography style, premium menswear catalog aesthetic, muted grey monochrome color palette throughout, vertical portrait orientation, balanced headroom, sharp facial details, professional photography.\nAspect ratio: 4:5",
+  "dica": "Troque \"light grey\" pela cor de terno que preferir, como \"navy blue\" ou \"black\".",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "prompts",
+   "terno",
+   "fotografia",
+   "estudio"
+  ],
+  "imagens": [
+   "img/261219-2-crie-uma-foto-masculina-de-ter.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/fc992443-e803-4f05-9690-034b04eb1c5a.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/grey-tweed-suit-man-portrait/",
+  "autor": "",
+  "chave": "pp:grey-tweed-suit-man-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Ultra-realistic professional studio portrait a stylish man, well-groomed appearance, wearing a small wristwatch. He is dressed in a perfectly tailored light grey three-piece tweed-textured suit (blazer, waistcoat, and trousers), paired with a crisp white dress shirt and a slim dark grey/charcoal necktie.\nHe leans slightly against a plain textured grey concrete wall, body angled in a three-quarter view, head turned to gaze off to the side with a calm, confident expression. Both hands are raised near the chest, fingers adjusting the blazer.\nLighting &amp; Technical: Soft, even studio lighting highlighting fabric texture and natural skin tone. Shallow depth of field with sharp focus on the face. Shot on a full-frame DSLR, 85mm lens, f/1.8 aperture. Natural skin texture, hyper-detailed, 8K quality.\nStyle &amp; Composition: High-resolution luxury fashion editorial photography style, premium menswear catalog aesthetic, muted grey monochrome color palette throughout, vertical portrait orientation, balanced headroom, sharp facial details, professional photography.\nAspect ratio: 4:5</pre><p>💡 Troque &quot;light grey&quot; pela cor de terno que preferir, como &quot;navy blue&quot; ou &quot;black&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
