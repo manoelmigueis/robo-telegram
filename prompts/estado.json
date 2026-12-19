@@ -135,7 +135,8 @@
     "261128-2-crie-um-retrato-aconchegante-c",
     "261128-4-crie-um-retrato-de-moda-em-pre",
     "261128-1-crie-um-retrato-de-perfil-com-",
-    "261128-2-crie-sua-foto-de-estilo-com-cu"
+    "261128-2-crie-sua-foto-de-estilo-com-cu",
+    "261128-3-crie-um-retrato-de-moda-mascul"
   ],
   "pulados": [],
   "frente": [],
@@ -278,7 +279,8 @@
     "261128-2-crie-um-retrato-aconchegante-c": "2026-12-18T14:05:58+00:00",
     "261128-4-crie-um-retrato-de-moda-em-pre": "2026-12-18T17:05:54+00:00",
     "261128-1-crie-um-retrato-de-perfil-com-": "2026-12-18T22:05:50+00:00",
-    "261128-2-crie-sua-foto-de-estilo-com-cu": "2026-12-19T01:05:50+00:00"
+    "261128-2-crie-sua-foto-de-estilo-com-cu": "2026-12-19T01:05:50+00:00",
+    "261128-3-crie-um-retrato-de-moda-mascul": "2026-12-19T13:05:48+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -688,9 +690,12 @@
     ],
     "261128-2-crie-sua-foto-de-estilo-com-cu": [
       229
+    ],
+    "261128-3-crie-um-retrato-de-moda-mascul": [
+      230
     ]
   },
-  "contador": 136,
+  "contador": 137,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1511,7 +1516,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-19T01:05:50+00:00",
+  "ultimo": "2026-12-19T13:05:48+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
