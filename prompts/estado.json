@@ -1492,7 +1492,8 @@
     "pp:custom-birthday-calendar-collage-photo",
     "pp:handsome-man-copper-shirt-ai-prompt",
     "pp:cinematic-dual-tone-lighting-male-portrait",
-    "pp:romantic-couple-watercolor-portrait-prompt"
+    "pp:romantic-couple-watercolor-portrait-prompt",
+    "pp:christmas-santa-hat-woman-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1508,7 +1509,7 @@
     "inicio": "2026-12-19T11:40:40+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 29,
     "msg": ""
