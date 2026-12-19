@@ -1499,7 +1499,8 @@
     "pc:cmxu90sck0001kt08tc9qswc1",
     "pp:stylish-man-leather-jacket-suv-portrait",
     "pc:cmxu3lvh5000hjw08dsxxtkqe",
-    "pp:expressive-brushstroke-male-portrait"
+    "pp:expressive-brushstroke-male-portrait",
+    "pc:cmxu3kqsa000djw08r1dhzowe"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1515,7 +1516,7 @@
     "inicio": "2026-12-19T11:40:40+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 29,
     "msg": ""
