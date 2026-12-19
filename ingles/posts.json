@@ -1797,5 +1797,21 @@
     "imagens": [
       "img/118.png"
     ]
+  },
+  {
+    "id": "119-doctor-office-vocabulario",
+    "tipo": "palavra",
+    "titulo": "🩺 Doctor's office: vocabulário de consulta médica em inglês",
+    "corpo": "<p>Precisa ir ao médico ou marcar uma consulta no exterior? Confira estas palavras essenciais para não passar aperto:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Appointment.</td><td>Consulta marcada.</td></tr><tr><td>✅ Prescription.</td><td>Receita médica.</td></tr><tr><td>✅ Symptom.</td><td>Sintoma.</td></tr><tr><td>✅ Painkiller.</td><td>Analgésico.</td></tr><tr><td>✅ Blood test.</td><td>Exame de sangue.</td></tr><tr><td>✅ Check-up.</td><td>Exame de rotina.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que vai morar fora ou viajar!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles",
+      "saude",
+      "medicalenglish"
+    ],
+    "imagens": [
+      "img/119.png"
+    ]
   }
 ]
