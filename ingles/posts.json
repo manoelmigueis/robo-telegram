@@ -1782,5 +1782,20 @@
     "imagens": [
       "img/117.png"
     ]
+  },
+  {
+    "id": "118-mini-aula-such",
+    "tipo": "aula",
+    "titulo": "📘 Mini-aula: SO ou SUCH?",
+    "corpo": "<p>Em português usamos a palavra <b>tão</b> para as duas situações, mas em inglês você precisa escolher entre <b>so</b> e <b>such</b>.</p><table><tr><th>⚡ SO: usado antes de adjetivos ou advérbios (sem substantivo)</th><th>📦 SUCH: usado antes de substantivos (com ou sem adjetivo)</th></tr><tr><td>she is so smart (ela é tão inteligente)</td><td>she is such a smart girl (ela é uma garota tão inteligente)</td></tr><tr><td>the food is so good (a comida está tão boa)</td><td>it is such good food (é uma comida tão boa)</td></tr><tr><td>he runs so fast (ele corre tão rápido)</td><td>he is such a fast runner (ele é um corredor tão rápido)</td></tr></table><p>💡 <b>Regra prática:</b> se a palavra principal depois do tão for uma qualidade (adjetivo), use <b>so</b>. Se houver um nome de coisa ou pessoa (substantivo) logo depois, use <b>such</b>.</p><details><summary>🧠 Desafio: \"The weather is ___ cold today!\" É so ou such?</summary><p><b>So</b>. A palavra seguinte é \"cold\", que é um adjetivo. Salve este post e mande para um amigo que estuda inglês!</p></details>",
+    "tags": [
+      "ingles",
+      "gramaticainglesa",
+      "aprenderingles",
+      "dicasdeingles"
+    ],
+    "imagens": [
+      "img/118.png"
+    ]
   }
 ]
