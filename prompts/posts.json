@@ -14306,5 +14306,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmxu3lvh5000hjw08dsxxtkqe",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic photograph of a traditional Japanese outdoor hot spring onsen pool steaming under snow-laden cedar branches at dawn. The pool fills the lower half of the frame, edged with dark, smooth volcanic river stones dusted with fresh snow, and holds clear, mineral-rich thermal water with a soft turquoise tint, its surface gently rippled and reflecting the pale dawn light. Thick, soft white steam rises from the warm water in slow, curling wisps into the cold winter dawn air, drifting upward and thinning as it climbs. Above and around the pool, heavy dark cedar boughs bend under a thick layer of snow, their deep green needles showing through in places, framing the top and sides of the scene. A few soft snowflakes hang in the cold air between the branches. In the background, slightly out of focus, a warm wooden Japanese lantern glows with soft amber light beside the snowy stone edge, adding a gentle warm accent against the cool blue-grey dawn tones. Soft, cold, diffused dawn light, faint pink and pale gold on the horizon through the trees, high detail in the stone texture, snow, cedar needles and steam, natural colors, 35 mm lens, f/5.6, moderate depth of field keeping the pool and the nearest cedar branches sharp. Quiet, serene, restorative winter mood. Landscape 16:9. No people, animals, heavy snowfall or blizzard, buildings dominating the frame, text, signs, watermarks or logos.</pre><p>💡 Troque &quot;at dawn&quot; por &quot;at dusk&quot; para ver a cena ao entardecer.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261219-7-crie-um-retrato-masculino-clss",
+  "tipo": "prompt",
+  "titulo": "🎨 Crie um retrato masculino clássico em pintura a óleo",
+  "prompt": "A highly detailed, expressive oil painting portrait of a man shown in right-facing three-quarter profile, with naturally styled hair, round vintage eyeglasses. He wears an olive-green rugged jacket. His expression is calm, thoughtful. Classic fine-art composition with the head and shoulders filling the frame, centered subject, natural facial proportions, and strong painterly character. Thick impasto brushstrokes, visible layered oil paint texture, expressive palette-knife details, warm beige and muted olive tones, soft neutral abstract background with swirling circular brushwork, subtle directional lighting, realistic skin tones, deep shadows, rich highlights, museum-quality traditional oil painting aesthetic, highly textured canvas, sophisticated classical portraiture, ultra-detailed, photorealistic facial structure blended with expressive painterly strokes, 8K quality, vertical composition, no text, no watermark. aspect ratio 4:5.",
+  "prompt_en": "A highly detailed, expressive oil painting portrait of a man shown in right-facing three-quarter profile, with naturally styled hair, round vintage eyeglasses. He wears an olive-green rugged jacket. His expression is calm, thoughtful. Classic fine-art composition with the head and shoulders filling the frame, centered subject, natural facial proportions, and strong painterly character. Thick impasto brushstrokes, visible layered oil paint texture, expressive palette-knife details, warm beige and muted olive tones, soft neutral abstract background with swirling circular brushwork, subtle directional lighting, realistic skin tones, deep shadows, rich highlights, museum-quality traditional oil painting aesthetic, highly textured canvas, sophisticated classical portraiture, ultra-detailed, photorealistic facial structure blended with expressive painterly strokes, 8K quality, vertical composition, no text, no watermark. aspect ratio 4:5.",
+  "dica": "Troque \"olive-green rugged jacket\" no prompt para mudar a roupa do homem.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "pintura",
+   "oleo",
+   "classico"
+  ],
+  "imagens": [
+   "img/261219-7-crie-um-retrato-masculino-clss.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/70163d28-7f74-42a5-ae36-7c4dc3a1d588.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/expressive-brushstroke-male-portrait/",
+  "autor": "",
+  "chave": "pp:expressive-brushstroke-male-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A highly detailed, expressive oil painting portrait of a man shown in right-facing three-quarter profile, with naturally styled hair, round vintage eyeglasses. He wears an olive-green rugged jacket. His expression is calm, thoughtful. Classic fine-art composition with the head and shoulders filling the frame, centered subject, natural facial proportions, and strong painterly character. Thick impasto brushstrokes, visible layered oil paint texture, expressive palette-knife details, warm beige and muted olive tones, soft neutral abstract background with swirling circular brushwork, subtle directional lighting, realistic skin tones, deep shadows, rich highlights, museum-quality traditional oil painting aesthetic, highly textured canvas, sophisticated classical portraiture, ultra-detailed, photorealistic facial structure blended with expressive painterly strokes, 8K quality, vertical composition, no text, no watermark. aspect ratio 4:5.</pre><p>💡 Troque &quot;olive-green rugged jacket&quot; no prompt para mudar a roupa do homem.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
