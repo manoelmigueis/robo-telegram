@@ -1503,7 +1503,8 @@
     "pc:cmxu3kqsa000djw08r1dhzowe",
     "pp:indian-couple-portrait-photo-prompt",
     "pc:cmxu3jsmf0009jw087l9b8xtt",
-    "pp:black-white-mens-fashion-photo-prompt"
+    "pp:black-white-mens-fashion-photo-prompt",
+    "pp:traditional-indian-beauty-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1519,7 +1520,7 @@
     "inicio": "2026-12-19T11:40:40+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 29,
     "msg": ""
