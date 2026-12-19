@@ -14181,5 +14181,30 @@
   "autor": "",
   "chave": "pp:christmas-santa-hat-woman-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A close-up editorial studio portrait of a beautiful woman with porcelain skin, delicate facial features, soft makeup with rosy blush, long eyelashes, and bright red lips, looking directly at the camera with a gentle expression.\n\nShe has hair parted in the middle with wispy face-framing strands, styled into a thick, neat side braid resting over her right shoulder. Instead of a knitted bonnet, she is wearing a classic festive red velvet Santa hat with a fluffy white faux-fur trim and a white pom-pom.\n\nShe wears dangling pearl drop earrings and a cozy, ribbed red off-the-shoulder turtleneck sweater, with her bare right shoulder slightly visible. Her left hand, partially covered by the long red knitted sleeve, is raised gently to rest near her chin and lips.\n\nSoft, even studio lighting against a clean, solid warm beige-cream background, shallow depth of field, high resolution, photorealistic, aesthetic photography.</pre><p>💡 Troque &quot;red velvet Santa hat&quot; por outro acessório ou mude a cor em &quot;ribbed red&quot; para variar o look.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261219-2-crie-uma-cena-de-filme-vintage",
+  "tipo": "prompt",
+  "titulo": "🎪 Crie uma cena de filme vintage de circo dos anos 70",
+  "prompt": "film still. 1970s circus drama. [your subject here] in a real location with believable natural light, candid professional composition, ultra realistic photographic detail. The palette is #120E12, #2E1A24, #6E2434, #C9973F, #E8D9B8. Deep plum-black shadows, burgundy midtones, warm gold and cream highlights with gentle halation, dust in spotlight beams, fine film grain, cinema lens, authentic skin and material texture, photorealistic detail --ar 16:9 --v 9",
+  "prompt_en": "film still. 1970s circus drama. [your subject here] in a real location with believable natural light, candid professional composition, ultra realistic photographic detail. The palette is #120E12, #2E1A24, #6E2434, #C9973F, #E8D9B8. Deep plum-black shadows, burgundy midtones, warm gold and cream highlights with gentle halation, dust in spotlight beams, fine film grain, cinema lens, authentic skin and material texture, photorealistic detail --ar 16:9 --v 9",
+  "dica": "Troque \"[your subject here]\" pelo seu personagem, como \"a tired acrobat\" ou \"a sad clown\".",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "prompts",
+   "circo",
+   "cinematografico",
+   "vintage"
+  ],
+  "imagens": [
+   "img/261219-2-crie-uma-cena-de-filme-vintage.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1797674603750-vtozuy.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxu91v5i0005kt08nm0l3206_1970s-circus-drama-film-still-ultra-realistic-analog-cinema-template",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxu91v5i0005kt08nm0l3206",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>film still. 1970s circus drama. [your subject here] in a real location with believable natural light, candid professional composition, ultra realistic photographic detail. The palette is #120E12, #2E1A24, #6E2434, #C9973F, #E8D9B8. Deep plum-black shadows, burgundy midtones, warm gold and cream highlights with gentle halation, dust in spotlight beams, fine film grain, cinema lens, authentic skin and material texture, photorealistic detail --ar 16:9 --v 9</pre><p>💡 Troque &quot;[your subject here]&quot; pelo seu personagem, como &quot;a tired acrobat&quot; ou &quot;a sad clown&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
