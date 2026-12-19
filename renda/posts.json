@@ -3618,5 +3618,26 @@
   "imagens": [
    "img/132.jpg"
   ]
+ },
+ {
+  "id": "133-brasil-bate-recorde",
+  "tipo": "lista",
+  "titulo": "📈 Brasil bate recorde com 24 milhões de pequenos negócios",
+  "corpo": "Quer começar a empreender ou já tem um pequeno negócio? O Sebrae divulgou dados recentes que mostram o retrato real do mercado no país.<br/><br/><b>1.</b> O Brasil atingiu a marca de 24,6 milhões de pequenos negócios ativos.<br/><b>2.</b> O MEI representa 56% do total, sendo a principal porta para a formalização.<br/><b>3.</b> Santa Catarina lidera a densidade com mais de 20 mil negócios por 100 mil habitantes.<br/><b>4.</b> O setor de Serviços lidera e concentra 56% de todas as empresas ativas do país.<br/><b>5.</b> O Comércio vem logo atrás e representa 27% da base ativa no território nacional.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Se você pensa em abrir um negócio formal, use o MEI como ponto de partida, pois ele facilita a abertura e a gestão inicial.</p></details><br/>Salve este post e compartilhe com quem quer empreender!",
+  "tags": [
+   "rendaextra",
+   "mei",
+   "empreendedorismo",
+   "negocios"
+  ],
+  "arte": {
+   "titulo": "45% de alta nos novos negócios"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/dados/numero-de-pequenos-negocios-em-atividade-no-brasil-cresce-e-alcanca-246-milhoes/",
+  "materia": "Número de pequenos negócios em atividade no Brasil cresce e alcança 24,6 milhões",
+  "imagens": [
+   "img/133.jpg"
+  ]
  }
 ]
