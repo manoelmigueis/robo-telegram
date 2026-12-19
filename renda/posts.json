@@ -3597,5 +3597,26 @@
   "imagens": [
    "img/131.jpg"
   ]
+ },
+ {
+  "id": "132-sebrae-investe-milhoes",
+  "tipo": "lista",
+  "titulo": "♻️ Sebrae investe R$ 29 milhões no projeto Pró-Catadores",
+  "corpo": "Trabalha com reciclagem e quer saber como o governo e o Sebrae estão apoiando o setor? Veja o que foi anunciado no Natal dos Catadores:<br/><br/><b>1.</b> O governo federal anunciou novos investimentos em políticas públicas para catadores.<br/><b>2.</b> Foi assinado o decreto de gestão de resíduos sólidos para o fim dos lixões.<br/><b>3.</b> O projeto Sebrae Pró-Catadores mobilizou R$ 29 milhões em investimentos em 2026.<br/><b>4.</b> O programa Conexão Cidadã vai oferecer atendimento individual aos catadores.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acompanhe os editais e programas de apoio do Sebrae para microempreendedores e agentes da reciclagem para formalizar e melhorar seu negócio.</p></details><br/>Salve este post ou compartilhe com quem trabalha com reciclagem!",
+  "tags": [
+   "rendaextra",
+   "reciclagem",
+   "sebrae",
+   "empreendedorismo"
+  ],
+  "arte": {
+   "titulo": "Sebrae investe em catadores"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/cultura-empreendedora/ao-lado-do-presidente-lula-e-de-ministros-de-estado-decio-lima-prestigia-natal-dos-catadores-em-sao-paulo/",
+  "materia": "Ao lado do presidente Lula e de ministros de Estado, Décio Lima prestigia Natal dos Catadores em São Paulo",
+  "imagens": [
+   "img/132.jpg"
+  ]
  }
 ]
