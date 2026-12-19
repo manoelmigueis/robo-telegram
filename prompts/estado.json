@@ -1531,7 +1531,8 @@
     "pp:grey-tweed-suit-man-portrait",
     "pp:9-grid-doodle-line-art-collage",
     "pp:cottagecore-girl-wildflower-field",
-    "pp:man-white-polo-chinos-street-style"
+    "pp:man-white-polo-chinos-street-style",
+    "pp:indian-couple-blue-double-exposure-portrait-photoshoot"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1547,7 +1548,7 @@
     "inicio": "2026-12-19T16:03:03+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 24,
     "msg": ""
