@@ -14606,5 +14606,30 @@
   "autor": "",
   "chave": "pp:indian-couple-blue-double-exposure-portrait-photoshoot",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Use the uploaded image strictly for accurate facial identity matching of both subjects. Create a photorealistic cinematic romantic couple portrait featuring an couple standing close together, looking lovingly into each other’s eyes.\nComposition: Vertical 4:5 portrait, mid-thigh-up framing. The woman stands slightly in front on the left, while the man stands beside her on the right, creating an intimate balanced composition. Add a large, softly blended monochrome blue-gray double-exposure portrait of the same couple in the background, showing their faces in profile as they gaze at each other.\nWoman: Elegant woman with naturally styled hair, subtle bindi, wearing a shimmering light sky-blue sequined saree with matching blouse, traditional silver/gold jhumka earrings, multiple blue bangles, delicate rings, natural makeup, soft red lipstick.\nMan: Handsome man with neatly styled hair, wearing a light sky-blue button-up shirt, black trousers, black belt, and a premium wristwatch.\nPose &amp; Expression: Couple standing naturally close, facing each other with gentle romantic eye contact. The woman has a soft, subtle smile while the man looks at her affectionately. Relaxed, elegant body language.\nBackground: Dark cinematic smoky studio background in deep blue-gray tones, with the large monochrome couple portrait softly faded behind the foreground subjects. Smooth atmospheric texture and subtle vignette.\nLighting: Soft cinematic studio lighting, gentle key light on the faces, subtle rim lighting, controlled highlights on the saree sequins, moody blue ambient tones, realistic skin tones, soft shadows.\nCamera: Eye-level angle, 85mm portrait lens, f/1.8, shallow depth of field, realistic bokeh, high-end professional photography, cinematic color grading, ultra-detailed fabric and skin textures, HDR, photorealistic, 8K resolution.\nNegative prompt: distorted face, identity change, bad anatomy, blurry faces, plastic skin, oversaturated colors, warped clothing, text, watermark, logo.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;light sky-blue sequined saree&quot; pela roupa que quiser</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261219-7-crie-um-ensaio-romntico-de-cas",
+  "tipo": "prompt",
+  "titulo": "💑 Crie um ensaio romântico de casal com seus rostos",
+  "prompt": "Use the uploaded male and female images as identity references only. Preserve both faces, hairstyles, skin tone, and facial features accurately. Create an ultra-realistic vertical close-up indoor portrait where the male stands in the foreground on the left, wearing a light white/pink textured linen shirt. Only part of his face is visible in a cinematic crop. The female stands closely behind him, playfully peeking over his shoulder with only one expressive eye and part of her forehead visible. Bright minimal room, large window, soft natural daylight, creamy skin tones, shallow depth of field, 85mm lens, f/1.8, DSLR-quality, realistic fabric texture, cinematic color grading, Instagram aesthetic, HDR, 8K, photorealistic, clean background. Negative: blurry, distorted anatomy, duplicate people, watermark, text, logo, CGI, cartoon.",
+  "prompt_en": "Use the uploaded male and female images as identity references only. Preserve both faces, hairstyles, skin tone, and facial features accurately. Create an ultra-realistic vertical close-up indoor portrait where the male stands in the foreground on the left, wearing a light white/pink textured linen shirt. Only part of his face is visible in a cinematic crop. The female stands closely behind him, playfully peeking over his shoulder with only one expressive eye and part of her forehead visible. Bright minimal room, large window, soft natural daylight, creamy skin tones, shallow depth of field, 85mm lens, f/1.8, DSLR-quality, realistic fabric texture, cinematic color grading, Instagram aesthetic, HDR, 8K, photorealistic, clean background. Negative: blurry, distorted anatomy, duplicate people, watermark, text, logo, CGI, cartoon.",
+  "dica": "Mande sua foto junto com o prompt e troque \"white/pink textured linen shirt\" pela cor da blusa.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "casal",
+   "retrato",
+   "fotorrealista",
+   "cinematic"
+  ],
+  "imagens": [
+   "img/261219-7-crie-um-ensaio-romntico-de-cas.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/ec26d484-e9ec-4703-9ba3-a7549d1d44c5.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/viral-instagram-couple-photo/",
+  "autor": "",
+  "chave": "pp:viral-instagram-couple-photo",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Use the uploaded male and female images as identity references only. Preserve both faces, hairstyles, skin tone, and facial features accurately. Create an ultra-realistic vertical close-up indoor portrait where the male stands in the foreground on the left, wearing a light white/pink textured linen shirt. Only part of his face is visible in a cinematic crop. The female stands closely behind him, playfully peeking over his shoulder with only one expressive eye and part of her forehead visible. Bright minimal room, large window, soft natural daylight, creamy skin tones, shallow depth of field, 85mm lens, f/1.8, DSLR-quality, realistic fabric texture, cinematic color grading, Instagram aesthetic, HDR, 8K, photorealistic, clean background. Negative: blurry, distorted anatomy, duplicate people, watermark, text, logo, CGI, cartoon.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;white/pink textured linen shirt&quot; pela cor da blusa.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
