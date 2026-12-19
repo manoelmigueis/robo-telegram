@@ -1537,7 +1537,8 @@
     "pp:neon-boyfriend-ai-photo",
     "pp:nature-photoshoot-poses-girl",
     "pp:staircase-pose-for-men",
-    "pp:mens-olive-linen-shirt-outfit"
+    "pp:mens-olive-linen-shirt-outfit",
+    "pp:stylish-boy-walking-double-exposure-photo"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1553,7 +1554,7 @@
     "inicio": "2026-12-19T16:03:03+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 24,
     "msg": ""
