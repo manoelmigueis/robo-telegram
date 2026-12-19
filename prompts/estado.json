@@ -1530,7 +1530,8 @@
     "pp:handsome-man-graphic-art",
     "pp:grey-tweed-suit-man-portrait",
     "pp:9-grid-doodle-line-art-collage",
-    "pp:cottagecore-girl-wildflower-field"
+    "pp:cottagecore-girl-wildflower-field",
+    "pp:man-white-polo-chinos-street-style"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1546,7 +1547,7 @@
     "inicio": "2026-12-19T16:03:03+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 24,
     "msg": ""
