@@ -120,7 +120,8 @@
     "124-ufpr-abre-curso",
     "125-sebrae-oferece-cursos",
     "126-caminhos-sebrae-para",
-    "127-usp-abre-curso"
+    "127-usp-abre-curso",
+    "128-sebrae-adiciona-busca"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -240,8 +241,8 @@
     "ao lado do presidente lula e de ministros de estado décio lima prestigia natal d",
     "número de pequenos negócios em atividade no brasil cresce e alcança 24 6 milhões"
   ],
-  "contador": 121,
-  "ultimo": "2026-12-19T12:01:00+00:00",
+  "contador": 122,
+  "ultimo": "2026-12-19T16:01:11+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -366,7 +367,8 @@
     "124-ufpr-abre-curso": "2026-12-18T12:00:58+00:00",
     "125-sebrae-oferece-cursos": "2026-12-18T16:01:07+00:00",
     "126-caminhos-sebrae-para": "2026-12-18T23:01:01+00:00",
-    "127-usp-abre-curso": "2026-12-19T12:01:00+00:00"
+    "127-usp-abre-curso": "2026-12-19T12:01:00+00:00",
+    "128-sebrae-adiciona-busca": "2026-12-19T16:01:11+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -707,6 +709,9 @@
     ],
     "127-usp-abre-curso": [
       9272
+    ],
+    "128-sebrae-adiciona-busca": [
+      9274
     ]
   },
   "reais": [
