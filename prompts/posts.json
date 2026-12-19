@@ -14256,5 +14256,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmxu90sck0001kt08tc9qswc1",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A 2D cartoon-style sticker [character] [action] through a realistically photographed [location], bold clean outlines, flat vibrant colors, simplified cartoon proportions, authentic photographic environment, realistic weather and natural motion, strong visual contrast between illustrated character and real-world background, seamless mixed-media composition, cinematic street photography, white sticker border around the character</pre><p>💡 Troque &quot;[character]&quot;, &quot;[action]&quot; e &quot;[location]&quot; pelo personagem, ação e lugar que quiser (ex: cat, skating, subway station).</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261219-5-crie-uma-foto-de-moda-urbana-c",
+  "tipo": "prompt",
+  "titulo": "🚗 Crie uma foto de moda urbana com SUV de luxo",
+  "prompt": "Create a photorealistic full-body street-style fashion portrait of a stylish man standing beside a glossy black luxury SUV on an elegant European cobblestone street. He wears a black leather jacket over a cream textured buttoned cardigan and off-white henley shirt, relaxed-fit cream trousers, brown-and-cream leather loafers, and slim rectangular black sunglasses. He holds a takeaway coffee cup in one hand, with the other hand rests casually near his pocket. Relaxed confident posture with one leg slightly crossed forward, looking directly toward the camera with a calm, composed expression.\nEye-level camera angle with a three-quarter camera perspective, full-body vertical composition, luxury editorial street photography aesthetic. Glossy black SUV filling the background with realistic reflections, historic European architecture subtly reflected in the car windows, textured stone cobblestone pavement, warm upscale urban atmosphere. Soft natural late-afternoon sunlight, warm highlights, gentle shadows, cinematic contrast, realistic skin tones, shallow depth of field, ultra-detailed clothing and leather textures, photorealistic, HDR, 8K resolution, 85mm lens, f/1.8, cinematic color grading, natural reflections, premium fashion magazine photography, distortion-free anatomy, no extra people, no extra car, no text, no watermark, aspect ratio 4:5.",
+  "prompt_en": "Create a photorealistic full-body street-style fashion portrait of a stylish man standing beside a glossy black luxury SUV on an elegant European cobblestone street. He wears a black leather jacket over a cream textured buttoned cardigan and off-white henley shirt, relaxed-fit cream trousers, brown-and-cream leather loafers, and slim rectangular black sunglasses. He holds a takeaway coffee cup in one hand, with the other hand rests casually near his pocket. Relaxed confident posture with one leg slightly crossed forward, looking directly toward the camera with a calm, composed expression.\nEye-level camera angle with a three-quarter camera perspective, full-body vertical composition, luxury editorial street photography aesthetic. Glossy black SUV filling the background with realistic reflections, historic European architecture subtly reflected in the car windows, textured stone cobblestone pavement, warm upscale urban atmosphere. Soft natural late-afternoon sunlight, warm highlights, gentle shadows, cinematic contrast, realistic skin tones, shallow depth of field, ultra-detailed clothing and leather textures, photorealistic, HDR, 8K resolution, 85mm lens, f/1.8, cinematic color grading, natural reflections, premium fashion magazine photography, distortion-free anatomy, no extra people, no extra car, no text, no watermark, aspect ratio 4:5.",
+  "dica": "Troque \"man\" por \"woman\" para mudar o modelo ou altere \"black luxury SUV\" pelo carro que preferir.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "modamasculina",
+   "suv",
+   "fotorrealista",
+   "urbano"
+  ],
+  "imagens": [
+   "img/261219-5-crie-uma-foto-de-moda-urbana-c.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/186a7074-bc8a-4dcf-9e2d-cb7a39f2ce70.jpeg",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/stylish-man-leather-jacket-suv-portrait/",
+  "autor": "",
+  "chave": "pp:stylish-man-leather-jacket-suv-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a photorealistic full-body street-style fashion portrait of a stylish man standing beside a glossy black luxury SUV on an elegant European cobblestone street. He wears a black leather jacket over a cream textured buttoned cardigan and off-white henley shirt, relaxed-fit cream trousers, brown-and-cream leather loafers, and slim rectangular black sunglasses. He holds a takeaway coffee cup in one hand, with the other hand rests casually near his pocket. Relaxed confident posture with one leg slightly crossed forward, looking directly toward the camera with a calm, composed expression.\nEye-level camera angle with a three-quarter camera perspective, full-body vertical composition, luxury editorial street photography aesthetic. Glossy black SUV filling the background with realistic reflections, historic European architecture subtly reflected in the car windows, textured stone cobblestone pavement, warm upscale urban atmosphere. Soft natural late-afternoon sunlight, warm highlights, gentle shadows, cinematic contrast, realistic skin tones, shallow depth of field, ultra-detailed clothing and leather textures, photorealistic, HDR, 8K resolution, 85mm lens, f/1.8, cinematic color grading, natural reflections, premium fashion magazine photography, distortion-free anatomy, no extra people, no extra car, no text, no watermark, aspect ratio 4:5.</pre><p>💡 Troque &quot;man&quot; por &quot;woman&quot; para mudar o modelo ou altere &quot;black luxury SUV&quot; pelo carro que preferir.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
