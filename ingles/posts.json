@@ -1813,5 +1813,21 @@
     "imagens": [
       "img/119.png"
     ]
+  },
+  {
+    "id": "120-delivery-vocabulario-entregas",
+    "tipo": "lista",
+    "titulo": "📦 Delivery: vocabulário de entregas e encomendas em inglês",
+    "corpo": "<p>Vai pedir uma encomenda ou rastrear um pacote internacional? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Package</td><td>Pacote / encomenda</td></tr><tr><td>Tracking number</td><td>Código de rastreio</td></tr><tr><td>Shipping</td><td>Frete / envio</td></tr><tr><td>Delivery address</td><td>Endereço de entrega</td></tr><tr><td>Mailbox</td><td>Caixa de correio</td></tr><tr><td>Delivery driver</td><td>Entregador</td></tr><tr><td>Signature</td><td>Assinatura</td></tr><tr><td>Return</td><td>Devolução</td></tr></table><details><summary>👀 Como perguntar onde está o pacote?</summary><p>Para saber o status de uma entrega em inglês, pergunte <b>Where is my package?</b> de forma simples e direta.</p></details><p>🔁 Mande para aquele amigo que vive comprando pela internet.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "delivery",
+      "shopping"
+    ],
+    "imagens": [
+      "img/120.png"
+    ]
   }
 ]
