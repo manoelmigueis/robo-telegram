@@ -14231,5 +14231,30 @@
   "autor": "",
   "chave": "pp:professional-studio-portrait-men",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic cinematic portrait of a stylish man(face match) standing in a three-quarter pose and confidently facing the camera, wearing a black satin button-down shirt with sleeves rolled to the elbows, tucked into tailored black trousers, layered with a delicate gold chain, rings, and a luxury golden wristwatch. His right hand rests naturally in his pocket, while his other hand hangs relaxed at his side, with a calm, confident expression and direct eye contact. Dark studio background with a dramatic circular light-blue spotlight behind him, creating a strong halo effect and deep shadows around the edges. Moody high-contrast studio lighting, subtle rim light, rich blacks, ultra-detailed skin texture, detailed satin fabric, cinematic color grading, shallow depth of field, centered composition, medium full-body framing, eye-level camera angle, shot on an 85mm lens at f/1.8, ultra-detailed, photorealistic, 8K resolution. aspect ratio 4:5.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;light-blue spotlight&quot; por outra cor de luz no fundo.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261219-4-crie-um-desenho-animado-dentro",
+  "tipo": "prompt",
+  "titulo": "🎨 Crie um desenho animado dentro de uma foto real",
+  "prompt": "A 2D cartoon-style sticker [character] [action] through a realistically photographed [location], bold clean outlines, flat vibrant colors, simplified cartoon proportions, authentic photographic environment, realistic weather and natural motion, strong visual contrast between illustrated character and real-world background, seamless mixed-media composition, cinematic street photography, white sticker border around the character",
+  "prompt_en": "A 2D cartoon-style sticker [character] [action] through a realistically photographed [location], bold clean outlines, flat vibrant colors, simplified cartoon proportions, authentic photographic environment, realistic weather and natural motion, strong visual contrast between illustrated character and real-world background, seamless mixed-media composition, cinematic street photography, white sticker border around the character",
+  "dica": "Troque \"[character]\", \"[action]\" e \"[location]\" pelo personagem, ação e lugar que quiser (ex: cat, skating, subway station).",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "desenho",
+   "adesivo",
+   "fotografia",
+   "colagem"
+  ],
+  "imagens": [
+   "img/261219-4-crie-um-desenho-animado-dentro.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1797674554837-ae26yn.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxu90sck0001kt08tc9qswc1_sticker-meets-reality-2d-cartoon-character-in-real-photography",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxu90sck0001kt08tc9qswc1",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A 2D cartoon-style sticker [character] [action] through a realistically photographed [location], bold clean outlines, flat vibrant colors, simplified cartoon proportions, authentic photographic environment, realistic weather and natural motion, strong visual contrast between illustrated character and real-world background, seamless mixed-media composition, cinematic street photography, white sticker border around the character</pre><p>💡 Troque &quot;[character]&quot;, &quot;[action]&quot; e &quot;[location]&quot; pelo personagem, ação e lugar que quiser (ex: cat, skating, subway station).</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]

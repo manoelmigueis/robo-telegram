@@ -1495,7 +1495,8 @@
     "pp:romantic-couple-watercolor-portrait-prompt",
     "pp:christmas-santa-hat-woman-portrait",
     "pc:cmxu91v5i0005kt08nm0l3206",
-    "pp:professional-studio-portrait-men"
+    "pp:professional-studio-portrait-men",
+    "pc:cmxu90sck0001kt08tc9qswc1"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1511,7 +1512,7 @@
     "inicio": "2026-12-19T11:40:40+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 3,
+    "feitos": 4,
     "meta": 12,
     "achados": 29,
     "msg": ""
