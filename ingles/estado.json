@@ -111,10 +111,11 @@
     "109-hotel-check-vocabulario",
     "110-mini-aula-borrow",
     "111-luggage-vocabulario-malas",
-    "112-breakfast-vocabulario-cafe"
+    "112-breakfast-vocabulario-cafe",
+    "113-pharmacy-vocabulario-farmacia"
   ],
-  "contador": 112,
-  "ultimo": "2026-12-18T23:01:00+00:00",
+  "contador": 113,
+  "ultimo": "2026-12-19T13:01:09+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -230,7 +231,8 @@
     "109-hotel-check-vocabulario": "2026-12-17T23:01:40+00:00",
     "110-mini-aula-borrow": "2026-12-18T13:01:06+00:00",
     "111-luggage-vocabulario-malas": "2026-12-18T17:01:28+00:00",
-    "112-breakfast-vocabulario-cafe": "2026-12-18T23:01:00+00:00"
+    "112-breakfast-vocabulario-cafe": "2026-12-18T23:01:00+00:00",
+    "113-pharmacy-vocabulario-farmacia": "2026-12-19T13:01:09+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -562,6 +564,9 @@
     ],
     "112-breakfast-vocabulario-cafe": [
       8758
+    ],
+    "113-pharmacy-vocabulario-farmacia": [
+      8762
     ]
   }
 }
