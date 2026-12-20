@@ -1844,5 +1844,20 @@
     "imagens": [
       "img/121.png"
     ]
+  },
+  {
+    "id": "122-mini-aula-hear",
+    "tipo": "aula",
+    "titulo": "📘 Mini-aula: HEAR ou LISTEN?",
+    "corpo": "<p>Em português usamos o verbo <b>ouvir</b> para as duas situações, mas em inglês você precisa escolher entre <b>hear</b> e <b>listen</b>.</p><table><tr><th>👂 HEAR: som que chega aos ouvidos (sem esforço)</th><th>🎧 LISTEN: prestar atenção no som (com intenção)</th></tr><tr><td>i can hear music (eu consigo ouvir música)</td><td>listen to me (escute-me / preste atenção)</td></tr><tr><td>did you hear that noise? (você ouviu aquele barulho?)</td><td>listen to this song (ouça esta música)</td></tr></table><p>💡 <b>Regra prática:</b> use <b>hear</b> quando o som apenas entra no seu ouvido, mesmo sem você querer. Use <b>listen</b> quando você decide parar e prestar atenção no que está ouvindo (geralmente acompanhado da palavra <b>to</b>).</p><details><summary>🧠 Desafio: \"Can you ___ the birds singing?\" É hear ou listen?</summary><p><b>Hear</b>. O som dos pássaros simplesmente chega até você de forma natural. Salve este post e mande para um amigo que estuda inglês!</p></details>",
+    "tags": [
+      "ingles",
+      "gramaticainglesa",
+      "aprenderingles",
+      "dicasdeingles"
+    ],
+    "imagens": [
+      "img/122.png"
+    ]
   }
 ]
