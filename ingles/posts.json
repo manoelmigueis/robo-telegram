@@ -1859,5 +1859,21 @@
     "imagens": [
       "img/122.png"
     ]
+  },
+  {
+    "id": "123-the-dentist-vocabulario",
+    "tipo": "palavra",
+    "titulo": "🦷 At the dentist: vocabulário de consultório odontológico em inglês",
+    "corpo": "<p>Precisa ir ao dentista no exterior ou falar sobre a saúde dos seus dentes? Confira estas palavras essenciais para não passar aperto:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Cavity.</td><td>Cárie.</td></tr><tr><td>✅ Filling.</td><td>Obturação.</td></tr><tr><td>✅ Toothache.</td><td>Dor de dente.</td></tr><tr><td>✅ Dental floss.</td><td>Fio dental.</td></tr><tr><td>✅ Root canal.</td><td>Tratamento de canal.</td></tr><tr><td>✅ Braces.</td><td>Aparelho dental.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que vai viajar ou morar fora!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles",
+      "saude",
+      "dentist"
+    ],
+    "imagens": [
+      "img/123.png"
+    ]
   }
 ]
