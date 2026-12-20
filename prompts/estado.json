@@ -138,7 +138,8 @@
     "261128-2-crie-sua-foto-de-estilo-com-cu",
     "261128-3-crie-um-retrato-de-moda-mascul",
     "261128-4-crie-um-anncio-de-relgio-em-pr",
-    "261128-5-crie-um-retrato-de-moda-urbana"
+    "261128-5-crie-um-retrato-de-moda-urbana",
+    "261128-6-crie-um-retrato-de-moda-dramti"
   ],
   "pulados": [],
   "frente": [],
@@ -284,7 +285,8 @@
     "261128-2-crie-sua-foto-de-estilo-com-cu": "2026-12-19T01:05:50+00:00",
     "261128-3-crie-um-retrato-de-moda-mascul": "2026-12-19T13:05:48+00:00",
     "261128-4-crie-um-anncio-de-relgio-em-pr": "2026-12-19T17:06:04+00:00",
-    "261128-5-crie-um-retrato-de-moda-urbana": "2026-12-19T22:05:44+00:00"
+    "261128-5-crie-um-retrato-de-moda-urbana": "2026-12-19T22:05:44+00:00",
+    "261128-6-crie-um-retrato-de-moda-dramti": "2026-12-20T01:05:51+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -703,9 +705,12 @@
     ],
     "261128-5-crie-um-retrato-de-moda-urbana": [
       235
+    ],
+    "261128-6-crie-um-retrato-de-moda-dramti": [
+      239
     ]
   },
-  "contador": 139,
+  "contador": 140,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1555,7 +1560,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-19T22:05:44+00:00",
+  "ultimo": "2026-12-20T01:05:51+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
