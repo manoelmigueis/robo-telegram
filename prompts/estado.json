@@ -1559,7 +1559,8 @@
     "pp:cinematic-2027-new-year-poster-prompt",
     "pp:romantic-couple-illustration",
     "pp:luxury-mens-fashion-white-suit-portrait",
-    "pp:baby-christmas-santa-sleigh-photoshoot"
+    "pp:baby-christmas-santa-sleigh-photoshoot",
+    "pc:cmxviurjx000xkx08ultkqmvx"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1575,7 +1576,7 @@
     "inicio": "2026-12-20T11:40:42+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 27,
     "msg": ""
