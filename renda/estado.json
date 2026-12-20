@@ -122,7 +122,8 @@
     "126-caminhos-sebrae-para",
     "127-usp-abre-curso",
     "128-sebrae-adiciona-busca",
-    "129-caminhos-sebrae-para"
+    "129-caminhos-sebrae-para",
+    "130-como-lucrar-com"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -245,8 +246,8 @@
     "senai alagoas oferece 335 vagas gratuitas em cursos de aperfeiçoamento em maceió",
     "sebrae oferece curso gratuito de atendimento ao cliente com certificado"
   ],
-  "contador": 123,
-  "ultimo": "2026-12-19T23:01:22+00:00",
+  "contador": 124,
+  "ultimo": "2026-12-20T12:01:04+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -373,7 +374,8 @@
     "126-caminhos-sebrae-para": "2026-12-18T23:01:01+00:00",
     "127-usp-abre-curso": "2026-12-19T12:01:00+00:00",
     "128-sebrae-adiciona-busca": "2026-12-19T16:01:11+00:00",
-    "129-caminhos-sebrae-para": "2026-12-19T23:01:22+00:00"
+    "129-caminhos-sebrae-para": "2026-12-19T23:01:22+00:00",
+    "130-como-lucrar-com": "2026-12-20T12:01:04+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -720,6 +722,9 @@
     ],
     "129-caminhos-sebrae-para": [
       9278
+    ],
+    "130-como-lucrar-com": [
+      9283
     ]
   },
   "reais": [
