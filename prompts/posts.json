@@ -15181,5 +15181,30 @@
   "autor": "",
   "chave": "pp:mountain-face-carving-couple-art",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A professional dual portrait of a man and a veiled woman side-by-side from the head and shoulders up, their features perfectly identical to the reference images. Both of their profiles are beautifully carved into a massive coastal mountain overlooking the sea. The man features a neatly trimmed mossy beard and rocky hair, while the woman wears a hijab formed from elegant, flowing layers of grey granite rock. Patches of green alpine vegetation and moss accent their stone features. The background is a vast ocean landscape with deep teal water and towering sea cliffs under clear daylight, keeping a unified cool color palette. Calm expression. 3:4 aspect ratio.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;mossy beard&quot; pela barba ou cabelo que quiser</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261220-6-crie-uma-foto-masculina-impone",
+  "tipo": "prompt",
+  "titulo": "🌊 Crie uma foto masculina imponente na praia",
+  "prompt": "Create a photorealistic, ultra-high-definition portrait of a handsome man standing on a serene beach, captured from mid-thigh to head. The camera is positioned at a dramatic low angle, emphasizing his presence and confidence while enhancing the scale of the scene. Both of his hands are casually tucked into his short pockets. His head is tilted slightly upward, with his gaze fixed toward the sun. He wears a calm, confident, and relaxed expression, his hair slightly tousled by the sea breeze. The background is breathtaking, featuring a low horizon line with tan sand and deep blue-green ocean water. Dominating the sky directly behind him is a massive, towering, brilliantly white cumulonimbus cloud formation, set against a vibrant, deep blue sky. Bright, natural, direct sunlight illuminates the right side of his face and neck, creating sharp, realistic shadows in the folds of his black clothing. Shot on a 35mm lens, f/8, deep depth of field, high dynamic range, crisp focus, vivid colors, cinematic and majestic atmosphere, 8k resolution.\nAspect ratio 4:5.",
+  "prompt_en": "Create a photorealistic, ultra-high-definition portrait of a handsome man standing on a serene beach, captured from mid-thigh to head. The camera is positioned at a dramatic low angle, emphasizing his presence and confidence while enhancing the scale of the scene. Both of his hands are casually tucked into his short pockets. His head is tilted slightly upward, with his gaze fixed toward the sun. He wears a calm, confident, and relaxed expression, his hair slightly tousled by the sea breeze. The background is breathtaking, featuring a low horizon line with tan sand and deep blue-green ocean water. Dominating the sky directly behind him is a massive, towering, brilliantly white cumulonimbus cloud formation, set against a vibrant, deep blue sky. Bright, natural, direct sunlight illuminates the right side of his face and neck, creating sharp, realistic shadows in the folds of his black clothing. Shot on a 35mm lens, f/8, deep depth of field, high dynamic range, crisp focus, vivid colors, cinematic and majestic atmosphere, 8k resolution.\nAspect ratio 4:5.",
+  "dica": "Troque \"handsome man\" por \"beautiful woman\" e mude a cor em \"black t-shirt\" como quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "praia",
+   "fotorealista",
+   "verao"
+  ],
+  "imagens": [
+   "img/261220-6-crie-uma-foto-masculina-impone.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/556ccde4-1f65-4cd3-ac1d-bacd19874425.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/aesthetic-cloud-background-photography/",
+  "autor": "",
+  "chave": "pp:aesthetic-cloud-background-photography",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a photorealistic, ultra-high-definition portrait of a handsome man standing on a serene beach, captured from mid-thigh to head. The camera is positioned at a dramatic low angle, emphasizing his presence and confidence while enhancing the scale of the scene. Both of his hands are casually tucked into his short pockets. His head is tilted slightly upward, with his gaze fixed toward the sun. He wears a calm, confident, and relaxed expression, his hair slightly tousled by the sea breeze. The background is breathtaking, featuring a low horizon line with tan sand and deep blue-green ocean water. Dominating the sky directly behind him is a massive, towering, brilliantly white cumulonimbus cloud formation, set against a vibrant, deep blue sky. Bright, natural, direct sunlight illuminates the right side of his face and neck, creating sharp, realistic shadows in the folds of his black clothing. Shot on a 35mm lens, f/8, deep depth of field, high dynamic range, crisp focus, vivid colors, cinematic and majestic atmosphere, 8k resolution.\nAspect ratio 4:5.</pre><p>💡 Troque &quot;handsome man&quot; por &quot;beautiful woman&quot; e mude a cor em &quot;black t-shirt&quot; como quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
