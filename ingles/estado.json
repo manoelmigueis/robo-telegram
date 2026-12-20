@@ -116,10 +116,11 @@
     "114-mini-aula-look",
     "115-car-dashboard-vocabulario",
     "116-gym-vocabulario-academia",
-    "117-fast-food-vocabulario"
+    "117-fast-food-vocabulario",
+    "118-mini-aula-such"
   ],
-  "contador": 117,
-  "ultimo": "2026-12-20T17:01:07+00:00",
+  "contador": 118,
+  "ultimo": "2026-12-20T23:01:27+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -240,7 +241,8 @@
     "114-mini-aula-look": "2026-12-19T17:01:48+00:00",
     "115-car-dashboard-vocabulario": "2026-12-19T23:01:03+00:00",
     "116-gym-vocabulario-academia": "2026-12-20T14:01:17+00:00",
-    "117-fast-food-vocabulario": "2026-12-20T17:01:07+00:00"
+    "117-fast-food-vocabulario": "2026-12-20T17:01:07+00:00",
+    "118-mini-aula-such": "2026-12-20T23:01:27+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -587,6 +589,9 @@
     ],
     "117-fast-food-vocabulario": [
       8774
+    ],
+    "118-mini-aula-such": [
+      8775
     ]
   }
 }
