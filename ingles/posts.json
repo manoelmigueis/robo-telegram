@@ -1875,5 +1875,20 @@
     "imagens": [
       "img/123.png"
     ]
+  },
+  {
+    "id": "124-pet-shop-vocabulario",
+    "tipo": "lista",
+    "titulo": "🐶 Pet shop: vocabulário para cuidar dos animais em inglês",
+    "corpo": "<p>Vai levar seu pet para tosar ou comprar ração em uma viagem? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Leash</td><td>Coleira / guia</td></tr><tr><td>Collar</td><td>Coleira de pescoço</td></tr><tr><td>Pet food</td><td>Ração</td></tr><tr><td>Water bowl</td><td>Comedouro / tigela</td></tr><tr><td>Brush</td><td>Escova</td></tr><tr><td>Shampoo</td><td>Shampoo</td></tr><tr><td>Toy</td><td>Brinquedo</td></tr><tr><td>Vet</td><td>Veterinário</td></tr></table><details><summary>👀 Como perguntar onde fica a coleira?</summary><p>Para achar os acessórios do seu animal, pergunte <b>Where is the dog leash?</b> de forma simples e direta.</p></details><p>🔁 Mande para aquele amigo que ama animais de estimação.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "pets"
+    ],
+    "imagens": [
+      "img/124.png"
+    ]
   }
 ]
