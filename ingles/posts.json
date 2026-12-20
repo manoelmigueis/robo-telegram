@@ -1829,5 +1829,20 @@
     "imagens": [
       "img/120.png"
     ]
+  },
+  {
+    "id": "121-bank-vocabulario-bancario",
+    "tipo": "lista",
+    "titulo": "🏦 Bank: vocabulário bancário em inglês",
+    "corpo": "<p>Vai precisar resolver coisas no banco ou abrir uma conta fora do país? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Bank account</td><td>Conta bancária</td></tr><tr><td>ATM</td><td>Caixa eletrônico</td></tr><tr><td>Deposit</td><td>Depósito</td></tr><tr><td>Withdrawal</td><td>Saque</td></tr><tr><td>Balance</td><td>Saldo</td></tr><tr><td>Credit card</td><td>Cartão de crédito</td></tr><tr><td>Loan</td><td>Empréstimo</td></tr><tr><td>Password</td><td>Senha</td></tr></table><details><summary>👀 Como sacar dinheiro no caixa eletrônico?</summary><p>Para perguntar onde fica o caixa eletrônico mais próximo, diga <b>Where is the nearest ATM?</b> de forma clara e educada.</p></details><p>🔁 Mande para aquele amigo que vai viajar para o exterior.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "bank"
+    ],
+    "imagens": [
+      "img/121.png"
+    ]
   }
 ]
