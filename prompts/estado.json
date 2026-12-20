@@ -1582,7 +1582,8 @@
     "pp:luxury-lifestyle-man-leather-sofa",
     "pp:moody-man-glass-bw-ai-portrait",
     "pp:businessman-relaxing-nature-illustration",
-    "pp:mens-professional-business-attire"
+    "pp:mens-professional-business-attire",
+    "pp:women-black-three-piece-suit"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1598,7 +1599,7 @@
     "inicio": "2026-12-20T16:19:02+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 3,
+    "feitos": 4,
     "meta": 12,
     "achados": 24,
     "msg": ""
