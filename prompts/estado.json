@@ -1569,7 +1569,8 @@
     "pp:smart-casual-coastal-menswear",
     "pp:mens-smart-casual-outfit-portrait",
     "pp:casual-couple-streetwear-fashion",
-    "pp:mens-leather-jacket-street-style"
+    "pp:mens-leather-jacket-street-style",
+    "pp:black-white-male-sunglasses-studio-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1585,7 +1586,7 @@
     "inicio": "2026-12-20T11:40:42+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 27,
     "msg": ""
