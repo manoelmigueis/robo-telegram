@@ -1565,7 +1565,8 @@
     "pc:cmxvisw6n0001l808urhmkxav",
     "pp:pink-christmas-glam-woman-portrait",
     "pp:luxury-man-armchair-portrait",
-    "pp:mens-vintage-fashion-outfit"
+    "pp:mens-vintage-fashion-outfit",
+    "pp:smart-casual-coastal-menswear"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1581,7 +1582,7 @@
     "inicio": "2026-12-20T11:40:42+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 27,
     "msg": ""
