@@ -15056,5 +15056,30 @@
   "autor": "",
   "chave": "pp:black-white-male-sunglasses-studio-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Dramatic black-and-white studio portrait of a man, wearing round vintage sunglasses. Wearing a crisp white dress shirt with top buttons undone, sleeves rolled to the forearm, tucked into dark trousers with a leather belt, hands in pockets. Three-quarter body pose, chin lifted, head turned slightly off-camera, confident and composed expression. Pure black background, low-key lighting with a single strong side light sculpting the shirt in bright highlights while the face falls into partial shadow. High contrast monochrome, sharp focus, editorial fashion photography, cinematic mood, shallow depth of field.</pre><p>💡 Troque &quot;a man&quot; por &quot;a woman&quot; ou mude &quot;round vintage sunglasses&quot; pelo acessório que preferir.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261220-1-crie-um-retrato-em-preto-e-bra",
+  "tipo": "prompt",
+  "titulo": "🖤 Crie um retrato em preto e branco dramático",
+  "prompt": "A dramatic black-and-white editorial portrait photographed in side profile, leaning back against a plain dark wall with eyes closed and chin tilted upward, as if exhaling in a quiet moment of relief. Wearing a crisp white button-up dress shirt with buttoned cuffs, tucked into dark tailored trousers with a slim leather belt. In one hand, holding an empty glass tumbler — no liquid. A single hard, directional light comes from the front, sculpting the face, neck, and shirt folds in bright highlights, while the rest of the frame falls into deep, velvety shadow. The background is a smooth, minimal dark wall with no other details, creating a moody, high-contrast, cinematic atmosphere. Shot in monochrome, portrait orientation, shallow depth of field, sharp focus on the subject. No text, no watermark, no logo, no captions anywhere in the image.",
+  "prompt_en": "A dramatic black-and-white editorial portrait photographed in side profile, leaning back against a plain dark wall with eyes closed and chin tilted upward, as if exhaling in a quiet moment of relief. Wearing a crisp white button-up dress shirt with buttoned cuffs, tucked into dark tailored trousers with a slim leather belt. In one hand, holding an empty glass tumbler — no liquid. A single hard, directional light comes from the front, sculpting the face, neck, and shirt folds in bright highlights, while the rest of the frame falls into deep, velvety shadow. The background is a smooth, minimal dark wall with no other details, creating a moody, high-contrast, cinematic atmosphere. Shot in monochrome, portrait orientation, shallow depth of field, sharp focus on the subject. No text, no watermark, no logo, no captions anywhere in the image.",
+  "dica": "Troque \"white button-up dress shirt\" pela roupa que preferir no prompt.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "editorial",
+   "monocromatico",
+   "estudio"
+  ],
+  "imagens": [
+   "img/261220-1-crie-um-retrato-em-preto-e-bra.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/75b523c0-ebb2-4d8f-95df-1e77900359f5.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/moody-man-glass-bw-ai-portrait/",
+  "autor": "",
+  "chave": "pp:moody-man-glass-bw-ai-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A dramatic black-and-white editorial portrait photographed in side profile, leaning back against a plain dark wall with eyes closed and chin tilted upward, as if exhaling in a quiet moment of relief. Wearing a crisp white button-up dress shirt with buttoned cuffs, tucked into dark tailored trousers with a slim leather belt. In one hand, holding an empty glass tumbler — no liquid. A single hard, directional light comes from the front, sculpting the face, neck, and shirt folds in bright highlights, while the rest of the frame falls into deep, velvety shadow. The background is a smooth, minimal dark wall with no other details, creating a moody, high-contrast, cinematic atmosphere. Shot in monochrome, portrait orientation, shallow depth of field, sharp focus on the subject. No text, no watermark, no logo, no captions anywhere in the image.</pre><p>💡 Troque &quot;white button-up dress shirt&quot; pela roupa que preferir no prompt.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]

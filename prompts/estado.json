@@ -1579,7 +1579,8 @@
     "pp:christmas-gift-box-woman-portrait",
     "pp:luxury-gentleman-suit-collage-poster",
     "pp:successful-businessman-mirror-reflection",
-    "pp:luxury-lifestyle-man-leather-sofa"
+    "pp:luxury-lifestyle-man-leather-sofa",
+    "pp:moody-man-glass-bw-ai-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1595,7 +1596,7 @@
     "inicio": "2026-12-20T16:19:02+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 24,
     "msg": ""
