@@ -1588,7 +1588,8 @@
     "pp:aesthetic-cloud-background-photography",
     "pp:man-night-city-walk-cinematic-portrait",
     "pp:mediterranean-summer-holiday-style",
-    "pp:romantic-couple-beach-name-art"
+    "pp:romantic-couple-beach-name-art",
+    "pp:man-walking-luxury-city-street-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1604,7 +1605,7 @@
     "inicio": "2026-12-20T16:19:02+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 9,
+    "feitos": 10,
     "meta": 12,
     "achados": 24,
     "msg": ""
