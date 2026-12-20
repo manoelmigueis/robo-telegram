@@ -39,12 +39,12 @@
     "bio": "",
     "usuario": "motivacaofrases"
   },
-  "@audiolivrospelotelegram": {
+  "-1001199428468": {
     "titulo": "🎵 Audiolivros",
     "bio": "",
     "usuario": "audiolivrospelotelegram"
   },
-  "-1001199428468": {
+  "@audiolivrospelotelegram": {
     "titulo": "🎵 Audiolivros",
     "bio": "",
     "usuario": "audiolivrospelotelegram"
@@ -59,22 +59,22 @@
     "bio": "Veja o resultado, copie o prompt e faça o seu.",
     "usuario": "promptnamao"
   },
-  "@botsnovostop": {
-    "titulo": "🤖 Acervo de Bots Telegram",
-    "bio": "",
-    "usuario": "botsnovostop"
-  },
   "-1001251828276": {
     "titulo": "🤖 Acervo de Bots Telegram",
     "bio": "",
     "usuario": "botsnovostop"
   },
-  "@motivacaox": {
+  "@botsnovostop": {
+    "titulo": "🤖 Acervo de Bots Telegram",
+    "bio": "",
+    "usuario": "botsnovostop"
+  },
+  "-1001095227239": {
     "titulo": "🧗‍♀️Motivação | Estoicismo",
     "bio": "💥 Abundância Suprema em Todas as Áreas da Vida🚀\n\n🎯 Desenvolvimento pessoal\n💼 Empreendedorismo\n❤️ Inteligência Emocional\n🗣️ Marketing digital \n🧠 PNL\n💰 Educação financeira\n🦅 Motivação \n🎙Podcasts \n🔑 Lifehacks \n🗣️ Anuncie aqui: @digaoibot",
     "usuario": "motivacaox"
   },
-  "-1001095227239": {
+  "@motivacaox": {
     "titulo": "🧗‍♀️Motivação | Estoicismo",
     "bio": "💥 Abundância Suprema em Todas as Áreas da Vida🚀\n\n🎯 Desenvolvimento pessoal\n💼 Empreendedorismo\n❤️ Inteligência Emocional\n🗣️ Marketing digital \n🧠 PNL\n💰 Educação financeira\n🦅 Motivação \n🎙Podcasts \n🔑 Lifehacks \n🗣️ Anuncie aqui: @digaoibot",
     "usuario": "motivacaox"
@@ -89,12 +89,12 @@
     "bio": "",
     "usuario": "cursosgratisnaudemy"
   },
-  "@cursosecursos": {
+  "-1001222092198": {
     "titulo": "🎓 Cursos",
     "bio": "Eu gasto no curso. Você economiza no erro.\nTesto, filtro e mostro só o que vale cada centavo.\n⚠️ Prints reais. Indicações sem rabo preso.\n\n🗣️ Anuncie aqui: @digaoibot",
     "usuario": "cursosecursos"
   },
-  "-1001222092198": {
+  "@cursosecursos": {
     "titulo": "🎓 Cursos",
     "bio": "Eu gasto no curso. Você economiza no erro.\nTesto, filtro e mostro só o que vale cada centavo.\n⚠️ Prints reais. Indicações sem rabo preso.\n\n🗣️ Anuncie aqui: @digaoibot",
     "usuario": "cursosecursos"
@@ -109,12 +109,12 @@
     "bio": "Os melhores achadinhos de casa e cozinha, todo dia: utensílios, organização e eletros com preço baixo. Ative as notificações 🔔",
     "usuario": "achadinhoscasacozinhabr"
   },
-  "@inglescomia": {
+  "-1001359511608": {
     "titulo": "🇺🇸 Inglês pelo Telegram",
     "bio": "aprenda ingles de graça",
     "usuario": "inglescomia"
   },
-  "-1001359511608": {
+  "@inglescomia": {
     "titulo": "🇺🇸 Inglês pelo Telegram",
     "bio": "aprenda ingles de graça",
     "usuario": "inglescomia"
@@ -139,12 +139,12 @@
     "bio": "Prompts, workflows e achados de IA para criar, vender, automatizar e produzir mais com ChatGPT, Claude, Grok, Nano Banana, vibecoding e skills.",
     "usuario": "promptslucrativos"
   },
-  "-1004440235124": {
+  "@livrosgratisamazon": {
     "titulo": "Livros Grátis na Amazon | Ebooks Kindle",
     "bio": "Sua próxima leitura pode custar R$ 0,00.\n\nDescubra eBooks que ficaram gratuitos por tempo limitado na Amazon e amplie sua biblioteca digital sem gastar nada.\n\nAtive as notificações para aproveitar as ofertas antes que os preços voltem ao normal.",
     "usuario": "livrosgratisamazon"
   },
-  "@livrosgratisamazon": {
+  "-1004440235124": {
     "titulo": "Livros Grátis na Amazon | Ebooks Kindle",
     "bio": "Sua próxima leitura pode custar R$ 0,00.\n\nDescubra eBooks que ficaram gratuitos por tempo limitado na Amazon e amplie sua biblioteca digital sem gastar nada.\n\nAtive as notificações para aproveitar as ofertas antes que os preços voltem ao normal.",
     "usuario": "livrosgratisamazon"
