@@ -142,7 +142,8 @@
     "261128-6-crie-um-retrato-de-moda-dramti",
     "261128-8-crie-uma-foto-de-casal-estilos",
     "261128-9-crie-um-retrato-de-moda-urbana",
-    "261128-11-crie-um-retrato-de-moda-com-te"
+    "261128-11-crie-um-retrato-de-moda-com-te",
+    "261128-12-crie-uma-foto-com-luz-de-neon-"
   ],
   "pulados": [],
   "frente": [],
@@ -292,7 +293,8 @@
     "261128-6-crie-um-retrato-de-moda-dramti": "2026-12-20T01:05:51+00:00",
     "261128-8-crie-uma-foto-de-casal-estilos": "2026-12-20T13:05:43+00:00",
     "261128-9-crie-um-retrato-de-moda-urbana": "2026-12-20T17:05:43+00:00",
-    "261128-11-crie-um-retrato-de-moda-com-te": "2026-12-20T22:06:09+00:00"
+    "261128-11-crie-um-retrato-de-moda-com-te": "2026-12-20T22:06:09+00:00",
+    "261128-12-crie-uma-foto-com-luz-de-neon-": "2026-12-21T01:05:47+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -723,9 +725,12 @@
     ],
     "261128-11-crie-um-retrato-de-moda-com-te": [
       244
+    ],
+    "261128-12-crie-uma-foto-com-luz-de-neon-": [
+      247
     ]
   },
-  "contador": 143,
+  "contador": 144,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1608,7 +1613,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-20T22:06:09+00:00",
+  "ultimo": "2026-12-21T01:05:47+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
