@@ -127,7 +127,8 @@
     "131-receita-federal-libera",
     "132-sebrae-investe-milhoes",
     "133-brasil-bate-recorde",
-    "134-ifms-abre-vagas"
+    "134-ifms-abre-vagas",
+    "135-sebrae-abre-curso"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -257,8 +258,8 @@
     "reforma tributária proposta de prorrogação para março de 2027 exige atenção dos ",
     "qualifica sp oferece cursos online de estética e beleza"
   ],
-  "contador": 128,
-  "ultimo": "2026-12-21T19:01:14+00:00",
+  "contador": 129,
+  "ultimo": "2026-12-21T23:01:40+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -390,7 +391,8 @@
     "131-receita-federal-libera": "2026-12-20T16:01:09+00:00",
     "132-sebrae-investe-milhoes": "2026-12-20T23:01:05+00:00",
     "133-brasil-bate-recorde": "2026-12-21T13:01:21+00:00",
-    "134-ifms-abre-vagas": "2026-12-21T16:01:35+00:00"
+    "134-ifms-abre-vagas": "2026-12-21T16:01:35+00:00",
+    "135-sebrae-abre-curso": "2026-12-21T23:01:40+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -752,6 +754,9 @@
     ],
     "134-ifms-abre-vagas": [
       9294
+    ],
+    "135-sebrae-abre-curso": [
+      9298
     ]
   },
   "reais": [
