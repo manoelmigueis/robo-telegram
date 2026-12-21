@@ -144,7 +144,8 @@
     "261128-9-crie-um-retrato-de-moda-urbana",
     "261128-11-crie-um-retrato-de-moda-com-te",
     "261128-12-crie-uma-foto-com-luz-de-neon-",
-    "261129-1-crie-uma-foto-de-frias-na-prai"
+    "261129-1-crie-uma-foto-de-frias-na-prai",
+    "261129-2-transforme-sua-foto-em-um-pste"
   ],
   "pulados": [],
   "frente": [],
@@ -296,7 +297,8 @@
     "261128-9-crie-um-retrato-de-moda-urbana": "2026-12-20T17:05:43+00:00",
     "261128-11-crie-um-retrato-de-moda-com-te": "2026-12-20T22:06:09+00:00",
     "261128-12-crie-uma-foto-com-luz-de-neon-": "2026-12-21T01:05:47+00:00",
-    "261129-1-crie-uma-foto-de-frias-na-prai": "2026-12-21T13:05:42+00:00"
+    "261129-1-crie-uma-foto-de-frias-na-prai": "2026-12-21T13:05:42+00:00",
+    "261129-2-transforme-sua-foto-em-um-pste": "2026-12-21T17:05:47+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -733,9 +735,12 @@
     ],
     "261129-1-crie-uma-foto-de-frias-na-prai": [
       248
+    ],
+    "261129-2-transforme-sua-foto-em-um-pste": [
+      251
     ]
   },
-  "contador": 145,
+  "contador": 146,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1638,7 +1643,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-21T13:05:42+00:00",
+  "ultimo": "2026-12-21T17:05:47+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
