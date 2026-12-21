@@ -1614,7 +1614,8 @@
     "pp:serene-woman-wind-green-field-portrait",
     "pp:classic-monochrome-portrait-of-elegant-gentleman",
     "pp:man-cafe-lifestyle-coffee-portrait",
-    "pp:aesthetic-woman-vintage-bicycle-flowers-portrait"
+    "pp:aesthetic-woman-vintage-bicycle-flowers-portrait",
+    "pp:christmas-wreath-door-woman-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1630,7 +1631,7 @@
     "inicio": "2026-12-21T11:40:35+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 29,
     "msg": ""
