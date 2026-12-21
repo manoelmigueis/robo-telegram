@@ -1890,5 +1890,20 @@
     "imagens": [
       "img/124.png"
     ]
+  },
+  {
+    "id": "125-movie-theater-vocabulario",
+    "tipo": "lista",
+    "titulo": "🎬 Movie theater: vocabulário de cinema em inglês",
+    "corpo": "<p>Vai ver um filme na sua próxima viagem internacional? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Ticket office</td><td>Bilheteria</td></tr><tr><td>Popcorn</td><td>Pipoca</td></tr><tr><td>Soda</td><td>Refrigerante</td></tr><tr><td>Movie theater</td><td>Cinema</td></tr><tr><td>Screen</td><td>Tela</td></tr><tr><td>Seat</td><td>Assento</td></tr><tr><td>Subtitle</td><td>Legenda</td></tr><tr><td>Trailer</td><td>Trailer</td></tr></table><details><summary>👀 Como comprar pipoca em inglês?</summary><p>Para pedir uma pipoca grande, diga <b>Can I have a large popcorn, please?</b> de forma simples e natural.</p></details><p>🔁 Mande para aquele amigo que adora ver filmes.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "movies"
+    ],
+    "imagens": [
+      "img/125.png"
+    ]
   }
 ]
