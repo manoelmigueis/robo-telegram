@@ -1620,7 +1620,8 @@
     "pp:snowy-forest-winter-woman-portrait",
     "pc:cmxwy7w0r000ll8082xops9sh",
     "pp:cozy-christmas-fireplace-couple-portrait",
-    "pc:cmxwy75wi000hl808za8o5zuz"
+    "pc:cmxwy75wi000hl808za8o5zuz",
+    "pc:cmxwy6h72000dl808y4saeecd"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1636,7 +1637,7 @@
     "inicio": "2026-12-21T11:40:35+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 29,
     "msg": ""
