@@ -1905,5 +1905,20 @@
     "imagens": [
       "img/125.png"
     ]
+  },
+  {
+    "id": "126-mini-aula-rob",
+    "tipo": "aula",
+    "titulo": "📘 Mini-aula: ROB ou STEAL?",
+    "corpo": "<p>Em português usamos o verbo <b>roubar</b> para as duas situações, mas em inglês você precisa escolher entre <b>rob</b> e <b>steal</b>.</p><table><tr><th>💰 ROB: foca no lugar ou na vítima (lugar/pessoa)</th><th>💎 STEAL: foca no objeto que foi levado (coisa)</th></tr><tr><td>they robbed the bank (eles roubaram o banco)</td><td>someone stole my car (alguém roubou meu carro)</td></tr><tr><td>he was robbed on the street (ele foi assaltado na rua)</td><td>she stole my watch (ela roubou meu relógio)</td></tr></table><p>💡 <b>Regra prática:</b> use <b>rob</b> quando você diz *quem* sofreu o crime (o banco, a loja, a pessoa). Use <b>steal</b> quando você diz *o que* foi levado (o dinheiro, o carro, o celular).</p><details><summary>🧠 Desafio: \"They ___ 500 dollars from the store!\" É rob ou steal?</summary><p><b>Stole</b>. O foco está no objeto levado (500 dólares). Salve este post e mande para um amigo que estuda inglês!</p></details>",
+    "tags": [
+      "ingles",
+      "gramaticainglesa",
+      "aprenderingles",
+      "dicasdeingles"
+    ],
+    "imagens": [
+      "img/126.png"
+    ]
   }
 ]
