@@ -119,10 +119,11 @@
     "117-fast-food-vocabulario",
     "118-mini-aula-such",
     "119-doctor-office-vocabulario",
-    "120-delivery-vocabulario-entregas"
+    "120-delivery-vocabulario-entregas",
+    "121-bank-vocabulario-bancario"
   ],
-  "contador": 120,
-  "ultimo": "2026-12-21T17:01:11+00:00",
+  "contador": 121,
+  "ultimo": "2026-12-21T23:01:11+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -246,7 +247,8 @@
     "117-fast-food-vocabulario": "2026-12-20T17:01:07+00:00",
     "118-mini-aula-such": "2026-12-20T23:01:27+00:00",
     "119-doctor-office-vocabulario": "2026-12-21T13:01:10+00:00",
-    "120-delivery-vocabulario-entregas": "2026-12-21T17:01:11+00:00"
+    "120-delivery-vocabulario-entregas": "2026-12-21T17:01:11+00:00",
+    "121-bank-vocabulario-bancario": "2026-12-21T23:01:11+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -602,6 +604,9 @@
     ],
     "120-delivery-vocabulario-entregas": [
       8783
+    ],
+    "121-bank-vocabulario-bancario": [
+      8784
     ]
   }
 }
