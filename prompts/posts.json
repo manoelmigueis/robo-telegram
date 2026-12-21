@@ -15406,5 +15406,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmxx49dix0001jv08e63toff5",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A cute anthropomorphic [subject] in triple view: front-left, front, and back. Standing upright with a plump body, expressive face, and wearing [clothing/style]. Cartoon mascot in 3D animated feature-film style, highly detailed with soft shadows and a clean background</pre><p>💡 Troque &quot;subject&quot; pelo animal ou personagem que você quer e &quot;clothing/style&quot; pela roupa dele.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261221-3-crie-seu-ensaio-cinematogrfico",
+  "tipo": "prompt",
+  "titulo": "❄️ Crie seu ensaio cinematográfico na neve",
+  "prompt": "A realistic cinematic portrait of a young woman identical to the reference, standing in a snowy pine forest. She wears a white fluffy coat and soft fur hat - luxurious, cozy, and elegant. Slightly turned to the side, she looks over her shoulder with a calm, confident expression.\n\nSoft natural winter light - cool daylight with a blue snow tint and warm skin highlights. Snow sparkles gently; the background is slightly blurred for depth.\n\nHyper-realistic textures of fur, snow, and light reflection. Cold tones — white, silver, pale blue - with crisp winter atmosphere. Keep her exact face and hair, only adjust lighting and shadows to the scene.",
+  "prompt_en": "A realistic cinematic portrait of a young woman identical to the reference, standing in a snowy pine forest. She wears a white fluffy coat and soft fur hat - luxurious, cozy, and elegant. Slightly turned to the side, she looks over her shoulder with a calm, confident expression.\n\nSoft natural winter light - cool daylight with a blue snow tint and warm skin highlights. Snow sparkles gently; the background is slightly blurred for depth.\n\nHyper-realistic textures of fur, snow, and light reflection. Cold tones — white, silver, pale blue - with crisp winter atmosphere. Keep her exact face and hair, only adjust lighting and shadows to the scene.",
+  "dica": "Mande sua foto junto com o prompt. Troque \"white fluffy coat\" pela peça ou cor de roupa que preferir.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "prompts",
+   "neve",
+   "retrato",
+   "cinematografico"
+  ],
+  "imagens": [
+   "img/261221-3-crie-seu-ensaio-cinematogrfico.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/6e7528e2-01aa-4818-aeda-6e4f30bdbbb5.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/snowy-forest-winter-woman-portrait/",
+  "autor": "",
+  "chave": "pp:snowy-forest-winter-woman-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A realistic cinematic portrait of a young woman identical to the reference, standing in a snowy pine forest. She wears a white fluffy coat and soft fur hat - luxurious, cozy, and elegant. Slightly turned to the side, she looks over her shoulder with a calm, confident expression.\n\nSoft natural winter light - cool daylight with a blue snow tint and warm skin highlights. Snow sparkles gently; the background is slightly blurred for depth.\n\nHyper-realistic textures of fur, snow, and light reflection. Cold tones — white, silver, pale blue - with crisp winter atmosphere. Keep her exact face and hair, only adjust lighting and shadows to the scene.</pre><p>💡 Mande sua foto junto com o prompt. Troque &quot;white fluffy coat&quot; pela peça ou cor de roupa que preferir.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
