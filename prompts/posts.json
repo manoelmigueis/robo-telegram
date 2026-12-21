@@ -15431,5 +15431,30 @@
   "autor": "",
   "chave": "pp:snowy-forest-winter-woman-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A realistic cinematic portrait of a young woman identical to the reference, standing in a snowy pine forest. She wears a white fluffy coat and soft fur hat - luxurious, cozy, and elegant. Slightly turned to the side, she looks over her shoulder with a calm, confident expression.\n\nSoft natural winter light - cool daylight with a blue snow tint and warm skin highlights. Snow sparkles gently; the background is slightly blurred for depth.\n\nHyper-realistic textures of fur, snow, and light reflection. Cold tones — white, silver, pale blue - with crisp winter atmosphere. Keep her exact face and hair, only adjust lighting and shadows to the scene.</pre><p>💡 Mande sua foto junto com o prompt. Troque &quot;white fluffy coat&quot; pela peça ou cor de roupa que preferir.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261221-4-crie-uma-foto-linda-de-cisne-n",
+  "tipo": "prompt",
+  "titulo": "🦢 Crie uma foto linda de cisne no lago ao amanhecer",
+  "prompt": "A photorealistic photograph of a single white mute swan gliding calmly across a still, misty lake at dawn, seen from the side at water level. The swan is in the middle of the frame, facing right, with its long neck curved in a graceful S shape, its head held high, a bright orange bill with a black knob at the base, and clean white plumage with soft feather texture. Its body sits low on the water, and a faint reflection of the swan shimmers on the smooth surface below it. Gentle V-shaped ripples spread out behind the swan. Thin layers of soft morning mist float just above the water, especially toward the background, where the far shore shows as a faint, blurred line of dark reeds and trees. The sky is pale peach and soft lavender near the horizon, fading to light blue above, and the low sun gives the mist and the swan's feathers a warm, gentle glow. The foreground water is calm and glassy with subtle reflections of the sky colors. Natural colors, 200 mm telephoto lens, f/4, shallow depth of field keeping the swan sharp while the misty background dissolves softly. Serene, quiet, dreamlike dawn mood. Landscape 16:9. No people, boats, other birds, cygnets, text, watermarks or logos.",
+  "prompt_en": "A photorealistic photograph of a single white mute swan gliding calmly across a still, misty lake at dawn, seen from the side at water level. The swan is in the middle of the frame, facing right, with its long neck curved in a graceful S shape, its head held high, a bright orange bill with a black knob at the base, and clean white plumage with soft feather texture. Its body sits low on the water, and a faint reflection of the swan shimmers on the smooth surface below it. Gentle V-shaped ripples spread out behind the swan. Thin layers of soft morning mist float just above the water, especially toward the background, where the far shore shows as a faint, blurred line of dark reeds and trees. The sky is pale peach and soft lavender near the horizon, fading to light blue above, and the low sun gives the mist and the swan's feathers a warm, gentle glow. The foreground water is calm and glassy with subtle reflections of the sky colors. Natural colors, 200 mm telephoto lens, f/4, shallow depth of field keeping the swan sharp while the misty background dissolves softly. Serene, quiet, dreamlike dawn mood. Landscape 16:9. No people, boats, other birds, cygnets, text, watermarks or logos.",
+  "dica": "Troque \"white mute swan\" por \"black swan\" ou outro animal para mudar a ave.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "prompts",
+   "cisne",
+   "natureza",
+   "lago"
+  ],
+  "imagens": [
+   "img/261221-4-crie-uma-foto-linda-de-cisne-n.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1797837792528-49asev.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxwy7w0r000ll8082xops9sh_white-swan-gliding-across-a-misty-lake-at-dawn",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxwy7w0r000ll8082xops9sh",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic photograph of a single white mute swan gliding calmly across a still, misty lake at dawn, seen from the side at water level. The swan is in the middle of the frame, facing right, with its long neck curved in a graceful S shape, its head held high, a bright orange bill with a black knob at the base, and clean white plumage with soft feather texture. Its body sits low on the water, and a faint reflection of the swan shimmers on the smooth surface below it. Gentle V-shaped ripples spread out behind the swan. Thin layers of soft morning mist float just above the water, especially toward the background, where the far shore shows as a faint, blurred line of dark reeds and trees. The sky is pale peach and soft lavender near the horizon, fading to light blue above, and the low sun gives the mist and the swan&#x27;s feathers a warm, gentle glow. The foreground water is calm and glassy with subtle reflections of the sky colors. Natural colors, 200 mm telephoto lens, f/4, shallow depth of field keeping the swan sharp while the misty background dissolves softly. Serene, quiet, dreamlike dawn mood. Landscape 16:9. No people, boats, other birds, cygnets, text, watermarks or logos.</pre><p>💡 Troque &quot;white mute swan&quot; por &quot;black swan&quot; ou outro animal para mudar a ave.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
