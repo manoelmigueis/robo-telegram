@@ -125,7 +125,8 @@
     "129-caminhos-sebrae-para",
     "130-como-lucrar-com",
     "131-receita-federal-libera",
-    "132-sebrae-investe-milhoes"
+    "132-sebrae-investe-milhoes",
+    "133-brasil-bate-recorde"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -252,8 +253,8 @@
     "atento abre vaga home office com salário de r 1 621e benefícios",
     "universidades transformadoras programa do mec abrirá 630 novos cursos em federai"
   ],
-  "contador": 126,
-  "ultimo": "2026-12-20T23:01:05+00:00",
+  "contador": 127,
+  "ultimo": "2026-12-21T13:01:21+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -383,7 +384,8 @@
     "129-caminhos-sebrae-para": "2026-12-19T23:01:22+00:00",
     "130-como-lucrar-com": "2026-12-20T12:01:04+00:00",
     "131-receita-federal-libera": "2026-12-20T16:01:09+00:00",
-    "132-sebrae-investe-milhoes": "2026-12-20T23:01:05+00:00"
+    "132-sebrae-investe-milhoes": "2026-12-20T23:01:05+00:00",
+    "133-brasil-bate-recorde": "2026-12-21T13:01:21+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -739,6 +741,9 @@
     ],
     "132-sebrae-investe-milhoes": [
       9288
+    ],
+    "133-brasil-bate-recorde": [
+      9293
     ]
   },
   "reais": [
