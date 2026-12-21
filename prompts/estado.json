@@ -1624,7 +1624,8 @@
     "pc:cmxwy6h72000dl808y4saeecd",
     "pp:boy-leather-jacket-urban-fashion-portrait",
     "pc:cmxwy5b9i0009l80831mqvg1v",
-    "pp:mens-urban-casual-fashion-look"
+    "pp:mens-urban-casual-fashion-look",
+    "pp:man-portrait-golden-hour-garden"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1640,7 +1641,7 @@
     "inicio": "2026-12-21T11:40:35+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 10,
+    "feitos": 11,
     "meta": 12,
     "achados": 29,
     "msg": ""
