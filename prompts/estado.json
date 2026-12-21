@@ -1648,7 +1648,8 @@
     "pp:mens-summer-vacation-style",
     "pp:elegant-beach-couple-portraits",
     "pp:cinematic-black-suit-portrait",
-    "pp:still-typography-portrait"
+    "pp:still-typography-portrait",
+    "pp:dramatic-red-character-collage-poster"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1664,7 +1665,7 @@
     "inicio": "2026-12-21T20:27:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 24,
     "msg": ""
