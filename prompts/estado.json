@@ -1643,7 +1643,8 @@
     "pp:aesthetic-fairy-lights-woman-portrait",
     "pp:tradition-meets-trend",
     "pp:classic-car-mountain-lifestyle",
-    "pp:smart-casual-blazer-outfit-men"
+    "pp:smart-casual-blazer-outfit-men",
+    "pp:european-summer-vacation-aesthetic"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1659,7 +1660,7 @@
     "inicio": "2026-12-21T20:27:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 24,
     "msg": ""
