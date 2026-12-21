@@ -15456,5 +15456,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmxwy7w0r000ll8082xops9sh",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic photograph of a single white mute swan gliding calmly across a still, misty lake at dawn, seen from the side at water level. The swan is in the middle of the frame, facing right, with its long neck curved in a graceful S shape, its head held high, a bright orange bill with a black knob at the base, and clean white plumage with soft feather texture. Its body sits low on the water, and a faint reflection of the swan shimmers on the smooth surface below it. Gentle V-shaped ripples spread out behind the swan. Thin layers of soft morning mist float just above the water, especially toward the background, where the far shore shows as a faint, blurred line of dark reeds and trees. The sky is pale peach and soft lavender near the horizon, fading to light blue above, and the low sun gives the mist and the swan&#x27;s feathers a warm, gentle glow. The foreground water is calm and glassy with subtle reflections of the sky colors. Natural colors, 200 mm telephoto lens, f/4, shallow depth of field keeping the swan sharp while the misty background dissolves softly. Serene, quiet, dreamlike dawn mood. Landscape 16:9. No people, boats, other birds, cygnets, text, watermarks or logos.</pre><p>💡 Troque &quot;white mute swan&quot; por &quot;black swan&quot; ou outro animal para mudar a ave.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261221-5-crie-seu-ensaio-de-natal-de-ca",
+  "tipo": "prompt",
+  "titulo": "🎄 Crie seu ensaio de Natal de casal com seus rostos",
+  "prompt": "A couple with the same facial features, expression, proportions and identity as in the reference images.\nCreate a cozy ultra-realistic 4:5 vertical Christmas portrait. The male is sitting on the floor with legs bent slightly open, wearing a textured beige sweater and light pants, with a warm expression. The female kneels behind him, hugging him over the shoulders with both hands crossed on his chest, wearing a white cable-knit sweater, smiling warmly with her face slightly tilted and long wavy hair over one shoulder.\n\nBackground: a cozy elegant Christmas living room with a glowing fireplace, warm orange reflections, and a richly decorated snowy Christmas tree in white, gold, and champagne tones with soft yellow bokeh lights. Add festive décor above the fireplace and a green garland with subtle gold details on the side.\n\nStyle: photorealistic, warm cozy lighting, soft shadows, sharp skin and fabric texture, natural expressions, premium Christmas atmosphere, high detail, 8K quality.\n\nNegative: blurry face, extra fingers, distorted hands, plastic skin, cartoon look, over-smoothing, text, watermark.",
+  "prompt_en": "A couple with the same facial features, expression, proportions and identity as in the reference images.\nCreate a cozy ultra-realistic 4:5 vertical Christmas portrait. The male is sitting on the floor with legs bent slightly open, wearing a textured beige sweater and light pants, with a warm expression. The female kneels behind him, hugging him over the shoulders with both hands crossed on his chest, wearing a white cable-knit sweater, smiling warmly with her face slightly tilted and long wavy hair over one shoulder.\n\nBackground: a cozy elegant Christmas living room with a glowing fireplace, warm orange reflections, and a richly decorated snowy Christmas tree in white, gold, and champagne tones with soft yellow bokeh lights. Add festive décor above the fireplace and a green garland with subtle gold details on the side.\n\nStyle: photorealistic, warm cozy lighting, soft shadows, sharp skin and fabric texture, natural expressions, premium Christmas atmosphere, high detail, 8K quality.\n\nNegative: blurry face, extra fingers, distorted hands, plastic skin, cartoon look, over-smoothing, text, watermark.",
+  "dica": "Mande sua foto junto com o prompt e troque \"beige sweater\" pela cor da sua roupa",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "natal",
+   "casal",
+   "fotorrealista"
+  ],
+  "imagens": [
+   "img/261221-5-crie-seu-ensaio-de-natal-de-ca.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/191276ed-d897-4796-97bd-852546a4b375.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/cozy-christmas-fireplace-couple-portrait/",
+  "autor": "",
+  "chave": "pp:cozy-christmas-fireplace-couple-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A couple with the same facial features, expression, proportions and identity as in the reference images.\nCreate a cozy ultra-realistic 4:5 vertical Christmas portrait. The male is sitting on the floor with legs bent slightly open, wearing a textured beige sweater and light pants, with a warm expression. The female kneels behind him, hugging him over the shoulders with both hands crossed on his chest, wearing a white cable-knit sweater, smiling warmly with her face slightly tilted and long wavy hair over one shoulder.\n\nBackground: a cozy elegant Christmas living room with a glowing fireplace, warm orange reflections, and a richly decorated snowy Christmas tree in white, gold, and champagne tones with soft yellow bokeh lights. Add festive décor above the fireplace and a green garland with subtle gold details on the side.\n\nStyle: photorealistic, warm cozy lighting, soft shadows, sharp skin and fabric texture, natural expressions, premium Christmas atmosphere, high detail, 8K quality.\n\nNegative: blurry face, extra fingers, distorted hands, plastic skin, cartoon look, over-smoothing, text, watermark.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;beige sweater&quot; pela cor da sua roupa</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]

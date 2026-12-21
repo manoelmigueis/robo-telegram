@@ -1618,7 +1618,8 @@
     "pp:christmas-wreath-door-woman-portrait",
     "pc:cmxx49dix0001jv08e63toff5",
     "pp:snowy-forest-winter-woman-portrait",
-    "pc:cmxwy7w0r000ll8082xops9sh"
+    "pc:cmxwy7w0r000ll8082xops9sh",
+    "pp:cozy-christmas-fireplace-couple-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1634,7 +1635,7 @@
     "inicio": "2026-12-21T11:40:35+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 29,
     "msg": ""
