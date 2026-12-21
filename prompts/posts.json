@@ -15381,5 +15381,30 @@
   "autor": "",
   "chave": "pp:christmas-wreath-door-woman-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Photorealistic winter portrait of the same woman, preserving her appearance. She is gently leaning with her back against a matte black door decorated with two large spruce Christmas wreaths only — one on the left and one on the right. Each wreath is full, dense, made of thick evergreen branches, with one bronze satin bow and one small gingerbread-shaped ornament. No wall visible.\n\nThe framing captures her from the head down to just above the knees. Her legs are relaxed and natural, with no raised knee, standing in an easy, comfortable pose. She holds a small bouquet of fresh spruce branches wrapped in brown craft paper in one arm.\n\nHer head is slightly lifted, giving a soft, confident, airy feeling. She looks at the camera with a gentle, warm, charming smile, subtle and natural. Her wavy hair falls around her face, and with her other hand she lightly touches her white fluffy earmuffs. She is dressed in a long beige teddy coat, a white long scarf, a light brown sweater underneath, white pants visible near the knee area, and light knit gloves.\n\nSoft natural daylight highlights her face, the textures of the coat, scarf, gloves, and the spruce branches, while the dark door behind her enhances the cozy festive winter mood.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;woman&quot; por &quot;man&quot; se quiser mudar o gênero.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261221-2-crie-seu-mascote-3d-em-trs-ngu",
+  "tipo": "prompt",
+  "titulo": "🦊 Crie seu mascote 3D em três ângulos diferentes",
+  "prompt": "A cute anthropomorphic [subject] in triple view: front-left, front, and back. Standing upright with a plump body, expressive face, and wearing [clothing/style]. Cartoon mascot in 3D animated feature-film style, highly detailed with soft shadows and a clean background",
+  "prompt_en": "A cute anthropomorphic [subject] in triple view: front-left, front, and back. Standing upright with a plump body, expressive face, and wearing [clothing/style]. Cartoon mascot in 3D animated feature-film style, highly detailed with soft shadows and a clean background",
+  "dica": "Troque \"subject\" pelo animal ou personagem que você quer e \"clothing/style\" pela roupa dele.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "mascote",
+   "3d",
+   "personagem",
+   "cartoon"
+  ],
+  "imagens": [
+   "img/261221-2-crie-seu-mascote-3d-em-trs-ngu.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1797847960067-m367kb.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxx49dix0001jv08e63toff5_cute-3d-anthropomorphic-mascot-turnaround-front-left-front-and-back-triple-view-fill-in-template",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxx49dix0001jv08e63toff5",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A cute anthropomorphic [subject] in triple view: front-left, front, and back. Standing upright with a plump body, expressive face, and wearing [clothing/style]. Cartoon mascot in 3D animated feature-film style, highly detailed with soft shadows and a clean background</pre><p>💡 Troque &quot;subject&quot; pelo animal ou personagem que você quer e &quot;clothing/style&quot; pela roupa dele.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]

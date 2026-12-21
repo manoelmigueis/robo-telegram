@@ -1615,7 +1615,8 @@
     "pp:classic-monochrome-portrait-of-elegant-gentleman",
     "pp:man-cafe-lifestyle-coffee-portrait",
     "pp:aesthetic-woman-vintage-bicycle-flowers-portrait",
-    "pp:christmas-wreath-door-woman-portrait"
+    "pp:christmas-wreath-door-woman-portrait",
+    "pc:cmxx49dix0001jv08e63toff5"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1631,7 +1632,7 @@
     "inicio": "2026-12-21T11:40:35+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 29,
     "msg": ""
