@@ -3768,5 +3768,26 @@
   "imagens": [
    "img/139.jpg"
   ]
+ },
+ {
+  "id": "140-reforma-tributaria-veja",
+  "tipo": "lista",
+  "titulo": "🧾 Reforma Tributária: veja prazos e apoio do Sebrae",
+  "corpo": "<p>Se você tem um pequeno negócio ou emite notas fiscais, precisa acompanhar os prazos da nova Reforma Tributária.</p><p><b>1. Proposta no STF:</b> O governo pediu para esticar a fase de testes dos novos tributos até 1º de março de 2027.<br/><b>2. Data oficial mantida:</b> Enquanto o tribunal não homologar o acordo, o calendário inicial de 1º de janeiro de 2027 segue valendo.<br/><b>3. Sem folga nos tributos:</b> Mesmo com o adiamento dos testes, impostos como PIS, Cofins e IPI continuam sendo recolhidos normalmente.<br/><b>4. Sem multas imediatas:</b> Em 2027, a fiscalização vai focar em orientação e ajustes, sem punir erros de adaptação logo de cara.<br/><b>5. Apoio do Sebrae:</b> Foram liberados simulador, e-book e o curso online gratuito Reforma Tributária para capacitar equipes.</p><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse o curso online do Sebrae e use o suporte gratuito pelo telefone ou WhatsApp 0800 570 0800, que atende 24 horas.</p></details><p>Salve este post e compartilhe com quem tem CNPJ ou trabalha com vendas.</p>",
+  "tags": [
+   "rendaextra",
+   "empreendedorismo",
+   "sebrae",
+   "negocios"
+  ],
+  "arte": {
+   "titulo": "5 pontos da Reforma Tributária para pequenos negócios"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/economia-e-politica/reforma-tributaria-proposta-de-prorrogacao-para-marco-de-2027-exige-atencao-dos-pequenos-negocios/",
+  "materia": "Reforma Tributária: proposta de prorrogação para março de 2027 exige atenção dos pequenos negócios",
+  "imagens": [
+   "img/140.jpg"
+  ]
  }
 ]
