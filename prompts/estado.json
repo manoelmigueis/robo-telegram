@@ -1637,7 +1637,8 @@
     "pp:mens-urban-casual-fashion-look",
     "pp:man-portrait-golden-hour-garden",
     "pp:women-black-blazer-outfit",
-    "pp:funny-christmas-reindeer-riding-photo"
+    "pp:funny-christmas-reindeer-riding-photo",
+    "pp:big-head-3d-caricature-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1653,7 +1654,7 @@
     "inicio": "2026-12-21T20:27:29+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 24,
     "msg": ""
