@@ -126,7 +126,8 @@
     "130-como-lucrar-com",
     "131-receita-federal-libera",
     "132-sebrae-investe-milhoes",
-    "133-brasil-bate-recorde"
+    "133-brasil-bate-recorde",
+    "134-ifms-abre-vagas"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -254,8 +255,8 @@
     "universidades transformadoras programa do mec abrirá 630 novos cursos em federai",
     "mec e ufpr oferecem 2 4 mil vagas em curso de especialização em infância ead"
   ],
-  "contador": 127,
-  "ultimo": "2026-12-21T13:01:21+00:00",
+  "contador": 128,
+  "ultimo": "2026-12-21T16:01:35+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -386,7 +387,8 @@
     "130-como-lucrar-com": "2026-12-20T12:01:04+00:00",
     "131-receita-federal-libera": "2026-12-20T16:01:09+00:00",
     "132-sebrae-investe-milhoes": "2026-12-20T23:01:05+00:00",
-    "133-brasil-bate-recorde": "2026-12-21T13:01:21+00:00"
+    "133-brasil-bate-recorde": "2026-12-21T13:01:21+00:00",
+    "134-ifms-abre-vagas": "2026-12-21T16:01:35+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -745,6 +747,9 @@
     ],
     "133-brasil-bate-recorde": [
       9293
+    ],
+    "134-ifms-abre-vagas": [
+      9294
     ]
   },
   "reais": [
