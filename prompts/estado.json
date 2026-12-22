@@ -1687,7 +1687,8 @@
     "pc:cmxydkidw000ll808thpjwbe1",
     "pp:smart-casual-mens-street-style-look-portrait",
     "pp:mens-fashion-magazine-cover",
-    "pp:man-reading-book-pencil-sketch-illustration"
+    "pp:man-reading-book-pencil-sketch-illustration",
+    "pp:new-year-2027-transformation-poster"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1703,7 +1704,7 @@
     "inicio": "2026-12-22T18:15:30+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 24,
     "msg": ""
