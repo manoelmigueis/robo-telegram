@@ -1672,7 +1672,8 @@
     "pc:cmxydnnge000ljq08oout23ej",
     "pc:cmxydmwdt000hjq081jf4j909",
     "pp:monochrome-man-suit-adjusting-collar-portrait",
-    "pc:cmxydm57e000djq08nbdcvgq5"
+    "pc:cmxydm57e000djq08nbdcvgq5",
+    "pp:double-exposure-portrait-photography"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1688,7 +1689,7 @@
     "inicio": "2026-12-22T11:40:45+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 30,
     "msg": ""
