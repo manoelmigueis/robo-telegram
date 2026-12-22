@@ -130,7 +130,8 @@
     "134-ifms-abre-vagas",
     "135-sebrae-abre-curso",
     "136-fflch-usp-abre",
-    "137-usp-abre-mil"
+    "137-usp-abre-mil",
+    "138-mec-vai-abrir"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -264,8 +265,8 @@
     "quer aprender a usar inteligência artificial ufrn oferece curso gratuito e on li",
     "ministério da cultura abre vagas gratuitas no curso online sobre e cards e miniv"
   ],
-  "contador": 131,
-  "ultimo": "2026-12-22T19:01:13+00:00",
+  "contador": 132,
+  "ultimo": "2026-12-22T23:01:02+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -400,7 +401,8 @@
     "134-ifms-abre-vagas": "2026-12-21T16:01:35+00:00",
     "135-sebrae-abre-curso": "2026-12-21T23:01:40+00:00",
     "136-fflch-usp-abre": "2026-12-22T12:01:08+00:00",
-    "137-usp-abre-mil": "2026-12-22T16:01:05+00:00"
+    "137-usp-abre-mil": "2026-12-22T16:01:05+00:00",
+    "138-mec-vai-abrir": "2026-12-22T23:01:02+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -771,6 +773,9 @@
     ],
     "137-usp-abre-mil": [
       9302
+    ],
+    "138-mec-vai-abrir": [
+      9306
     ]
   },
   "reais": [
