@@ -15981,5 +15981,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmxyjct1y0009l6071j9y4u6q",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>single full-frame photograph: a giant crab on a fishing boat deck, crew posing, candid real moment, 1980s newspaper front page photo, halftone grain, no text, looks like an authentic archive photo --ar 1:2 --raw --no text, letters, logo, watermark, collage, split panels, border, distorted anatomy --v 9</pre><p>💡 Troque &quot;giant crab&quot; por outro animal ou objeto e &quot;fishing boat&quot; pelo cenário que quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261222-2-crie-uma-foto-engraada-de-urso",
+  "tipo": "prompt",
+  "titulo": "🐻 Crie uma foto engraçada de urso na barbearia",
+  "prompt": "single full-frame photograph: a bear sitting in a barber chair, candid real moment, 2000s compact digital camera photo, harsh flash, looks like an authentic archive photo --ar 1:2 --raw --hd --no text, letters, logo, watermark, collage, split panels, border, distorted anatomy --v 9",
+  "prompt_en": "single full-frame photograph: a bear sitting in a barber chair, candid real moment, 2000s compact digital camera photo, harsh flash, looks like an authentic archive photo --ar 1:2 --raw --hd --no text, letters, logo, watermark, collage, split panels, border, distorted anatomy --v 9",
+  "dica": "Troque a palavra \"bear\" pelo animal que você quiser colocar na cadeira do barbeiro",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "urso",
+   "barbearia",
+   "fotografia",
+   "vintage"
+  ],
+  "imagens": [
+   "img/261222-2-crie-uma-foto-engraada-de-urso.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1797933712060-leszol.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxyjbfps0005l607n0usa2j4_bear-in-the-barber-chair-candid-2000s-compact-digital-camera-archive-photo-12",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxyjbfps0005l607n0usa2j4",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>single full-frame photograph: a bear sitting in a barber chair, candid real moment, 2000s compact digital camera photo, harsh flash, looks like an authentic archive photo --ar 1:2 --raw --hd --no text, letters, logo, watermark, collage, split panels, border, distorted anatomy --v 9</pre><p>💡 Troque a palavra &quot;bear&quot; pelo animal que você quiser colocar na cadeira do barbeiro</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
