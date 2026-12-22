@@ -1676,7 +1676,8 @@
     "pp:double-exposure-portrait-photography",
     "pc:cmxydkidw000ll808thpjwbe1",
     "pp:smart-casual-mens-street-style-look-portrait",
-    "pp:mens-fashion-magazine-cover"
+    "pp:mens-fashion-magazine-cover",
+    "pp:man-reading-book-pencil-sketch-illustration"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1692,7 +1693,7 @@
     "inicio": "2026-12-22T11:40:45+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 30,
     "msg": ""
