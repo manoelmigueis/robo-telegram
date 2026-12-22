@@ -15956,5 +15956,30 @@
   "autor": "",
   "chave": "pp:dramatic-red-character-collage-poster",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a dramatic tribute poster with a bold red monochrome background. ” The background should feature a faint, large close-up of a man’s eyes blended into the red texture for intensity. In the center, design a collage layout with five vertical rectangular panels showing black-and-white portraits of the same stylish man(reference image), in different poses and expressions (serious, smiling, side profile, casual stance). Overlaying the panels in the foreground, place a larger, full-color cutout of the actor pointing confidently toward the viewer. He should have styled hair, a well groomed appearance, and wear a dark brown shirt with a charismatic expression. At the bottom, add a bold handwritten script-style signature text reading “Jhon” in large white brush lettering, Add subtle cinematic lighting, high contrast, sharp details, and a modern fan-made poster aesthetic. The overall mood should be powerful, celebratory, and stylish with a strong red-and-black theme.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;Jhon&quot; pelo seu nome no final do texto.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261222-1-crie-uma-foto-antiga-com-caran",
+  "tipo": "prompt",
+  "titulo": "🦀 Crie uma foto antiga com caranguejo gigante no barco",
+  "prompt": "single full-frame photograph: a giant crab on a fishing boat deck, crew posing, candid real moment, 1980s newspaper front page photo, halftone grain, no text, looks like an authentic archive photo --ar 1:2 --raw --no text, letters, logo, watermark, collage, split panels, border, distorted anatomy --v 9",
+  "prompt_en": "single full-frame photograph: a giant crab on a fishing boat deck, crew posing, candid real moment, 1980s newspaper front page photo, halftone grain, no text, looks like an authentic archive photo --ar 1:2 --raw --no text, letters, logo, watermark, collage, split panels, border, distorted anatomy --v 9",
+  "dica": "Troque \"giant crab\" por outro animal ou objeto e \"fishing boat\" pelo cenário que quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "fotografia",
+   "vintage",
+   "barco",
+   "pesca"
+  ],
+  "imagens": [
+   "img/261222-1-crie-uma-foto-antiga-com-caran.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1797933781468-tmmf85.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmxyjct1y0009l6071j9y4u6q_giant-crab-on-the-fishing-boat-deck-1980s-newspaper-front-page-archive-photo-with-halftone-grain-12",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmxyjct1y0009l6071j9y4u6q",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>single full-frame photograph: a giant crab on a fishing boat deck, crew posing, candid real moment, 1980s newspaper front page photo, halftone grain, no text, looks like an authentic archive photo --ar 1:2 --raw --no text, letters, logo, watermark, collage, split panels, border, distorted anatomy --v 9</pre><p>💡 Troque &quot;giant crab&quot; por outro animal ou objeto e &quot;fishing boat&quot; pelo cenário que quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
