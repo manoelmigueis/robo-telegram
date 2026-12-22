@@ -3832,5 +3832,26 @@
   "imagens": [
    "img/142.jpg"
   ]
+ },
+ {
+  "id": "143-ufrn-abre-curso",
+  "tipo": "lista",
+  "titulo": "🤖 UFRN abre curso grátis de IA online com certificado",
+  "corpo": "Saber usar inteligência artificial no trabalho virou exigência, mas você pode aprender do zero sem pagar nada.<br/><br/><b>1.</b> Curso gratuito da UFRN sobre inteligência artificial.<br/><b>2.</b> Formação 100% online para estudar no seu próprio ritmo.<br/><b>3.</b> Carga horária de 40 horas com certificado em até 24 horas.<br/><b>4.</b> Aberto para qualquer pessoa, não apenas para educadores.<br/><b>5.</b> Inscrições abertas pelo site iaparaeducadores.sedis.ufrn.br.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Para se inscrever hoje mesmo, acesse o site oficial da UFRN usando a sua conta cadastrada no portal Gov.br.</p></details><br/>Salve esta dica ou mande para quem quer aprender IA de graça.",
+  "tags": [
+   "rendaextra",
+   "cursosgratis",
+   "inteligenciaartificial",
+   "capacitacao"
+  ],
+  "arte": {
+   "titulo": "4 O que a UFRN oferece"
+  },
+  "fonte": "Blog do Dina",
+  "link": "https://blogdodina.com/inteligencia-artificial-curso-gratuito-ufrn/",
+  "materia": "Quer aprender a usar inteligência artificial? UFRN oferece curso gratuito e on-line",
+  "imagens": [
+   "img/143.jpg"
+  ]
  }
 ]
