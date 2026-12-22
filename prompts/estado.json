@@ -1671,7 +1671,8 @@
     "pp:realistic-dot-sketch-portrait-woman-prompt",
     "pc:cmxydnnge000ljq08oout23ej",
     "pc:cmxydmwdt000hjq081jf4j909",
-    "pp:monochrome-man-suit-adjusting-collar-portrait"
+    "pp:monochrome-man-suit-adjusting-collar-portrait",
+    "pc:cmxydm57e000djq08nbdcvgq5"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1687,7 +1688,7 @@
     "inicio": "2026-12-22T11:40:45+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 30,
     "msg": ""
