@@ -1936,5 +1936,20 @@
     "imagens": [
       "img/127.png"
     ]
+  },
+  {
+    "id": "128-stationery-material-escolar",
+    "tipo": "lista",
+    "titulo": "📚 Stationery: material escolar e de escritório em inglês",
+    "corpo": "<p>Precisa comprar canetas ou cadernos na sua viagem? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Pencil</td><td>Lápis</td></tr><tr><td>Pen</td><td>Caneta</td></tr><tr><td>Eraser</td><td>Borracha</td></tr><tr><td>Notebook</td><td>Caderno</td></tr><tr><td>Ruler</td><td>Régua</td></tr><tr><td>Scissors</td><td>Tesoura</td></tr><tr><td>Glue</td><td>Cola</td></tr><tr><td>Backpack</td><td>Mochila</td></tr></table><details><summary>👀 Como pedir uma caneta emprestada?</summary><p>Para pedir algo educadamente, diga <b>Can I borrow a pen, please?</b> de forma simples e direta.</p></details><p>🔁 Mande para aquele amigo que estuda ou trabalha com você.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "stationery"
+    ],
+    "imagens": [
+      "img/128.png"
+    ]
   }
 ]
