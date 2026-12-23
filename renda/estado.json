@@ -131,7 +131,8 @@
     "135-sebrae-abre-curso",
     "136-fflch-usp-abre",
     "137-usp-abre-mil",
-    "138-mec-vai-abrir"
+    "138-mec-vai-abrir",
+    "139-ufpr-mec-abrem"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -266,8 +267,8 @@
     "ministério da cultura abre vagas gratuitas no curso online sobre e cards e miniv",
     "2027 será um grande ano para fortalecer ainda mais o empreendedorismo diz presid"
   ],
-  "contador": 132,
-  "ultimo": "2026-12-22T23:01:02+00:00",
+  "contador": 133,
+  "ultimo": "2026-12-23T12:01:01+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -403,7 +404,8 @@
     "135-sebrae-abre-curso": "2026-12-21T23:01:40+00:00",
     "136-fflch-usp-abre": "2026-12-22T12:01:08+00:00",
     "137-usp-abre-mil": "2026-12-22T16:01:05+00:00",
-    "138-mec-vai-abrir": "2026-12-22T23:01:02+00:00"
+    "138-mec-vai-abrir": "2026-12-22T23:01:02+00:00",
+    "139-ufpr-mec-abrem": "2026-12-23T12:01:01+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -777,6 +779,9 @@
     ],
     "138-mec-vai-abrir": [
       9306
+    ],
+    "139-ufpr-mec-abrem": [
+      9310
     ]
   },
   "reais": [
