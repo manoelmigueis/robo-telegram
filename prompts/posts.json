@@ -16681,5 +16681,30 @@
   "autor": "",
   "chave": "pp:japanese-anime-style-illustration",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>An imaginative illustration of &#x27;me&#x27;, Japanese anime illustration style, highly distinct character features, natural expressive face, half-body shot, dynamic pose, highly detailed clothing, hand-drawn sketch style, ink splash brushstrokes, loose expressive lines, a mix of pastel and ink wash, rough manga draft texture, minimalist white background, floating symbolic elements around the character, moody and atmospheric, intricate details, masterpiece, 8k resolution, high quality.</pre><p>💡 Mande sua foto junto com o prompt e troque &#x27;me&#x27; pela descrição do seu personagem.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261223-3-crie-sua-capa-de-revista-de-mo",
+  "tipo": "prompt",
+  "titulo": "🕶️ Crie sua capa de revista de moda com seu rosto",
+  "prompt": "*Ultra-realistic cinematic portrait of a young man with the same facial structure and expression as the uploaded reference photo, maintaining accurate face identity and natural skin texture.  black rectangular sunglasses, wearing a premium dark brown plaid/checkered shirt with the top buttons open. Looking slightly to the left with a confident and relaxed expression. Shot during golden hour with warm sunset backlighting creating a glowing hair rim light, soft cinematic lighting, creamy bokeh background, shallow depth of field, DSLR quality, 85mm portrait lens, f/1.4, HDR, ultra-detailed skin, realistic hair strands, natural colors, sharp focus on the face, luxury fashion editorial style, premium color grading, high contrast, 8K, photorealistic, masterpiece, best quality, highly detailed, professional photography, no blur, no distortion, no extra fingers, no duplicate face, no artifacts. Aspect ratio 4:5*\n\n*Negative Prompt:*\n\nlow quality, blurry, noisy, overexposed, underexposed, cartoon, anime, CGI, painting, deformed face, bad anatomy, extra limbs, duplicate person, extra eyes, crossed eyes, watermark, logo, text, cropped, out of frame, oversaturated, plastic skin, low resolution.",
+  "prompt_en": "*Ultra-realistic cinematic portrait of a young man with the same facial structure and expression as the uploaded reference photo, maintaining accurate face identity and natural skin texture.  black rectangular sunglasses, wearing a premium dark brown plaid/checkered shirt with the top buttons open. Looking slightly to the left with a confident and relaxed expression. Shot during golden hour with warm sunset backlighting creating a glowing hair rim light, soft cinematic lighting, creamy bokeh background, shallow depth of field, DSLR quality, 85mm portrait lens, f/1.4, HDR, ultra-detailed skin, realistic hair strands, natural colors, sharp focus on the face, luxury fashion editorial style, premium color grading, high contrast, 8K, photorealistic, masterpiece, best quality, highly detailed, professional photography, no blur, no distortion, no extra fingers, no duplicate face, no artifacts. Aspect ratio 4:5*\n\n*Negative Prompt:*\n\nlow quality, blurry, noisy, overexposed, underexposed, cartoon, anime, CGI, painting, deformed face, bad anatomy, extra limbs, duplicate person, extra eyes, crossed eyes, watermark, logo, text, cropped, out of frame, oversaturated, plastic skin, low resolution.",
+  "dica": "Mande sua foto junto com o prompt e troque \"black rectangular sunglasses\" pelo seu óculos preferido",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "moda",
+   "fotorrealista",
+   "editorial"
+  ],
+  "imagens": [
+   "img/261223-3-crie-sua-capa-de-revista-de-mo.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/6f0decad-e144-43d9-add9-8ccd719c1386.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/golden-hour-male-sunglasses-portrait/",
+  "autor": "",
+  "chave": "pp:golden-hour-male-sunglasses-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>*Ultra-realistic cinematic portrait of a young man with the same facial structure and expression as the uploaded reference photo, maintaining accurate face identity and natural skin texture.  black rectangular sunglasses, wearing a premium dark brown plaid/checkered shirt with the top buttons open. Looking slightly to the left with a confident and relaxed expression. Shot during golden hour with warm sunset backlighting creating a glowing hair rim light, soft cinematic lighting, creamy bokeh background, shallow depth of field, DSLR quality, 85mm portrait lens, f/1.4, HDR, ultra-detailed skin, realistic hair strands, natural colors, sharp focus on the face, luxury fashion editorial style, premium color grading, high contrast, 8K, photorealistic, masterpiece, best quality, highly detailed, professional photography, no blur, no distortion, no extra fingers, no duplicate face, no artifacts. Aspect ratio 4:5*\n\n*Negative Prompt:*\n\nlow quality, blurry, noisy, overexposed, underexposed, cartoon, anime, CGI, painting, deformed face, bad anatomy, extra limbs, duplicate person, extra eyes, crossed eyes, watermark, logo, text, cropped, out of frame, oversaturated, plastic skin, low resolution.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;black rectangular sunglasses&quot; pelo seu óculos preferido</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
