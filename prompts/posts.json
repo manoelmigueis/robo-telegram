@@ -16656,5 +16656,30 @@
   "autor": "",
   "chave": "pp:new-year-2027-rocket-photo",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a photorealistic New Year fantasy portrait in 4:5 format. Use the uploaded portrait as the identity reference. Preserve the exact facial features, natural age, smile and hairstyle.\n​Show the person surfing on a gigantic red-and-white striped firework rocket with a polished gold nose cone. The rocket flies diagonally upward above a city at night, leaving a brilliant trail of white, red and golden sparks.\n​She wears an open crimson bomber jacket, black jeans, white sneakers and stylish transparent yellow glasses. Keep her eyes visible through the lightly tinted lenses. Both feet rest firmly on the rocket, her knees are bent and her arms extend for balance.\n​Use realistic adult anatomy, natural hands and balanced head-to-body proportions. Avoid an oversized head or shortened limbs.\n​Pink, cyan and violet fireworks form the glowing numbers “2027” above her. Add soft distant city lights, rich indigo shadows and warm light from the sparks. Sharp face and rocket, realistic skin and fabric, cinematic depth of field. Keep her entire body and all four numbers visible.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;red-and-white&quot; pelas cores que você quiser no foguete</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261223-2-crie-sua-verso-em-anime-japons",
+  "tipo": "prompt",
+  "titulo": "🎨 Crie sua versão em anime japonês com seu rosto",
+  "prompt": "An imaginative illustration of 'me', Japanese anime illustration style, highly distinct character features, natural expressive face, half-body shot, dynamic pose, highly detailed clothing, hand-drawn sketch style, ink splash brushstrokes, loose expressive lines, a mix of pastel and ink wash, rough manga draft texture, minimalist white background, floating symbolic elements around the character, moody and atmospheric, intricate details, masterpiece, 8k resolution, high quality.",
+  "prompt_en": "An imaginative illustration of 'me', Japanese anime illustration style, highly distinct character features, natural expressive face, half-body shot, dynamic pose, highly detailed clothing, hand-drawn sketch style, ink splash brushstrokes, loose expressive lines, a mix of pastel and ink wash, rough manga draft texture, minimalist white background, floating symbolic elements around the character, moody and atmospheric, intricate details, masterpiece, 8k resolution, high quality.",
+  "dica": "Mande sua foto junto com o prompt e troque 'me' pela descrição do seu personagem.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "anime",
+   "retrato",
+   "ilustracao",
+   "mangá"
+  ],
+  "imagens": [
+   "img/261223-2-crie-sua-verso-em-anime-japons.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/de7e5bd4-21b9-422b-a083-586ebc87d19f.jpg",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/japanese-anime-style-illustration/",
+  "autor": "",
+  "chave": "pp:japanese-anime-style-illustration",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>An imaginative illustration of &#x27;me&#x27;, Japanese anime illustration style, highly distinct character features, natural expressive face, half-body shot, dynamic pose, highly detailed clothing, hand-drawn sketch style, ink splash brushstrokes, loose expressive lines, a mix of pastel and ink wash, rough manga draft texture, minimalist white background, floating symbolic elements around the character, moody and atmospheric, intricate details, masterpiece, 8k resolution, high quality.</pre><p>💡 Mande sua foto junto com o prompt e troque &#x27;me&#x27; pela descrição do seu personagem.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
