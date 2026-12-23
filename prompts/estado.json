@@ -1743,10 +1743,10 @@
   "garimpo": {
     "inicio": "2026-12-23T18:12:37+00:00",
     "fim": null,
-    "fase": "buscando",
+    "fase": "escrevendo",
     "feitos": 0,
-    "meta": 0,
-    "achados": 0,
+    "meta": 12,
+    "achados": 24,
     "msg": ""
   }
 }
