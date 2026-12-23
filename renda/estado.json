@@ -132,7 +132,8 @@
     "136-fflch-usp-abre",
     "137-usp-abre-mil",
     "138-mec-vai-abrir",
-    "139-ufpr-mec-abrem"
+    "139-ufpr-mec-abrem",
+    "140-reforma-tributaria-veja"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -268,8 +269,8 @@
     "2027 será um grande ano para fortalecer ainda mais o empreendedorismo diz presid",
     "dos muros de curitiba ao mundo paulo auma transforma grafite em profissão e ferr"
   ],
-  "contador": 133,
-  "ultimo": "2026-12-23T12:01:01+00:00",
+  "contador": 134,
+  "ultimo": "2026-12-23T16:01:10+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -406,7 +407,8 @@
     "136-fflch-usp-abre": "2026-12-22T12:01:08+00:00",
     "137-usp-abre-mil": "2026-12-22T16:01:05+00:00",
     "138-mec-vai-abrir": "2026-12-22T23:01:02+00:00",
-    "139-ufpr-mec-abrem": "2026-12-23T12:01:01+00:00"
+    "139-ufpr-mec-abrem": "2026-12-23T12:01:01+00:00",
+    "140-reforma-tributaria-veja": "2026-12-23T16:01:10+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -783,6 +785,9 @@
     ],
     "139-ufpr-mec-abrem": [
       9310
+    ],
+    "140-reforma-tributaria-veja": [
+      9311
     ]
   },
   "reais": [
