@@ -3874,5 +3874,26 @@
   "imagens": [
    "img/144.jpg"
   ]
+ },
+ {
+  "id": "145-como-transformar-sua",
+  "tipo": "lista",
+  "titulo": "🎨 Como transformar sua arte em profissão e viver dela",
+  "corpo": "Transformar o que você gosta de desenhar ou criar em uma renda exige técnica, persistência e gestão. Veja o caminho que ajudou profissionais a viverem do próprio talento:<br/><br/><b>1.</b> Comece praticando muito a técnica para que a qualidade do seu trabalho abra portas de forma natural.<br/><br/><b>2.</b> Combine frentes diferentes, como dar aulas ou oficinas em instituições, para estabilizar os ganhos.<br/><br/><b>3.</b> Busque referências e estude materiais práticos de gestão e empreendedorismo para organizar melhor os seus prazos.<br/><br/><b>4.</b> Aprenda a fazer orçamentos e prestar contas dos seus projetos para lidar com a parte burocrática.<br/><br/><b>5.</b> Formalize o seu negócio assim que possível para conseguir emitir notas e negociar com mais segurança.<br/><br/><b>6.</b> Conecte seus projetos a temas que despertam reflexão e interesse no mercado atual.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Identifique em quais tarefas do seu trabalho criativo você se vira melhor e onde precisa de ajuda externa. Dividir funções ou buscar apoio técnico economiza tempo e evita erros no início.</p></details><br/>Salve esta dica ou mande para aquele amigo que ama desenhar e quer viver disso!",
+  "tags": [
+   "rendaextra",
+   "empreendedorismo",
+   "criatividade",
+   "trabalho"
+  ],
+  "arte": {
+   "titulo": "4 passos para viver de arte"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/cultura-empreendedora/dos-muros-de-curitiba-ao-mundo-paulo-auma-transforma-grafite-em-profissao-e-ferramenta-de-transformacao/",
+  "materia": "Dos muros de Curitiba ao mundo, Paulo Auma transforma grafite em profissão e ferramenta de transformação",
+  "imagens": [
+   "img/145.jpg"
+  ]
  }
 ]
