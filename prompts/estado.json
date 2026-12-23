@@ -1704,7 +1704,8 @@
     "pp:romantic-christmas-couple-snowy-forest-prompt",
     "pc:cmxzyysee0001kz08hdmksyp9",
     "pp:cute-couple-3-panel-photo-strip-prompt",
-    "pp:romantic-christmas-balcony-couple-portrait"
+    "pp:romantic-christmas-balcony-couple-portrait",
+    "pc:cmxzz0io80001jy07chuc7fp6"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1720,7 +1721,7 @@
     "inicio": "2026-12-23T11:40:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 29,
     "msg": ""
