@@ -1705,7 +1705,8 @@
     "pc:cmxzyysee0001kz08hdmksyp9",
     "pp:cute-couple-3-panel-photo-strip-prompt",
     "pp:romantic-christmas-balcony-couple-portrait",
-    "pc:cmxzz0io80001jy07chuc7fp6"
+    "pc:cmxzz0io80001jy07chuc7fp6",
+    "pp:pixar-style-christmas-man-ai-photo-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1721,7 +1722,7 @@
     "inicio": "2026-12-23T11:40:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 29,
     "msg": ""
