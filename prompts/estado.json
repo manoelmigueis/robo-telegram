@@ -1731,7 +1731,8 @@
     "pp:double-exposure-family-studio-photo",
     "pp:new-year-2027-rocket-photo",
     "pp:japanese-anime-style-illustration",
-    "pp:golden-hour-male-sunglasses-portrait"
+    "pp:golden-hour-male-sunglasses-portrait",
+    "pp:man-modern-metro-train-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1747,7 +1748,7 @@
     "inicio": "2026-12-23T18:12:37+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 3,
+    "feitos": 4,
     "meta": 12,
     "achados": 24,
     "msg": ""
