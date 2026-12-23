@@ -1966,5 +1966,20 @@
     "imagens": [
       "img/129.png"
     ]
+  },
+  {
+    "id": "130-mini-aula-make",
+    "tipo": "aula",
+    "titulo": "📘 Mini-aula: MAKE ou DO?",
+    "corpo": "<p>Em português usamos o verbo <b>fazer</b> para as duas situações, mas em inglês você precisa escolher entre <b>make</b> e <b>do</b>.</p><table><tr><th>🛠️ MAKE: criar, construir ou produzir algo novo</th><th>📋 DO: realizar uma tarefa, ação ou trabalho</th></tr><tr><td>i can make a cake (eu consigo fazer um bolo)</td><td>do your homework (faça sua lição de casa)</td></tr><tr><td>she made a mistake (ela cometeu um erro)</td><td>do the laundry (lave a roupa)</td></tr></table><p>💡 <b>Regra prática:</b> use <b>make</b> quando o resultado final é algo físico ou novo que você criou. Use <b>do</b> para tarefas rotineiras, obrigações ou trabalhos que não criam um objeto novo.</p><details><summary>🧠 Desafio: \"Can you ___ me a favor?\" É make ou do?</summary><p><b>Do</b>. Pedir um favor é uma ação ou tarefa, não a criação de algo novo. Salve este post e mande para um amigo que estuda inglês!</p></details>",
+    "tags": [
+      "ingles",
+      "gramaticainglesa",
+      "aprenderingles",
+      "dicasdeingles"
+    ],
+    "imagens": [
+      "img/130.png"
+    ]
   }
 ]
