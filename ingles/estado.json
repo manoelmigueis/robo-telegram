@@ -123,10 +123,11 @@
     "121-bank-vocabulario-bancario",
     "122-mini-aula-hear",
     "123-the-dentist-vocabulario",
-    "124-pet-shop-vocabulario"
+    "124-pet-shop-vocabulario",
+    "125-movie-theater-vocabulario"
   ],
-  "contador": 124,
-  "ultimo": "2026-12-22T23:00:59+00:00",
+  "contador": 125,
+  "ultimo": "2026-12-23T13:01:10+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -254,7 +255,8 @@
     "121-bank-vocabulario-bancario": "2026-12-21T23:01:11+00:00",
     "122-mini-aula-hear": "2026-12-22T13:01:19+00:00",
     "123-the-dentist-vocabulario": "2026-12-22T17:01:06+00:00",
-    "124-pet-shop-vocabulario": "2026-12-22T23:00:59+00:00"
+    "124-pet-shop-vocabulario": "2026-12-22T23:00:59+00:00",
+    "125-movie-theater-vocabulario": "2026-12-23T13:01:10+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -622,6 +624,9 @@
     ],
     "124-pet-shop-vocabulario": [
       8794
+    ],
+    "125-movie-theater-vocabulario": [
+      8798
     ]
   }
 }
