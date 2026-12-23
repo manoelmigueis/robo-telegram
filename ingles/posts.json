@@ -1997,5 +1997,20 @@
     "imagens": [
       "img/131.png"
     ]
+  },
+  {
+    "id": "132-beach-day-vocabulario",
+    "tipo": "lista",
+    "titulo": "🏖️ Beach day: vocabulário de praia em inglês",
+    "corpo": "<p>Vai curtir um dia de sol na praia na sua próxima viagem? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Sunscreen</td><td>Protetor solar</td></tr><tr><td>Sunglasses</td><td>Óculos de sol</td></tr><tr><td>Towel</td><td>Toalha</td></tr><tr><td>Umbrella</td><td>Guarda-sol</td></tr><tr><td>Sand</td><td>Areia</td></tr><tr><td>Wave</td><td>Onda</td></tr><tr><td>Flip-flops</td><td>Chinelo</td></tr><tr><td>Cooler</td><td>Caixa térmica</td></tr></table><details><summary>👀 Como pedir protetor solar emprestado?</summary><p>Para pedir algo educadamente, diga <b>Can I borrow some sunscreen, please?</b> de forma simples e direta.</p></details><p>🔁 Mande paraquele amigo que ama praia.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "beach"
+    ],
+    "imagens": [
+      "img/132.png"
+    ]
   }
 ]
