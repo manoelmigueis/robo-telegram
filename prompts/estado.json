@@ -1754,11 +1754,11 @@
   ],
   "garimpo": {
     "inicio": "2026-12-23T18:12:37+00:00",
-    "fim": null,
-    "fase": "escrevendo",
+    "fim": "2026-12-23T18:14:36+00:00",
+    "fase": "pronto",
     "feitos": 12,
     "meta": 12,
     "achados": 24,
-    "msg": ""
+    "msg": "12 prompt(s) novo(s) entraram."
   }
 }
