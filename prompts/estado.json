@@ -1710,7 +1710,8 @@
     "pc:cmxzthgas000xjp07i1jikjrp",
     "pp:dual-tone-rim-light-portrait-ai-prompt",
     "pc:cmxztgpl2000tjp073smcq7l1",
-    "pp:new-year-2027-walking-photo"
+    "pp:new-year-2027-walking-photo",
+    "pc:cmxztfyst000pjp078o6ftki1"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1726,7 +1727,7 @@
     "inicio": "2026-12-23T11:40:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 29,
     "msg": ""
