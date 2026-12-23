@@ -1707,7 +1707,8 @@
     "pp:romantic-christmas-balcony-couple-portrait",
     "pc:cmxzz0io80001jy07chuc7fp6",
     "pp:pixar-style-christmas-man-ai-photo-prompt",
-    "pc:cmxzthgas000xjp07i1jikjrp"
+    "pc:cmxzthgas000xjp07i1jikjrp",
+    "pp:dual-tone-rim-light-portrait-ai-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1723,7 +1724,7 @@
     "inicio": "2026-12-23T11:40:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 3,
+    "feitos": 4,
     "meta": 12,
     "achados": 29,
     "msg": ""
