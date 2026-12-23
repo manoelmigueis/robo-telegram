@@ -1713,7 +1713,8 @@
     "pp:new-year-2027-walking-photo",
     "pc:cmxztfyst000pjp078o6ftki1",
     "pp:chibi-christmas-snow-globe-portrait",
-    "pc:cmxzte5jx000ljp072ewwd68h"
+    "pc:cmxzte5jx000ljp072ewwd68h",
+    "pp:playful-stacked-christmas-family-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1729,7 +1730,7 @@
     "inicio": "2026-12-23T11:40:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 9,
+    "feitos": 10,
     "meta": 12,
     "achados": 29,
     "msg": ""
