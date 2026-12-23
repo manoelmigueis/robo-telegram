@@ -1736,7 +1736,8 @@
     "pp:boy-3d-glowing-name-letters-photo",
     "pp:vintage-jeep-coastal-lifestyle",
     "pp:romantic-couple-watercolor-painting-love-status",
-    "pp:man-ocean-view-cruise-vacation"
+    "pp:man-ocean-view-cruise-vacation",
+    "pp:man-black-suit-professional-studio-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1752,7 +1753,7 @@
     "inicio": "2026-12-23T18:12:37+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 8,
+    "feitos": 9,
     "meta": 12,
     "achados": 24,
     "msg": ""
