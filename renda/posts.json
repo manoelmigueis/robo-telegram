@@ -3916,5 +3916,26 @@
   "imagens": [
    "img/146.jpg"
   ]
+ },
+ {
+  "id": "147-puc-abre-cursos",
+  "tipo": "lista",
+  "titulo": "🎓 PUC abre 41 cursos grátis e online",
+  "corpo": "Quem quer melhorar o currículo e aprender coisas novas sem pagar nada já pode se planejar.<br/><br/><b>1.</b> A PUC do Rio Grande do Sul abriu inscrições para 41 cursos.<br/><b>2.</b> A formação é totalmente online e gratuita.<br/><b>3.</b> As opções ajudam a atualizar o conhecimento em várias áreas.<br/><b>4.</b> Dá para estudar direto de casa, no seu próprio ritmo.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse o site oficial da PUC-RS na página de formação gratuita para ver a lista completa dos 41 cursos disponíveis e fazer sua inscrição hoje mesmo.</p></details><br/>Salve esta dica ou mande para aquele amigo que quer estudar de graça.",
+  "tags": [
+   "rendaextra",
+   "cursosgratis",
+   "estudar",
+   "capacitacao"
+  ],
+  "arte": {
+   "titulo": "41 cursos grátis na PUC"
+  },
+  "fonte": "InfoEducação",
+  "link": "https://infoeducacao.com.br/pus-recebe-inscricoes-para-41-cursos-gratuitos-totalmente-online/",
+  "materia": "PUC recebe inscrições para 41 cursos gratuitos totalmente online",
+  "imagens": [
+   "img/147.jpg"
+  ]
  }
 ]
