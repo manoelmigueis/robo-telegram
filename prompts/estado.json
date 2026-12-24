@@ -1778,7 +1778,8 @@
     "pp:cinematic-man-in-rain-portrait-ai-prompt",
     "pp:stylish-man-in-black-fashion-portrait",
     "pp:indian-bride-red-lehenga-portrait",
-    "pp:traditional-indian-woman-portrait"
+    "pp:traditional-indian-woman-portrait",
+    "pp:matching-couple-ethnic-party-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1794,7 +1795,7 @@
     "inicio": "2026-12-24T17:55:58+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 26,
     "msg": ""
