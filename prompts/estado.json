@@ -1769,11 +1769,11 @@
   ],
   "garimpo": {
     "inicio": "2026-12-24T11:40:33+00:00",
-    "fim": null,
-    "fase": "escrevendo",
+    "fim": "2026-12-24T11:50:16+00:00",
+    "fase": "pronto",
     "feitos": 5,
     "meta": 12,
     "achados": 28,
-    "msg": ""
+    "msg": "5 prompt(s) novo(s) entraram."
   }
 }
