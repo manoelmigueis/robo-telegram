@@ -2012,5 +2012,20 @@
     "imagens": [
       "img/132.png"
     ]
+  },
+  {
+    "id": "133-pet-animals-animais",
+    "tipo": "lista",
+    "titulo": "🐾 Pet animals: animais de estimação em inglês",
+    "corpo": "<p>Vai falar sobre os seus bichinhos ou quer aprender o nome deles em inglês? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Dog</td><td>Cachorro</td></tr><tr><td>Cat</td><td>Gato</td></tr><tr><td>Hamster</td><td>Hamster</td></tr><tr><td>Rabbit</td><td>Coelho</td></tr><tr><td>Parrot</td><td>Papagaio</td></tr><tr><td>Turtle</td><td>Tartaruga</td></tr><tr><td>Fish</td><td>Peixe</td></tr><tr><td>Guinea pig</td><td>Porquinho-da-índia</td></tr></table><details><summary>👀 Como perguntar se alguém tem animais?</summary><p>Para perguntar de forma natural, diga <b>Do you have any pets?</b> simples e direto.</p></details><p>🔁 Mande para aquele amigo que ama animais.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "pets"
+    ],
+    "imagens": [
+      "img/133.png"
+    ]
   }
 ]
