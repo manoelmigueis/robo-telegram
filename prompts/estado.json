@@ -1754,7 +1754,8 @@
     "pp:half-red-white-dragon-shirt-portrait",
     "pc:cmy1e4v500009l608zuge9oav",
     "pp:mens-summer-evening-portrait",
-    "pc:cmy18fmbx0009lh08c0liq9a4"
+    "pc:cmy18fmbx0009lh08c0liq9a4",
+    "pp:white-pinstripe-mens-fashion-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1770,7 +1771,7 @@
     "inicio": "2026-12-24T11:40:33+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 28,
     "msg": ""
