@@ -1772,7 +1772,8 @@
     "pc:cmy18dim30005lh08wiek2x8l",
     "pp:cinematic-superhero-film-set-prompt",
     "pc:cmy18ctch0001lh08eajtz3o3",
-    "pp:father-son-studio-portrait-ai-prompt"
+    "pp:father-son-studio-portrait-ai-prompt",
+    "pp:couple-golden-hour-city-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1788,7 +1789,7 @@
     "inicio": "2026-12-24T17:55:58+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 26,
     "msg": ""
