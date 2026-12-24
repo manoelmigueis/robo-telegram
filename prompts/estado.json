@@ -1776,7 +1776,8 @@
     "pp:couple-golden-hour-city-portrait",
     "pp:3d-mini-me-green-wall-avatar",
     "pp:cinematic-man-in-rain-portrait-ai-prompt",
-    "pp:stylish-man-in-black-fashion-portrait"
+    "pp:stylish-man-in-black-fashion-portrait",
+    "pp:indian-bride-red-lehenga-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1792,7 +1793,7 @@
     "inicio": "2026-12-24T17:55:58+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 9,
+    "feitos": 10,
     "meta": 12,
     "achados": 26,
     "msg": ""
