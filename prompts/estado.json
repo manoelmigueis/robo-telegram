@@ -1767,7 +1767,8 @@
     "pc:cmy18fmbx0009lh08c0liq9a4",
     "pp:white-pinstripe-mens-fashion-portrait",
     "pp:merry-christmas-family-portrait-ai-prompt",
-    "pp:christmas-santa-claus-reindeer-selfie-ai-prompt"
+    "pp:christmas-santa-claus-reindeer-selfie-ai-prompt",
+    "pp:christmas-santa-2027-studio-photoshoot"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1783,7 +1784,7 @@
     "inicio": "2026-12-24T17:55:58+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 26,
     "msg": ""
