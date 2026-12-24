@@ -135,7 +135,8 @@
     "139-ufpr-mec-abrem",
     "140-reforma-tributaria-veja",
     "141-dicas-sebrae-para",
-    "142-sebrae-cgu-lancam"
+    "142-sebrae-cgu-lancam",
+    "143-ufrn-abre-curso"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -275,8 +276,8 @@
     "puc recebe inscrições para 41 cursos gratuitos totalmente online",
     "inscrições abertas para 13 cursos gratuitos e totalmente online do ministério da"
   ],
-  "contador": 136,
-  "ultimo": "2026-12-24T12:01:05+00:00",
+  "contador": 137,
+  "ultimo": "2026-12-24T16:00:59+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -416,7 +417,8 @@
     "139-ufpr-mec-abrem": "2026-12-23T12:01:01+00:00",
     "140-reforma-tributaria-veja": "2026-12-23T16:01:10+00:00",
     "141-dicas-sebrae-para": "2026-12-23T23:01:41+00:00",
-    "142-sebrae-cgu-lancam": "2026-12-24T12:01:05+00:00"
+    "142-sebrae-cgu-lancam": "2026-12-24T12:01:05+00:00",
+    "143-ufrn-abre-curso": "2026-12-24T16:00:59+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -802,6 +804,9 @@
     ],
     "142-sebrae-cgu-lancam": [
       9319
+    ],
+    "143-ufrn-abre-curso": [
+      9320
     ]
   },
   "reais": [
