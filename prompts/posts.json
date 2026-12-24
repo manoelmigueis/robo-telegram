@@ -17206,5 +17206,30 @@
   "autor": "",
   "chave": "pp:couple-golden-hour-city-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a premium, ultra-realistic lifestyle portrait of the uploaded couple, preserving each person’s individual facial identity, skin tone, age, hairstyle and recognizable features without blending their features. Dress them in coordinated but non-matching modern smart-casual outfits in complementary neutral tones. Place them on an elegant city street during golden hour, standing naturally close with relaxed body language and a gentle hand-holding interaction. Keep both faces clearly visible near the same focal plane, with subtle closed-mouth smiles and authentic chemistry. Use soft diffused golden light, accurate skin exposure, realistic fabric and skin texture, an eye-level 85mm perspective and f/3.2 depth of field. Premium American lifestyle editorial photography, 4:5 aspect ratio.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;smart-casual&quot; pela roupa que preferir.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261224-7-crie-sua-miniatura-em-3d-estil",
+  "tipo": "prompt",
+  "titulo": "👦 Crie sua miniatura em 3D estilo Pixar ao seu lado",
+  "prompt": "Create a hyperrealistic studio portrait, warm friendly man standing casually leaning against wall copying exact pose, life-like him standing next to chibi Pixar-style miniature version of himself with exact same facial features and outfit, matching outfits: soft sage green linen shirt, cream chino trousers, light brown leather loafers, textured moss green concrete wall background, handwritten text \"MINI ME!\" in soft chalk font on wall, warm golden side lighting, soft shadows, detailed fabric texture, natural skin tone, sharp focus, 8K ultra detailed, cozy warm mood. 4:5 or 3:4 aspect ratio.",
+  "prompt_en": "Create a hyperrealistic studio portrait, warm friendly man standing casually leaning against wall copying exact pose, life-like him standing next to chibi Pixar-style miniature version of himself with exact same facial features and outfit, matching outfits: soft sage green linen shirt, cream chino trousers, light brown leather loafers, textured moss green concrete wall background, handwritten text \"MINI ME!\" in soft chalk font on wall, warm golden side lighting, soft shadows, detailed fabric texture, natural skin tone, sharp focus, 8K ultra detailed, cozy warm mood. 4:5 or 3:4 aspect ratio.",
+  "dica": "Mande sua foto junto com o prompt e troque a cor da blusa em \"sage green linen shirt\".",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "3d",
+   "pixar",
+   "miniatura"
+  ],
+  "imagens": [
+   "img/261224-7-crie-sua-miniatura-em-3d-estil.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/96d0e825-201c-4d83-8668-4260ee23e29b.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/3d-mini-me-green-wall-avatar/",
+  "autor": "",
+  "chave": "pp:3d-mini-me-green-wall-avatar",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a hyperrealistic studio portrait, warm friendly man standing casually leaning against wall copying exact pose, life-like him standing next to chibi Pixar-style miniature version of himself with exact same facial features and outfit, matching outfits: soft sage green linen shirt, cream chino trousers, light brown leather loafers, textured moss green concrete wall background, handwritten text &quot;MINI ME!&quot; in soft chalk font on wall, warm golden side lighting, soft shadows, detailed fabric texture, natural skin tone, sharp focus, 8K ultra detailed, cozy warm mood. 4:5 or 3:4 aspect ratio.</pre><p>💡 Mande sua foto junto com o prompt e troque a cor da blusa em &quot;sage green linen shirt&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
