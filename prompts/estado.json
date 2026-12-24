@@ -1769,7 +1769,8 @@
     "pp:merry-christmas-family-portrait-ai-prompt",
     "pp:christmas-santa-claus-reindeer-selfie-ai-prompt",
     "pp:christmas-santa-2027-studio-photoshoot",
-    "pc:cmy18dim30005lh08wiek2x8l"
+    "pc:cmy18dim30005lh08wiek2x8l",
+    "pp:cinematic-superhero-film-set-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1785,7 +1786,7 @@
     "inicio": "2026-12-24T17:55:58+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 26,
     "msg": ""
