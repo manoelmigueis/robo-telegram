@@ -2027,5 +2027,20 @@
     "imagens": [
       "img/133.png"
     ]
+  },
+  {
+    "id": "134-mini-aula-remember",
+    "tipo": "aula",
+    "titulo": "📘 Mini-aula: REMEMBER ou REMIND?",
+    "corpo": "<p>Em português usamos o verbo <b>lembrar</b> para as duas situações, mas em inglês você precisa escolher entre <b>remember</b> e <b>remind</b>.</p><table><tr><th>🧠 REMEMBER: lembrar por conta própria, sem ajuda</th><th>🔔 REMIND: fazer alguém se lembrar de algo (lembrete)</th></tr><tr><td>i remember your name (eu lembro o seu nome)</td><td>remind me to call him (me lembre de ligar para ele)</td></tr><tr><td>she remembered the keys (ela lembrou das chaves)</td><td>this song reminds me of her (esta música me lembra dela)</td></tr></table><p>💡 <b>Regra prática:</b> use <b>remember</b> quando a memória vem direto da sua cabeça. Use <b>remind</b> quando uma pessoa, objeto ou situação faz você (ou outra pessoa) se lembrar de algo.</p><details><summary>🧠 Desafio: \"Can you ___ me to buy milk?\" É remember ou remind?</summary><p><b>Remind</b>. O objetivo é pedir para alguém fazer você se lembrar de algo. Salve este post e mande para um amigo que estuda inglês!</p></details>",
+    "tags": [
+      "ingles",
+      "gramaticainglesa",
+      "aprenderingles",
+      "dicasdeingles"
+    ],
+    "imagens": [
+      "img/134.png"
+    ]
   }
 ]
