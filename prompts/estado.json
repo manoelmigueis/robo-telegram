@@ -1752,7 +1752,8 @@
     "pp:bw-double-exposure-couple-lake-portrait",
     "pp:indian-couple-black-white-portrait",
     "pp:half-red-white-dragon-shirt-portrait",
-    "pc:cmy1e4v500009l608zuge9oav"
+    "pc:cmy1e4v500009l608zuge9oav",
+    "pp:mens-summer-evening-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1768,7 +1769,7 @@
     "inicio": "2026-12-24T11:40:33+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 28,
     "msg": ""
