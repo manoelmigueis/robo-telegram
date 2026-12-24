@@ -126,10 +126,11 @@
     "124-pet-shop-vocabulario",
     "125-movie-theater-vocabulario",
     "126-mini-aula-rob",
-    "127-kitchen-utensils-utensilios"
+    "127-kitchen-utensils-utensilios",
+    "128-stationery-material-escolar"
   ],
-  "contador": 127,
-  "ultimo": "2026-12-23T23:00:53+00:00",
+  "contador": 128,
+  "ultimo": "2026-12-24T13:01:01+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -260,7 +261,8 @@
     "124-pet-shop-vocabulario": "2026-12-22T23:00:59+00:00",
     "125-movie-theater-vocabulario": "2026-12-23T13:01:10+00:00",
     "126-mini-aula-rob": "2026-12-23T17:01:08+00:00",
-    "127-kitchen-utensils-utensilios": "2026-12-23T23:00:53+00:00"
+    "127-kitchen-utensils-utensilios": "2026-12-23T23:00:53+00:00",
+    "128-stationery-material-escolar": "2026-12-24T13:01:01+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -637,6 +639,9 @@
     ],
     "127-kitchen-utensils-utensilios": [
       8802
+    ],
+    "128-stationery-material-escolar": [
+      8805
     ]
   }
 }
