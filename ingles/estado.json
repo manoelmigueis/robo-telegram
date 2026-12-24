@@ -128,10 +128,11 @@
     "126-mini-aula-rob",
     "127-kitchen-utensils-utensilios",
     "128-stationery-material-escolar",
-    "129-diy-and-tools"
+    "129-diy-and-tools",
+    "130-mini-aula-make"
   ],
-  "contador": 129,
-  "ultimo": "2026-12-24T17:01:06+00:00",
+  "contador": 130,
+  "ultimo": "2026-12-24T23:00:55+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -264,7 +265,8 @@
     "126-mini-aula-rob": "2026-12-23T17:01:08+00:00",
     "127-kitchen-utensils-utensilios": "2026-12-23T23:00:53+00:00",
     "128-stationery-material-escolar": "2026-12-24T13:01:01+00:00",
-    "129-diy-and-tools": "2026-12-24T17:01:06+00:00"
+    "129-diy-and-tools": "2026-12-24T17:01:06+00:00",
+    "130-mini-aula-make": "2026-12-24T23:00:55+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -647,6 +649,9 @@
     ],
     "129-diy-and-tools": [
       8808
+    ],
+    "130-mini-aula-make": [
+      8809
     ]
   }
 }
