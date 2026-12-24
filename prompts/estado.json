@@ -1771,7 +1771,8 @@
     "pp:christmas-santa-2027-studio-photoshoot",
     "pc:cmy18dim30005lh08wiek2x8l",
     "pp:cinematic-superhero-film-set-prompt",
-    "pc:cmy18ctch0001lh08eajtz3o3"
+    "pc:cmy18ctch0001lh08eajtz3o3",
+    "pp:father-son-studio-portrait-ai-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1787,7 +1788,7 @@
     "inicio": "2026-12-24T17:55:58+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 26,
     "msg": ""
