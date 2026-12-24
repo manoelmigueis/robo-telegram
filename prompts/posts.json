@@ -17231,5 +17231,30 @@
   "autor": "",
   "chave": "pp:3d-mini-me-green-wall-avatar",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a hyperrealistic studio portrait, warm friendly man standing casually leaning against wall copying exact pose, life-like him standing next to chibi Pixar-style miniature version of himself with exact same facial features and outfit, matching outfits: soft sage green linen shirt, cream chino trousers, light brown leather loafers, textured moss green concrete wall background, handwritten text &quot;MINI ME!&quot; in soft chalk font on wall, warm golden side lighting, soft shadows, detailed fabric texture, natural skin tone, sharp focus, 8K ultra detailed, cozy warm mood. 4:5 or 3:4 aspect ratio.</pre><p>💡 Mande sua foto junto com o prompt e troque a cor da blusa em &quot;sage green linen shirt&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261224-8-crie-seu-retrato-cinematogrfic",
+  "tipo": "prompt",
+  "titulo": "🌧️ Crie seu retrato cinematográfico na chuva",
+  "prompt": "Create a hyper-realistic cinematic close-up portrait of a man(face match) standing in heavy rain at night, with wet, tousled hair, deep expressive eyes. He wears a soaked black hooded sweatshirt covered in realistic water droplets, with the hood resting behind his neck. His head is slightly tilted upward as he gazes into the distance with a calm, intense, reflective expression. Rainwater runs naturally across his forehead, cheeks, neck, and clothing, creating detailed wet skin texture and realistic specular highlights. Dramatic warm golden light glows from the left side, illuminating the edge of his face and creating soft cinematic bokeh, while a cool dark blue-grey stormy background fills the right side. Strong warm-and-cool colour contrast, atmospheric rain streaks, subtle mist, shallow depth of field, sharp focus on the eyes and facial details, cinematic moody lighting, realistic skin pores, detailed hair strands, natural anatomy, ultra-detailed photorealism, high dynamic range, 8K resolution, professional editorial photography, tight chest-up portrait, slightly low camera angle, 85mm lens, f/1.8 aperture, vertical composition, aspect ratio 4:5.\nMaintain natural skin texture; avoid a plastic or overly smooth appearance.",
+  "prompt_en": "Create a hyper-realistic cinematic close-up portrait of a man(face match) standing in heavy rain at night, with wet, tousled hair, deep expressive eyes. He wears a soaked black hooded sweatshirt covered in realistic water droplets, with the hood resting behind his neck. His head is slightly tilted upward as he gazes into the distance with a calm, intense, reflective expression. Rainwater runs naturally across his forehead, cheeks, neck, and clothing, creating detailed wet skin texture and realistic specular highlights. Dramatic warm golden light glows from the left side, illuminating the edge of his face and creating soft cinematic bokeh, while a cool dark blue-grey stormy background fills the right side. Strong warm-and-cool colour contrast, atmospheric rain streaks, subtle mist, shallow depth of field, sharp focus on the eyes and facial details, cinematic moody lighting, realistic skin pores, detailed hair strands, natural anatomy, ultra-detailed photorealism, high dynamic range, 8K resolution, professional editorial photography, tight chest-up portrait, slightly low camera angle, 85mm lens, f/1.8 aperture, vertical composition, aspect ratio 4:5.\nMaintain natural skin texture; avoid a plastic or overly smooth appearance.",
+  "dica": "Mande sua foto junto com o prompt e troque \"man\" se quiser mudar o gênero",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "cinematografico",
+   "chuva",
+   "fotorrealista"
+  ],
+  "imagens": [
+   "img/261224-8-crie-seu-retrato-cinematogrfic.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/76e4a327-f2fe-4815-9fc9-c5bf796c0b92.jpeg",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/cinematic-man-in-rain-portrait-ai-prompt/",
+  "autor": "",
+  "chave": "pp:cinematic-man-in-rain-portrait-ai-prompt",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a hyper-realistic cinematic close-up portrait of a man(face match) standing in heavy rain at night, with wet, tousled hair, deep expressive eyes. He wears a soaked black hooded sweatshirt covered in realistic water droplets, with the hood resting behind his neck. His head is slightly tilted upward as he gazes into the distance with a calm, intense, reflective expression. Rainwater runs naturally across his forehead, cheeks, neck, and clothing, creating detailed wet skin texture and realistic specular highlights. Dramatic warm golden light glows from the left side, illuminating the edge of his face and creating soft cinematic bokeh, while a cool dark blue-grey stormy background fills the right side. Strong warm-and-cool colour contrast, atmospheric rain streaks, subtle mist, shallow depth of field, sharp focus on the eyes and facial details, cinematic moody lighting, realistic skin pores, detailed hair strands, natural anatomy, ultra-detailed photorealism, high dynamic range, 8K resolution, professional editorial photography, tight chest-up portrait, slightly low camera angle, 85mm lens, f/1.8 aperture, vertical composition, aspect ratio 4:5.\nMaintain natural skin texture; avoid a plastic or overly smooth appearance.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;man&quot; se quiser mudar o gênero</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
