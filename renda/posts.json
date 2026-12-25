@@ -4042,5 +4042,26 @@
   "imagens": [
    "img/152.jpg"
   ]
+ },
+ {
+  "id": "153-reforma-tributaria-dados",
+  "tipo": "lista",
+  "titulo": "📈 Reforma Tributária: 4 dados do Sebrae para o MEI",
+  "corpo": "<p>Você é MEI e quer saber como a Reforma Tributária vai impactar o seu negócio? O Sebrae divulgou novos dados que mostram o cenário para os microempreendedores individuais.</p><br/><b>1.</b> 76% dos MEIs atendem pessoas físicas e devem sentir menos os efeitos da mudança.<br/><b>2.</b> O perfil do MEI é o menos afetado pelas novas regras de créditos tributários.<br/><b>3.</b> O Brasil já conta com 17,9 milhões de microempreendedores individuais no total.<br/><b>4.</b> O sistema simplificado do MEI continua com o pagamento fixo mensal do DAS.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse a página especial do Sebrae sobre a Reforma Tributária para usar o simulador, ler o e-book gratuito ou agendar uma consultoria.</p></details><br/>Salve este post ou mande para um amigo que é MEI!",
+  "tags": [
+   "rendaextra",
+   "mei",
+   "sebrae",
+   "empreendedorismo"
+  ],
+  "arte": {
+   "titulo": "4 dados da Reforma para o MEI"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/dados/quase-8-em-cada-10-meis-devem-sentir-menos-os-efeitos-da-reforma-tributaria/",
+  "materia": "Quase 8 em cada 10 MEIs devem sentir menos os efeitos da Reforma Tributária",
+  "imagens": [
+   "img/153.jpg"
+  ]
  }
 ]
