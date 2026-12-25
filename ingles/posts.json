@@ -2103,5 +2103,21 @@
     "imagens": [
       "img/138.png"
     ]
+  },
+  {
+    "id": "139-public-transport-vocabulario",
+    "tipo": "palavra",
+    "titulo": "🚇 Public transport: vocabulário de transporte público em inglês",
+    "corpo": "<p>Vai andar de metrô ou ônibus na gringa e precisa se orientar? Confira estas palavras essenciais para o dia a dia:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Subway.</td><td>Metrô.</td></tr><tr><td>✅ Bus stop.</td><td>Ponto de ônibus.</td></tr><tr><td>✅ Ticket.</td><td>Passagem / Bilhete.</td></tr><tr><td>✅ Station.</td><td>Estação.</td></tr><tr><td>✅ Schedule.</td><td>Horário / Tabela.</td></tr><tr><td>✅ Fare.</td><td>Tarifa.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que vai viajar de férias!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles",
+      "viagem",
+      "transport"
+    ],
+    "imagens": [
+      "img/139.png"
+    ]
   }
 ]
