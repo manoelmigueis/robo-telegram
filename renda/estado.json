@@ -138,7 +138,8 @@
     "142-sebrae-cgu-lancam",
     "143-ufrn-abre-curso",
     "144-sebrae-aponta-novos",
-    "145-como-transformar-sua"
+    "145-como-transformar-sua",
+    "146-reforma-tributaria-veja"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -282,8 +283,8 @@
     "governo de sp abre 500 vagas em cursos online e gratuitos de qualificação profis",
     "reforma tributária fica para março de 2027 saiba o que muda para sua empresa"
   ],
-  "contador": 139,
-  "ultimo": "2026-12-25T12:01:37+00:00",
+  "contador": 140,
+  "ultimo": "2026-12-25T16:00:53+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -426,7 +427,8 @@
     "142-sebrae-cgu-lancam": "2026-12-24T12:01:05+00:00",
     "143-ufrn-abre-curso": "2026-12-24T16:00:59+00:00",
     "144-sebrae-aponta-novos": "2026-12-24T23:01:05+00:00",
-    "145-como-transformar-sua": "2026-12-25T12:01:37+00:00"
+    "145-como-transformar-sua": "2026-12-25T12:01:37+00:00",
+    "146-reforma-tributaria-veja": "2026-12-25T16:00:53+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -821,6 +823,9 @@
     ],
     "145-como-transformar-sua": [
       9329
+    ],
+    "146-reforma-tributaria-veja": [
+      9330
     ]
   },
   "reais": [
