@@ -1792,7 +1792,8 @@
     "pp:matching-couple-ethnic-party-portrait",
     "pp:christmas-happy-family-portrait-ai-prompt",
     "pc:cmy2tw9100009l207rifqn5km",
-    "pp:happy-new-year-2027-ai-photo-prompt"
+    "pp:happy-new-year-2027-ai-photo-prompt",
+    "pp:black-and-white-graphic-novel-portrait-ai-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1808,7 +1809,7 @@
     "inicio": "2026-12-25T11:40:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 30,
     "msg": ""
