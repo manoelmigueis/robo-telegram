@@ -1795,7 +1795,8 @@
     "pp:happy-new-year-2027-ai-photo-prompt",
     "pp:black-and-white-graphic-novel-portrait-ai-prompt",
     "pc:cmy2tvgwt0005l207ovappraj",
-    "pc:cmy2tul2i0001l207nt9rlmiu"
+    "pc:cmy2tul2i0001l207nt9rlmiu",
+    "pp:christmas-photo-editing-prompt-for-girl"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1811,7 +1812,7 @@
     "inicio": "2026-12-25T11:40:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 3,
+    "feitos": 4,
     "meta": 12,
     "achados": 30,
     "msg": ""
