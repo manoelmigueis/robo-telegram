@@ -161,7 +161,8 @@
     "261129-7-crie-um-retrato-de-moda-luxuos",
     "261129-8-crie-uma-foto-profissional-mex",
     "261129-9-crie-uma-foto-interativa-com-u",
-    "261129-10-crie-um-retrato-realista-de-lp"
+    "261129-10-crie-um-retrato-realista-de-lp",
+    "261129-12-crie-um-retrato-de-estilo-urba"
   ],
   "pulados": [],
   "frente": [],
@@ -330,7 +331,8 @@
     "261129-7-crie-um-retrato-de-moda-luxuos": "2026-12-24T22:05:55+00:00",
     "261129-8-crie-uma-foto-profissional-mex": "2026-12-25T01:05:38+00:00",
     "261129-9-crie-uma-foto-interativa-com-u": "2026-12-25T13:05:45+00:00",
-    "261129-10-crie-um-retrato-realista-de-lp": "2026-12-25T17:06:06+00:00"
+    "261129-10-crie-um-retrato-realista-de-lp": "2026-12-25T17:06:06+00:00",
+    "261129-12-crie-um-retrato-de-estilo-urba": "2026-12-25T22:05:37+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -818,9 +820,12 @@
     ],
     "261129-10-crie-um-retrato-realista-de-lp": [
       285
+    ],
+    "261129-12-crie-um-retrato-de-estilo-urba": [
+      286
     ]
   },
-  "contador": 162,
+  "contador": 163,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1827,7 +1832,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-25T17:06:06+00:00",
+  "ultimo": "2026-12-25T22:05:37+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
