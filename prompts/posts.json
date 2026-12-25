@@ -17482,5 +17482,30 @@
   "autor": "Alex Thomas",
   "chave": "pc:cmy2qd9330001l208yqqwrx0s",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Vertical architectural interior of a monumental historic library hall, viewed straight down its central axis. High richly ornamented vaulted ceiling fills the upper half with a large oval pastel fresco of floating figures among pink clouds and smaller painted panels framed by elaborate white plasterwork and gold trim. Long rows of tall bookcases line both sides beneath upper galleries with dark metal railings; pale sculpted columns, arches, and gilded details lead toward a distant ornate doorway. Polished foreground floor patterned in repeating red-brown, cream, and gray geometric diamonds and squares. A few tiny visitors near the far center; ladder and light barrier posts by the shelves, two low black rectangular objects on the floor. Soft even interior daylight, no harsh shadows. Strong bilateral symmetry, eye-level view, deep perspective, central vanishing point. Realistic travel photography, crisp detail, natural perspective. White, ivory, muted blue, rose, ochre-gold, reddish brown. Vertical 82:125. Clear, richly layered finish showing the hall’s scale, ornament, and collection.</pre><p>💡 Troque &quot;historic library hall&quot; por outro espaço imponente, como &quot;cathedral nave&quot; ou &quot;opera house&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261225-1-crie-seu-ensaio-moderno-de-pap",
+  "tipo": "prompt",
+  "titulo": "🎅 Crie seu ensaio moderno de Papai Noel com seu rosto",
+  "prompt": "Use the exact real face from the attached photo, 100% unchanged. A series of dynamic photos showcasing various stylish poses of the modern, youthful Santa Claus. The subject, with the same face and sunglasses, wears an oversized red velvet Santa suit, Santa hat, and white sneakers. The setting is a vibrant red studio background filled with floating silver confetti and a real reindeer.\nPose 1: Sitting on a large wooden crate, one leg casually propped up, holding an enormous sack of gifts, laughing with head tilted back.\nPose 2: Leaning coolly against the reindeer, one hand in pocket, the other adjusting sunglasses, looking sideways with an aloof expression.\nPose 3: Jumping mid-air, throwing a handful of silver confetti, with an excited expression.\nPose 4: A medium close-up, winking playfully at the camera, holding a giant candy cane over the shoulder.\nDramatic studio lighting highlights textures and creates strong contrast. Shot on Sony Alpha a7R IV, various angles including wide, medium, and low angle, vertical orientation, 3:4 aspect ratio, 8 K, photorealistic, ultra-detailed, vivid color grading.",
+  "prompt_en": "Use the exact real face from the attached photo, 100% unchanged. A series of dynamic photos showcasing various stylish poses of the modern, youthful Santa Claus. The subject, with the same face and sunglasses, wears an oversized red velvet Santa suit, Santa hat, and white sneakers. The setting is a vibrant red studio background filled with floating silver confetti and a real reindeer.\nPose 1: Sitting on a large wooden crate, one leg casually propped up, holding an enormous sack of gifts, laughing with head tilted back.\nPose 2: Leaning coolly against the reindeer, one hand in pocket, the other adjusting sunglasses, looking sideways with an aloof expression.\nPose 3: Jumping mid-air, throwing a handful of silver confetti, with an excited expression.\nPose 4: A medium close-up, winking playfully at the camera, holding a giant candy cane over the shoulder.\nDramatic studio lighting highlights textures and creates strong contrast. Shot on Sony Alpha a7R IV, various angles including wide, medium, and low angle, vertical orientation, 3:4 aspect ratio, 8 K, photorealistic, ultra-detailed, vivid color grading.",
+  "dica": "Mande sua foto junto com o prompt e troque \"red velvet Santa suit\" pela roupa que quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "papainoel",
+   "natal",
+   "retrato",
+   "estudio"
+  ],
+  "imagens": [
+   "img/261225-1-crie-seu-ensaio-moderno-de-pap.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/ecfb9278-bf96-402d-ad15-c173f6d6b367.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/modern-santa-christmas-collage-photoshoot/",
+  "autor": "",
+  "chave": "pp:modern-santa-christmas-collage-photoshoot",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Use the exact real face from the attached photo, 100% unchanged. A series of dynamic photos showcasing various stylish poses of the modern, youthful Santa Claus. The subject, with the same face and sunglasses, wears an oversized red velvet Santa suit, Santa hat, and white sneakers. The setting is a vibrant red studio background filled with floating silver confetti and a real reindeer.\nPose 1: Sitting on a large wooden crate, one leg casually propped up, holding an enormous sack of gifts, laughing with head tilted back.\nPose 2: Leaning coolly against the reindeer, one hand in pocket, the other adjusting sunglasses, looking sideways with an aloof expression.\nPose 3: Jumping mid-air, throwing a handful of silver confetti, with an excited expression.\nPose 4: A medium close-up, winking playfully at the camera, holding a giant candy cane over the shoulder.\nDramatic studio lighting highlights textures and creates strong contrast. Shot on Sony Alpha a7R IV, various angles including wide, medium, and low angle, vertical orientation, 3:4 aspect ratio, 8 K, photorealistic, ultra-detailed, vivid color grading.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;red velvet Santa suit&quot; pela roupa que quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
