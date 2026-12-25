@@ -131,10 +131,11 @@
     "129-diy-and-tools",
     "130-mini-aula-make",
     "131-cleaning-supplies-produtos",
-    "132-beach-day-vocabulario"
+    "132-beach-day-vocabulario",
+    "133-pet-animals-animais"
   ],
-  "contador": 132,
-  "ultimo": "2026-12-25T17:01:06+00:00",
+  "contador": 133,
+  "ultimo": "2026-12-25T23:00:55+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -270,7 +271,8 @@
     "129-diy-and-tools": "2026-12-24T17:01:06+00:00",
     "130-mini-aula-make": "2026-12-24T23:00:55+00:00",
     "131-cleaning-supplies-produtos": "2026-12-25T13:01:04+00:00",
-    "132-beach-day-vocabulario": "2026-12-25T17:01:06+00:00"
+    "132-beach-day-vocabulario": "2026-12-25T17:01:06+00:00",
+    "133-pet-animals-animais": "2026-12-25T23:00:55+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -662,6 +664,9 @@
     ],
     "132-beach-day-vocabulario": [
       8817
+    ],
+    "133-pet-animals-animais": [
+      8818
     ]
   }
 }
