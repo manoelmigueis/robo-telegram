@@ -17381,5 +17381,31 @@
   "autor": "",
   "chave": "pp:black-and-white-graphic-novel-portrait-ai-prompt",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create an ultra-detailed, high-contrast black-and-white graphic novel style portrait of a man, featuring a sophisticated cinematic editorial illustration aesthetic.\n\nComposition &amp; Pose: A perfectly centered, close-up side-profile portrait of a man, facing toward the right side of the frame. Show his head, neck, shoulders, and upper chest. His head is slightly turned to the right, highlighting his sharp facial structure, prominent nose, defined jawline, and natural facial proportions. Maintain a calm, serious, confident expression.\n\nHairstyle &amp; Grooming: Neatly styled hair with a slightly texture, featuring individually illustrated strands and fine directional strokes.  Highly detailed facial contours.\n\nOutfit: Wearing a black high-collar jacket with a structured raised collar, subtle fabric folds, and minimal detailing. The jacket blends naturally into the dark background.\n\nAccessories: Wearing bold, futuristic rectangular sunglasses with striking translucent deep-red lenses and a sleek black-and-red frame. The lenses have subtle reflections and realistic highlights.\n\nArt Style &amp; Details: A sophisticated monochromatic crosshatched engraving illustration combined with vintage comic-book aesthetics. Extremely fine parallel lines, intricate etched strokes, dense halftone dot patterns, and detailed ink shading define the hair, forehead, cheeks, nose, jawline, and neck. Use predominantly grayscale and silver-white tones with deep blacks, complemented by vivid crimson-red sunglasses as the only prominent color accent.\n\nLighting: Dramatic high-contrast directional lighting illuminating the forehead, cheekbones, nose, and jawline, with deep shadows defining the facial structure. Sharp highlights and subtle tonal transitions create a sculpted appearance.\n\nBackground: Completely solid pitch-black background with no objects, textures, gradients, or distractions. Strong separation between the illustrated face and background.\n\nTechnical Details: Ultra-detailed graphic novel illustration, precision ink engraving, intricate crosshatching, vintage halftone printing texture, sharp clean outlines, monochromatic grayscale palette, selective red color accent, premium editorial artwork, vertical 2:3 composition, 8K details.\n\nNegative Prompt: Photorealistic photography, 3D rendering, colorful background, extra colors, blurry details, smooth airbrushed shading, distorted facial anatomy, asymmetrical sunglasses, extra accessories, text, typography, logo, watermark.</pre><p>💡 Troque &quot;a man&quot; por &quot;a woman&quot; ou &quot;deep-red&quot; por &quot;electric-blue&quot; para mudar o estilo.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261225-2-crie-uma-capa-de-lbum-com-esti",
+  "tipo": "prompt",
+  "titulo": "🎞️ Crie uma capa de álbum com estilo noir francês",
+  "prompt": "Minimalist vintage French noir album cover featuring [subject] in [Parisian setting], inspired by 1940s–1950s French fashion, sophisticated dark styling, face partially concealed by dramatic shadow, mysterious cinematic presence. Entire photograph in deep monochrome black and white, with only [single detail] rendered in vivid deep red. High-contrast film noir photography, elegant silhouette, soft grain, dramatic shadows, analog 35mm film texture, restrained composition, timeless French atmosphere, melancholic sophistication, editorial fashion photography, no text, no typography",
+  "prompt_en": "Minimalist vintage French noir album cover featuring [subject] in [Parisian setting], inspired by 1940s–1950s French fashion, sophisticated dark styling, face partially concealed by dramatic shadow, mysterious cinematic presence. Entire photograph in deep monochrome black and white, with only [single detail] rendered in vivid deep red. High-contrast film noir photography, elegant silhouette, soft grain, dramatic shadows, analog 35mm film texture, restrained composition, timeless French atmosphere, melancholic sophistication, editorial fashion photography, no text, no typography",
+  "dica": "Mande sua foto junto com o prompt e troque \"subject\" por \"woman\" e \"Parisian setting\" pelo lugar",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "prompts",
+   "pretoebranco",
+   "capadealbum",
+   "vintage",
+   "cinema"
+  ],
+  "imagens": [
+   "img/261225-2-crie-uma-capa-de-lbum-com-esti.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1798193314451-gdmjse.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmy2tvgwt0005l207ovappraj_crimson-noir-minimalist-vintage-french-album-cover-fill-in-template",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmy2tvgwt0005l207ovappraj",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Minimalist vintage French noir album cover featuring [subject] in [Parisian setting], inspired by 1940s–1950s French fashion, sophisticated dark styling, face partially concealed by dramatic shadow, mysterious cinematic presence. Entire photograph in deep monochrome black and white, with only [single detail] rendered in vivid deep red. High-contrast film noir photography, elegant silhouette, soft grain, dramatic shadows, analog 35mm film texture, restrained composition, timeless French atmosphere, melancholic sophistication, editorial fashion photography, no text, no typography</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;subject&quot; por &quot;woman&quot; e &quot;Parisian setting&quot; pelo lugar</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
