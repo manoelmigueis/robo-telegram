@@ -1809,7 +1809,8 @@
     "pp:christmas-photo-editing-prompt-for-girl",
     "pc:cmy2qd9330001l208yqqwrx0s",
     "pp:3d-cartoon-christmas-couple-photo",
-    "pp:modern-santa-christmas-collage-photoshoot"
+    "pp:modern-santa-christmas-collage-photoshoot",
+    "pp:cute-christmas-snowfall-girl-photo"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1825,7 +1826,7 @@
     "inicio": "2026-12-25T17:56:09+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 27,
     "msg": ""
