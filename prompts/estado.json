@@ -1813,7 +1813,8 @@
     "pp:cute-christmas-snowfall-girl-photo",
     "pp:black-white-red-santa-hat-portrait",
     "pp:funny-christmas-santa-caricature-portrait",
-    "pc:cmy2nsl860009l108rof5jzqg"
+    "pc:cmy2nsl860009l108rof5jzqg",
+    "pp:gift-mode-on"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1829,7 +1830,7 @@
     "inicio": "2026-12-25T17:56:09+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 27,
     "msg": ""
