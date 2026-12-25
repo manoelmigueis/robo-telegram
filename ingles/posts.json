@@ -2058,5 +2058,20 @@
     "imagens": [
       "img/135.png"
     ]
+  },
+  {
+    "id": "136-art-supplies-materiais",
+    "tipo": "lista",
+    "titulo": "🎨 Art supplies: materiais de arte e pintura em inglês",
+    "corpo": "<p>Vai desenhar, pintar ou fazer trabalhos manuais? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Paintbrush</td><td>Pincel</td></tr><tr><td>Canvas</td><td>Tela</td></tr><tr><td>Palette</td><td>Paleta</td></tr><tr><td>Marker</td><td>Canetinha</td></tr><tr><td>Crayon</td><td>Giz de cera</td></tr><tr><td>Eraser</td><td>Borracha</td></tr><tr><td>Scissors</td><td>Tesoura</td></tr><tr><td>Glue</td><td>Cola</td></tr></table><details><summary>👀 Como dizer que gosta de desenhar?</summary><p>Para falar sobre seus hobbies, diga <b>I like to draw in my free time</b> de forma simples e direta.</p></details><p>🔁 Mande para aquele amigo que ama arte.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "art"
+    ],
+    "imagens": [
+      "img/136.png"
+    ]
   }
 ]
