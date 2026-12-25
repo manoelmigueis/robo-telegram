@@ -137,7 +137,8 @@
     "141-dicas-sebrae-para",
     "142-sebrae-cgu-lancam",
     "143-ufrn-abre-curso",
-    "144-sebrae-aponta-novos"
+    "144-sebrae-aponta-novos",
+    "145-como-transformar-sua"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -280,8 +281,8 @@
     "usp abre 10 mil vagas para cursos on line gratuitos de inteligência artificial c",
     "governo de sp abre 500 vagas em cursos online e gratuitos de qualificação profis"
   ],
-  "contador": 138,
-  "ultimo": "2026-12-24T23:01:05+00:00",
+  "contador": 139,
+  "ultimo": "2026-12-25T12:01:37+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -423,7 +424,8 @@
     "141-dicas-sebrae-para": "2026-12-23T23:01:41+00:00",
     "142-sebrae-cgu-lancam": "2026-12-24T12:01:05+00:00",
     "143-ufrn-abre-curso": "2026-12-24T16:00:59+00:00",
-    "144-sebrae-aponta-novos": "2026-12-24T23:01:05+00:00"
+    "144-sebrae-aponta-novos": "2026-12-24T23:01:05+00:00",
+    "145-como-transformar-sua": "2026-12-25T12:01:37+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -815,6 +817,9 @@
     ],
     "144-sebrae-aponta-novos": [
       9324
+    ],
+    "145-como-transformar-sua": [
+      9329
     ]
   },
   "reais": [
