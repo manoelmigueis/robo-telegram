@@ -2073,5 +2073,20 @@
     "imagens": [
       "img/136.png"
     ]
+  },
+  {
+    "id": "137-weather-forecast-vocabulario",
+    "tipo": "lista",
+    "titulo": "🌧️ Weather forecast: vocabulário do clima e tempo em inglês",
+    "corpo": "<p>Quer falar sobre a previsão do tempo ou puxar assunto no dia a dia? Salve este post 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Sunny</td><td>Ensolarado</td></tr><tr><td>Rainy</td><td>Chuvoso</td></tr><tr><td>Cloudy</td><td>Nublado</td></tr><tr><td>Windy</td><td>Ventoso</td></tr><tr><td>Stormy</td><td>Tempestuoso</td></tr><tr><td>Snowy</td><td>Nevoso</td></tr><tr><td>Foggy</td><td>Com neblina</td></tr><tr><td>Humid</td><td>Úmido</td></tr></table><details><summary>👀 Como perguntar como está o tempo?</summary><p>Para perguntar de forma natural, diga <b>How is the weather today?</b> simples e direto.</p></details><p>🔁 Mande para aquele amigo que adora falar sobre o tempo.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "weather"
+    ],
+    "imagens": [
+      "img/137.png"
+    ]
   }
 ]
