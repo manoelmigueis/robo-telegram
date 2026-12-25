@@ -139,7 +139,8 @@
     "143-ufrn-abre-curso",
     "144-sebrae-aponta-novos",
     "145-como-transformar-sua",
-    "146-reforma-tributaria-veja"
+    "146-reforma-tributaria-veja",
+    "147-puc-abre-cursos"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -285,8 +286,8 @@
     "quer aprender uma nova profissão sp oferece cursos gratuitos com aulas online",
     "governo federal oferece curso de sonorização gratuito e online para quem trabalh"
   ],
-  "contador": 140,
-  "ultimo": "2026-12-25T19:01:01+00:00",
+  "contador": 141,
+  "ultimo": "2026-12-25T23:01:08+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -430,7 +431,8 @@
     "143-ufrn-abre-curso": "2026-12-24T16:00:59+00:00",
     "144-sebrae-aponta-novos": "2026-12-24T23:01:05+00:00",
     "145-como-transformar-sua": "2026-12-25T12:01:37+00:00",
-    "146-reforma-tributaria-veja": "2026-12-25T16:00:53+00:00"
+    "146-reforma-tributaria-veja": "2026-12-25T16:00:53+00:00",
+    "147-puc-abre-cursos": "2026-12-25T23:01:08+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -828,6 +830,9 @@
     ],
     "146-reforma-tributaria-veja": [
       9330
+    ],
+    "147-puc-abre-cursos": [
+      9334
     ]
   },
   "reais": [
