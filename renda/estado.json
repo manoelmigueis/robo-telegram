@@ -141,7 +141,8 @@
     "145-como-transformar-sua",
     "146-reforma-tributaria-veja",
     "147-puc-abre-cursos",
-    "148-ministerio-cultura-abre"
+    "148-ministerio-cultura-abre",
+    "149-mei-veja-novos"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -289,8 +290,8 @@
     "quase 8 em cada 10 meis devem sentir menos os efeitos da reforma tributária",
     "ufmt abre 78 vagas remanescentes em graduação ead de computação"
   ],
-  "contador": 142,
-  "ultimo": "2026-12-26T12:01:12+00:00",
+  "contador": 143,
+  "ultimo": "2026-12-26T16:00:52+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -436,7 +437,8 @@
     "145-como-transformar-sua": "2026-12-25T12:01:37+00:00",
     "146-reforma-tributaria-veja": "2026-12-25T16:00:53+00:00",
     "147-puc-abre-cursos": "2026-12-25T23:01:08+00:00",
-    "148-ministerio-cultura-abre": "2026-12-26T12:01:12+00:00"
+    "148-ministerio-cultura-abre": "2026-12-26T12:01:12+00:00",
+    "149-mei-veja-novos": "2026-12-26T16:00:52+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -840,6 +842,9 @@
     ],
     "148-ministerio-cultura-abre": [
       9342
+    ],
+    "149-mei-veja-novos": [
+      9343
     ]
   },
   "reais": [
