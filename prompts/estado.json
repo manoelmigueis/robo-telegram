@@ -1849,7 +1849,8 @@
     "pp:european-street-style-portrait-prompt",
     "pp:luxury-festive-family-photo-ai-prompt",
     "pp:black-white-fitness-back-photo",
-    "pp:2026-to-2027-handshake-photo"
+    "pp:2026-to-2027-handshake-photo",
+    "pp:man-in-grey-hoodie-sunset-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1865,7 +1866,7 @@
     "inicio": "2026-12-26T16:58:26+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 27,
     "msg": ""
