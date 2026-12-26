@@ -142,7 +142,8 @@
     "146-reforma-tributaria-veja",
     "147-puc-abre-cursos",
     "148-ministerio-cultura-abre",
-    "149-mei-veja-novos"
+    "149-mei-veja-novos",
+    "150-abre-500-vagas"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -292,8 +293,8 @@
     "governo de sp abre 500 vagas em cursos gratuitos de qualificação profissional on",
     "aec abre 100 vagas de emprego para moradores de gravatá com possibilidade de hom"
   ],
-  "contador": 143,
-  "ultimo": "2026-12-26T19:00:58+00:00",
+  "contador": 144,
+  "ultimo": "2026-12-26T23:01:27+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -440,7 +441,8 @@
     "146-reforma-tributaria-veja": "2026-12-25T16:00:53+00:00",
     "147-puc-abre-cursos": "2026-12-25T23:01:08+00:00",
     "148-ministerio-cultura-abre": "2026-12-26T12:01:12+00:00",
-    "149-mei-veja-novos": "2026-12-26T16:00:52+00:00"
+    "149-mei-veja-novos": "2026-12-26T16:00:52+00:00",
+    "150-abre-500-vagas": "2026-12-26T23:01:27+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -847,6 +849,9 @@
     ],
     "149-mei-veja-novos": [
       9343
+    ],
+    "150-abre-500-vagas": [
+      9350
     ]
   },
   "reais": [
