@@ -2149,5 +2149,20 @@
     "imagens": [
       "img/141.png"
     ]
+  },
+  {
+    "id": "142-mini-aula-fun",
+    "tipo": "aula",
+    "titulo": "📘 Mini-aula: FUN ou FUNNY?",
+    "corpo": "<p>Em português usamos a palavra <b>divertido</b> para as duas situações, mas em inglês você precisa escolher entre <b>fun</b> e <b>funny</b>.</p><table><tr><th>🎉 FUN: divertido, legal, algo que dá prazer em fazer</th><th>😂 FUNNY: engraçado, que faz rir (piada, comédia)</th></tr><tr><td>the party was fun (a festa foi divertida)</td><td>that joke was funny (aquela piada foi engraçada)</td></tr><tr><td>it is fun to learn english (é legal aprender inglês)</td><td>he is a funny guy (ele é um cara engraçado)</td></tr></table><p>💡 <b>Regra prática:</b> use <b>fun</b> para experiências prazerosas e momentos legais. Use <b>funny</b> estritamente para o que provoca risadas ou situações cômicas.</p><details><summary>🧠 Desafio: \"My new boss tells great stories. He is so ___!\" É fun ou funny?</summary><p><b>Funny</b>. Quando alguém faz rir com histórias ou piadas, usamos funny. Salve este post e mande para um amigo que estuda inglês!</p></details>",
+    "tags": [
+      "ingles",
+      "gramaticainglesa",
+      "aprenderingles",
+      "dicasdeingles"
+    ],
+    "imagens": [
+      "img/142.png"
+    ]
   }
 ]
