@@ -1838,7 +1838,8 @@
     "pp:circular-spotlight-woman-portrait",
     "pp:royal-blue-saree-sherwani-couple-portrait",
     "pp:minimalist-mens-fashion-look",
-    "pc:cmy491a440009l2071s1tlbil"
+    "pc:cmy491a440009l2071s1tlbil",
+    "pp:golden-hour-drive"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1854,7 +1855,7 @@
     "inicio": "2026-12-26T11:40:48+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 29,
     "msg": ""
