@@ -1855,7 +1855,8 @@
     "pc:cmy437mkk0005jp071v7yeanr",
     "pp:black-and-white-cafe-portrait-ai-prompt",
     "pc:cmy427ddi0001jp07hdi0ur1n",
-    "pp:mens-fashion-street-photography-portrait"
+    "pp:mens-fashion-street-photography-portrait",
+    "pp:black-white-male-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1871,7 +1872,7 @@
     "inicio": "2026-12-26T16:58:26+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 27,
     "msg": ""
