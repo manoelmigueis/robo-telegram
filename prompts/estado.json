@@ -164,7 +164,8 @@
     "261129-10-crie-um-retrato-realista-de-lp",
     "261129-12-crie-um-retrato-de-estilo-urba",
     "261130-1-crie-uma-foto-palestrando-no-p",
-    "261130-2-crie-uma-tira-em-quadrinhos-re"
+    "261130-2-crie-uma-tira-em-quadrinhos-re",
+    "261130-3-crie-uma-foto-realista-de-barc"
   ],
   "pulados": [],
   "frente": [],
@@ -336,7 +337,8 @@
     "261129-10-crie-um-retrato-realista-de-lp": "2026-12-25T17:06:06+00:00",
     "261129-12-crie-um-retrato-de-estilo-urba": "2026-12-25T22:05:37+00:00",
     "261130-1-crie-uma-foto-palestrando-no-p": "2026-12-26T01:05:49+00:00",
-    "261130-2-crie-uma-tira-em-quadrinhos-re": "2026-12-26T13:05:52+00:00"
+    "261130-2-crie-uma-tira-em-quadrinhos-re": "2026-12-26T13:05:52+00:00",
+    "261130-3-crie-uma-foto-realista-de-barc": "2026-12-26T17:05:43+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -833,9 +835,12 @@
     ],
     "261130-2-crie-uma-tira-em-quadrinhos-re": [
       291
+    ],
+    "261130-3-crie-uma-foto-realista-de-barc": [
+      294
     ]
   },
-  "contador": 165,
+  "contador": 166,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1867,7 +1872,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-26T13:05:52+00:00",
+  "ultimo": "2026-12-26T17:05:43+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
