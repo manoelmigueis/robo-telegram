@@ -1858,7 +1858,8 @@
     "pp:mens-fashion-street-photography-portrait",
     "pp:black-white-male-portrait",
     "pp:colorful-scribble-art-family-portrait",
-    "pp:stylish-backlit-profile-portrait"
+    "pp:stylish-backlit-profile-portrait",
+    "pp:mens-portrait-photography-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1874,7 +1875,7 @@
     "inicio": "2026-12-26T16:58:26+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 10,
+    "feitos": 11,
     "meta": 12,
     "achados": 27,
     "msg": ""
