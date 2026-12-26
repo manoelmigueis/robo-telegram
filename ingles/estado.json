@@ -134,10 +134,11 @@
     "132-beach-day-vocabulario",
     "133-pet-animals-animais",
     "134-mini-aula-remember",
-    "135-the-bathroom-vocabulario"
+    "135-the-bathroom-vocabulario",
+    "136-art-supplies-materiais"
   ],
-  "contador": 135,
-  "ultimo": "2026-12-26T17:01:04+00:00",
+  "contador": 136,
+  "ultimo": "2026-12-26T23:00:57+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -276,7 +277,8 @@
     "132-beach-day-vocabulario": "2026-12-25T17:01:06+00:00",
     "133-pet-animals-animais": "2026-12-25T23:00:55+00:00",
     "134-mini-aula-remember": "2026-12-26T13:00:57+00:00",
-    "135-the-bathroom-vocabulario": "2026-12-26T17:01:04+00:00"
+    "135-the-bathroom-vocabulario": "2026-12-26T17:01:04+00:00",
+    "136-art-supplies-materiais": "2026-12-26T23:00:57+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -677,6 +679,9 @@
     ],
     "135-the-bathroom-vocabulario": [
       8829
+    ],
+    "136-art-supplies-materiais": [
+      8833
     ]
   }
 }
