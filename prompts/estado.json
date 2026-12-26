@@ -1836,7 +1836,8 @@
     "pp:mens-summer-yacht-portrait",
     "pp:real-photo-doodle-art-portrait",
     "pp:circular-spotlight-woman-portrait",
-    "pp:royal-blue-saree-sherwani-couple-portrait"
+    "pp:royal-blue-saree-sherwani-couple-portrait",
+    "pp:minimalist-mens-fashion-look"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1852,7 +1853,7 @@
     "inicio": "2026-12-26T11:40:48+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 29,
     "msg": ""
