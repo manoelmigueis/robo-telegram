@@ -1837,7 +1837,8 @@
     "pp:real-photo-doodle-art-portrait",
     "pp:circular-spotlight-woman-portrait",
     "pp:royal-blue-saree-sherwani-couple-portrait",
-    "pp:minimalist-mens-fashion-look"
+    "pp:minimalist-mens-fashion-look",
+    "pc:cmy491a440009l2071s1tlbil"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1853,7 +1854,7 @@
     "inicio": "2026-12-26T11:40:48+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 29,
     "msg": ""
