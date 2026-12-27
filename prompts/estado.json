@@ -1897,7 +1897,8 @@
     "pp:dark-aesthetic-female-portrait",
     "pp:new-year-2027-caricature-photo",
     "pp:mens-professional-style-portrait",
-    "pp:man-pinstripe-suit-adjusting-collar-portrait"
+    "pp:man-pinstripe-suit-adjusting-collar-portrait",
+    "pp:double-exposure-sitting-woman-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1913,7 +1914,7 @@
     "inicio": "2026-12-27T17:30:08+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 3,
+    "feitos": 4,
     "meta": 12,
     "achados": 25,
     "msg": ""
