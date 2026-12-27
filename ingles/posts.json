@@ -2195,5 +2195,20 @@
     "imagens": [
       "img/144.png"
     ]
+  },
+  {
+    "id": "145-bakery-vocabulario-padaria",
+    "tipo": "lista",
+    "titulo": "🍞 Bakery: vocabulário de padaria em inglês",
+    "corpo": "<p>Vai comprar pão fresquinho? Salve este post para aprender o nome das coisas na padaria em inglês 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Bread</td><td>Pão</td></tr><tr><td>Butter</td><td>Manteiga</td></tr><tr><td>Cheese</td><td>Queijo</td></tr><tr><td>Cake</td><td>Bolo</td></tr><tr><td>Cookie</td><td>Biscoito / Cookie</td></tr><tr><td>Pie</td><td>Torta</td></tr><tr><td>Sandwich</td><td>Sanduíche</td></tr><tr><td>Receipt</td><td>Recibo / Nota fiscal</td></tr></table><details><summary>👀 Como pedir um pão?</summary><p>Para pedir um pão francês ou pão fresco, diga <b>Can I have some fresh bread, please?</b> simples e educado.</p></details><p>🔁 Mande para aquele amigo que ama comer um pãozinho.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "bakery"
+    ],
+    "imagens": [
+      "img/145.png"
+    ]
   }
 ]
