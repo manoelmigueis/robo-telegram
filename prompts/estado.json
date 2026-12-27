@@ -1894,7 +1894,8 @@
     "pc:cmy5in7mo0009l0071mq8ixz2",
     "pp:black-and-white-boy-profile",
     "pc:cmy5im5d40005l007w045t6rf",
-    "pp:dark-aesthetic-female-portrait"
+    "pp:dark-aesthetic-female-portrait",
+    "pp:new-year-2027-caricature-photo"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1910,7 +1911,7 @@
     "inicio": "2026-12-27T17:30:08+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 25,
     "msg": ""
