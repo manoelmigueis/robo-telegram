@@ -18210,5 +18210,30 @@
   "autor": "",
   "chave": "pp:mens-black-formal-style-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a ultra-realistic full-body cinematic studio portrait of a confident man standing beside a matte-black modern metal chair against a pure black seamless studio background. The subject is wearing a luxury all-black formal outfit consisting of a slim-fit black button-down dress shirt with sleeves rolled to the forearms, featuring a smooth, crease-free finish and a subtle satin sheen, tailored black trousers paired with a black belt, and polished black leather loafers. A black blazer is casually draped over one shoulder.\nPose &amp; Composition:\nFull-body vertical fashion portrait in a relaxed editorial stance. The subject stands with one leg slightly crossed in front of the other, body facing forward with a subtle natural lean. A black blazer is casually draped over one shoulder, held effortlessly in the left hand, while the right hand rests naturally on the chair back for balance and elegance. The chair is positioned beside the subject to enhance balance and sophistication within the composition. Framing is centered with clean negative space surrounding the body, creating a refined luxury fashion-magazine aesthetic.\nAspect ratio 4:5.\nExpression &amp; Gaze:\nCalm, self-assured, masculine expression with direct eye contact toward the camera. Neutral lips, confident posture, and refined presence.\nLighting &amp; Mood:\nMoody cinematic studio lighting with a soft directional key light illuminating the face and torso, creating dimensional highlights on the fabric and skin. Subtle rim lighting separates the silhouette from the dark background. Deep shadows, rich blacks, and smooth tonal transitions enhance the elegant high-fashion atmosphere.\nCamera &amp; Technical Details:\nCaptured with a professional DSLR camera using an 85mm portrait lens, f1.8, shallow depth of field, ultra-sharp focus on the subject, high dynamic range, ultra-detailed skin texture, detailed fabric rendering, realistic reflections on leather shoes, premium studio color grading, high contrast, luxury editorial photography style.\nUltra-realistic, 8K resolution, cinematic composition, hyper-detailed textures, polished fashion campaign aesthetic.</pre><p>💡 Troque a palavra &quot;man&quot; por &quot;woman&quot; se quiser mudar o modelo.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261227-2-crie-seu-prprio-personagem-de-",
+  "tipo": "prompt",
+  "titulo": "📖 Crie seu próprio personagem de livro infantil ilustrado",
+  "prompt": "Children’s picture book character sheet of an anthropomorphic [character] named “[name]”, French picture book style, watercolor, colored pencil, light cream background, full-body portrait, front, side, back views, five facial expressions, four action poses, French labels, color palette, clothing, accessories, expressive character design, hand-painted look --ar 3:2 --v 8.2",
+  "prompt_en": "Children’s picture book character sheet of an anthropomorphic [character] named “[name]”, French picture book style, watercolor, colored pencil, light cream background, full-body portrait, front, side, back views, five facial expressions, four action poses, French labels, color palette, clothing, accessories, expressive character design, hand-painted look --ar 3:2 --v 8.2",
+  "dica": "Troque a palavra [character] pelo animal ou pessoa que você quer e [name] pelo nome.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "personagem",
+   "infantil",
+   "aquarela",
+   "ilustracao"
+  ],
+  "imagens": [
+   "img/261227-2-crie-seu-prprio-personagem-de-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1798365947338-do1zyb.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmy5oo85d0005jp08u7zx13y5_french-watercolor-picture-book-character-sheet-fill-in-template",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmy5oo85d0005jp08u7zx13y5",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Children’s picture book character sheet of an anthropomorphic [character] named “[name]”, French picture book style, watercolor, colored pencil, light cream background, full-body portrait, front, side, back views, five facial expressions, four action poses, French labels, color palette, clothing, accessories, expressive character design, hand-painted look --ar 3:2 --v 8.2</pre><p>💡 Troque a palavra [character] pelo animal ou pessoa que você quer e [name] pelo nome.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
