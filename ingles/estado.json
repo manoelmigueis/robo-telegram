@@ -137,10 +137,11 @@
     "135-the-bathroom-vocabulario",
     "136-art-supplies-materiais",
     "137-weather-forecast-vocabulario",
-    "138-mini-aula-lose"
+    "138-mini-aula-lose",
+    "139-public-transport-vocabulario"
   ],
-  "contador": 138,
-  "ultimo": "2026-12-27T17:01:04+00:00",
+  "contador": 139,
+  "ultimo": "2026-12-27T23:00:17+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -282,7 +283,8 @@
     "135-the-bathroom-vocabulario": "2026-12-26T17:01:04+00:00",
     "136-art-supplies-materiais": "2026-12-26T23:00:57+00:00",
     "137-weather-forecast-vocabulario": "2026-12-27T13:01:01+00:00",
-    "138-mini-aula-lose": "2026-12-27T17:01:04+00:00"
+    "138-mini-aula-lose": "2026-12-27T17:01:04+00:00",
+    "139-public-transport-vocabulario": "2026-12-27T23:00:17+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -692,6 +694,9 @@
     ],
     "138-mini-aula-lose": [
       8839
+    ],
+    "139-public-transport-vocabulario": [
+      8843
     ]
   }
 }
