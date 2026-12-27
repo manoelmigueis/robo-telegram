@@ -1904,7 +1904,8 @@
     "pp:vintage-party-dress-little-girl",
     "pp:cinematic-male-photography-portrait",
     "pp:smiling-man-red-background-portrait",
-    "pp:rim-lit-monochrome-male-portrait"
+    "pp:rim-lit-monochrome-male-portrait",
+    "pp:indian-couple-reception-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1920,7 +1921,7 @@
     "inicio": "2026-12-27T17:30:08+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 10,
+    "feitos": 11,
     "meta": 12,
     "achados": 25,
     "msg": ""
