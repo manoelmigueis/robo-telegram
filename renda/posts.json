@@ -4126,5 +4126,27 @@
   "imagens": [
    "img/156.jpg"
   ]
+ },
+ {
+  "id": "157-vivo-abre-estagio",
+  "tipo": "lista",
+  "titulo": "🤖 Vivo abre estágio em IA com trabalho híbrido",
+  "corpo": "<p>Quer entrar na área de tecnologia e inteligência artificial?</p><br/><b>1.</b> Vagas para estudantes de graduação e tecnólogo.<br/><b>2.</b> Foco em inteligência artificial e cibersegurança.<br/><b>3.</b> Modelo híbrido com 2 dias de trabalho remoto por semana.<br/><b>4.</b> Jornada de 6 horas diárias em São Paulo.<br/><b>5.</b> Inscrições abertas e gratuitas até 31/01/2027.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse o portal de carreiras da Vivo para conferir os requisitos e enviar sua inscrição até o prazo final.</p></details><br/><p>Salve este post e compartilhe com quem busca vaga em tecnologia!</p>",
+  "tags": [
+   "vagas",
+   "estagio",
+   "tecnologia",
+   "inteligenciaartificial",
+   "rendaextra"
+  ],
+  "arte": {
+   "titulo": "Estágio em IA na Vivo"
+  },
+  "fonte": "Hora Brasil",
+  "link": "https://www.horabrasil.com.br/2026/12/27/vivo-oferece-estagio-em-inteligencia-artificial-com-dois-dias-de-trabalho-remoto-por-semana/",
+  "materia": "Vivo oferece estágio em inteligência artificial com dois dias de trabalho remoto por semana",
+  "imagens": [
+   "img/157.jpg"
+  ]
  }
 ]
