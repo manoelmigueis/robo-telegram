@@ -144,7 +144,8 @@
     "148-ministerio-cultura-abre",
     "149-mei-veja-novos",
     "150-abre-500-vagas",
-    "151-reforma-tributaria-novo"
+    "151-reforma-tributaria-novo",
+    "152-abre-500-vagas"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -296,8 +297,8 @@
     "ministério da saúde e fiocruz abrem 5 mil vagas em curso sobre mudanças climátic",
     "vivo oferece estágio em inteligência artificial com dois dias de trabalho remoto"
   ],
-  "contador": 145,
-  "ultimo": "2026-12-27T12:01:22+00:00",
+  "contador": 146,
+  "ultimo": "2026-12-27T16:01:06+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -446,7 +447,8 @@
     "148-ministerio-cultura-abre": "2026-12-26T12:01:12+00:00",
     "149-mei-veja-novos": "2026-12-26T16:00:52+00:00",
     "150-abre-500-vagas": "2026-12-26T23:01:27+00:00",
-    "151-reforma-tributaria-novo": "2026-12-27T12:01:22+00:00"
+    "151-reforma-tributaria-novo": "2026-12-27T12:01:22+00:00",
+    "152-abre-500-vagas": "2026-12-27T16:01:06+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -859,6 +861,9 @@
     ],
     "151-reforma-tributaria-novo": [
       9353
+    ],
+    "152-abre-500-vagas": [
+      9354
     ]
   },
   "reais": [
