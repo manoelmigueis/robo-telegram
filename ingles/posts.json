@@ -2164,5 +2164,21 @@
     "imagens": [
       "img/142.png"
     ]
+  },
+  {
+    "id": "143-airport-vocabulario-aeroporto",
+    "tipo": "palavra",
+    "titulo": "✈️ Airport: vocabulário do aeroporto em inglês",
+    "corpo": "<p>Vai pegar um voo internacional e precisa se orientar no aeroporto? Confira estas palavras essenciais para o dia a dia:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Boarding pass.</td><td>Cartão de embarque.</td></tr><tr><td>✅ Gate.</td><td>Portão de embarque.</td></tr><tr><td>✅ Baggage claim.</td><td>Retirada de bagagem.</td></tr><tr><td>✅ Customs.</td><td>Alfândega.</td></tr><tr><td>✅ Passport control.</td><td>Controle de passaportes.</td></tr><tr><td>✅ Departure.</td><td>Partida / Decolagem.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que vai viajar!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles",
+      "viagem",
+      "airport"
+    ],
+    "imagens": [
+      "img/143.png"
+    ]
   }
 ]
