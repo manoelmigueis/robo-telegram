@@ -1881,7 +1881,8 @@
     "pp:mens-black-formal-style-portrait",
     "pc:cmy5oo85d0005jp08u7zx13y5",
     "pp:man-double-exposure-studio-portrait",
-    "pc:cmy5in7mo0009l0071mq8ixz2"
+    "pc:cmy5in7mo0009l0071mq8ixz2",
+    "pp:black-and-white-boy-profile"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1897,7 +1898,7 @@
     "inicio": "2026-12-27T11:40:39+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 28,
     "msg": ""

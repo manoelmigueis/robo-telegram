@@ -18285,5 +18285,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmy5in7mo0009l0071mq8ixz2",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic cinematic wide landscape photograph of a vast salt flat covered by a thin sheet of rainwater at dusk. The still water turns the flat into a perfect mirror, reflecting towering pink and orange cumulus clouds and a deep blue sky above, with soft peach and lavender tones near the horizon. On the horizon, two low dark mountain ridges stretch across the distance, one toward the left and one toward the right, mirrored faintly in the water. In the shallow foreground, white hexagonal salt ridges form a honeycomb pattern of salt crust visible under the thin water layer, growing smaller toward the horizon line. No people. Calm, symmetrical composition with the horizon near the middle of the frame. Natural dusk colors, wide-angle lens, deep depth of field keeping the foreground salt crust, the reflections and the distant mountains sharp. Serene, spacious, cinematic mood. Cinematic landscape 16:9. No readable text, signs, watermarks or logos.</pre><p>💡 Troque &quot;dusk&quot; por &quot;sunrise&quot; ou &quot;starry night&quot; para mudar a iluminação e o reflexo no chão.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261227-5-crie-seu-retrato-de-estdio-em-",
+  "tipo": "prompt",
+  "titulo": "🕶️ Crie seu retrato de estúdio em P&B com seu rosto",
+  "prompt": "Create a hyper-realistic cinematic black-and-white studio portrait of a stylish man(face match) with natural hair, and a calm, happy expression. He wears sleek black rectangular sunglasses and a loose black hoodie with a structured hood. Capture him from the chest up at eye level in a close-up 3/4 portrait, slightly turned to the left while looking downward, creating a mysterious and sophisticated mood. Use a seamless deep-black background with dramatic low-key studio lighting, soft directional highlights sculpting the face, hair, and sunglasses, and rich deep shadows for strong contrast. Ultra-detailed skin and hair texture, visible pores, realistic fabric detail, monochrome cinematic grading, subtle film grain, sharp facial details, shallow depth of field, professional fashion editorial photography, 85mm lens, f/1.8, 8K resolution, photorealistic, high contrast, vertical composition. Aspect ratio 4:5.",
+  "prompt_en": "Create a hyper-realistic cinematic black-and-white studio portrait of a stylish man(face match) with natural hair, and a calm, happy expression. He wears sleek black rectangular sunglasses and a loose black hoodie with a structured hood. Capture him from the chest up at eye level in a close-up 3/4 portrait, slightly turned to the left while looking downward, creating a mysterious and sophisticated mood. Use a seamless deep-black background with dramatic low-key studio lighting, soft directional highlights sculpting the face, hair, and sunglasses, and rich deep shadows for strong contrast. Ultra-detailed skin and hair texture, visible pores, realistic fabric detail, monochrome cinematic grading, subtle film grain, sharp facial details, shallow depth of field, professional fashion editorial photography, 85mm lens, f/1.8, 8K resolution, photorealistic, high contrast, vertical composition. Aspect ratio 4:5.",
+  "dica": "Mande sua foto junto com o prompt e troque \"black hoodie\" pela cor de roupa que quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "fotografia",
+   "pretoEbranco",
+   "estudio"
+  ],
+  "imagens": [
+   "img/261227-5-crie-seu-retrato-de-estdio-em-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/7e25c72a-98c9-4043-99b1-89fc717bbf41.jpeg",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/black-and-white-boy-profile/",
+  "autor": "",
+  "chave": "pp:black-and-white-boy-profile",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a hyper-realistic cinematic black-and-white studio portrait of a stylish man(face match) with natural hair, and a calm, happy expression. He wears sleek black rectangular sunglasses and a loose black hoodie with a structured hood. Capture him from the chest up at eye level in a close-up 3/4 portrait, slightly turned to the left while looking downward, creating a mysterious and sophisticated mood. Use a seamless deep-black background with dramatic low-key studio lighting, soft directional highlights sculpting the face, hair, and sunglasses, and rich deep shadows for strong contrast. Ultra-detailed skin and hair texture, visible pores, realistic fabric detail, monochrome cinematic grading, subtle film grain, sharp facial details, shallow depth of field, professional fashion editorial photography, 85mm lens, f/1.8, 8K resolution, photorealistic, high contrast, vertical composition. Aspect ratio 4:5.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;black hoodie&quot; pela cor de roupa que quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
