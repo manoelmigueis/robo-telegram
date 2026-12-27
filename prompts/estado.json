@@ -1899,7 +1899,8 @@
     "pp:mens-professional-style-portrait",
     "pp:man-pinstripe-suit-adjusting-collar-portrait",
     "pp:double-exposure-sitting-woman-portrait",
-    "pc:cmy5il48f0001l007l9hpue8z"
+    "pc:cmy5il48f0001l007l9hpue8z",
+    "pp:indian-woman-white-saree-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1915,7 +1916,7 @@
     "inicio": "2026-12-27T17:30:08+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 25,
     "msg": ""
