@@ -18235,5 +18235,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmy5oo85d0005jp08u7zx13y5",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Children’s picture book character sheet of an anthropomorphic [character] named “[name]”, French picture book style, watercolor, colored pencil, light cream background, full-body portrait, front, side, back views, five facial expressions, four action poses, French labels, color palette, clothing, accessories, expressive character design, hand-painted look --ar 3:2 --v 8.2</pre><p>💡 Troque a palavra [character] pelo animal ou pessoa que você quer e [name] pelo nome.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261227-3-crie-seu-retrato-de-estdio-com",
+  "tipo": "prompt",
+  "titulo": "📸 Crie seu retrato de estúdio com efeito duplo",
+  "prompt": "Create a hyper-realistic cinematic studio portrait of the uploaded stylish male subject, preserving his natural facial features and identity. Do not alter face and identity.\nHe is seated gracefully on the floor against a clean, seamless gray studio background. Behind him, include a large, translucent monochrome close-up portrait of his face looking slightly off camera, softly blended into the background as an elegant double-exposure effect.\nDress him in a red plaid shirt with rolled-up sleeves, layered over a plain white T-shirt, paired with white denim jeans and clean white low-top sneakers. Give him a natural seated pose with a stylish, relaxed posture. He looks slightly toward the camera with a subtle smile and a confident, natural expression.\nUse soft, even studio lighting that clearly highlights his face, clothing textures, and natural skin detail. Shot with an 85mm lens at f/1.8, shallow depth of field, photorealistic detail, polished editorial quality. 3:4 aspect ratio.",
+  "prompt_en": "Create a hyper-realistic cinematic studio portrait of the uploaded stylish male subject, preserving his natural facial features and identity. Do not alter face and identity.\nHe is seated gracefully on the floor against a clean, seamless gray studio background. Behind him, include a large, translucent monochrome close-up portrait of his face looking slightly off camera, softly blended into the background as an elegant double-exposure effect.\nDress him in a red plaid shirt with rolled-up sleeves, layered over a plain white T-shirt, paired with white denim jeans and clean white low-top sneakers. Give him a natural seated pose with a stylish, relaxed posture. He looks slightly toward the camera with a subtle smile and a confident, natural expression.\nUse soft, even studio lighting that clearly highlights his face, clothing textures, and natural skin detail. Shot with an 85mm lens at f/1.8, shallow depth of field, photorealistic detail, polished editorial quality. 3:4 aspect ratio.",
+  "dica": "Mande sua foto junto com o prompt e troque \"red plaid shirt\" pela roupa que quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "estudio",
+   "fotorrealista",
+   "cinematografico"
+  ],
+  "imagens": [
+   "img/261227-3-crie-seu-retrato-de-estdio-com.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/66b3b737-e5ff-4f51-a253-3603209ffb9c.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/man-double-exposure-studio-portrait/",
+  "autor": "",
+  "chave": "pp:man-double-exposure-studio-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a hyper-realistic cinematic studio portrait of the uploaded stylish male subject, preserving his natural facial features and identity. Do not alter face and identity.\nHe is seated gracefully on the floor against a clean, seamless gray studio background. Behind him, include a large, translucent monochrome close-up portrait of his face looking slightly off camera, softly blended into the background as an elegant double-exposure effect.\nDress him in a red plaid shirt with rolled-up sleeves, layered over a plain white T-shirt, paired with white denim jeans and clean white low-top sneakers. Give him a natural seated pose with a stylish, relaxed posture. He looks slightly toward the camera with a subtle smile and a confident, natural expression.\nUse soft, even studio lighting that clearly highlights his face, clothing textures, and natural skin detail. Shot with an 85mm lens at f/1.8, shallow depth of field, photorealistic detail, polished editorial quality. 3:4 aspect ratio.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;red plaid shirt&quot; pela roupa que quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
