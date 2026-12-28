@@ -4212,5 +4212,26 @@
   "imagens": [
    "img/160.jpg"
   ]
+ },
+ {
+  "id": "161-cursos-gratis-online",
+  "tipo": "lista",
+  "titulo": "🎓 9 cursos grátis online para começar o ano aprendendo",
+  "corpo": "Aproveitar o tempo livre para aprender algo novo ajuda a melhorar o currículo e conseguir melhores oportunidades. Várias plataformas liberaram formações online e gratuitas para estudar no próprio ritmo.<br/><br/><b>1.</b> IA generativa com Microsoft: aprenda conceitos básicos e use o Copilot para produtividade.<br/><b>2.</b> Escrita criativa com Senac: técnicas de storytelling para construir histórias e textos.<br/><b>3.</b> Educação financeira: conceitos básicos do mercado e alternativas de investimento.<br/><b>4.</b> Oratória com Escola Virtual de Governo: técnicas de comunicação e argumentação.<br/><b>5.</b> Ciência de dados com Cisco: introdução à análise de informações e resolução de problemas.<br/><b>6.</b> Gestão de tempo com Santander: métodos de planejamento e foco para organizar a rotina.<br/><b>7.</b> Excel básico com Udemy: fórmulas, gráficos e tabelas para o ambiente de trabalho.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Escolha um dos cursos gratuitos disponíveis, faça a inscrição online e reserve algumas horas da sua semana para concluir as aulas e garantir o certificado.</p></details><br/>Salve esta dica e compartilhe com quem quer aprender mais em 2027!",
+  "tags": [
+   "cursos",
+   "estudos",
+   "vagas",
+   "rendaextra"
+  ],
+  "arte": {
+   "titulo": "9 cursos grátis para estudar"
+  },
+  "fonte": "Guia do Estudante",
+  "link": "https://guiadoestudante.abril.com.br/estudo/9-cursos-online-e-gratuitos-para-comecar-2027-com-o-pe-direito/",
+  "materia": "9 cursos online e gratuitos para começar 2027 com o pé direito",
+  "imagens": [
+   "img/161.jpg"
+  ]
  }
 ]
