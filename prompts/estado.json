@@ -1941,7 +1941,8 @@
     "pc:cmy6xy23t0001kz075fnufnzp",
     "pp:red-sunglasses-black-white-portrait-prompt",
     "pp:stylish-man-red-rose-ai-prompt",
-    "pp:magenta-silk-saree-festive-look"
+    "pp:magenta-silk-saree-festive-look",
+    "pp:professional-male-model-studio-pose"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1957,7 +1958,7 @@
     "inicio": "2026-12-28T21:41:14+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 9,
+    "feitos": 10,
     "meta": 12,
     "achados": 27,
     "msg": ""
