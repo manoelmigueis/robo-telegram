@@ -1938,7 +1938,8 @@
     "pc:cmy6y00iy0001le07ssc5bypy",
     "pp:goodbye-2026-welcome-2027-photo",
     "pc:cmy6xz4250005kz07uejk5aj8",
-    "pc:cmy6xy23t0001kz075fnufnzp"
+    "pc:cmy6xy23t0001kz075fnufnzp",
+    "pp:red-sunglasses-black-white-portrait-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1954,7 +1955,7 @@
     "inicio": "2026-12-28T21:41:14+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 27,
     "msg": ""
