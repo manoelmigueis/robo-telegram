@@ -2210,5 +2210,20 @@
     "imagens": [
       "img/145.png"
     ]
+  },
+  {
+    "id": "146-mini-aula-travel",
+    "tipo": "aula",
+    "titulo": "📘 Mini-aula: TRAVEL, TRIP ou JOURNEY?",
+    "corpo": "<p>Em português usamos a palavra <b>viagem</b> para tudo, mas em inglês você precisa escolher entre <b>travel</b>, <b>trip</b> e <b>journey</b>.</p><table><tr><th>✈️ TRAVEL: a ação geral de viajar (verbo ou substantivo)</th><th>🚗 TRIP: uma viagem curta ou de ida e volta</th></tr><tr><td>i love to travel (eu amo viajar)</td><td>did you have a good trip? (você teve boa viagem?)</td></tr><tr><td>travel broadens the mind (viajar amplia a mente)</td><td>business trip to new york (viagem de negócios para nova york)</td></tr></table><table><tr><th colspan=\"2\">🚂 JOURNEY: o percurso ou a caminhada até chegar ao destino</th></tr><tr><td colspan=\"2\">the train journey was long (a viagem de trem foi longa)</td></tr><tr><td colspan=\"2\">life is a journey (a vida é uma jornada)</td></tr></table><p>💡 <b>Regra prática:</b> use <b>travel</b> para a ideia geral de viajar. Use <b>trip</b> para viagens específicas de turismo ou trabalho. Use <b>journey</b> quando o foco é o tempo ou a distância do trajeto.</p><details><summary>🧠 Desafio: \"My ___ to japan took fourteen hours on the plane.\" É trip ou journey?</summary><p><b>Journey</b>. Quando o foco é a duração e o percurso longo, usamos journey. Salve este post e mande para um amigo que viaja!</p></details>",
+    "tags": [
+      "ingles",
+      "gramaticainglesa",
+      "aprenderingles",
+      "dicasdeingles"
+    ],
+    "imagens": [
+      "img/146.png"
+    ]
   }
 ]
