@@ -170,7 +170,8 @@
     "261130-5-crie-uma-pgina-de-guia-de-conc",
     "261130-6-crie-um-retrato-de-estilo-casu",
     "261130-7-crie-uma-foto-de-rua-aconchega",
-    "261130-8-crie-um-retrato-de-perfil-na-p"
+    "261130-8-crie-um-retrato-de-perfil-na-p",
+    "261130-9-crie-um-pster-de-moda-com-seu-"
   ],
   "pulados": [],
   "frente": [],
@@ -348,7 +349,8 @@
     "261130-5-crie-uma-pgina-de-guia-de-conc": "2026-12-27T01:05:44+00:00",
     "261130-6-crie-um-retrato-de-estilo-casu": "2026-12-27T13:05:56+00:00",
     "261130-7-crie-uma-foto-de-rua-aconchega": "2026-12-27T17:05:42+00:00",
-    "261130-8-crie-um-retrato-de-perfil-na-p": "2026-12-27T22:05:41+00:00"
+    "261130-8-crie-um-retrato-de-perfil-na-p": "2026-12-27T22:05:41+00:00",
+    "261130-9-crie-um-pster-de-moda-com-seu-": "2026-12-28T01:05:49+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -863,9 +865,12 @@
     ],
     "261130-8-crie-um-retrato-de-perfil-na-p": [
       303
+    ],
+    "261130-9-crie-um-pster-de-moda-com-seu-": [
+      306
     ]
   },
-  "contador": 171,
+  "contador": 172,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -1918,7 +1923,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-27T22:05:41+00:00",
+  "ultimo": "2026-12-28T01:05:49+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
