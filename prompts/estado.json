@@ -1932,7 +1932,8 @@
     "pp:traditional-indian-bridal-portrait",
     "pp:professional-businessman-armchair-portrait",
     "pc:cmy73uutz0005lf084qhb5tsm",
-    "pp:golden-new-year-2027-studio-photo"
+    "pp:golden-new-year-2027-studio-photo",
+    "pp:aesthetic-happy-new-year-poster"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1948,7 +1949,7 @@
     "inicio": "2026-12-28T21:41:14+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 27,
     "msg": ""
