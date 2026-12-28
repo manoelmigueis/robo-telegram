@@ -1933,7 +1933,8 @@
     "pp:professional-businessman-armchair-portrait",
     "pc:cmy73uutz0005lf084qhb5tsm",
     "pp:golden-new-year-2027-studio-photo",
-    "pp:aesthetic-happy-new-year-poster"
+    "pp:aesthetic-happy-new-year-poster",
+    "pp:2027-3d-cartoon-girl-photo"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1949,7 +1950,7 @@
     "inicio": "2026-12-28T21:41:14+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 27,
     "msg": ""
