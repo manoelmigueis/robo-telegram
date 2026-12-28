@@ -147,7 +147,8 @@
     "151-reforma-tributaria-novo",
     "152-abre-500-vagas",
     "153-reforma-tributaria-dados",
-    "154-ufmt-abre-vagas"
+    "154-ufmt-abre-vagas",
+    "155-abre-500-vagas"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -303,8 +304,8 @@
     "ufjf tem 500 vagas gratuitas em curso a distância de gestão pública e defesa civ",
     "castiel vitorino brasileiro transforma arte liberdade e ancestralidade em trajet"
   ],
-  "contador": 148,
-  "ultimo": "2026-12-28T12:01:42+00:00",
+  "contador": 149,
+  "ultimo": "2026-12-28T16:01:02+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -456,7 +457,8 @@
     "151-reforma-tributaria-novo": "2026-12-27T12:01:22+00:00",
     "152-abre-500-vagas": "2026-12-27T16:01:06+00:00",
     "153-reforma-tributaria-dados": "2026-12-27T23:01:01+00:00",
-    "154-ufmt-abre-vagas": "2026-12-28T12:01:42+00:00"
+    "154-ufmt-abre-vagas": "2026-12-28T12:01:42+00:00",
+    "155-abre-500-vagas": "2026-12-28T16:01:02+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -878,6 +880,9 @@
     ],
     "154-ufmt-abre-vagas": [
       9364
+    ],
+    "155-abre-500-vagas": [
+      9365
     ]
   },
   "reais": [
