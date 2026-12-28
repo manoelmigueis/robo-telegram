@@ -2241,5 +2241,20 @@
     "imagens": [
       "img/147.png"
     ]
+  },
+  {
+    "id": "148-coffee-shop-vocabulario",
+    "tipo": "lista",
+    "titulo": "☕ Coffee shop: vocabulário de cafeteria em inglês",
+    "corpo": "<p>Adora tomar um cafezinho? Salve este post para fazer seu pedido em inglês sem passar sufoco 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Mug</td><td>Caneca</td></tr><tr><td>To go</td><td>Para viagem</td></tr><tr><td>For here</td><td>Para consumir no local</td></tr><tr><td>Straw</td><td>Canudo</td></tr><tr><td>Napkin</td><td>Guardanapo</td></tr><tr><td>Decaf</td><td>Descafeinado</td></tr><tr><td>Pastry</td><td>Folhado / Doce</td></tr><tr><td>Tip</td><td>Gorjeta</td></tr></table><details><summary>👀 Como pedir um café para viagem?</summary><p>Para pedir sem erro, diga <b>Can I get a coffee to go, please?</b> de forma simples e educada.</p></details><p>🔁 Mande para aquele amigo que não funciona sem café.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "coffeeshop"
+    ],
+    "imagens": [
+      "img/148.png"
+    ]
   }
 ]
