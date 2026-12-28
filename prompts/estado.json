@@ -1934,7 +1934,8 @@
     "pc:cmy73uutz0005lf084qhb5tsm",
     "pp:golden-new-year-2027-studio-photo",
     "pp:aesthetic-happy-new-year-poster",
-    "pp:2027-3d-cartoon-girl-photo"
+    "pp:2027-3d-cartoon-girl-photo",
+    "pc:cmy6y00iy0001le07ssc5bypy"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1950,7 +1951,7 @@
     "inicio": "2026-12-28T21:41:14+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 27,
     "msg": ""
