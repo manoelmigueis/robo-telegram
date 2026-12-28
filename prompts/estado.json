@@ -1920,7 +1920,8 @@
     "pp:high-angle-instagram-frame-girl-ai-prompt",
     "pp:romantic-couple-studio-portrait-ai-prompt",
     "pp:traditional-indian-bridal-portrait",
-    "pp:professional-businessman-armchair-portrait"
+    "pp:professional-businessman-armchair-portrait",
+    "pc:cmy73uutz0005lf084qhb5tsm"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1936,7 +1937,7 @@
     "inicio": "2026-12-28T11:40:31+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 28,
     "msg": ""

@@ -18660,5 +18660,30 @@
   "autor": "",
   "chave": "pp:royal-indian-wedding-couple-look",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a luxurious Indian wedding portrait of a newlywed couple standing together on an opulent floral wedding stage. The bride wears a stunning deep fuchsia pink lehenga richly embellished with intricate gold embroidery, zari work, sequins, and ornate borders. She is adorned with traditional bridal jewelry including a layered gold necklace, choker, maang tikka, earrings, bangles, and a matching pink dupatta draped gracefully over her head and shoulders. Delicate bridal mehndi decorates her hands. The groom wears an elegant matching deep pink embroidered sherwani with intricate gold floral patterns, layered pearl necklaces, a decorative stole, cream churidar trousers, embroidered mojari shoes, and a regal pink turban featuring a jeweled brooch.\nThe couple stands close together, smiling warmly at the camera while gently holding hands. Behind them is an extravagant wedding mandap-style backdrop overflowing with lush pink, blush, and ivory roses, cascading floral arrangements, golden arches, crystal chandeliers, and warm fairy lights creating a dreamy bokeh effect. A luxurious cream-colored wedding sofa is subtly visible in the background. The floor is covered with scattered rose petals and an ornate Persian-style carpet.\nFull-length vertical composition, centered symmetrical framing, eye-level camera angle, professional wedding photography, ultra-detailed fabrics and embroidery, ultra-detailed skin textures, cinematic depth of field, warm golden ambient lighting, soft romantic glow, high-end Indian wedding aesthetic, elegant color harmony, luxury event décor, shallow depth of field, photorealistic, HDR, 8K resolution, magazine-quality wedding portrait, sharp focus on the couple, creamy background bokeh, vibrant yet natural colors. Aspect ratio 4:5.</pre><p>💡 Troque &quot;deep fuchsia pink&quot; pelas cores das roupas para mudar o visual.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261228-1-crie-uma-foto-esportiva-com-ef",
+  "tipo": "prompt",
+  "titulo": "⚡ Crie uma foto esportiva com efeito de movimento",
+  "prompt": "A blurred silhouette of a [subject] in motion, wearing a [color] sports kit, captured with a slow shutter for dynamic motion blur. High contrast, minimalist composition with no logos or text. Neutral background, abstract, and energetic. Editorial style reminiscent of [Brand] advertising.",
+  "prompt_en": "A blurred silhouette of a [subject] in motion, wearing a [color] sports kit, captured with a slow shutter for dynamic motion blur. High contrast, minimalist composition with no logos or text. Neutral background, abstract, and energetic. Editorial style reminiscent of [Brand] advertising.",
+  "dica": "Troque [subject] pelo atleta e [color] pela cor do uniforme.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "esporte",
+   "fotografia",
+   "minimalista",
+   "dinamico"
+  ],
+  "imagens": [
+   "img/261228-1-crie-uma-foto-esportiva-com-ef.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1798451923254-ru8m0a.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmy73uutz0005lf084qhb5tsm_motion-blur-athlete-silhouette-sports-ad-fill-in-template",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmy73uutz0005lf084qhb5tsm",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A blurred silhouette of a [subject] in motion, wearing a [color] sports kit, captured with a slow shutter for dynamic motion blur. High contrast, minimalist composition with no logos or text. Neutral background, abstract, and energetic. Editorial style reminiscent of [Brand] advertising.</pre><p>💡 Troque [subject] pelo atleta e [color] pela cor do uniforme.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
