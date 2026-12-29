@@ -1958,7 +1958,8 @@
     "pp:3d-figurine-businesswoman-ai-prompt",
     "pp:anniversary-couple-studio-ai-photo-prompt",
     "pp:cinematic-couple-color-pop-street-prompt",
-    "pc:cmy8dfb7p0005m902iztumkgz"
+    "pc:cmy8dfb7p0005m902iztumkgz",
+    "pc:cmy8ddszk0001m9020403708w"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1974,7 +1975,7 @@
     "inicio": "2026-12-29T11:40:33+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 28,
     "msg": ""

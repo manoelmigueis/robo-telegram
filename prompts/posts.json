@@ -19010,5 +19010,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmy8dfb7p0005m902iztumkgz",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic cinematic wide landscape photograph of a quiet mangrove creek at early morning.\nA narrow channel of clear, shallow green-brown water winds from the center foreground into the distance between dense mangrove trees. On both banks, tangled arching reddish-brown prop roots rise out of the shallow water and patches of dark mud, while overlapping glossy green leaves form a canopy above.\nIn the left foreground, a distinctive pale leaning trunk with a bright patch of green moss extends over the water. On the right, a cluster of broad mangrove leaves floats flat on the surface. Farther back, soft golden sunlight filters through gaps in the canopy and makes scattered bright spots on the water.\nThe water shows gentle ripples and clear reflections of roots and leaves. Natural greens and earthy browns, deep depth of field, level horizon, tranquil atmosphere.\nCinematic landscape 16:9. No people, boats, readable text, signs, watermarks or logos.</pre><p>💡 Troque &quot;mangrove creek&quot; por outro cenário natural para mudar o lugar</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261229-2-crie-uma-foto-de-escultura-de-",
+  "tipo": "prompt",
+  "titulo": "🏖️ Crie uma foto de escultura de areia na praia",
+  "prompt": "A photorealistic wide photograph of a large, intricately carved sand sculpture of a seahorse on a wide sandy beach at low tide.\nThe seahorse stands slightly right of center and rises well above the surrounding sand, facing left with a long tubular snout, a small crown, ridged plates along its curved back and a tightly curled tail merging into a base carved as rolling waves. Fine carving marks and granular golden-brown sand are clearly visible on its surface.\nIn the foreground, smooth wet sand reflects the warm sky, with a few scattered pale seashells. Behind the sculpture, a thin line of surf meets a calm blue-gray ocean under a clear sky fading from pale orange near the horizon to soft blue above.\nLow golden-hour sunlight from the right casts a long shadow to the left and brings out the relief of the carving. Deep depth of field, level horizon, peaceful coastal mood.\nCinematic landscape 16:9. No people, readable text, watermarks or logos.",
+  "prompt_en": "A photorealistic wide photograph of a large, intricately carved sand sculpture of a seahorse on a wide sandy beach at low tide.\nThe seahorse stands slightly right of center and rises well above the surrounding sand, facing left with a long tubular snout, a small crown, ridged plates along its curved back and a tightly curled tail merging into a base carved as rolling waves. Fine carving marks and granular golden-brown sand are clearly visible on its surface.\nIn the foreground, smooth wet sand reflects the warm sky, with a few scattered pale seashells. Behind the sculpture, a thin line of surf meets a calm blue-gray ocean under a clear sky fading from pale orange near the horizon to soft blue above.\nLow golden-hour sunlight from the right casts a long shadow to the left and brings out the relief of the carving. Deep depth of field, level horizon, peaceful coastal mood.\nCinematic landscape 16:9. No people, readable text, watermarks or logos.",
+  "dica": "Troque \"seahorse\" por outro animal ou figura, como \"turtle\" ou \"castle\".",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "escultura",
+   "praia",
+   "fotorrealismo",
+   "mar"
+  ],
+  "imagens": [
+   "img/261229-2-crie-uma-foto-de-escultura-de-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1798528370961-phluff.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmy8ddszk0001m9020403708w_photoreal-sand-sculpture-of-a-giant-seahorse-on-a-sandy-beach-at-low-tide",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmy8ddszk0001m9020403708w",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic wide photograph of a large, intricately carved sand sculpture of a seahorse on a wide sandy beach at low tide.\nThe seahorse stands slightly right of center and rises well above the surrounding sand, facing left with a long tubular snout, a small crown, ridged plates along its curved back and a tightly curled tail merging into a base carved as rolling waves. Fine carving marks and granular golden-brown sand are clearly visible on its surface.\nIn the foreground, smooth wet sand reflects the warm sky, with a few scattered pale seashells. Behind the sculpture, a thin line of surf meets a calm blue-gray ocean under a clear sky fading from pale orange near the horizon to soft blue above.\nLow golden-hour sunlight from the right casts a long shadow to the left and brings out the relief of the carving. Deep depth of field, level horizon, peaceful coastal mood.\nCinematic landscape 16:9. No people, readable text, watermarks or logos.</pre><p>💡 Troque &quot;seahorse&quot; por outro animal ou figura, como &quot;turtle&quot; ou &quot;castle&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
