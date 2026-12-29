@@ -2271,5 +2271,20 @@
     "imagens": [
       "img/149.png"
     ]
+  },
+  {
+    "id": "150-mini-aula-say",
+    "tipo": "aula",
+    "titulo": "📘 Mini-aula: SAY ou TELL?",
+    "corpo": "<p>Em português usamos o verbo <b>dizer</b> ou <b>falar</b> para as duas situações, mas em inglês você precisa escolher entre <b>say</b> e <b>tell</b>.</p><table><tr><th>💬 SAY: focar no que foi dito (sem especificar para quem)</th><th>📢 TELL: focar na mensagem dada a alguém (precisa da pessoa)</th></tr><tr><td>she said goodbye (ela disse adeus)</td><td>she told me a secret (ela me contou um segredo)</td></tr><tr><td>he said he was tired (ele disse que estava cansado)</td><td>tell him the truth (conte a verdade para ele)</td></tr></table><p>💡 <b>Regra prática:</b> use <b>say</b> quando não há um ouvinte direto na frase. Use <b>tell</b> quando você menciona a pessoa que recebeu a informação (como <i>tell me</i>, <i>tell him</i>).</p><details><summary>🧠 Desafio: \"Can you ___ me what time it is?\" É say ou tell?</summary><p><b>Tell</b>. Como há um ouvinte direto (me), usamos tell. Salve este post e mande para um amigo que estuda inglês!</p></details>",
+    "tags": [
+      "ingles",
+      "gramaticainglesa",
+      "aprenderingles",
+      "dicasdeingles"
+    ],
+    "imagens": [
+      "img/150.png"
+    ]
   }
 ]
