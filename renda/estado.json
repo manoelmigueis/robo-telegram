@@ -151,7 +151,8 @@
     "155-abre-500-vagas",
     "156-ministerio-saude-abre",
     "157-vivo-abre-estagio",
-    "158-ministerio-cultura-abre"
+    "158-ministerio-cultura-abre",
+    "159-ufjf-tem-500"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -313,8 +314,8 @@
     "contratação pelos pequenos negócios contribui para desemprego cair a 5 menor tax",
     "quer começar 2027 estudando ministério da cultura oferece 13 cursos gratuitos on"
   ],
-  "contador": 152,
-  "ultimo": "2026-12-29T19:01:51+00:00",
+  "contador": 153,
+  "ultimo": "2026-12-29T23:00:56+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -470,7 +471,8 @@
     "155-abre-500-vagas": "2026-12-28T16:01:02+00:00",
     "156-ministerio-saude-abre": "2026-12-28T23:01:05+00:00",
     "157-vivo-abre-estagio": "2026-12-29T12:01:42+00:00",
-    "158-ministerio-cultura-abre": "2026-12-29T16:01:10+00:00"
+    "158-ministerio-cultura-abre": "2026-12-29T16:01:10+00:00",
+    "159-ufjf-tem-500": "2026-12-29T23:00:56+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -904,6 +906,9 @@
     ],
     "158-ministerio-cultura-abre": [
       9377
+    ],
+    "159-ufjf-tem-500": [
+      9384
     ]
   },
   "reais": [
