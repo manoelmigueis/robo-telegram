@@ -49,12 +49,12 @@
     "bio": "",
     "usuario": "audiolivrospelotelegram"
   },
-  "@promptnamao": {
+  "-1001439014224": {
     "titulo": "PROMPT NA MÃO | Fotos e Vídeos com IA",
     "bio": "Veja o resultado, copie o prompt e faça o seu.",
     "usuario": "promptnamao"
   },
-  "-1001439014224": {
+  "@promptnamao": {
     "titulo": "PROMPT NA MÃO | Fotos e Vídeos com IA",
     "bio": "Veja o resultado, copie o prompt e faça o seu.",
     "usuario": "promptnamao"
@@ -69,22 +69,22 @@
     "bio": "",
     "usuario": "botsnovostop"
   },
-  "-1001095227239": {
-    "titulo": "🧗‍♀️Motivação | Estoicismo",
-    "bio": "💥 Abundância Suprema em Todas as Áreas da Vida🚀\n\n🎯 Desenvolvimento pessoal\n💼 Empreendedorismo\n❤️ Inteligência Emocional\n🗣️ Marketing digital \n🧠 PNL\n💰 Educação financeira\n🦅 Motivação \n🎙Podcasts \n🔑 Lifehacks \n🗣️ Anuncie aqui: @digaoibot",
-    "usuario": "motivacaox"
-  },
   "@motivacaox": {
     "titulo": "🧗‍♀️Motivação | Estoicismo",
     "bio": "💥 Abundância Suprema em Todas as Áreas da Vida🚀\n\n🎯 Desenvolvimento pessoal\n💼 Empreendedorismo\n❤️ Inteligência Emocional\n🗣️ Marketing digital \n🧠 PNL\n💰 Educação financeira\n🦅 Motivação \n🎙Podcasts \n🔑 Lifehacks \n🗣️ Anuncie aqui: @digaoibot",
     "usuario": "motivacaox"
   },
-  "-1001376365274": {
+  "-1001095227239": {
+    "titulo": "🧗‍♀️Motivação | Estoicismo",
+    "bio": "💥 Abundância Suprema em Todas as Áreas da Vida🚀\n\n🎯 Desenvolvimento pessoal\n💼 Empreendedorismo\n❤️ Inteligência Emocional\n🗣️ Marketing digital \n🧠 PNL\n💰 Educação financeira\n🦅 Motivação \n🎙Podcasts \n🔑 Lifehacks \n🗣️ Anuncie aqui: @digaoibot",
+    "usuario": "motivacaox"
+  },
+  "@cursosgratisnaudemy": {
     "titulo": "👨🏻‍🎓 Cursos Grátis na Udemy",
     "bio": "",
     "usuario": "cursosgratisnaudemy"
   },
-  "@cursosgratisnaudemy": {
+  "-1001376365274": {
     "titulo": "👨🏻‍🎓 Cursos Grátis na Udemy",
     "bio": "",
     "usuario": "cursosgratisnaudemy"
@@ -99,22 +99,22 @@
     "bio": "Eu gasto no curso. Você economiza no erro.\nTesto, filtro e mostro só o que vale cada centavo.\n⚠️ Prints reais. Indicações sem rabo preso.\n\n🗣️ Anuncie aqui: @digaoibot",
     "usuario": "cursosecursos"
   },
-  "-1004313296834": {
-    "titulo": "🏠 Achadinhos Casa e Cozinha | Ofertas",
-    "bio": "Os melhores achadinhos de casa e cozinha, todo dia: utensílios, organização e eletros com preço baixo. Ative as notificações 🔔",
-    "usuario": "achadinhoscasacozinhabr"
-  },
   "@achadinhoscasacozinhabr": {
     "titulo": "🏠 Achadinhos Casa e Cozinha | Ofertas",
     "bio": "Os melhores achadinhos de casa e cozinha, todo dia: utensílios, organização e eletros com preço baixo. Ative as notificações 🔔",
     "usuario": "achadinhoscasacozinhabr"
   },
-  "@inglescomia": {
+  "-1004313296834": {
+    "titulo": "🏠 Achadinhos Casa e Cozinha | Ofertas",
+    "bio": "Os melhores achadinhos de casa e cozinha, todo dia: utensílios, organização e eletros com preço baixo. Ative as notificações 🔔",
+    "usuario": "achadinhoscasacozinhabr"
+  },
+  "-1001359511608": {
     "titulo": "🇺🇸 Inglês pelo Telegram",
     "bio": "aprenda ingles de graça",
     "usuario": "inglescomia"
   },
-  "-1001359511608": {
+  "@inglescomia": {
     "titulo": "🇺🇸 Inglês pelo Telegram",
     "bio": "aprenda ingles de graça",
     "usuario": "inglescomia"
@@ -139,12 +139,12 @@
     "bio": "Prompts, workflows e achados de IA para criar, vender, automatizar e produzir mais com ChatGPT, Claude, Grok, Nano Banana, vibecoding e skills.",
     "usuario": "promptslucrativos"
   },
-  "-1004440235124": {
+  "@livrosgratisamazon": {
     "titulo": "Livros Grátis na Amazon | Ebooks Kindle",
     "bio": "Sua próxima leitura pode custar R$ 0,00.\n\nDescubra eBooks que ficaram gratuitos por tempo limitado na Amazon e amplie sua biblioteca digital sem gastar nada.\n\nAtive as notificações para aproveitar as ofertas antes que os preços voltem ao normal.",
     "usuario": "livrosgratisamazon"
   },
-  "@livrosgratisamazon": {
+  "-1004440235124": {
     "titulo": "Livros Grátis na Amazon | Ebooks Kindle",
     "bio": "Sua próxima leitura pode custar R$ 0,00.\n\nDescubra eBooks que ficaram gratuitos por tempo limitado na Amazon e amplie sua biblioteca digital sem gastar nada.\n\nAtive as notificações para aproveitar as ofertas antes que os preços voltem ao normal.",
     "usuario": "livrosgratisamazon"
