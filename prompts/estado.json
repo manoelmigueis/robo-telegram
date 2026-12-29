@@ -1984,7 +1984,8 @@
     "pp:man-rose-luxury-car",
     "pp:impasto-woman-oil-painting",
     "pp:man-black-suit-monochrome-studio-portrait",
-    "pp:stylish-man-black-suit-streetwear"
+    "pp:stylish-man-black-suit-streetwear",
+    "pp:mens-fashion-portrait-style"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2000,7 +2001,7 @@
     "inicio": "2026-12-29T19:06:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 24,
     "msg": ""
