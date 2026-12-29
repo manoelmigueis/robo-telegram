@@ -1957,7 +1957,8 @@
     "pp:aesthetic-mirror-portrait",
     "pp:3d-figurine-businesswoman-ai-prompt",
     "pp:anniversary-couple-studio-ai-photo-prompt",
-    "pp:cinematic-couple-color-pop-street-prompt"
+    "pp:cinematic-couple-color-pop-street-prompt",
+    "pc:cmy8dfb7p0005m902iztumkgz"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1973,7 +1974,7 @@
     "inicio": "2026-12-29T11:40:33+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 28,
     "msg": ""
