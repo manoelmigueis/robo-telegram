@@ -2000,11 +2000,11 @@
   ],
   "garimpo": {
     "inicio": "2026-12-29T19:06:28+00:00",
-    "fim": null,
-    "fase": "escrevendo",
+    "fim": "2026-12-29T19:11:49+00:00",
+    "fase": "pronto",
     "feitos": 8,
     "meta": 12,
     "achados": 24,
-    "msg": ""
+    "msg": "8 prompt(s) novo(s) entraram."
   }
 }
