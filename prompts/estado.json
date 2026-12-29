@@ -1982,7 +1982,8 @@
     "pp:new-year-2027-3d-graffiti-photo",
     "pp:low-angle-autumn-forest-photography",
     "pp:man-rose-luxury-car",
-    "pp:impasto-woman-oil-painting"
+    "pp:impasto-woman-oil-painting",
+    "pp:man-black-suit-monochrome-studio-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1998,7 +1999,7 @@
     "inicio": "2026-12-29T19:06:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 24,
     "msg": ""
