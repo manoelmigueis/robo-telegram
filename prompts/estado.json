@@ -1985,7 +1985,8 @@
     "pp:impasto-woman-oil-painting",
     "pp:man-black-suit-monochrome-studio-portrait",
     "pp:stylish-man-black-suit-streetwear",
-    "pp:mens-fashion-portrait-style"
+    "pp:mens-fashion-portrait-style",
+    "pp:romantic-boy-red-rose-bouquet"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2001,7 +2002,7 @@
     "inicio": "2026-12-29T19:06:28+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 24,
     "msg": ""
