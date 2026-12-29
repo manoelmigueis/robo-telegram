@@ -19085,5 +19085,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmy8dc95m000dmg02bsl7amn4",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A detailed studio photograph of a layered white kirigami paper sculpture depicting a deer standing in a fern forest.\nThe deer stands in profile facing left at the center, with branching antlers, four slender legs and delicate cut patterns along its body. It is cut and folded from a single sheet of thick matte white paper, connected to the surrounding foliage by thin paper bridges.\nAround the deer, five successive layers of paper form a vertical woodland tunnel: large detailed fern fronds frame the outer foreground, curling vines and slender birch-like trees fill the middle layers, and a pale circular moon sits in the deepest background layer.\nGentle directional light from the upper left creates soft gray shadows between the layers and emphasizes the crisp cut edges. The palette is almost entirely white and warm ivory, with no added paint.\nCentered vertical composition, the entire sculpture visible, crisp focus across the paper layers, quiet and elegant mood.\nVertical portrait 3:4. No people, readable text, watermarks or logos.</pre><p>💡 Troque &quot;deer&quot; por outro animal ou &quot;fern forest&quot; por outro cenário no prompt.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261229-5-crie-uma-foto-realista-de-mari",
+  "tipo": "prompt",
+  "titulo": "🎵 Crie uma foto realista de marimba de madeira",
+  "prompt": "A photorealistic close-up photograph of a rosewood marimba in a quiet music rehearsal room.\nThe instrument runs diagonally across the frame, with two rows of polished reddish-brown wooden bars: longer, wider bars in the lower left foreground and progressively shorter bars toward the upper right. Small holes and thin braided cords are visible near the ends of the bars, and black rubber spacers separate them. Beneath the bars hang cylindrical brushed-metal resonator tubes of gradually decreasing lengths.\nThree mallets rest across the middle bars, two with teal yarn heads and one with a rust-orange yarn head, their slender birch handles crossing gently.\nSoft morning light enters from a tall window on the left, revealing the wood grain and the fuzzy texture of the yarn. The background is a softly blurred room with warm wooden wall panels and an empty music stand.\nNatural colors, shallow depth of field focused on the mallets and nearby bars, calm atmosphere before a rehearsal.\nLandscape 4:3. No people, readable text, watermarks or logos.",
+  "prompt_en": "A photorealistic close-up photograph of a rosewood marimba in a quiet music rehearsal room.\nThe instrument runs diagonally across the frame, with two rows of polished reddish-brown wooden bars: longer, wider bars in the lower left foreground and progressively shorter bars toward the upper right. Small holes and thin braided cords are visible near the ends of the bars, and black rubber spacers separate them. Beneath the bars hang cylindrical brushed-metal resonator tubes of gradually decreasing lengths.\nThree mallets rest across the middle bars, two with teal yarn heads and one with a rust-orange yarn head, their slender birch handles crossing gently.\nSoft morning light enters from a tall window on the left, revealing the wood grain and the fuzzy texture of the yarn. The background is a softly blurred room with warm wooden wall panels and an empty music stand.\nNatural colors, shallow depth of field focused on the mallets and nearby bars, calm atmosphere before a rehearsal.\nLandscape 4:3. No people, readable text, watermarks or logos.",
+  "dica": "Troque \"rosewood marimba\" pelo instrumento que você quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "marimba",
+   "instrumento",
+   "musica",
+   "fotorrealista"
+  ],
+  "imagens": [
+   "img/261229-5-crie-uma-foto-realista-de-mari.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1798528303132-7jk2f2.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmy8dbfw80009mg02fo9fgoyt_photoreal-close-up-of-a-rosewood-marimba-with-three-colorful-yarn-mallets-in-a-rehearsal-room",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmy8dbfw80009mg02fo9fgoyt",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic close-up photograph of a rosewood marimba in a quiet music rehearsal room.\nThe instrument runs diagonally across the frame, with two rows of polished reddish-brown wooden bars: longer, wider bars in the lower left foreground and progressively shorter bars toward the upper right. Small holes and thin braided cords are visible near the ends of the bars, and black rubber spacers separate them. Beneath the bars hang cylindrical brushed-metal resonator tubes of gradually decreasing lengths.\nThree mallets rest across the middle bars, two with teal yarn heads and one with a rust-orange yarn head, their slender birch handles crossing gently.\nSoft morning light enters from a tall window on the left, revealing the wood grain and the fuzzy texture of the yarn. The background is a softly blurred room with warm wooden wall panels and an empty music stand.\nNatural colors, shallow depth of field focused on the mallets and nearby bars, calm atmosphere before a rehearsal.\nLandscape 4:3. No people, readable text, watermarks or logos.</pre><p>💡 Troque &quot;rosewood marimba&quot; pelo instrumento que você quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
