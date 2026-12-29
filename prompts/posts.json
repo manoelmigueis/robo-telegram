@@ -19260,5 +19260,30 @@
   "autor": "",
   "chave": "pp:low-angle-autumn-forest-photography",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create an ultra-realistic cinematic photograph of the uploaded female subject with a tall, slender build, standing on a horizontal fallen tree trunk among towering yellow autumn trees in a dense forest.\nCapture her in side profile with both hands raised near her neck, naturally adjusting the collar of her shirt. Her chin is slightly lifted as she looks toward the treetops. From the low side angle, clearly show the natural silhouette of her jawline, cheek, lips, nose, and the lower edge of her glasses.\nPosition the camera near ground level at one end of the fallen trunk, pointing directly upward to create an extreme worm’s-eye perspective. Use full upward framing with no ground visible. The composition should show only the elevated trunk, the woman, tall straight tree trunks converging toward the centre, bright yellow autumn leaves, and a patch of blue sky above.\nShe wears a plain white T-shirt under an open black shirt, loose straight-cut light brown cargo pants, white sneakers, and a plain black baseball cap.\nAdventure-style cinematic outdoor photography, natural daylight filtering through the leaves, ultra-wide 10–12mm lens, strong perspective distortion, dramatic vertical composition, realistic proportions and textures, sharp subject detail, photorealistic DSLR quality. Vertical 4:5 aspect ratio.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;white T-shirt&quot; pela cor da blusa que você quiser</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261229-3-crie-seu-retrato-de-luxo-noite",
+  "tipo": "prompt",
+  "titulo": "🚗 Crie seu retrato de luxo à noite com carro",
+  "prompt": "Ultra realistic 16k full-body night shot of a stylish young man sitting in a luxury black car door open front view, holding a red rose, modern fashion, black vest and bright white open linen shirt, slim black pants, glossy dress shoes, sunglasses, silver wristwatch, trendy styled hair, confident pose, cinematic lighting, modern background, luxury lifestyle vibe, high detail, photorealistic, 85mm lens, golden bokeh, warm tones --ar 4:5 --v 6 --style raw",
+  "prompt_en": "Ultra realistic 16k full-body night shot of a stylish young man sitting in a luxury black car door open front view, holding a red rose, modern fashion, black vest and bright white open linen shirt, slim black pants, glossy dress shoes, sunglasses, silver wristwatch, trendy styled hair, confident pose, cinematic lighting, modern background, luxury lifestyle vibe, high detail, photorealistic, 85mm lens, golden bokeh, warm tones --ar 4:5 --v 6 --style raw",
+  "dica": "Troque \"red rose\" pela flor ou objeto que quiser segurar.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "carro",
+   "noite",
+   "estilo"
+  ],
+  "imagens": [
+   "img/261229-3-crie-seu-retrato-de-luxo-noite.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/d0fa1016-0a01-439d-9948-c8830d9831be.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/man-rose-luxury-car/",
+  "autor": "",
+  "chave": "pp:man-rose-luxury-car",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Ultra realistic 16k full-body night shot of a stylish young man sitting in a luxury black car door open front view, holding a red rose, modern fashion, black vest and bright white open linen shirt, slim black pants, glossy dress shoes, sunglasses, silver wristwatch, trendy styled hair, confident pose, cinematic lighting, modern background, luxury lifestyle vibe, high detail, photorealistic, 85mm lens, golden bokeh, warm tones --ar 4:5 --v 6 --style raw</pre><p>💡 Troque &quot;red rose&quot; pela flor ou objeto que quiser segurar.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
