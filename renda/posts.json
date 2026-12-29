@@ -4233,5 +4233,26 @@
   "imagens": [
    "img/161.jpg"
   ]
+ },
+ {
+  "id": "162-formas-estudar-graca",
+  "tipo": "lista",
+  "titulo": "🎓 5 formas de estudar de graça na USP sem vestibular",
+  "corpo": "<p>Sabia que dá para aprender com professores da USP pela internet e sem precisar fazer vestibular?</p><p><b>1.</b> <b>Portal USPex:</b> reúne cursos gratuitos online e presenciais em áreas como tecnologia, comunicação e empreendedorismo.<br/><b>2.</b> <b>Portal e-Aulas:</b> são mais de 1.400 horas de vídeos com aulas e palestras gravadas por docentes da universidade.<br/><b>3.</b> <b>Parceria no Coursera:</b> traz aulas sobre marketing digital, programação, criação de startups e design de interfaces.<br/><b>4.</b> <b>Canal oficial no YouTube:</b> a seção Aulas USP reúne mais de 30 disciplinas de graduação e pós-graduação abertas ao público.<br/><b>5.</b> <b>Sistema Apolo:</b> site onde você pesquisa atividades de extensão universitária com inscrições abertas.</p><details><summary>👀 Toque para ver a dica de ouro</summary><p>Consulte as vagas e turmas abertas direto no link oficial do Sistema Apolo: portalservicos.usp.br/apolo/apoListarCursoModalidadeTipo?id_modalidade=4 e verifique as regras de certificado antes de iniciar.</p></details><p>Salve este post para estudar no seu tempo e compartilhe com quem quer turbinar o currículo!</p>",
+  "tags": [
+   "rendaextra",
+   "cursosgratuitos",
+   "usp",
+   "capacitacao"
+  ],
+  "arte": {
+   "titulo": "5 formas de estudar de graça na USP"
+  },
+  "fonte": "Espaço do Povo",
+  "link": "https://espacodopovo.com.br/estude-de-graca-na-usp-saiba-como-acessar-cursos-e-aulas-sem-precisar-prestar-vestibular/",
+  "materia": "Estude de graça na USP: saiba como acessar cursos e aulas sem precisar prestar vestibular",
+  "imagens": [
+   "img/162.jpg"
+  ]
  }
 ]
