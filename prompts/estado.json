@@ -1965,7 +1965,8 @@
     "pc:cmy8dbfw80009mg02fo9fgoyt",
     "pp:mens-boat-party-luxury-portrait",
     "pp:rain-motorcycle-photography",
-    "pp:beige-suit-with-boutonniere"
+    "pp:beige-suit-with-boutonniere",
+    "pp:boy-relaxing-autumn-tree"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -1981,7 +1982,7 @@
     "inicio": "2026-12-29T11:40:33+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 8,
+    "feitos": 9,
     "meta": 12,
     "achados": 28,
     "msg": ""
