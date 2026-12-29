@@ -4275,5 +4275,26 @@
   "imagens": [
    "img/163.jpg"
   ]
+ },
+ {
+  "id": "164-pequenos-negocios-ajudam",
+  "tipo": "lista",
+  "titulo": "📈 Pequenos negócios ajudam Brasil a atingir menor desemprego",
+  "corpo": "Sabe quem mais está abrindo portas no mercado de trabalho? Os pequenos negócios do país.<br/><br/><b>1.</b> Desemprego caiu para 5% no trimestre encerrado em novembro, segundo dados do IBGE.<br/><b>2.</b> Micro e pequenas empresas foram responsáveis por mais da metade dos empregos formais gerados.<br/><b>3.</b> Setor gerou 591 mil vagas formais entre janeiro e julho deste ano.<br/><b>4.</b> Número de empregadores bateu recorde e chegou a 4,5 milhões no país.<br/><b>5.</b> Rendimento médio real de todos os trabalhos subiu para R$ 3.843, o maior da série histórica.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Com o teto do faturamento do MEI mais alto e novas chances de contratação, fique de olho nas vagas abertas em comércios e pequenos negócios da sua região.</p></details><br/>Gostou da notícia? Salve o post e compartilhe com quem está buscando uma oportunidade.",
+  "tags": [
+   "rendaextra",
+   "emprego",
+   "vagas",
+   "trabalho"
+  ],
+  "arte": {
+   "titulo": "Pequenos negócios geram mais vagas"
+  },
+  "fonte": "Agência Sebrae",
+  "link": "https://agenciasebrae.com.br/economia-e-politica/contratacao-pelos-pequenos-negocios-contribui-para-desemprego-cair-a-5-menor-taxa-da-serie-historica/",
+  "materia": "Contratação pelos pequenos negócios contribui para desemprego cair a 5%, menor taxa da série histórica",
+  "imagens": [
+   "img/164.jpg"
+  ]
  }
 ]
