@@ -143,10 +143,11 @@
     "141-smartphone-vocabulario-celular",
     "142-mini-aula-fun",
     "143-airport-vocabulario-aeroporto",
-    "144-gardening-vocabulario-jardinagem"
+    "144-gardening-vocabulario-jardinagem",
+    "145-bakery-vocabulario-padaria"
   ],
-  "contador": 144,
-  "ultimo": "2026-12-29T17:01:13+00:00",
+  "contador": 145,
+  "ultimo": "2026-12-29T23:01:17+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -294,7 +295,8 @@
     "141-smartphone-vocabulario-celular": "2026-12-28T17:01:51+00:00",
     "142-mini-aula-fun": "2026-12-28T23:01:09+00:00",
     "143-airport-vocabulario-aeroporto": "2026-12-29T13:01:11+00:00",
-    "144-gardening-vocabulario-jardinagem": "2026-12-29T17:01:13+00:00"
+    "144-gardening-vocabulario-jardinagem": "2026-12-29T17:01:13+00:00",
+    "145-bakery-vocabulario-padaria": "2026-12-29T23:01:17+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -722,6 +724,9 @@
     ],
     "144-gardening-vocabulario-jardinagem": [
       8861
+    ],
+    "145-bakery-vocabulario-padaria": [
+      8865
     ]
   }
 }
