@@ -19509,5 +19509,30 @@
   "autor": "",
   "chave": "pp:boy-moon-halo-profile-pic",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a hyper-realistic cinematic night portrait of a man seated confidently on a large dark stone block in a modern city skyline. He has a neatly styled, well-groomed appearance, wearing an oversized navy blue sweatshirt, gray cargo pants, white sneakers, and a black smartwatch. He sits with legs spread naturally, both hand relaxed between his legs, looking directly at the camera with a calm, confident expression. A massive detailed full moon is perfectly positioned behind his head, creating a dramatic silhouette effect. Tall illuminated skyscrapers rise on both sides in the background, deep navy blue night sky, wet reflective ground, moody urban atmosphere, cinematic lighting, realistic skin and fabric textures, dramatic low-angle composition, eye-level subject gaze, centered framing, shallow depth of field, ultra-detailed, photorealistic, 8K resolution, 85mm lens, f/1.6, cinematic color grading. Aspect ratio 4:5.</pre><p>💡 Troque &quot;navy blue sweatshirt&quot; pela cor da blusa que você quiser no prompt.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261230-5-crie-uma-paisagem-realista-de-",
+  "tipo": "prompt",
+  "titulo": "🌲 Crie uma paisagem realista de rio na floresta",
+  "prompt": "A photorealistic cinematic wide landscape photograph of clear mountain river rapids flowing through a forest in early summer.\nCrystal-clear water rushes from the upper center of the frame toward the viewer, splitting around several large rounded boulders covered in bright green moss. White foam and small cascades form where the water drops between the rocks, and the water shows turquoise and pale green tones over the visible pebbles on the riverbed.\nBoth banks are lined with ferns, mossy roots and tall spruce and pine trees, whose branches frame the river on the left and right. Soft morning sunlight breaks through the canopy in gentle rays, catching thin mist above the water in the background.\nNatural colors, crisp detail on the moss and rocks, slightly long exposure softness in the moving water, calm and fresh atmosphere.\nCinematic landscape 16:9. No people, boats, bridges, readable text, signs, watermarks or logos.",
+  "prompt_en": "A photorealistic cinematic wide landscape photograph of clear mountain river rapids flowing through a forest in early summer.\nCrystal-clear water rushes from the upper center of the frame toward the viewer, splitting around several large rounded boulders covered in bright green moss. White foam and small cascades form where the water drops between the rocks, and the water shows turquoise and pale green tones over the visible pebbles on the riverbed.\nBoth banks are lined with ferns, mossy roots and tall spruce and pine trees, whose branches frame the river on the left and right. Soft morning sunlight breaks through the canopy in gentle rays, catching thin mist above the water in the background.\nNatural colors, crisp detail on the moss and rocks, slightly long exposure softness in the moving water, calm and fresh atmosphere.\nCinematic landscape 16:9. No people, boats, bridges, readable text, signs, watermarks or logos.",
+  "dica": "No prompt, troque \"forest\" por outra vegetação ou \"early summer\" pela estação do ano que quiser.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "paisagem",
+   "fotorrealista",
+   "natureza",
+   "rio"
+  ],
+  "imagens": [
+   "img/261230-5-crie-uma-paisagem-realista-de-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1798615853034-g534jd.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmy9tg8i8000hs0026bfsxbyf_clear-mountain-river-rapids-flowing-around-mossy-boulders-in-a-morning-forest",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmy9tg8i8000hs0026bfsxbyf",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic cinematic wide landscape photograph of clear mountain river rapids flowing through a forest in early summer.\nCrystal-clear water rushes from the upper center of the frame toward the viewer, splitting around several large rounded boulders covered in bright green moss. White foam and small cascades form where the water drops between the rocks, and the water shows turquoise and pale green tones over the visible pebbles on the riverbed.\nBoth banks are lined with ferns, mossy roots and tall spruce and pine trees, whose branches frame the river on the left and right. Soft morning sunlight breaks through the canopy in gentle rays, catching thin mist above the water in the background.\nNatural colors, crisp detail on the moss and rocks, slightly long exposure softness in the moving water, calm and fresh atmosphere.\nCinematic landscape 16:9. No people, boats, bridges, readable text, signs, watermarks or logos.</pre><p>💡 No prompt, troque &quot;forest&quot; por outra vegetação ou &quot;early summer&quot; pela estação do ano que quiser.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
