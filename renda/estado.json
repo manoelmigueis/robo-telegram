@@ -152,7 +152,8 @@
     "156-ministerio-saude-abre",
     "157-vivo-abre-estagio",
     "158-ministerio-cultura-abre",
-    "159-ufjf-tem-500"
+    "159-ufjf-tem-500",
+    "160-licoes-arte-gestao"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -315,8 +316,8 @@
     "quer começar 2027 estudando ministério da cultura oferece 13 cursos gratuitos on",
     "digital city ead disponibiliza cursos gratuitos de tecnologia com formação 100 o"
   ],
-  "contador": 153,
-  "ultimo": "2026-12-29T23:00:56+00:00",
+  "contador": 154,
+  "ultimo": "2026-12-30T12:01:07+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -473,7 +474,8 @@
     "156-ministerio-saude-abre": "2026-12-28T23:01:05+00:00",
     "157-vivo-abre-estagio": "2026-12-29T12:01:42+00:00",
     "158-ministerio-cultura-abre": "2026-12-29T16:01:10+00:00",
-    "159-ufjf-tem-500": "2026-12-29T23:00:56+00:00"
+    "159-ufjf-tem-500": "2026-12-29T23:00:56+00:00",
+    "160-licoes-arte-gestao": "2026-12-30T12:01:07+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -910,6 +912,9 @@
     ],
     "159-ufjf-tem-500": [
       9384
+    ],
+    "160-licoes-arte-gestao": [
+      9387
     ]
   },
   "reais": [
