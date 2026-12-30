@@ -1998,7 +1998,8 @@
     "pp:mens-fashion-portrait-style",
     "pp:romantic-boy-red-rose-bouquet",
     "pp:2027-neon-red-suit-smoke-photo",
-    "pc:cmy9befmz0001l002vzx0dnnh"
+    "pc:cmy9befmz0001l002vzx0dnnh",
+    "pp:new-year-double-exposure-girl-photo"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2014,7 +2015,7 @@
     "inicio": "2026-12-30T11:40:39+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 31,
     "msg": ""
