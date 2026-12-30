@@ -2003,7 +2003,8 @@
     "pc:cmy9ywy100001np02wtp6q9g5",
     "pc:cmy9yw1w00001qe02iyhwccob",
     "pp:boy-moon-halo-profile-pic",
-    "pc:cmy9tg8i8000hs0026bfsxbyf"
+    "pc:cmy9tg8i8000hs0026bfsxbyf",
+    "pp:man-in-suit-sunglasses-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2019,7 +2020,7 @@
     "inicio": "2026-12-30T11:40:39+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 31,
     "msg": ""
