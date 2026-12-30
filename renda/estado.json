@@ -153,7 +153,8 @@
     "157-vivo-abre-estagio",
     "158-ministerio-cultura-abre",
     "159-ufjf-tem-500",
-    "160-licoes-arte-gestao"
+    "160-licoes-arte-gestao",
+    "161-cursos-gratis-online"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -317,8 +318,8 @@
     "digital city ead disponibiliza cursos gratuitos de tecnologia com formação 100 o",
     "carina horopakó transforma memória ancestral em arte renda e protagonismo indíge"
   ],
-  "contador": 154,
-  "ultimo": "2026-12-30T12:01:07+00:00",
+  "contador": 155,
+  "ultimo": "2026-12-30T16:01:25+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -476,7 +477,8 @@
     "157-vivo-abre-estagio": "2026-12-29T12:01:42+00:00",
     "158-ministerio-cultura-abre": "2026-12-29T16:01:10+00:00",
     "159-ufjf-tem-500": "2026-12-29T23:00:56+00:00",
-    "160-licoes-arte-gestao": "2026-12-30T12:01:07+00:00"
+    "160-licoes-arte-gestao": "2026-12-30T12:01:07+00:00",
+    "161-cursos-gratis-online": "2026-12-30T16:01:25+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -916,6 +918,9 @@
     ],
     "160-licoes-arte-gestao": [
       9387
+    ],
+    "161-cursos-gratis-online": [
+      9388
     ]
   },
   "reais": [
