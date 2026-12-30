@@ -1999,7 +1999,8 @@
     "pp:romantic-boy-red-rose-bouquet",
     "pp:2027-neon-red-suit-smoke-photo",
     "pc:cmy9befmz0001l002vzx0dnnh",
-    "pp:new-year-double-exposure-girl-photo"
+    "pp:new-year-double-exposure-girl-photo",
+    "pc:cmy9ywy100001np02wtp6q9g5"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2015,7 +2016,7 @@
     "inicio": "2026-12-30T11:40:39+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 31,
     "msg": ""

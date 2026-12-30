@@ -19435,5 +19435,29 @@
   "autor": "",
   "chave": "pp:new-year-double-exposure-girl-photo",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create an ultra-realistic cinematic New Year 2027 fashion poster using the uploaded face as the identity and face reference.\n\nOUTFIT: She is wearing a fitted black full-sleeve top, charcoal-gray straight-fit jeans, and chunky white-and-gray sneakers.\n\nPOSE: She sits gracefully on the floor with her leg folded naturally, hands resting gently near her ankles, looking upward with a beautiful natural smile.\n\nMAIN COMPOSITION: One large monochrome close-up portrait of the SAME woman fills the upper-right background. The main colorful full-body portrait sits prominently in the foreground. Both portraits must have identical facial features.\n\nBACKGROUND: Sophisticated dark charcoal studio with subtle gradients, soft cinematic shadows, and elegant silver highlights.\n\nTYPOGRAPHY: On the upper-left, display elegant silver handwritten text: “Happy New Year” and enormous metallic silver 3D numerals “2027”.\n\nProfessional DSLR photography, realistic skin, detailed embroidery, natural anatomy, premium 8K finish.\n\nVertical 3:4 composition. No cartoon, no extra faces, no distorted anatomy, no other text.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;black full-sleeve top&quot; pela roupa que quiser</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261230-2-crie-uma-ilustrao-artstica-de-",
+  "tipo": "prompt",
+  "titulo": "👗 Crie uma ilustração artística de alta-costura",
+  "prompt": "Artistic haute couture fashion illustration of a single elegant model wearing [couture outfit] in [color palette], thick expressive black ink outlines, bold solid color fills, elongated fashion proportions, stylized facial features, dramatic flowing fabric, [runway pose], [headwear], [accessories], sophisticated editorial fashion sketch aesthetic, full-body composition, pure white background",
+  "prompt_en": "Artistic haute couture fashion illustration of a single elegant model wearing [couture outfit] in [color palette], thick expressive black ink outlines, bold solid color fills, elongated fashion proportions, stylized facial features, dramatic flowing fabric, [runway pose], [headwear], [accessories], sophisticated editorial fashion sketch aesthetic, full-body composition, pure white background",
+  "dica": "Troque [couture outfit] pela roupa e [color palette] pelas cores desejadas.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "moda",
+   "ilustracao",
+   "estudio"
+  ],
+  "imagens": [
+   "img/261230-2-crie-uma-ilustrao-artstica-de-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1798625044552-ikvsw5.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmy9ywy100001np02wtp6q9g5_editorial-haute-couture-ink-fashion-sketch-outfit-palette-pose-template",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmy9ywy100001np02wtp6q9g5",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Artistic haute couture fashion illustration of a single elegant model wearing [couture outfit] in [color palette], thick expressive black ink outlines, bold solid color fills, elongated fashion proportions, stylized facial features, dramatic flowing fabric, [runway pose], [headwear], [accessories], sophisticated editorial fashion sketch aesthetic, full-body composition, pure white background</pre><p>💡 Troque [couture outfit] pela roupa e [color palette] pelas cores desejadas.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
