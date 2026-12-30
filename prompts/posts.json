@@ -19484,5 +19484,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmy9yw1w00001qe02iyhwccob",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A claymation-style [subject], sculpted with visible fingerprints and subtle handmade imperfections. The character is [action], with a joyful expression and soft stop-motion charm. No background or props; focus on the character in motion.</pre><p>💡 Troque [subject] pelo personagem e [action] pelo que ele está fazendo</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261230-4-crie-seu-retrato-urbano-noturn",
+  "tipo": "prompt",
+  "titulo": "🌕 Crie seu retrato urbano noturno com a lua cheia",
+  "prompt": "Create a hyper-realistic cinematic night portrait of a man seated confidently on a large dark stone block in a modern city skyline. He has a neatly styled, well-groomed appearance, wearing an oversized navy blue sweatshirt, gray cargo pants, white sneakers, and a black smartwatch. He sits with legs spread naturally, both hand relaxed between his legs, looking directly at the camera with a calm, confident expression. A massive detailed full moon is perfectly positioned behind his head, creating a dramatic silhouette effect. Tall illuminated skyscrapers rise on both sides in the background, deep navy blue night sky, wet reflective ground, moody urban atmosphere, cinematic lighting, realistic skin and fabric textures, dramatic low-angle composition, eye-level subject gaze, centered framing, shallow depth of field, ultra-detailed, photorealistic, 8K resolution, 85mm lens, f/1.6, cinematic color grading. Aspect ratio 4:5.",
+  "prompt_en": "Create a hyper-realistic cinematic night portrait of a man seated confidently on a large dark stone block in a modern city skyline. He has a neatly styled, well-groomed appearance, wearing an oversized navy blue sweatshirt, gray cargo pants, white sneakers, and a black smartwatch. He sits with legs spread naturally, both hand relaxed between his legs, looking directly at the camera with a calm, confident expression. A massive detailed full moon is perfectly positioned behind his head, creating a dramatic silhouette effect. Tall illuminated skyscrapers rise on both sides in the background, deep navy blue night sky, wet reflective ground, moody urban atmosphere, cinematic lighting, realistic skin and fabric textures, dramatic low-angle composition, eye-level subject gaze, centered framing, shallow depth of field, ultra-detailed, photorealistic, 8K resolution, 85mm lens, f/1.6, cinematic color grading. Aspect ratio 4:5.",
+  "dica": "Troque \"navy blue sweatshirt\" pela cor da blusa que você quiser no prompt.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "noite",
+   "cidade",
+   "fotorrealista"
+  ],
+  "imagens": [
+   "img/261230-4-crie-seu-retrato-urbano-noturn.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/43b9f0f0-1b2b-411e-9613-d4a16c15b0be.jpeg",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/boy-moon-halo-profile-pic/",
+  "autor": "",
+  "chave": "pp:boy-moon-halo-profile-pic",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a hyper-realistic cinematic night portrait of a man seated confidently on a large dark stone block in a modern city skyline. He has a neatly styled, well-groomed appearance, wearing an oversized navy blue sweatshirt, gray cargo pants, white sneakers, and a black smartwatch. He sits with legs spread naturally, both hand relaxed between his legs, looking directly at the camera with a calm, confident expression. A massive detailed full moon is perfectly positioned behind his head, creating a dramatic silhouette effect. Tall illuminated skyscrapers rise on both sides in the background, deep navy blue night sky, wet reflective ground, moody urban atmosphere, cinematic lighting, realistic skin and fabric textures, dramatic low-angle composition, eye-level subject gaze, centered framing, shallow depth of field, ultra-detailed, photorealistic, 8K resolution, 85mm lens, f/1.6, cinematic color grading. Aspect ratio 4:5.</pre><p>💡 Troque &quot;navy blue sweatshirt&quot; pela cor da blusa que você quiser no prompt.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
