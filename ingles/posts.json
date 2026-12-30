@@ -2302,5 +2302,20 @@
     "imagens": [
       "img/151.png"
     ]
+  },
+  {
+    "id": "152-hotel-stay-vocabulario",
+    "tipo": "lista",
+    "titulo": "🏨 Hotel stay: vocabulário de hotel em inglês",
+    "corpo": "<p>Vai viajar e se hospedar em um hotel? Salve este post para fazer o check-in e pedir o que precisar sem passar sufoco 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Front desk</td><td>Recepção</td></tr><tr><td>Check-in</td><td>Registro de entrada</td></tr><tr><td>Check-out</td><td>Registro de saída</td></tr><tr><td>Key card</td><td>Cartão-chave / Chave magnética</td></tr><tr><td>Single bed</td><td>Cama de solteiro</td></tr><tr><td>Double bed</td><td>Cama de casal</td></tr><tr><td>Towels</td><td>Toalhas</td></tr><tr><td>Elevator</td><td>Elevador</td></tr></table><details><summary>👀 Como pedir a chave do quarto?</summary><p>Para pedir na recepção de forma simples e educada, diga <b>Can I have my room key, please?</b></p></details><p>🔁 Mande para aquele amigo que adora viajar e se hospedar em hotéis.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "hotel"
+    ],
+    "imagens": [
+      "img/152.png"
+    ]
   }
 ]
