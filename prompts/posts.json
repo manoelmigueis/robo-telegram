@@ -19459,5 +19459,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmy9ywy100001np02wtp6q9g5",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Artistic haute couture fashion illustration of a single elegant model wearing [couture outfit] in [color palette], thick expressive black ink outlines, bold solid color fills, elongated fashion proportions, stylized facial features, dramatic flowing fabric, [runway pose], [headwear], [accessories], sophisticated editorial fashion sketch aesthetic, full-body composition, pure white background</pre><p>💡 Troque [couture outfit] pela roupa e [color palette] pelas cores desejadas.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261230-3-crie-personagens-fofos-com-est",
+  "tipo": "prompt",
+  "titulo": "🧶 Crie personagens fofos com estilo de massinha",
+  "prompt": "A claymation-style [subject], sculpted with visible fingerprints and subtle handmade imperfections. The character is [action], with a joyful expression and soft stop-motion charm. No background or props; focus on the character in motion.",
+  "prompt_en": "A claymation-style [subject], sculpted with visible fingerprints and subtle handmade imperfections. The character is [action], with a joyful expression and soft stop-motion charm. No background or props; focus on the character in motion.",
+  "dica": "Troque [subject] pelo personagem e [action] pelo que ele está fazendo",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "claymation",
+   "stopmotion",
+   "personagem",
+   "3d"
+  ],
+  "imagens": [
+   "img/261230-3-crie-personagens-fofos-com-est.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1798624999599-jd7seh.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmy9yw1w00001qe02iyhwccob_claymation-stop-motion-character-in-motion-subject-action-template",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmy9yw1w00001qe02iyhwccob",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A claymation-style [subject], sculpted with visible fingerprints and subtle handmade imperfections. The character is [action], with a joyful expression and soft stop-motion charm. No background or props; focus on the character in motion.</pre><p>💡 Troque [subject] pelo personagem e [action] pelo que ele está fazendo</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
