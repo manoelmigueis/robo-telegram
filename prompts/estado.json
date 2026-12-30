@@ -2026,11 +2026,11 @@
   ],
   "garimpo": {
     "inicio": "2026-12-30T18:42:23+00:00",
-    "fim": null,
-    "fase": "buscando",
+    "fim": "2026-12-30T18:42:24+00:00",
+    "fase": "pronto",
     "feitos": 0,
     "meta": 0,
     "achados": 0,
-    "msg": ""
+    "msg": "Está tudo pausado no painel (pausa geral)."
   }
 }
