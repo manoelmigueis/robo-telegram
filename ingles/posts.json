@@ -2286,5 +2286,21 @@
     "imagens": [
       "img/150.png"
     ]
+  },
+  {
+    "id": "151-office-vocabulario-escritorio",
+    "tipo": "palavra",
+    "titulo": "🎧 Office: vocabulário do escritório em inglês",
+    "corpo": "<p>Trabalha em um escritório ou precisa usar termos corporativos no dia a dia? Confira estas palavras essenciais:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Stapler.</td><td>Grampeador.</td></tr><tr><td>✅ Paperclip.</td><td>Clipe de papel.</td></tr><tr><td>✅ Shredder.</td><td>Triturador de papel.</td></tr><tr><td>✅ Whiteboard.</td><td>Quadro branco.</td></tr><tr><td>✅ Desk.</td><td>Escrivaninha / Mesa.</td></tr><tr><td>✅ Filing cabinet.</td><td>Arquivo / Armário de pastas.</td></tr></table><p>🔁 Salve este post e mande paraquele amigo que trabalha no escritório!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles",
+      "businessenglish",
+      "office"
+    ],
+    "imagens": [
+      "img/151.png"
+    ]
   }
 ]
