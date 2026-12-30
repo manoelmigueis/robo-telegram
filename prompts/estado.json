@@ -2006,7 +2006,8 @@
     "pc:cmy9tg8i8000hs0026bfsxbyf",
     "pp:man-in-suit-sunglasses-portrait",
     "pc:cmy9tfeiu000ds002mqaozcad",
-    "pp:mens-smart-casual-summer-style"
+    "pp:mens-smart-casual-summer-style",
+    "pc:cmy9tep6c0009s002ytstdp7i"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2022,7 +2023,7 @@
     "inicio": "2026-12-30T11:40:39+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 8,
+    "feitos": 9,
     "meta": 12,
     "achados": 31,
     "msg": ""

@@ -19609,5 +19609,30 @@
   "autor": "",
   "chave": "pp:mens-smart-casual-summer-style",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A stylish young man with a well-groomed hair stands confidently in a lush tropical garden, leaning casually against a dark stone wall with one hand resting on the ledge and the other in his trouser pocket. He is wearing a deep burgundy long-sleeve button-up shirt with the top buttons open, crisp white tailored trousers, black rectangular sunglasses, a black wristwatch, and a subtle silver chain necklace. He is looking to the left with a calm, confident expression. The background features dense green foliage, tropical plants, and softly blurred leaves, creating a cinematic outdoor atmosphere. Warm natural golden-hour lighting, rich earthy color grading, shallow depth of field with creamy bokeh, Eye-level waist-up portrait, centered composition with foreground foliage blur for depth, ultra-realistic fashion photography, highly detailed fabric textures, natural skin tones, sharp facial features, 8K resolution, shot on a Sony A1 with an 85mm lens at f/1.6, HDR, photorealistic, no text, no watermark, distortion-free background.\nAspect ratio 4:5.</pre><p>💡 Troque &quot;deep burgundy&quot; pela cor de camisa que preferir e &quot;lush tropical garden&quot; por outro cenario.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261230-9-crie-uma-pintura-em-aquarela-d",
+  "tipo": "prompt",
+  "titulo": "🐢 Crie uma pintura em aquarela de tartaruga no deserto",
+  "prompt": "A delicate watercolor illustration of a desert tortoise walking slowly among blooming prickly pear cacti in the Sonoran Desert in spring.\nThe tortoise is in the lower center of the frame, seen from a three-quarter side view, with a high domed shell painted in warm ochre, olive and brown plates with soft outlines, and textured gray-brown legs. Its head is raised slightly as it walks toward the left.\nAround it stand several prickly pear cacti with flat green pads and bright yellow and magenta blossoms on top, small clumps of purple wildflowers and scattered pebbles on pale sandy ground. A tall saguaro cactus rises in the soft background on the right, and gentle distant hills fade into a pale apricot and light blue sky.\nLoose wet-on-wet washes, visible paper texture, fine ink-like details on the shell and cactus spines, plenty of white paper showing at the edges.\nWarm, peaceful nature-journal style.\nPortrait 3:4. No people, readable text, signatures, watermarks or logos.",
+  "prompt_en": "A delicate watercolor illustration of a desert tortoise walking slowly among blooming prickly pear cacti in the Sonoran Desert in spring.\nThe tortoise is in the lower center of the frame, seen from a three-quarter side view, with a high domed shell painted in warm ochre, olive and brown plates with soft outlines, and textured gray-brown legs. Its head is raised slightly as it walks toward the left.\nAround it stand several prickly pear cacti with flat green pads and bright yellow and magenta blossoms on top, small clumps of purple wildflowers and scattered pebbles on pale sandy ground. A tall saguaro cactus rises in the soft background on the right, and gentle distant hills fade into a pale apricot and light blue sky.\nLoose wet-on-wet washes, visible paper texture, fine ink-like details on the shell and cactus spines, plenty of white paper showing at the edges.\nWarm, peaceful nature-journal style.\nPortrait 3:4. No people, readable text, signatures, watermarks or logos.",
+  "dica": "Troque \"desert tortoise\" por outro animal como \"fox\" ou \"rabbit\" para criar uma nova pintura.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "tartaruga",
+   "aquarela",
+   "deserto",
+   "natureza"
+  ],
+  "imagens": [
+   "img/261230-9-crie-uma-pintura-em-aquarela-d.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1798615795968-5is3t4.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmy9tep6c0009s002ytstdp7i_watercolor-illustration-of-a-desert-tortoise-among-blooming-prickly-pear-cacti",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmy9tep6c0009s002ytstdp7i",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A delicate watercolor illustration of a desert tortoise walking slowly among blooming prickly pear cacti in the Sonoran Desert in spring.\nThe tortoise is in the lower center of the frame, seen from a three-quarter side view, with a high domed shell painted in warm ochre, olive and brown plates with soft outlines, and textured gray-brown legs. Its head is raised slightly as it walks toward the left.\nAround it stand several prickly pear cacti with flat green pads and bright yellow and magenta blossoms on top, small clumps of purple wildflowers and scattered pebbles on pale sandy ground. A tall saguaro cactus rises in the soft background on the right, and gentle distant hills fade into a pale apricot and light blue sky.\nLoose wet-on-wet washes, visible paper texture, fine ink-like details on the shell and cactus spines, plenty of white paper showing at the edges.\nWarm, peaceful nature-journal style.\nPortrait 3:4. No people, readable text, signatures, watermarks or logos.</pre><p>💡 Troque &quot;desert tortoise&quot; por outro animal como &quot;fox&quot; ou &quot;rabbit&quot; para criar uma nova pintura.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
