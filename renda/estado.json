@@ -154,7 +154,8 @@
     "158-ministerio-cultura-abre",
     "159-ufjf-tem-500",
     "160-licoes-arte-gestao",
-    "161-cursos-gratis-online"
+    "161-cursos-gratis-online",
+    "162-formas-estudar-graca"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -319,8 +320,8 @@
     "carina horopakó transforma memória ancestral em arte renda e protagonismo indíge",
     "uema recebe inscrições para 60 cursos gratuitos 100 online e com certificado"
   ],
-  "contador": 155,
-  "ultimo": "2026-12-30T16:01:25+00:00",
+  "contador": 156,
+  "ultimo": "2026-12-31T15:01:29+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -479,7 +480,8 @@
     "158-ministerio-cultura-abre": "2026-12-29T16:01:10+00:00",
     "159-ufjf-tem-500": "2026-12-29T23:00:56+00:00",
     "160-licoes-arte-gestao": "2026-12-30T12:01:07+00:00",
-    "161-cursos-gratis-online": "2026-12-30T16:01:25+00:00"
+    "161-cursos-gratis-online": "2026-12-30T16:01:25+00:00",
+    "162-formas-estudar-graca": "2026-12-31T15:01:29+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -922,6 +924,9 @@
     ],
     "161-cursos-gratis-online": [
       9388
+    ],
+    "162-formas-estudar-graca": [
+      9400
     ]
   },
   "reais": [
