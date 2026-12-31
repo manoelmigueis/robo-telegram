@@ -2332,5 +2332,20 @@
     "imagens": [
       "img/153.png"
     ]
+  },
+  {
+    "id": "154-mini-aula-borrow",
+    "tipo": "aula",
+    "titulo": "📘 Mini-aula: BORROW ou LEND?",
+    "corpo": "<p>Em português usamos o verbo <b>emprestar</b> para as duas situações, mas em inglês você precisa escolher entre <b>borrow</b> e <b>lend</b>.</p><table><tr><th>📥 BORROW: pegar emprestado (você recebe)</th><th>📤 LEND: emprestar para alguém (você dá)</th></tr><tr><td>can i borrow your pen? (posso pegar sua caneta?)</td><td>can you lend me your pen? (você pode me emprestar sua caneta?)</td></tr><tr><td>she borrowed money from the bank (ela pegou dinheiro emprestado do banco)</td><td>he lent his car to a friend (ele emprestou o carro dele para um amigo)</td></tr></table><p>💡 <b>Regra prática:</b> use <b>borrow</b> quando você está pegando algo de alguém. Use <b>lend</b> quando você está dando algo para alguém usar temporariamente.</p><details><summary>🧠 Desafio: \"Could you ___ me twenty dollars until tomorrow?\" É borrow ou lend?</summary><p><b>Lend</b>. Como você está pedindo para a pessoa te dar o dinheiro emprestado, usamos lend. Salve este post e mande para um amigo que sempre pede coisas emprestadas!</p></details>",
+    "tags": [
+      "ingles",
+      "gramaticainglesa",
+      "aprenderingles",
+      "dicasdeingles"
+    ],
+    "imagens": [
+      "img/154.png"
+    ]
   }
 ]
