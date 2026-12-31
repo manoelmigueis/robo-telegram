@@ -145,10 +145,11 @@
     "143-airport-vocabulario-aeroporto",
     "144-gardening-vocabulario-jardinagem",
     "145-bakery-vocabulario-padaria",
-    "146-mini-aula-travel"
+    "146-mini-aula-travel",
+    "147-supermarket-vocabulario-supermercado"
   ],
-  "contador": 146,
-  "ultimo": "2026-12-30T13:01:10+00:00",
+  "contador": 147,
+  "ultimo": "2026-12-31T15:01:45+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -298,7 +299,8 @@
     "143-airport-vocabulario-aeroporto": "2026-12-29T13:01:11+00:00",
     "144-gardening-vocabulario-jardinagem": "2026-12-29T17:01:13+00:00",
     "145-bakery-vocabulario-padaria": "2026-12-29T23:01:17+00:00",
-    "146-mini-aula-travel": "2026-12-30T13:01:10+00:00"
+    "146-mini-aula-travel": "2026-12-30T13:01:10+00:00",
+    "147-supermarket-vocabulario-supermercado": "2026-12-31T15:01:45+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -732,6 +734,9 @@
     ],
     "146-mini-aula-travel": [
       8873
+    ],
+    "147-supermarket-vocabulario-supermercado": [
+      8885
     ]
   }
 }
