@@ -156,7 +156,8 @@
     "160-licoes-arte-gestao",
     "161-cursos-gratis-online",
     "162-formas-estudar-graca",
-    "163-mei-veja-que"
+    "163-mei-veja-que",
+    "164-pequenos-negocios-ajudam"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -324,8 +325,8 @@
     "feira do empreendedor 2027 abre pré inscrições para mais de mil reuniões de negó",
     "mec abre 5 mil vagas em formação em ensino religioso gratuita online e com certi"
   ],
-  "contador": 157,
-  "ultimo": "2026-12-31T19:01:19+00:00",
+  "contador": 158,
+  "ultimo": "2026-12-31T23:01:00+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -486,7 +487,8 @@
     "160-licoes-arte-gestao": "2026-12-30T12:01:07+00:00",
     "161-cursos-gratis-online": "2026-12-30T16:01:25+00:00",
     "162-formas-estudar-graca": "2026-12-31T15:01:29+00:00",
-    "163-mei-veja-que": "2026-12-31T16:01:35+00:00"
+    "163-mei-veja-que": "2026-12-31T16:01:35+00:00",
+    "164-pequenos-negocios-ajudam": "2026-12-31T23:01:00+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -935,6 +937,9 @@
     ],
     "163-mei-veja-que": [
       9401
+    ],
+    "164-pequenos-negocios-ajudam": [
+      9408
     ]
   },
   "reais": [
