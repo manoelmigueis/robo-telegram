@@ -19659,5 +19659,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmybeegwo0001p102iq5s069l",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A whimsical gothic cartoon illustration of [character], featuring [exaggerated facial features], [hairstyle], [expressive eyes], wearing [outfit] with [distinctive accessories], [pose or action], elongated limbs, exaggerated proportions, quirky personality, dark fairytale aesthetic, delicate sketch-like details, theatrical elegance, subtle macabre humor, stylized character design, full-body composition, clean white background</pre><p>💡 troque [character] pelo personagem, [hairstyle] pelo cabelo e [outfit] pela roupa</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261231-2-crie-uma-paisagem-realista-de-",
+  "tipo": "prompt",
+  "titulo": "🌸 Crie uma paisagem realista de caminho florido na primavera",
+  "prompt": "A photorealistic cinematic wide landscape photograph looking straight down a stone garden path lined on both sides by mature cherry blossom trees in full bloom.\nThe path begins in the foreground center and leads toward a softly lit opening in the distance, creating a strong central perspective.\nDark, textured trunks stand at regular intervals, and their branches arch overhead to form a canopy of pale pink and white blossoms.\nFallen pink petals are scattered across the stone slabs and the low green grass on either side, with a few loose petals suspended in the air.\nSmall patches of clear pale blue sky show through the canopy.\nSoft early-morning sunlight filters through the blossoms, casting gentle dappled light and shadows on the path.\nNatural colors, fine detail on the petals and bark, a peaceful spring atmosphere.\nCinematic landscape 16:9.\nNo people, animals, buildings, benches, readable text, signs, watermarks or logos.",
+  "prompt_en": "A photorealistic cinematic wide landscape photograph looking straight down a stone garden path lined on both sides by mature cherry blossom trees in full bloom.\nThe path begins in the foreground center and leads toward a softly lit opening in the distance, creating a strong central perspective.\nDark, textured trunks stand at regular intervals, and their branches arch overhead to form a canopy of pale pink and white blossoms.\nFallen pink petals are scattered across the stone slabs and the low green grass on either side, with a few loose petals suspended in the air.\nSmall patches of clear pale blue sky show through the canopy.\nSoft early-morning sunlight filters through the blossoms, casting gentle dappled light and shadows on the path.\nNatural colors, fine detail on the petals and bark, a peaceful spring atmosphere.\nCinematic landscape 16:9.\nNo people, animals, buildings, benches, readable text, signs, watermarks or logos.",
+  "dica": "No prompt, troque \"cherry blossom trees\" por outra árvore se preferir.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "paisagem",
+   "primavera",
+   "fotorealista",
+   "natureza"
+  ],
+  "imagens": [
+   "img/261231-2-crie-uma-paisagem-realista-de-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1798701388999-nu2vxw.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmyb8dlxb0001o90255vico5j_cherry-blossom-avenue-over-a-stone-path-in-soft-spring-morning-light",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmyb8dlxb0001o90255vico5j",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic cinematic wide landscape photograph looking straight down a stone garden path lined on both sides by mature cherry blossom trees in full bloom.\nThe path begins in the foreground center and leads toward a softly lit opening in the distance, creating a strong central perspective.\nDark, textured trunks stand at regular intervals, and their branches arch overhead to form a canopy of pale pink and white blossoms.\nFallen pink petals are scattered across the stone slabs and the low green grass on either side, with a few loose petals suspended in the air.\nSmall patches of clear pale blue sky show through the canopy.\nSoft early-morning sunlight filters through the blossoms, casting gentle dappled light and shadows on the path.\nNatural colors, fine detail on the petals and bark, a peaceful spring atmosphere.\nCinematic landscape 16:9.\nNo people, animals, buildings, benches, readable text, signs, watermarks or logos.</pre><p>💡 No prompt, troque &quot;cherry blossom trees&quot; por outra árvore se preferir.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
