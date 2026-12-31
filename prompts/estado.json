@@ -2031,7 +2031,8 @@
     "pp:happy-birthday-ai-photo-prompt",
     "pc:cmybeegwo0001p102iq5s069l",
     "pc:cmyb8dlxb0001o90255vico5j",
-    "pp:goodbye-2026-3d-comic-photo"
+    "pp:goodbye-2026-3d-comic-photo",
+    "pc:cmyb8cmj20005ph02was7x0n3"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2047,7 +2048,7 @@
     "inicio": "2026-12-31T19:00:21+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 3,
+    "feitos": 4,
     "meta": 12,
     "achados": 31,
     "msg": ""
