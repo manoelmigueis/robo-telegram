@@ -2317,5 +2317,20 @@
     "imagens": [
       "img/152.png"
     ]
+  },
+  {
+    "id": "153-fast-food-vocabulario",
+    "tipo": "lista",
+    "titulo": "🍔 Fast food: vocabulário de lanchonete em inglês",
+    "corpo": "<p>Vai pedir um lanche rápido fora do país? Salve este post para fazer o seu pedido sem confusão no balcão 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Drive-thru</td><td>Serviço de carro</td></tr><tr><td>Counter</td><td>Balcão</td></tr><tr><td>Tray</td><td>Bandeja</td></tr><tr><td>Straw</td><td>Canudinho</td></tr><tr><td>Napkin</td><td>Guardanapo</td></tr><tr><td>Combo</td><td>Combo / Refeição completa</td></tr><tr><td>Refill</td><td>Reposição grátis de bebida</td></tr><tr><td>Takeaway</td><td>Para viagem</td></tr></table><details><summary>👀 Como pedir para viagem?</summary><p>Para dizer que o pedido é para levar, basta falar <b>To go, please</b> na hora de pagar.</p></details><p>🔁 Mande para aquele amigo que ama comer um bom lanche.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "fastfood"
+    ],
+    "imagens": [
+      "img/153.png"
+    ]
   }
 ]
