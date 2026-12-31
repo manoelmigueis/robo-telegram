@@ -146,10 +146,11 @@
     "144-gardening-vocabulario-jardinagem",
     "145-bakery-vocabulario-padaria",
     "146-mini-aula-travel",
-    "147-supermarket-vocabulario-supermercado"
+    "147-supermarket-vocabulario-supermercado",
+    "148-coffee-shop-vocabulario"
   ],
-  "contador": 147,
-  "ultimo": "2026-12-31T15:01:45+00:00",
+  "contador": 148,
+  "ultimo": "2026-12-31T17:01:12+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -300,7 +301,8 @@
     "144-gardening-vocabulario-jardinagem": "2026-12-29T17:01:13+00:00",
     "145-bakery-vocabulario-padaria": "2026-12-29T23:01:17+00:00",
     "146-mini-aula-travel": "2026-12-30T13:01:10+00:00",
-    "147-supermarket-vocabulario-supermercado": "2026-12-31T15:01:45+00:00"
+    "147-supermarket-vocabulario-supermercado": "2026-12-31T15:01:45+00:00",
+    "148-coffee-shop-vocabulario": "2026-12-31T17:01:12+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -737,6 +739,9 @@
     ],
     "147-supermarket-vocabulario-supermercado": [
       8885
+    ],
+    "148-coffee-shop-vocabulario": [
+      8888
     ]
   }
 }
