@@ -2038,7 +2038,8 @@
     "pp:cinematic-snowfall-photo-editing-prompt",
     "pp:black-white-amber-sunglasses-photo",
     "pp:cool-anime-boy-ocean",
-    "pp:romantic-boy-love-bokeh-photo"
+    "pp:romantic-boy-love-bokeh-photo",
+    "pc:cmy9te0910005s002siz4y0ml"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2054,7 +2055,7 @@
     "inicio": "2026-12-31T19:00:21+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 10,
+    "feitos": 11,
     "meta": 12,
     "achados": 31,
     "msg": ""

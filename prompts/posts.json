@@ -19884,5 +19884,30 @@
   "autor": "",
   "chave": "pp:romantic-boy-love-bokeh-photo",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create an ultra-realistic cinematic portrait of a stylish young man sitting cross-legged in a grassy field. He is wearing a black-and-grey plaid button-up shirt with rolled sleeves, faded grey jeans, a black smartwatch, a trendy bracelet, and trendy black sunglasses. Give him messy, naturally styled hair, and a confident smile. One hand gently touches the side of his neck as he looks slightly away from the camera.\nUse dramatic orange-and-black colour grading with a selective-colour effect: keep the man outfit, grass, and most of the surroundings in soft monochrome, while the orange flowers, foliage, glowing hearts, skin tone and decorative elements remain vibrant. Add floating transparent soap bubbles, warm orange heart-shaped bokeh, and a romantic sunset atmosphere.\nPlace a small, cute, hand-drawn cartoon couple kissing on the left side, with elegant handwritten “Love” typography and glowing hearts. Keep the background creamy and softly blurred, with sharp focus on the subject, realistic skin texture, soft sunset lighting, premium DSLR fashion photography, an 85mm portrait-lens look, shallow depth of field, and a vertical 4:5 composition.</pre><p>💡 Troque a cor da blusa mudando a palavra black-and-grey plaid para a cor que quiser</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261231-11-crie-uma-foto-realista-de-caf-",
+  "tipo": "prompt",
+  "titulo": "☕ Crie uma foto realista de café fresquinho na cafeteira",
+  "prompt": "A photorealistic close-up photograph of a classic aluminum stovetop moka pot brewing coffee on a small gas burner in a home kitchen.\nThe eight-sided pot stands in the center of the frame on a black cast-iron grate, with a ring of soft blue flames visible beneath its base. Its lid is open, and dark coffee with a light golden crema is rising from the central spout into the upper chamber, with a thin wisp of steam above it. The brushed metal shows small scratches and warm reflections, and the black plastic handle points toward the right.\nBeside the stove on a wooden countertop sit one small white espresso cup on a saucer and a glass jar of whole coffee beans.\nWarm early-morning light comes from a window on the left, while the background is a softly blurred kitchen with white tiles and a green plant.\nNatural colors, shallow depth of field focused on the spout and the rising coffee, cozy and calm atmosphere.\nLandscape 4:3. No people, hands, readable text, brand names, watermarks or logos.",
+  "prompt_en": "A photorealistic close-up photograph of a classic aluminum stovetop moka pot brewing coffee on a small gas burner in a home kitchen.\nThe eight-sided pot stands in the center of the frame on a black cast-iron grate, with a ring of soft blue flames visible beneath its base. Its lid is open, and dark coffee with a light golden crema is rising from the central spout into the upper chamber, with a thin wisp of steam above it. The brushed metal shows small scratches and warm reflections, and the black plastic handle points toward the right.\nBeside the stove on a wooden countertop sit one small white espresso cup on a saucer and a glass jar of whole coffee beans.\nWarm early-morning light comes from a window on the left, while the background is a softly blurred kitchen with white tiles and a green plant.\nNatural colors, shallow depth of field focused on the spout and the rising coffee, cozy and calm atmosphere.\nLandscape 4:3. No people, hands, readable text, brand names, watermarks or logos.",
+  "dica": "Troque \"coffee beans\" por outra palavra em inglês se quiser mudar os grãos",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "cafe",
+   "fotorrealista",
+   "cozinha",
+   "fotografia"
+  ],
+  "imagens": [
+   "img/261231-11-crie-uma-foto-realista-de-caf-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1798615712313-xhg0a4.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmy9te0910005s002siz4y0ml_photoreal-close-up-of-a-stovetop-moka-pot-brewing-coffee-on-a-gas-burner",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmy9te0910005s002siz4y0ml",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic close-up photograph of a classic aluminum stovetop moka pot brewing coffee on a small gas burner in a home kitchen.\nThe eight-sided pot stands in the center of the frame on a black cast-iron grate, with a ring of soft blue flames visible beneath its base. Its lid is open, and dark coffee with a light golden crema is rising from the central spout into the upper chamber, with a thin wisp of steam above it. The brushed metal shows small scratches and warm reflections, and the black plastic handle points toward the right.\nBeside the stove on a wooden countertop sit one small white espresso cup on a saucer and a glass jar of whole coffee beans.\nWarm early-morning light comes from a window on the left, while the background is a softly blurred kitchen with white tiles and a green plant.\nNatural colors, shallow depth of field focused on the spout and the rising coffee, cozy and calm atmosphere.\nLandscape 4:3. No people, hands, readable text, brand names, watermarks or logos.</pre><p>💡 Troque &quot;coffee beans&quot; por outra palavra em inglês se quiser mudar os grãos</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
