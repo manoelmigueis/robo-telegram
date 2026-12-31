@@ -19634,5 +19634,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmy9tep6c0009s002ytstdp7i",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A delicate watercolor illustration of a desert tortoise walking slowly among blooming prickly pear cacti in the Sonoran Desert in spring.\nThe tortoise is in the lower center of the frame, seen from a three-quarter side view, with a high domed shell painted in warm ochre, olive and brown plates with soft outlines, and textured gray-brown legs. Its head is raised slightly as it walks toward the left.\nAround it stand several prickly pear cacti with flat green pads and bright yellow and magenta blossoms on top, small clumps of purple wildflowers and scattered pebbles on pale sandy ground. A tall saguaro cactus rises in the soft background on the right, and gentle distant hills fade into a pale apricot and light blue sky.\nLoose wet-on-wet washes, visible paper texture, fine ink-like details on the shell and cactus spines, plenty of white paper showing at the edges.\nWarm, peaceful nature-journal style.\nPortrait 3:4. No people, readable text, signatures, watermarks or logos.</pre><p>💡 Troque &quot;desert tortoise&quot; por outro animal como &quot;fox&quot; ou &quot;rabbit&quot; para criar uma nova pintura.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "261231-1-crie-seu-personagem-no-estilo-",
+  "tipo": "prompt",
+  "titulo": "🦇 Crie seu personagem no estilo gótico fofo",
+  "prompt": "A whimsical gothic cartoon illustration of [character], featuring [exaggerated facial features], [hairstyle], [expressive eyes], wearing [outfit] with [distinctive accessories], [pose or action], elongated limbs, exaggerated proportions, quirky personality, dark fairytale aesthetic, delicate sketch-like details, theatrical elegance, subtle macabre humor, stylized character design, full-body composition, clean white background",
+  "prompt_en": "A whimsical gothic cartoon illustration of [character], featuring [exaggerated facial features], [hairstyle], [expressive eyes], wearing [outfit] with [distinctive accessories], [pose or action], elongated limbs, exaggerated proportions, quirky personality, dark fairytale aesthetic, delicate sketch-like details, theatrical elegance, subtle macabre humor, stylized character design, full-body composition, clean white background",
+  "dica": "troque [character] pelo personagem, [hairstyle] pelo cabelo e [outfit] pela roupa",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "goth",
+   "cartoon",
+   "dark",
+   "ilustracao"
+  ],
+  "imagens": [
+   "img/261231-1-crie-seu-personagem-no-estilo-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1798711523454-yhtkcv.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmybeegwo0001p102iq5s069l_whimsical-gothic-cartoon-character-illustration-character-features-outfit-template",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmybeegwo0001p102iq5s069l",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A whimsical gothic cartoon illustration of [character], featuring [exaggerated facial features], [hairstyle], [expressive eyes], wearing [outfit] with [distinctive accessories], [pose or action], elongated limbs, exaggerated proportions, quirky personality, dark fairytale aesthetic, delicate sketch-like details, theatrical elegance, subtle macabre humor, stylized character design, full-body composition, clean white background</pre><p>💡 troque [character] pelo personagem, [hairstyle] pelo cabelo e [outfit] pela roupa</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]

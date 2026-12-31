@@ -2028,7 +2028,8 @@
     "pp:2027-sunrise-signpost-boy-photo",
     "pp:mature-man-bw-ai-portrait-prompt",
     "pp:new-year-2027-mens-portrait-prompt",
-    "pp:happy-birthday-ai-photo-prompt"
+    "pp:happy-birthday-ai-photo-prompt",
+    "pc:cmybeegwo0001p102iq5s069l"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2044,7 +2045,7 @@
     "inicio": "2026-12-31T19:00:21+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 31,
     "msg": ""
