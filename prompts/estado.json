@@ -2035,7 +2035,8 @@
     "pc:cmyb8cmj20005ph02was7x0n3",
     "pc:cmyb8ayr00001ph02cd9hevnv",
     "pc:cmyb8a7zx0001rs029hk9k9ue",
-    "pp:cinematic-snowfall-photo-editing-prompt"
+    "pp:cinematic-snowfall-photo-editing-prompt",
+    "pp:black-white-amber-sunglasses-photo"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2051,7 +2052,7 @@
     "inicio": "2026-12-31T19:00:21+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 31,
     "msg": ""
