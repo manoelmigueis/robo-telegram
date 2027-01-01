@@ -2347,5 +2347,21 @@
     "imagens": [
       "img/154.png"
     ]
+  },
+  {
+    "id": "155-electronics-vocabulario-eletronicos",
+    "tipo": "palavra",
+    "titulo": "🔌 Electronics: vocabulário de eletrônicos e cabos em inglês",
+    "corpo": "<p>Precisa carregar o celular ou ligar a TV na viagem e não sabe o nome dos acessórios? Confira estes termos essenciais do dia a dia:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Charger.</td><td>Carregador.</td></tr><tr><td>✅ Power bank.</td><td>Carregador portátil.</td></tr><tr><td>✅ Headphones.</td><td>Fones de ouvido.</td></tr><tr><td>✅ Extension cord.</td><td>Extensão elétrica.</td></tr><tr><td>✅ Outlet.</td><td>Tomada.</td></tr><tr><td>✅ Remote control.</td><td>Controle remoto.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que sempre esquece o carregador!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles",
+      "electronics",
+      "viagem"
+    ],
+    "imagens": [
+      "img/155.png"
+    ]
   }
 ]
