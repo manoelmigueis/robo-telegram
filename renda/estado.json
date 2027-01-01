@@ -157,7 +157,8 @@
     "161-cursos-gratis-online",
     "162-formas-estudar-graca",
     "163-mei-veja-que",
-    "164-pequenos-negocios-ajudam"
+    "164-pequenos-negocios-ajudam",
+    "165-digital-city-ead"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -326,8 +327,8 @@
     "mec abre 5 mil vagas em formação em ensino religioso gratuita online e com certi",
     "sustentabilidade e inclusão sebrae apoia cooperativas de catadores na gestão de "
   ],
-  "contador": 158,
-  "ultimo": "2026-12-31T23:01:00+00:00",
+  "contador": 159,
+  "ultimo": "2027-01-01T12:01:33+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -489,7 +490,8 @@
     "161-cursos-gratis-online": "2026-12-30T16:01:25+00:00",
     "162-formas-estudar-graca": "2026-12-31T15:01:29+00:00",
     "163-mei-veja-que": "2026-12-31T16:01:35+00:00",
-    "164-pequenos-negocios-ajudam": "2026-12-31T23:01:00+00:00"
+    "164-pequenos-negocios-ajudam": "2026-12-31T23:01:00+00:00",
+    "165-digital-city-ead": "2027-01-01T12:01:33+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -941,6 +943,9 @@
     ],
     "164-pequenos-negocios-ajudam": [
       9408
+    ],
+    "165-digital-city-ead": [
+      9413
     ]
   },
   "reais": [
