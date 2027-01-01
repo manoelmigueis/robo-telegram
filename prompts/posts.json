@@ -20009,5 +20009,30 @@
   "autor": "",
   "chave": "pp:mens-lifestyle-cafe-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a hyper-realistic cinematic portrait of a handsome man(face match) seated at a rustic wooden table inside a cozy vintage café. He has neatly styled hair, sharp facial features, and a calm, confident expression. He is seated slightly angled toward the camera while looking directly into the lens. He is wearing a brown corduroy blazer over a cream ribbed turtleneck sweater, creating a timeless smart-casual look. His forearms rest naturally on the wooden table with a relaxed posture. The background features a warmly lit café interior with wooden décor, shelves filled with glassware, soft hanging pendant lights, large windows, and blurred patrons, with no people visible in the background, creating rich golden bokeh. Warm ambient tungsten lighting illuminates his face with soft shadows, giving a cinematic, intimate atmosphere. Eye-level, medium close-up composition, centered framing, shallow depth of field, ultra-detailed skin texture, realistic fabric details, natural color grading, HDR, shot on a Sony A1 with an 85mm lens at f/1.6, photorealistic, 8K resolution, no text, no watermark, no blur, accurate anatomy, vertical composition, aspect ratio 4:5.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;brown corduroy blazer&quot; pela cor de roupa que quiser</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "270101-4-crie-uma-paisagem-de-ponte-ant",
+  "tipo": "prompt",
+  "titulo": "🌲 Crie uma paisagem de ponte antiga na floresta",
+  "prompt": "A photorealistic cinematic wide landscape photograph of an old moss-covered stone arch bridge crossing a clear forest stream in the early morning.\nThe single rounded arch spans the stream in the middle distance, built from dark gray fieldstones almost completely covered in thick bright green moss, with small ferns growing from its sides.\nThe camera is low and close to the water in the foreground, looking along the stream toward the bridge, so the stream flows from the bridge toward the viewer over smooth rounded stones.\nTall beech trees with fresh green leaves line both banks, and soft mist hangs between the trunks behind the bridge.\nGentle sunbeams fall through the canopy from the upper right and light the moss and the water surface.\nNatural colors, fine detail on the moss, stones and water, a peaceful and timeless atmosphere.\nCinematic landscape 16:9.\nNo people, animals, buildings, signs, readable text, watermarks or logos.",
+  "prompt_en": "A photorealistic cinematic wide landscape photograph of an old moss-covered stone arch bridge crossing a clear forest stream in the early morning.\nThe single rounded arch spans the stream in the middle distance, built from dark gray fieldstones almost completely covered in thick bright green moss, with small ferns growing from its sides.\nThe camera is low and close to the water in the foreground, looking along the stream toward the bridge, so the stream flows from the bridge toward the viewer over smooth rounded stones.\nTall beech trees with fresh green leaves line both banks, and soft mist hangs between the trunks behind the bridge.\nGentle sunbeams fall through the canopy from the upper right and light the moss and the water surface.\nNatural colors, fine detail on the moss, stones and water, a peaceful and timeless atmosphere.\nCinematic landscape 16:9.\nNo people, animals, buildings, signs, readable text, watermarks or logos.",
+  "dica": "Troque forest por jungle na linha do cenário se quiser mudar o lugar.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "paisagem",
+   "fotorealista",
+   "floresta",
+   "cinematografico"
+  ],
+  "imagens": [
+   "img/270101-4-crie-uma-paisagem-de-ponte-ant.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1798787836800-q9se72.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmycnui2k0001nl029wxx6812_moss-covered-stone-arch-bridge-over-a-clear-forest-stream-in-morning-light",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmycnui2k0001nl029wxx6812",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic cinematic wide landscape photograph of an old moss-covered stone arch bridge crossing a clear forest stream in the early morning.\nThe single rounded arch spans the stream in the middle distance, built from dark gray fieldstones almost completely covered in thick bright green moss, with small ferns growing from its sides.\nThe camera is low and close to the water in the foreground, looking along the stream toward the bridge, so the stream flows from the bridge toward the viewer over smooth rounded stones.\nTall beech trees with fresh green leaves line both banks, and soft mist hangs between the trunks behind the bridge.\nGentle sunbeams fall through the canopy from the upper right and light the moss and the water surface.\nNatural colors, fine detail on the moss, stones and water, a peaceful and timeless atmosphere.\nCinematic landscape 16:9.\nNo people, animals, buildings, signs, readable text, watermarks or logos.</pre><p>💡 Troque forest por jungle na linha do cenário se quiser mudar o lugar.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
