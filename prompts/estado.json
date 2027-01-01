@@ -2059,7 +2059,8 @@
     "pc:cmycnui2k0001nl029wxx6812",
     "pp:man-sitting-outdoor-cafe",
     "pc:cmycntjm20001nn02fd1abo07",
-    "pp:lavender-anarkali-birthday-portrait"
+    "pp:lavender-anarkali-birthday-portrait",
+    "pc:cmycnrpql0005nd02vrjje6bf"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2075,7 +2076,7 @@
     "inicio": "2027-01-01T11:40:37+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 30,
     "msg": ""
