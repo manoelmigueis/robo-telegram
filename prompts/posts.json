@@ -20134,5 +20134,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmycnrpql0005nd02vrjje6bf",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic interior photograph of a cozy independent used record shop on a quiet afternoon.\nIn the foreground, three rows of wooden crates stand on a long wooden table, packed with vinyl records in plain, faded and colorful abstract sleeves; one record is pulled halfway out of the front crate, showing the edge of its black vinyl disc.\nBehind them, tall wooden shelves hold more records, and a vintage turntable sits on a small counter at the back next to a brass desk lamp with a warm glow.\nSoft window light comes from the left and mixes with the warm lamp light, creating gentle shadows between the crates.\nWorn wooden floorboards, a few potted plants and small dust particles in the light add a lived-in feel.\nShallow depth of field with the front crate in sharp focus and the back of the shop softly blurred, natural warm colors, captured with a 35mm lens.\nLandscape 4:3.\nNo people, readable text, band names, album titles, brand logos or watermarks.</pre><p>💡 Troque &quot;record shop&quot; por &quot;bookstore&quot; para transformar o espaço numa livraria clássica.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "270101-9-crie-uma-foto-de-escadaria-em-",
+  "tipo": "prompt",
+  "titulo": "🏰 Crie uma foto de escadaria em torre medieval",
+  "prompt": "A photorealistic vertical photograph looking straight up the center of a stone spiral staircase inside a medieval tower.\nWorn limestone steps wind upward in a tight clockwise spiral around an open central well, each step slightly hollowed in the middle from centuries of footsteps.\nA simple black wrought-iron handrail follows the inner edge of the spiral, and rough pale stone walls curve around the outside with small deep-set arrow-slit windows.\nAt the very top, a round opening lets in soft daylight, which falls down the spiral and fades from bright warm highlights near the top to cool gray shadows at the bottom.\nFine detail on the chipped stone edges, faint green lichen in a few joints, and gentle dust in the light beams.\nCaptured with a wide-angle lens, symmetrical composition centered on the light, deep focus, natural colors and a calm, mysterious atmosphere.\nPortrait 9:16.\nNo people, animals, modern fittings, signs, readable text, watermarks or logos.",
+  "prompt_en": "A photorealistic vertical photograph looking straight up the center of a stone spiral staircase inside a medieval tower.\nWorn limestone steps wind upward in a tight clockwise spiral around an open central well, each step slightly hollowed in the middle from centuries of footsteps.\nA simple black wrought-iron handrail follows the inner edge of the spiral, and rough pale stone walls curve around the outside with small deep-set arrow-slit windows.\nAt the very top, a round opening lets in soft daylight, which falls down the spiral and fades from bright warm highlights near the top to cool gray shadows at the bottom.\nFine detail on the chipped stone edges, faint green lichen in a few joints, and gentle dust in the light beams.\nCaptured with a wide-angle lens, symmetrical composition centered on the light, deep focus, natural colors and a calm, mysterious atmosphere.\nPortrait 9:16.\nNo people, animals, modern fittings, signs, readable text, watermarks or logos.",
+  "dica": "Troque \"medieval tower\" por \"modern lighthouse\" para mudar o estilo da escadaria.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "prompts",
+   "arquitetura",
+   "medieval",
+   "fotografia"
+  ],
+  "imagens": [
+   "img/270101-9-crie-uma-foto-de-escadaria-em-.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1798787636510-p7ft0b.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmycnpxcb0001nd0295v1oois_photoreal-upward-view-of-a-stone-spiral-staircase-inside-a-medieval-tower",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmycnpxcb0001nd0295v1oois",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic vertical photograph looking straight up the center of a stone spiral staircase inside a medieval tower.\nWorn limestone steps wind upward in a tight clockwise spiral around an open central well, each step slightly hollowed in the middle from centuries of footsteps.\nA simple black wrought-iron handrail follows the inner edge of the spiral, and rough pale stone walls curve around the outside with small deep-set arrow-slit windows.\nAt the very top, a round opening lets in soft daylight, which falls down the spiral and fades from bright warm highlights near the top to cool gray shadows at the bottom.\nFine detail on the chipped stone edges, faint green lichen in a few joints, and gentle dust in the light beams.\nCaptured with a wide-angle lens, symmetrical composition centered on the light, deep focus, natural colors and a calm, mysterious atmosphere.\nPortrait 9:16.\nNo people, animals, modern fittings, signs, readable text, watermarks or logos.</pre><p>💡 Troque &quot;medieval tower&quot; por &quot;modern lighthouse&quot; para mudar o estilo da escadaria.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
