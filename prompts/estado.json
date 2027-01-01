@@ -2054,7 +2054,8 @@
     "pp:welcome-2027-double-exposure-photo",
     "pc:cmyctl3ah0001rl02wuf8dgl4",
     "pc:cmyctlut10005rl02x57d6o3m",
-    "pp:burning-2026-fire-2027-photo"
+    "pp:burning-2026-fire-2027-photo",
+    "pp:mens-lifestyle-cafe-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2070,7 +2071,7 @@
     "inicio": "2027-01-01T11:40:37+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 30,
     "msg": ""
