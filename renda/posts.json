@@ -4422,5 +4422,26 @@
   "imagens": [
    "img/170.jpg"
   ]
+ },
+ {
+  "id": "171-ifrs-abre-mais",
+  "tipo": "lista",
+  "titulo": "🎓 IFRS abre mais de 200 cursos grátis online com certificado",
+  "corpo": "Quem quer melhorar o currículo sem gastar nada pode aproveitar novas oportunidades de capacitação profissional.<br/><br/><b>1.</b> Mais de 200 opções de cursos totalmente online.<br/><b>2.</b> Vagas abertas em áreas como informática, gestão e idiomas.<br/><b>3.</b> Opções muito procuradas de inglês e espanhol.<br/><b>4.</b> Certificado gratuito para os alunos aprovados.<br/><b>5.</b> Inscrições abertas até 30 de junho de 2027.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse o site do IFRS para ver os requisitos de cada curso e garantir sua vaga antes do fim do prazo.</p></details><br/>Salve este post e compartilhe com quem quer estudar de graça!",
+  "tags": [
+   "rendaextra",
+   "cursos",
+   "educacao",
+   "gratis"
+  ],
+  "arte": {
+   "titulo": "200 cursos grátis online"
+  },
+  "fonte": "InfoEducação",
+  "link": "https://infoeducacao.com.br/ifrs-abre-inscricoes-para-mais-de-200-cursos-gratuitos-online-ofertados-no-1o-semestre-de-2027/",
+  "materia": "IFRS abre inscrições para mais de 200 cursos gratuitos online ofertados no 1º semestre de 2027",
+  "imagens": [
+   "img/171.jpg"
+  ]
  }
 ]
