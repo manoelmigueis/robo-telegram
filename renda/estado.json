@@ -159,7 +159,8 @@
     "163-mei-veja-que",
     "164-pequenos-negocios-ajudam",
     "165-digital-city-ead",
-    "166-como-transformar-talento"
+    "166-como-transformar-talento",
+    "167-uema-abre-cursos"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -331,8 +332,8 @@
     "atenção mei novo teto de faturamento começa sexta feira",
     "ifood e tim mais de uma centena de vagas remotas abertas"
   ],
-  "contador": 160,
-  "ultimo": "2027-01-01T19:01:30+00:00",
+  "contador": 161,
+  "ultimo": "2027-01-01T23:01:00+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -496,7 +497,8 @@
     "163-mei-veja-que": "2026-12-31T16:01:35+00:00",
     "164-pequenos-negocios-ajudam": "2026-12-31T23:01:00+00:00",
     "165-digital-city-ead": "2027-01-01T12:01:33+00:00",
-    "166-como-transformar-talento": "2027-01-01T16:03:52+00:00"
+    "166-como-transformar-talento": "2027-01-01T16:03:52+00:00",
+    "167-uema-abre-cursos": "2027-01-01T23:01:00+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -954,6 +956,9 @@
     ],
     "166-como-transformar-talento": [
       9414
+    ],
+    "167-uema-abre-cursos": [
+      9421
     ]
   },
   "reais": [
