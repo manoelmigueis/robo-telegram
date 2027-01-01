@@ -20484,5 +20484,30 @@
   "autor": "",
   "chave": "pp:mens-wet-hair-black-suit-look",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a photorealistic, ultra-detailed high-fashion editorial portrait of a handsome man(face match 100%) in a vertical medium close-up, framed from the mid-chest to above the head. The subject is perfectly centered, facing directly toward the camera with an intense, confident, and emotionless expression. He has a  natural hairstyle with a wet-look finish.\nOutfit: He is wearing an oversized black tailored blazer with wide peak lapels, styled without a shirt underneath, revealing part of his chest for a bold, minimalist luxury fashion aesthetic. His left hand gently grips the blazer lapel near the chest.\nPose &amp; Expression: Upright posture with squared shoulders, direct eye contact, relaxed lips, and a strong editorial presence.\nLighting: A single overhead industrial pendant light positioned directly above the subject creates dramatic top-down lighting, producing sculpted facial shadows, deep contrast, and a cinematic chiaroscuro effect while subtly illuminating the shoulders and blazer.\nBackground: A seamless dark charcoal-gray studio backdrop with a soft vignette and smooth gradient, keeping full attention on the subject.\nStyle: Minimalist luxury fashion campaign, high-end magazine editorial, hyper-realistic skin texture with visible pores, crisp facial details, premium fabric texture, clean composition, moody atmosphere, ultra-sharp focus.\nCamera &amp; Technical Details: Eye-level perspective, 85mm portrait lens, f/2.0, shallow depth of field, soft studio diffusion, HDR, 8K resolution, RAW photography, professional fashion photography, ultra-realistic rendering, premium color grading.\nAspect ratio 4:5.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;black&quot; para mudar a cor do blazer.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "270101-11-crie-uma-foto-de-estilo-retr-e",
+  "tipo": "prompt",
+  "titulo": "🎞️ Crie uma foto de estilo retrô em carro clássico",
+  "prompt": "Black and white street photography of an attractive woman in leather jacket with headscarf sitting inside vintage convertible car, on the streets of London, shot by arriflex 35 BL Camera Canon K35 Prime Lenses --ar 1:2 --stylize 750",
+  "prompt_en": "Black and white street photography of an attractive woman in leather jacket with headscarf sitting inside vintage convertible car, on the streets of London, shot by arriflex 35 BL Camera Canon K35 Prime Lenses --ar 1:2 --stylize 750",
+  "dica": "Troque \"attractive woman\" por \"man\" ou mude a cidade em \"London\".",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "fotorrealista",
+   "carro",
+   "vintage",
+   "londres"
+  ],
+  "imagens": [
+   "img/270101-11-crie-uma-foto-de-estilo-retr-e.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.prompthero.com/54xz2e9g2xcdm3f28xc308ocfug4/1080.webp",
+  "fonte": "prompthero.com",
+  "url": "https://prompthero.com/prompt/7e6790663a2-midjourney-6-black-and-white-street-photography-of-an-attractive-woman-in-leather-jacket-with-headscarf-sitting-inside-vintage-convertible-car-on",
+  "autor": "",
+  "chave": "lk:44352b9dae4bfd",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Black and white street photography of an attractive woman in leather jacket with headscarf sitting inside vintage convertible car, on the streets of London, shot by arriflex 35 BL Camera Canon K35 Prime Lenses --ar 1:2 --stylize 750</pre><p>💡 Troque &quot;attractive woman&quot; por &quot;man&quot; ou mude a cidade em &quot;London&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]

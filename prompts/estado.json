@@ -2103,7 +2103,8 @@
     "pp:man-red-suit-red-background",
     "pp:aesthetic-sunflower-street-girl-portrait",
     "pp:cinematic-night-man-car-portrait",
-    "pp:mens-wet-hair-black-suit-look"
+    "pp:mens-wet-hair-black-suit-look",
+    "lk:44352b9dae4bfd"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2119,7 +2120,7 @@
     "inicio": "2027-01-01T19:01:38+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 10,
+    "feitos": 11,
     "meta": 12,
     "achados": 25,
     "msg": ""
