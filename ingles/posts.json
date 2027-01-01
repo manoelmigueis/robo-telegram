@@ -2378,5 +2378,20 @@
     "imagens": [
       "img/156.png"
     ]
+  },
+  {
+    "id": "157-gym-vocabulario-academia",
+    "tipo": "lista",
+    "titulo": "💪 Gym: vocabulário de academia em inglês",
+    "corpo": "<p>Vai treinar fora do país ou quer entender os termos dos treinos? Salve este post para não ficar perdido na hora de puxar ferro 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Treadmill</td><td>Esteira</td></tr><tr><td>Dumbbell</td><td>Haltere</td></tr><tr><td>Barbell</td><td>Barra com pesos</td></tr><tr><td>Weight machine</td><td>Aparelho de musculação</td></tr><tr><td>Locker room</td><td>Vestiário</td></tr><tr><td>Towel</td><td>Toalha</td></tr><tr><td>Water bottle</td><td>Garrafa de água</td></tr><tr><td>Stretching</td><td>Alongamento</td></tr></tbody></table><details><summary>👀 Como pedir ajuda com um aparelho?</summary><p>Para perguntar se pode usar o equipamento ou pedir ajuda, diga <b>Can I work in with you?</b> para alternar as séries com alguém.</p></details><p>🔁 Mande para aquele amigo que não perde um treino na academia.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "gym"
+    ],
+    "imagens": [
+      "img/157.png"
+    ]
   }
 ]
