@@ -20384,5 +20384,30 @@
   "autor": "",
   "chave": "pp:black-and-white-family-studio-profile",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Use the uploaded family photos as identity references and create an elegant vertical black-and-white family portrait featuring a father, mother, and young child arranged in overlapping side profiles. Place the father slightly behind on the left, the mother in the center, and the child in front on the right, with each face clearly visible and naturally layered without merging or distortion. All three should gaze softly upward toward the same off-camera direction, creating a hopeful and emotional expression.\nShow only their head, neck, and upper shoulders, dressed in simple dark clothing that blends smoothly into a pure black background. Illuminate their faces with soft directional light from the left, creating bright facial highlights, gentle shadows, realistic skin texture, crisp eyes, and a dramatic high-contrast monochrome look. Fade the outer edges of their hair, shoulders, and clothing gradually into the darkness for a seamless cinematic composition.\nKeep generous black negative space around the family. In the lower portion, add the word “FAMILY” in white, using one oversized elegant serif letter “F”, followed by “AMILY” in a thin handwritten uppercase style. Fine-art studio photography, emotional family poster aesthetic, clean composition, realistic facial proportions, sharp facial focus, smooth tonal gradients, vertical 4:5 aspect ratio.</pre><p>💡 Mande sua foto junto com o prompt e mude a palavra FAMILY no final para o seu sobrenome</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "270101-7-crie-seu-ensaio-de-moda-mascul",
+  "tipo": "prompt",
+  "titulo": "📸 Crie seu ensaio de moda masculina de terno vermelho com seu rosto",
+  "prompt": "Create an ultra-realistic 8K full-body studio portrait of the same man seated confidently on a minimalist black chair against a vibrant red background. Outfit: striking red tailored suit with slim jacket and tapered trousers, cream shirt, dark tie, black socks, and polished textured dress shoes. Pose: right arm resting on knee, left arm over chair back, direct confident gaze toward camera. Lighting: even studio light from 45° left, soft shadow on right, subtle floor reflection. Mood: modern sophistication, bold simplicity.\n3:4 aspect ratio. Face and Identity 100% identical to the reference photo.",
+  "prompt_en": "Create an ultra-realistic 8K full-body studio portrait of the same man seated confidently on a minimalist black chair against a vibrant red background. Outfit: striking red tailored suit with slim jacket and tapered trousers, cream shirt, dark tie, black socks, and polished textured dress shoes. Pose: right arm resting on knee, left arm over chair back, direct confident gaze toward camera. Lighting: even studio light from 45° left, soft shadow on right, subtle floor reflection. Mood: modern sophistication, bold simplicity.\n3:4 aspect ratio. Face and Identity 100% identical to the reference photo.",
+  "dica": "Mande sua foto junto com o prompt e troque \"red\" pela cor de terno que você quiser",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "moda",
+   "estudio",
+   "homem"
+  ],
+  "imagens": [
+   "img/270101-7-crie-seu-ensaio-de-moda-mascul.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/f8ebbea6-49b6-4e62-8842-432326d3bfe0.webp",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/man-red-suit-red-background/",
+  "autor": "",
+  "chave": "pp:man-red-suit-red-background",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create an ultra-realistic 8K full-body studio portrait of the same man seated confidently on a minimalist black chair against a vibrant red background. Outfit: striking red tailored suit with slim jacket and tapered trousers, cream shirt, dark tie, black socks, and polished textured dress shoes. Pose: right arm resting on knee, left arm over chair back, direct confident gaze toward camera. Lighting: even studio light from 45° left, soft shadow on right, subtle floor reflection. Mood: modern sophistication, bold simplicity.\n3:4 aspect ratio. Face and Identity 100% identical to the reference photo.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;red&quot; pela cor de terno que você quiser</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
