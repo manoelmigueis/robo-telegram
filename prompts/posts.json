@@ -20509,5 +20509,30 @@
   "autor": "",
   "chave": "lk:44352b9dae4bfd",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Black and white street photography of an attractive woman in leather jacket with headscarf sitting inside vintage convertible car, on the streets of London, shot by arriflex 35 BL Camera Canon K35 Prime Lenses --ar 1:2 --stylize 750</pre><p>💡 Troque &quot;attractive woman&quot; por &quot;man&quot; ou mude a cidade em &quot;London&quot;.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "270101-12-crie-seu-retrato-de-alta-costu",
+  "tipo": "prompt",
+  "titulo": "🌸 Crie seu retrato de alta-costura com seu rosto",
+  "prompt": "Create a photorealistic, high-fashion portrait of a stylish man (face match). He has a well-groomed appearance. He is wearing vintage round sunglasses with thin gold frames and dark tinted lenses. His outfit features a short-sleeved, light blue button-down shirt adorned with a large, realistic floral pattern of pink roses and white peonies, tucked into tailored, light blue pleated trousers secured with a braided beige belt. His left hand is casually tucked into his trouser pocket, while his right hand holding at chest level, a small, elegant bouquet of pink, blue and white roses. His expression is confident, relaxed, and subtly charismatic. The background is a lush, vibrant spring garden filled with heavily blooming cherry blossom trees, featuring a subtle natural vignette. The lighting is soft, diffused natural daylight, creating an even, flattering glow on the subject. Shot straight-on at eye level, medium-full body crop. Photographed on an 85mm portrait lens, f/1.8 aperture for a shallow depth of field, resulting in beautiful, creamy floral bokeh in the background. Ultra-detailed, 8k resolution, cinematic color grading with a pastel spring aesthetic.\nAspect ratio 4:5.",
+  "prompt_en": "Create a photorealistic, high-fashion portrait of a stylish man (face match). He has a well-groomed appearance. He is wearing vintage round sunglasses with thin gold frames and dark tinted lenses. His outfit features a short-sleeved, light blue button-down shirt adorned with a large, realistic floral pattern of pink roses and white peonies, tucked into tailored, light blue pleated trousers secured with a braided beige belt. His left hand is casually tucked into his trouser pocket, while his right hand holding at chest level, a small, elegant bouquet of pink, blue and white roses. His expression is confident, relaxed, and subtly charismatic. The background is a lush, vibrant spring garden filled with heavily blooming cherry blossom trees, featuring a subtle natural vignette. The lighting is soft, diffused natural daylight, creating an even, flattering glow on the subject. Shot straight-on at eye level, medium-full body crop. Photographed on an 85mm portrait lens, f/1.8 aperture for a shallow depth of field, resulting in beautiful, creamy floral bokeh in the background. Ultra-detailed, 8k resolution, cinematic color grading with a pastel spring aesthetic.\nAspect ratio 4:5.",
+  "dica": "Mande sua foto junto com o prompt e troque a cor das rosas em \"pink, blue and white roses\" se quiser",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "moda",
+   "flores",
+   "fotorrealista"
+  ],
+  "imagens": [
+   "img/270101-12-crie-seu-retrato-de-alta-costu.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/831de102-e780-45c4-bcd2-8ddb7fac3972.jpeg",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/man-holding-flower-bouquet-aesthetic/",
+  "autor": "",
+  "chave": "pp:man-holding-flower-bouquet-aesthetic",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a photorealistic, high-fashion portrait of a stylish man (face match). He has a well-groomed appearance. He is wearing vintage round sunglasses with thin gold frames and dark tinted lenses. His outfit features a short-sleeved, light blue button-down shirt adorned with a large, realistic floral pattern of pink roses and white peonies, tucked into tailored, light blue pleated trousers secured with a braided beige belt. His left hand is casually tucked into his trouser pocket, while his right hand holding at chest level, a small, elegant bouquet of pink, blue and white roses. His expression is confident, relaxed, and subtly charismatic. The background is a lush, vibrant spring garden filled with heavily blooming cherry blossom trees, featuring a subtle natural vignette. The lighting is soft, diffused natural daylight, creating an even, flattering glow on the subject. Shot straight-on at eye level, medium-full body crop. Photographed on an 85mm portrait lens, f/1.8 aperture for a shallow depth of field, resulting in beautiful, creamy floral bokeh in the background. Ultra-detailed, 8k resolution, cinematic color grading with a pastel spring aesthetic.\nAspect ratio 4:5.</pre><p>💡 Mande sua foto junto com o prompt e troque a cor das rosas em &quot;pink, blue and white roses&quot; se quiser</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]

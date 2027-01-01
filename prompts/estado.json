@@ -2104,7 +2104,8 @@
     "pp:aesthetic-sunflower-street-girl-portrait",
     "pp:cinematic-night-man-car-portrait",
     "pp:mens-wet-hair-black-suit-look",
-    "lk:44352b9dae4bfd"
+    "lk:44352b9dae4bfd",
+    "pp:man-holding-flower-bouquet-aesthetic"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2120,7 +2121,7 @@
     "inicio": "2027-01-01T19:01:38+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 25,
     "msg": ""
