@@ -2363,5 +2363,20 @@
     "imagens": [
       "img/155.png"
     ]
+  },
+  {
+    "id": "156-car-rental-vocabulario",
+    "tipo": "lista",
+    "titulo": "🚗 Car rental: vocabulário de aluguel de carros em inglês",
+    "corpo": "<p>Vai alugar um carro em uma viagem internacional? Salve este post para retirar o veículo na locadora sem confusão no balcão 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Rental car</td><td>Carro alugado</td></tr><tr><td>Counter</td><td>Balcão de atendimento</td></tr><tr><td>Driver's license</td><td>Carteira de motorista</td></tr><tr><td>Insurance</td><td>Seguro</td></tr><tr><td>Gas tank</td><td>Tanque de combustível</td></tr><tr><td>GPS navigation</td><td>Navegador GPS</td></tr><tr><td>Child seat</td><td>Cadeira infantil</td></tr><tr><td>Drop-off</td><td>Devolução do carro</td></tr></table><details><summary>👀 Como pedir o tanque cheio?</summary><p>Para escolher a opção de devolver o carro com o tanque cheio, diga <b>Full-to-full, please</b> na hora do contrato.</p></details><p>🔁 Mande para aquele amigo que vai dirigir no exterior.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "viagem"
+    ],
+    "imagens": [
+      "img/156.png"
+    ]
   }
 ]
