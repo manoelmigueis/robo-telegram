@@ -2097,7 +2097,8 @@
     "pp:stylish-boy-cafe-photo-editing-prompt",
     "pp:colored-pencil-sketch-man-yellow-cap",
     "pp:girl-blue-lace-dress-art",
-    "pp:boys-outdoor-photoshoot-portrait"
+    "pp:boys-outdoor-photoshoot-portrait",
+    "pp:woman-coffee-outdoor-bistro"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2113,7 +2114,7 @@
     "inicio": "2027-01-01T19:01:38+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 25,
     "msg": ""
