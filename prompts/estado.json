@@ -2093,7 +2093,8 @@
     "lk:0e31090bb750e6",
     "lk:089948ac9de7d8",
     "lk:296c3deb3fb8e5",
-    "lk:8e4b005165ffcf"
+    "lk:8e4b005165ffcf",
+    "pp:stylish-boy-cafe-photo-editing-prompt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2109,7 +2110,7 @@
     "inicio": "2027-01-01T19:01:38+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 25,
     "msg": ""
