@@ -183,7 +183,8 @@
     "261130-7-crie-uma-foto-de-moda-com-fund",
     "261130-8-crie-um-pster-dividido-de-moda",
     "261130-10-crie-uma-ilustrao-artstica-de-",
-    "261130-11-crie-um-retrato-de-moda-em-pre"
+    "261130-11-crie-um-retrato-de-moda-em-pre",
+    "261130-12-crie-um-retrato-executivo-de-t"
   ],
   "pulados": [],
   "frente": [],
@@ -374,7 +375,8 @@
     "261130-7-crie-uma-foto-de-moda-com-fund": "2026-12-30T13:06:08+00:00",
     "261130-8-crie-um-pster-dividido-de-moda": "2026-12-31T15:05:45+00:00",
     "261130-10-crie-uma-ilustrao-artstica-de-": "2026-12-31T17:05:40+00:00",
-    "261130-11-crie-um-retrato-de-moda-em-pre": "2026-12-31T22:05:40+00:00"
+    "261130-11-crie-um-retrato-de-moda-em-pre": "2026-12-31T22:05:40+00:00",
+    "261130-12-crie-um-retrato-executivo-de-t": "2027-01-01T01:05:39+00:00"
   },
   "mensagens": {
     "261125-1-foto-profissional-estilo-edito": [
@@ -928,9 +930,12 @@
     ],
     "261130-11-crie-um-retrato-de-moda-em-pre": [
       336
+    ],
+    "261130-12-crie-um-retrato-executivo-de-t": [
+      339
     ]
   },
-  "contador": 184,
+  "contador": 185,
   "vistos": [
     "pc:cmwwenmqs0001if08a8ptnnbv",
     "nb:29b524029373a7",
@@ -2052,7 +2057,7 @@
     "n": 12
   },
   "candidatos": [],
-  "ultimo": "2026-12-31T22:05:40+00:00",
+  "ultimo": "2027-01-01T01:05:39+00:00",
   "fontes": [
     "https://prompthero.com/midjourney-prompts",
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
