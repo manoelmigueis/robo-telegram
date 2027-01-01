@@ -2100,7 +2100,8 @@
     "pp:boys-outdoor-photoshoot-portrait",
     "pp:woman-coffee-outdoor-bistro",
     "pp:black-and-white-family-studio-profile",
-    "pp:man-red-suit-red-background"
+    "pp:man-red-suit-red-background",
+    "pp:aesthetic-sunflower-street-girl-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2116,7 +2117,7 @@
     "inicio": "2027-01-01T19:01:38+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 7,
+    "feitos": 8,
     "meta": 12,
     "achados": 25,
     "msg": ""
