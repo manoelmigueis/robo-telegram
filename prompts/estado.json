@@ -2094,7 +2094,8 @@
     "lk:089948ac9de7d8",
     "lk:296c3deb3fb8e5",
     "lk:8e4b005165ffcf",
-    "pp:stylish-boy-cafe-photo-editing-prompt"
+    "pp:stylish-boy-cafe-photo-editing-prompt",
+    "pp:colored-pencil-sketch-man-yellow-cap"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2110,7 +2111,7 @@
     "inicio": "2027-01-01T19:01:38+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 1,
+    "feitos": 2,
     "meta": 12,
     "achados": 25,
     "msg": ""
