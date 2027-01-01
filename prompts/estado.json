@@ -2062,7 +2062,8 @@
     "pp:lavender-anarkali-birthday-portrait",
     "pc:cmycnrpql0005nd02vrjje6bf",
     "pp:miniature-man-chocolate",
-    "pc:cmycnpxcb0001nd0295v1oois"
+    "pc:cmycnpxcb0001nd0295v1oois",
+    "pp:pink-blue-cinematic-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2078,7 +2079,7 @@
     "inicio": "2027-01-01T11:40:37+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 9,
+    "feitos": 10,
     "meta": 12,
     "achados": 30,
     "msg": ""
