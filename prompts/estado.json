@@ -2065,7 +2065,8 @@
     "pc:cmycnpxcb0001nd0295v1oois",
     "pp:pink-blue-cinematic-portrait",
     "pp:birthday-photoshoot-in-saree-portrait",
-    "pp:girl-yellow-saree-outdoor-photoshoot"
+    "pp:girl-yellow-saree-outdoor-photoshoot",
+    "pp:off-white-mens-suit-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2081,7 +2082,7 @@
     "inicio": "2027-01-01T11:40:37+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 11,
+    "feitos": 12,
     "meta": 12,
     "achados": 30,
     "msg": ""
