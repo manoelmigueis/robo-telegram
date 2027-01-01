@@ -2052,7 +2052,8 @@
     "pc:cmy9te0910005s002siz4y0ml",
     "pp:joyful-family-line-art-illustration",
     "pp:welcome-2027-double-exposure-photo",
-    "pc:cmyctl3ah0001rl02wuf8dgl4"
+    "pc:cmyctl3ah0001rl02wuf8dgl4",
+    "pc:cmyctlut10005rl02x57d6o3m"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2068,7 +2069,7 @@
     "inicio": "2027-01-01T11:40:37+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 30,
     "msg": ""
