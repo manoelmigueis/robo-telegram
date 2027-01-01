@@ -158,7 +158,8 @@
     "162-formas-estudar-graca",
     "163-mei-veja-que",
     "164-pequenos-negocios-ajudam",
-    "165-digital-city-ead"
+    "165-digital-city-ead",
+    "166-como-transformar-talento"
   ],
   "noticias": [
     "mec e ufu oferecem nova chance de ingresso em curso gratuito ead de 225 horas",
@@ -328,8 +329,8 @@
     "sustentabilidade e inclusão sebrae apoia cooperativas de catadores na gestão de ",
     "ifrs abre inscrições para mais de 200 cursos gratuitos online ofertados no 1º se"
   ],
-  "contador": 159,
-  "ultimo": "2027-01-01T12:01:33+00:00",
+  "contador": 160,
+  "ultimo": "2027-01-01T16:03:52+00:00",
   "pulados": [
     "052-cliente-liga-cobrando",
     "053-passos-para-marmitas",
@@ -492,7 +493,8 @@
     "162-formas-estudar-graca": "2026-12-31T15:01:29+00:00",
     "163-mei-veja-que": "2026-12-31T16:01:35+00:00",
     "164-pequenos-negocios-ajudam": "2026-12-31T23:01:00+00:00",
-    "165-digital-city-ead": "2027-01-01T12:01:33+00:00"
+    "165-digital-city-ead": "2027-01-01T12:01:33+00:00",
+    "166-como-transformar-talento": "2027-01-01T16:03:52+00:00"
   },
   "mensagens": {
     "009-quiz-preco": [
@@ -947,6 +949,9 @@
     ],
     "165-digital-city-ead": [
       9413
+    ],
+    "166-como-transformar-talento": [
+      9414
     ]
   },
   "reais": [
