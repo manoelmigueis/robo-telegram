@@ -2089,12 +2089,12 @@
     "https://promptsref.com/library/nano-banana-pro?utm_source=x_unedrwood"
   ],
   "garimpo": {
-    "inicio": "2027-01-01T11:40:37+00:00",
-    "fim": "2027-01-01T11:52:56+00:00",
-    "fase": "pronto",
-    "feitos": 12,
-    "meta": 12,
-    "achados": 30,
-    "msg": "12 prompt(s) novo(s) entraram."
+    "inicio": "2027-01-01T19:01:38+00:00",
+    "fim": null,
+    "fase": "buscando",
+    "feitos": 0,
+    "meta": 0,
+    "achados": 0,
+    "msg": ""
   }
 }
