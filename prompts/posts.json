@@ -20059,5 +20059,30 @@
   "autor": "",
   "chave": "pp:man-sitting-outdoor-cafe",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a hyper-realistic cinematic lifestyle portrait of a handsome man(face match) relaxing at a modern outdoor café during golden hour. He is seated casually on a black metal chair with one leg crossed over the other, holding a white takeaway coffee cup in one hand while confidently looking directly at the camera. He is wearing black stylish sunglasses that complement his premium casual look. He is dressed in an oversized beige hoodie, loose light-blue baggy denim jeans, white crew socks, clean white low-top sneakers, and a silver luxury wristwatch. A small black café table beside him holds a smartphone. The background features lush green plants, a contemporary coffee shop with warm ambient lights, large glass windows, and soft bokeh, creating a cozy premium café atmosphere. Warm golden sunlight illuminates the scene, producing soft shadows, realistic skin tones, and a luxurious cinematic mood. Full-body shot, eye-level camera angle, centered composition. Ultra-detailed fabric textures, photorealistic skin, HDR, cinematic color grading, shallow depth of field, shot on a Sony A1 with an 85mm lens at f/1.8, ultra-realistic, 8K resolution, vertical composition, aspect ratio 4:5, no text, no watermark, no blur, no extra people, identity preserved.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;handsome man&quot; por &quot;woman&quot; se preferir.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "270101-6-crie-um-prato-clssico-de-porce",
+  "tipo": "prompt",
+  "titulo": "🍽️ Crie um prato clássico de porcelana pintado à mão",
+  "prompt": "A traditional blue-and-white porcelain plate viewed straight from above, hand painted in cobalt blue on a glossy white glaze.\nIn the center, two carp swim in a circle around each other in a lotus pond, their scales painted with fine overlapping strokes and their flowing fins and tails in lighter washes of blue.\nAround them float three lotus flowers, broad lotus leaves with visible veins and a few small ripples drawn as thin curved lines.\nThe rim of the plate has a decorative border of repeating wave scrolls and small lotus petals, separated from the center by two thin blue rings.\nThe plate rests on a plain warm linen cloth, with soft even daylight, a gentle highlight on the glaze and a faint shadow under the rim.\nFine brushwork detail, slight natural variations in the cobalt tone, a calm and elegant atmosphere.\nSquare 1:1.\nNo text, signatures, seal marks, chips or cracks, watermarks or logos.",
+  "prompt_en": "A traditional blue-and-white porcelain plate viewed straight from above, hand painted in cobalt blue on a glossy white glaze.\nIn the center, two carp swim in a circle around each other in a lotus pond, their scales painted with fine overlapping strokes and their flowing fins and tails in lighter washes of blue.\nAround them float three lotus flowers, broad lotus leaves with visible veins and a few small ripples drawn as thin curved lines.\nThe rim of the plate has a decorative border of repeating wave scrolls and small lotus petals, separated from the center by two thin blue rings.\nThe plate rests on a plain warm linen cloth, with soft even daylight, a gentle highlight on the glaze and a faint shadow under the rim.\nFine brushwork detail, slight natural variations in the cobalt tone, a calm and elegant atmosphere.\nSquare 1:1.\nNo text, signatures, seal marks, chips or cracks, watermarks or logos.",
+  "dica": "Troque \"two carp\" por \"a dragon\" para mudar o desenho no centro do prato.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "porcelana",
+   "ceramica",
+   "oriental",
+   "decoracao"
+  ],
+  "imagens": [
+   "img/270101-6-crie-um-prato-clssico-de-porce.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1798787752081-dzvx7u.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmycntjm20001nn02fd1abo07_blue-and-white-porcelain-plate-painted-with-two-carp-in-a-lotus-pond",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmycntjm20001nn02fd1abo07",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A traditional blue-and-white porcelain plate viewed straight from above, hand painted in cobalt blue on a glossy white glaze.\nIn the center, two carp swim in a circle around each other in a lotus pond, their scales painted with fine overlapping strokes and their flowing fins and tails in lighter washes of blue.\nAround them float three lotus flowers, broad lotus leaves with visible veins and a few small ripples drawn as thin curved lines.\nThe rim of the plate has a decorative border of repeating wave scrolls and small lotus petals, separated from the center by two thin blue rings.\nThe plate rests on a plain warm linen cloth, with soft even daylight, a gentle highlight on the glaze and a faint shadow under the rim.\nFine brushwork detail, slight natural variations in the cobalt tone, a calm and elegant atmosphere.\nSquare 1:1.\nNo text, signatures, seal marks, chips or cracks, watermarks or logos.</pre><p>💡 Troque &quot;two carp&quot; por &quot;a dragon&quot; para mudar o desenho no centro do prato.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]

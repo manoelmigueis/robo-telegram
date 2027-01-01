@@ -2057,7 +2057,8 @@
     "pp:burning-2026-fire-2027-photo",
     "pp:mens-lifestyle-cafe-portrait",
     "pc:cmycnui2k0001nl029wxx6812",
-    "pp:man-sitting-outdoor-cafe"
+    "pp:man-sitting-outdoor-cafe",
+    "pc:cmycntjm20001nn02fd1abo07"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2073,7 +2074,7 @@
     "inicio": "2027-01-01T11:40:37+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 5,
+    "feitos": 6,
     "meta": 12,
     "achados": 30,
     "msg": ""
