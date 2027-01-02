@@ -2134,10 +2134,10 @@
   "garimpo": {
     "inicio": "2027-01-02T11:40:36+00:00",
     "fim": null,
-    "fase": "buscando",
+    "fase": "escrevendo",
     "feitos": 0,
-    "meta": 0,
-    "achados": 0,
+    "meta": 12,
+    "achados": 29,
     "msg": ""
   }
 }
