@@ -20709,5 +20709,30 @@
   "autor": "",
   "chave": "pp:thoughtful-man-portrait",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a photorealistic, ultra-detailed black-and-white portrait of a man(face match) in a contemplative pose, captured in a vertical medium close-up from the chest upward. He has a natural skin texture with realistic pores. His head is slightly bowed, eyes looking downward, conveying a calm, introspective expression. His left hand is gently raised near his forehead, showcasing a minimalist silver wristwatch with a black leather strap. He is wearing a premium black ribbed-knit crewneck sweater with visible fabric texture. Dramatic soft side lighting from the left creates deep shadows, emphasizing facial contours and adding cinematic depth. The background is a dark, seamless studio backdrop with a subtle gradient and soft blur, keeping full focus on the subject. Monochrome photography, high contrast, shallow depth of field, ultra-sharp focus on the face and watch, 85mm lens, f/1.8, professional editorial portrait, 8K resolution, hyper-realistic skin and fabric details, timeless fine-art aesthetic. Aspect ratio 4:5.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;man&quot; por &quot;woman&quot; se preferir.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "270102-8-crie-uma-foto-realista-de-engr",
+  "tipo": "prompt",
+  "titulo": "🕰️ Crie uma foto realista de engrenagens em torre de relógio",
+  "prompt": "A photorealistic vertical photograph inside a historic clock tower, looking slightly upward toward the back of one large circular clock face.\nThe round face is made of milky translucent glass with dark iron tracery, divided into radial segments by slender spokes. Bright, soft afternoon daylight shines through it, turning the surrounding ironwork into silhouettes.\nIn the foreground, a heavy dark cast-iron gear train and a horizontal axle on a riveted bracket connect to the center of the clock face. The metal shows worn edges, a little brown rust and patches of old black paint.\nThick aged oak beams frame the tower on both sides and overhead, and rough brick walls recede into cool shadow below.\nFine dust floats in a few narrow shafts of light entering from a small side vent.\nCaptured with a 35 mm lens, strong contrast between the luminous clock face and the dark interior, natural colors, detailed textures, deep focus and a quiet, timeless atmosphere.\nPortrait 9:16.\nNo people, animals, modern equipment, readable numerals, signs, text, watermarks or logos.",
+  "prompt_en": "A photorealistic vertical photograph inside a historic clock tower, looking slightly upward toward the back of one large circular clock face.\nThe round face is made of milky translucent glass with dark iron tracery, divided into radial segments by slender spokes. Bright, soft afternoon daylight shines through it, turning the surrounding ironwork into silhouettes.\nIn the foreground, a heavy dark cast-iron gear train and a horizontal axle on a riveted bracket connect to the center of the clock face. The metal shows worn edges, a little brown rust and patches of old black paint.\nThick aged oak beams frame the tower on both sides and overhead, and rough brick walls recede into cool shadow below.\nFine dust floats in a few narrow shafts of light entering from a small side vent.\nCaptured with a 35 mm lens, strong contrast between the luminous clock face and the dark interior, natural colors, detailed textures, deep focus and a quiet, timeless atmosphere.\nPortrait 9:16.\nNo people, animals, modern equipment, readable numerals, signs, text, watermarks or logos.",
+  "dica": "Troque \"historic clock tower\" por outro local para mudar o cenário.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "relogio",
+   "fotorrealista",
+   "arquitetura",
+   "vintage"
+  ],
+  "imagens": [
+   "img/270102-8-crie-uma-foto-realista-de-engr.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1798873562851-4aaug5.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmye2vzwu0001nw02q34mx4xl_photoreal-view-from-inside-a-historic-clock-tower-behind-a-large-backlit-clock-face",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmye2vzwu0001nw02q34mx4xl",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A photorealistic vertical photograph inside a historic clock tower, looking slightly upward toward the back of one large circular clock face.\nThe round face is made of milky translucent glass with dark iron tracery, divided into radial segments by slender spokes. Bright, soft afternoon daylight shines through it, turning the surrounding ironwork into silhouettes.\nIn the foreground, a heavy dark cast-iron gear train and a horizontal axle on a riveted bracket connect to the center of the clock face. The metal shows worn edges, a little brown rust and patches of old black paint.\nThick aged oak beams frame the tower on both sides and overhead, and rough brick walls recede into cool shadow below.\nFine dust floats in a few narrow shafts of light entering from a small side vent.\nCaptured with a 35 mm lens, strong contrast between the luminous clock face and the dark interior, natural colors, detailed textures, deep focus and a quiet, timeless atmosphere.\nPortrait 9:16.\nNo people, animals, modern equipment, readable numerals, signs, text, watermarks or logos.</pre><p>💡 Troque &quot;historic clock tower&quot; por outro local para mudar o cenário.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
