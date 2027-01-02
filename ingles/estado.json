@@ -152,10 +152,11 @@
     "150-mini-aula-say",
     "151-office-vocabulario-escritorio",
     "152-hotel-stay-vocabulario",
-    "153-fast-food-vocabulario"
+    "153-fast-food-vocabulario",
+    "154-mini-aula-borrow"
   ],
-  "contador": 153,
-  "ultimo": "2027-01-02T13:01:07+00:00",
+  "contador": 154,
+  "ultimo": "2027-01-02T17:01:08+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -312,7 +313,8 @@
     "150-mini-aula-say": "2027-01-01T13:01:12+00:00",
     "151-office-vocabulario-escritorio": "2027-01-01T17:01:03+00:00",
     "152-hotel-stay-vocabulario": "2027-01-01T23:01:15+00:00",
-    "153-fast-food-vocabulario": "2027-01-02T13:01:07+00:00"
+    "153-fast-food-vocabulario": "2027-01-02T13:01:07+00:00",
+    "154-mini-aula-borrow": "2027-01-02T17:01:08+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -767,6 +769,9 @@
     ],
     "153-fast-food-vocabulario": [
       8908
+    ],
+    "154-mini-aula-borrow": [
+      8911
     ]
   }
 }
