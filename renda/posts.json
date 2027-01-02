@@ -4507,5 +4507,27 @@
   "imagens": [
    "img/174.jpg"
   ]
+ },
+ {
+  "id": "175-usp-abre-mil",
+  "tipo": "lista",
+  "titulo": "🎓 USP abre 9 mil vagas em 100 cursos grátis online",
+  "corpo": "Quer dar um gás no currículo com o nome da USP sem pagar nada? A faculdade liberou uma grande oportunidade para quem quer estudar online e ganhar certificado.<br/><br/><b>1.</b> 9 mil vagas em 100 cursos grátis online.<br/><b>2.</b> Áreas como inteligência artificial, filosofia e tecnologia.<br/><b>3.</b> Aulas a distância para todo o Brasil.<br/><b>4.</b> Inscrições começam em 26 de janeiro.<br/><b>5.</b> Seleção por sorteio, sem precisar fazer vestibular.<br/><br/><details><summary>👀 Toque para ver a dica de ouro</summary><p>Acesse o portal da FFLCH da USP para conferir o cronograma dos sete grupos de inscrição e garantir sua participação pelo Sistema Apolo.</p></details><br/>Salve este post para não perder a data da inscrição ou mande para quem quer estudar de graça.",
+  "tags": [
+   "rendaextra",
+   "cursosgratuitos",
+   "capacitacao",
+   "estudo",
+   "vagas"
+  ],
+  "arte": {
+   "titulo": "9 mil vagas na USP"
+  },
+  "fonte": "Hora Brasil",
+  "link": "https://www.horabrasil.com.br/2027/01/02/usp-abre-9-mil-vagas-em-100-cursos-gratuitos-online-com-certificado/",
+  "materia": "USP abre 9 mil vagas em 100 cursos gratuitos online com certificado",
+  "imagens": [
+   "img/175.jpg"
+  ]
  }
 ]
