@@ -2119,7 +2119,8 @@
     "pp:rugged-warrior-golden-hour-desert-portrait",
     "lk:c4de9b241e5bf5",
     "pp:man-holding-burning-newspaper-prompt",
-    "pp:aesthetic-anime-guy-illustration"
+    "pp:aesthetic-anime-guy-illustration",
+    "pc:cmye949b70009nn0272r9mcpt"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2135,7 +2136,7 @@
     "inicio": "2027-01-02T11:40:36+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 0,
+    "feitos": 1,
     "meta": 12,
     "achados": 29,
     "msg": ""

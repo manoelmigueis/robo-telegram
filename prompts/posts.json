@@ -20534,5 +20534,30 @@
   "autor": "",
   "chave": "pp:man-holding-flower-bouquet-aesthetic",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a photorealistic, high-fashion portrait of a stylish man (face match). He has a well-groomed appearance. He is wearing vintage round sunglasses with thin gold frames and dark tinted lenses. His outfit features a short-sleeved, light blue button-down shirt adorned with a large, realistic floral pattern of pink roses and white peonies, tucked into tailored, light blue pleated trousers secured with a braided beige belt. His left hand is casually tucked into his trouser pocket, while his right hand holding at chest level, a small, elegant bouquet of pink, blue and white roses. His expression is confident, relaxed, and subtly charismatic. The background is a lush, vibrant spring garden filled with heavily blooming cherry blossom trees, featuring a subtle natural vignette. The lighting is soft, diffused natural daylight, creating an even, flattering glow on the subject. Shot straight-on at eye level, medium-full body crop. Photographed on an 85mm portrait lens, f/1.8 aperture for a shallow depth of field, resulting in beautiful, creamy floral bokeh in the background. Ultra-detailed, 8k resolution, cinematic color grading with a pastel spring aesthetic.\nAspect ratio 4:5.</pre><p>💡 Mande sua foto junto com o prompt e troque a cor das rosas em &quot;pink, blue and white roses&quot; se quiser</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "270102-1-crie-seu-desenho-de-moda-em-aq",
+  "tipo": "prompt",
+  "titulo": "👗 Crie seu desenho de moda em aquarela",
+  "prompt": "A full-body pen and watercolor fashion illustration of [character], wearing [outfit], [performing action], carrying [accessory], surrounded by [small environmental details], elegant elongated proportions, loose expressive ink outlines, delicate watercolor washes, soft [color1] and [color2] palette, subtle paper texture, minimal architectural details, contemporary editorial fashion sketch, clean white background",
+  "prompt_en": "A full-body pen and watercolor fashion illustration of [character], wearing [outfit], [performing action], carrying [accessory], surrounded by [small environmental details], elegant elongated proportions, loose expressive ink outlines, delicate watercolor washes, soft [color1] and [color2] palette, subtle paper texture, minimal architectural details, contemporary editorial fashion sketch, clean white background",
+  "dica": "Troque [character] pelo que você quer desenhar, [outfit] pela roupa e [color1] e [color2] pelas cores.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "moda",
+   "aquarela",
+   "ilustracao",
+   "fashion"
+  ],
+  "imagens": [
+   "img/270102-1-crie-seu-desenho-de-moda-em-aq.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://prompts-chat-space.fra1.digitaloceanspaces.com/prompt-media/prompt-media-1798884023165-g9y2hn.jpg",
+  "fonte": "prompts.chat",
+  "url": "https://prompts.chat/prompts/cmye949b70009nn0272r9mcpt_pen-watercolor-fashion-illustration-character-outfit-action-palette-template",
+  "autor": "Fatih Kadir Akın",
+  "chave": "pc:cmye949b70009nn0272r9mcpt",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A full-body pen and watercolor fashion illustration of [character], wearing [outfit], [performing action], carrying [accessory], surrounded by [small environmental details], elegant elongated proportions, loose expressive ink outlines, delicate watercolor washes, soft [color1] and [color2] palette, subtle paper texture, minimal architectural details, contemporary editorial fashion sketch, clean white background</pre><p>💡 Troque [character] pelo que você quer desenhar, [outfit] pela roupa e [color1] e [color2] pelas cores.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]
