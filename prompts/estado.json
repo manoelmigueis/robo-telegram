@@ -2123,7 +2123,8 @@
     "pc:cmye949b70009nn0272r9mcpt",
     "pp:minimalist-mens-studio-photo-prompt",
     "pc:cmye2y8c10001q802au45o5fj",
-    "pc:cmye2xh600009nw029w1du53v"
+    "pc:cmye2xh600009nw029w1du53v",
+    "pp:split-background-woman-editorial-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2139,7 +2140,7 @@
     "inicio": "2027-01-02T11:40:36+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 4,
+    "feitos": 5,
     "meta": 12,
     "achados": 29,
     "msg": ""
