@@ -2408,5 +2408,21 @@
     "imagens": [
       "img/158.png"
     ]
+  },
+  {
+    "id": "159-breakfast-vocabulario-cafe",
+    "tipo": "palavra",
+    "titulo": "🍳 Breakfast: vocabulário do café da manhã em inglês",
+    "corpo": "<p>Vai viajar ou quer falar sobre a primeira refeição do dia em inglês? Confira estes termos essenciais para o seu café da manhã:</p><table><tr><th>Inglês</th><th>Português</th></tr><tr><td>✅ Scrambled eggs.</td><td>Ovos mexidos.</td></tr><tr><td>✅ Pancakes.</td><td>Panquecas.</td></tr><tr><td>✅ Toast.</td><td>Torrada.</td></tr><tr><td>✅ Oatmeal.</td><td>Mingau de aveia.</td></tr><tr><td>✅ Bacon.</td><td>Bacon.</td></tr><tr><td>✅ Butter.</td><td>Manteiga.</td></tr></table><p>🔁 Salve este post e mande para aquele amigo que ama comer bem de manhã!</p>",
+    "tags": [
+      "ingles",
+      "vocabulario",
+      "aprenderingles",
+      "breakfast",
+      "comida"
+    ],
+    "imagens": [
+      "img/159.png"
+    ]
   }
 ]
