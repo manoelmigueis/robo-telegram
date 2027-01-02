@@ -2128,7 +2128,8 @@
     "pc:cmye2wt1z0005nw02670ej941",
     "pp:thoughtful-man-portrait",
     "pc:cmye2vzwu0001nw02q34mx4xl",
-    "pp:girl-transparent-umbrella-rain-dp"
+    "pp:girl-transparent-umbrella-rain-dp",
+    "pp:moody-cinematic-male-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2144,7 +2145,7 @@
     "inicio": "2027-01-02T11:40:36+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 9,
+    "feitos": 10,
     "meta": 12,
     "achados": 29,
     "msg": ""
