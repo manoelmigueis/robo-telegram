@@ -2121,7 +2121,8 @@
     "pp:man-holding-burning-newspaper-prompt",
     "pp:aesthetic-anime-guy-illustration",
     "pc:cmye949b70009nn0272r9mcpt",
-    "pp:minimalist-mens-studio-photo-prompt"
+    "pp:minimalist-mens-studio-photo-prompt",
+    "pc:cmye2y8c10001q802au45o5fj"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2137,7 +2138,7 @@
     "inicio": "2027-01-02T11:40:36+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 2,
+    "feitos": 3,
     "meta": 12,
     "achados": 29,
     "msg": ""
