@@ -20684,5 +20684,30 @@
   "autor": "Fatih Kadir Akın",
   "chave": "pc:cmye2wt1z0005nw02670ej941",
   "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>A detailed top-down vintage botanical illustration of a herbarium sheet containing a complete pressed wild strawberry plant.\nThe aged cream paper has slightly uneven edges, faint foxing spots and a subtle fibrous texture.\nOne slender, gently curving stem rises from a small cluster of fibrous brown roots at the bottom. Several three-part leaves with finely serrated edges spread along the stem in muted sage, olive and brownish green.\nTwo delicate five-petaled white flowers with pale yellow centers sit near the upper left, and three small dried red strawberries hang toward the right. A thin runner extends diagonally across the lower right.\nNarrow translucent paper mounting strips hold the stems flat against the sheet.\nIn the bottom right corner there is a small blank rectangular mounting label with a thin double border, completely empty.\nRendered as a combination of pressed-plant textures and fine hand-colored botanical engraving, with delicate ink outlines and subdued watercolor washes.\nEven, soft lighting, balanced composition with generous margins, natural specimen details.\nSquare 1:1.\nNo people, animals, handwriting, readable text, letters, numbers, stamps, watermarks or logos.</pre><p>💡 Troque &quot;wild strawberry&quot; por outra planta na linha do caule e das folhas.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
+ },
+ {
+  "id": "270102-7-crie-seu-retrato-em-preto-e-br",
+  "tipo": "prompt",
+  "titulo": "🖤 Crie seu retrato em preto e branco com seu rosto",
+  "prompt": "Create a photorealistic, ultra-detailed black-and-white portrait of a man(face match) in a contemplative pose, captured in a vertical medium close-up from the chest upward. He has a natural skin texture with realistic pores. His head is slightly bowed, eyes looking downward, conveying a calm, introspective expression. His left hand is gently raised near his forehead, showcasing a minimalist silver wristwatch with a black leather strap. He is wearing a premium black ribbed-knit crewneck sweater with visible fabric texture. Dramatic soft side lighting from the left creates deep shadows, emphasizing facial contours and adding cinematic depth. The background is a dark, seamless studio backdrop with a subtle gradient and soft blur, keeping full focus on the subject. Monochrome photography, high contrast, shallow depth of field, ultra-sharp focus on the face and watch, 85mm lens, f/1.8, professional editorial portrait, 8K resolution, hyper-realistic skin and fabric details, timeless fine-art aesthetic. Aspect ratio 4:5.",
+  "prompt_en": "Create a photorealistic, ultra-detailed black-and-white portrait of a man(face match) in a contemplative pose, captured in a vertical medium close-up from the chest upward. He has a natural skin texture with realistic pores. His head is slightly bowed, eyes looking downward, conveying a calm, introspective expression. His left hand is gently raised near his forehead, showcasing a minimalist silver wristwatch with a black leather strap. He is wearing a premium black ribbed-knit crewneck sweater with visible fabric texture. Dramatic soft side lighting from the left creates deep shadows, emphasizing facial contours and adding cinematic depth. The background is a dark, seamless studio backdrop with a subtle gradient and soft blur, keeping full focus on the subject. Monochrome photography, high contrast, shallow depth of field, ultra-sharp focus on the face and watch, 85mm lens, f/1.8, professional editorial portrait, 8K resolution, hyper-realistic skin and fabric details, timeless fine-art aesthetic. Aspect ratio 4:5.",
+  "dica": "Mande sua foto junto com o prompt e troque \"man\" por \"woman\" se preferir.",
+  "funciona_no": "Gemini (Nano Banana) · ChatGPT · Grok",
+  "tags": [
+   "retrato",
+   "fotografia",
+   "pretoepreto",
+   "minimalista"
+  ],
+  "imagens": [
+   "img/270102-7-crie-seu-retrato-em-preto-e-br.jpg"
+  ],
+  "imagem_da_fonte": true,
+  "imagem_url": "https://img.promptplum.com/cdn-cgi/image/q=78,scq=50,width=1400,height=1400,fit=contain,f=jpeg/promptImages/e1bc77df-5789-4048-8ebd-4ba9f78832b7.jpeg",
+  "fonte": "PromptPlum",
+  "url": "https://promptplum.com/prompt/thoughtful-man-portrait/",
+  "autor": "",
+  "chave": "pp:thoughtful-man-portrait",
+  "corpo": "<p>⚙️ <b>Funciona no:</b> Gemini (Nano Banana) · ChatGPT · Grok</p><pre>Create a photorealistic, ultra-detailed black-and-white portrait of a man(face match) in a contemplative pose, captured in a vertical medium close-up from the chest upward. He has a natural skin texture with realistic pores. His head is slightly bowed, eyes looking downward, conveying a calm, introspective expression. His left hand is gently raised near his forehead, showcasing a minimalist silver wristwatch with a black leather strap. He is wearing a premium black ribbed-knit crewneck sweater with visible fabric texture. Dramatic soft side lighting from the left creates deep shadows, emphasizing facial contours and adding cinematic depth. The background is a dark, seamless studio backdrop with a subtle gradient and soft blur, keeping full focus on the subject. Monochrome photography, high contrast, shallow depth of field, ultra-sharp focus on the face and watch, 85mm lens, f/1.8, professional editorial portrait, 8K resolution, hyper-realistic skin and fabric details, timeless fine-art aesthetic. Aspect ratio 4:5.</pre><p>💡 Mande sua foto junto com o prompt e troque &quot;man&quot; por &quot;woman&quot; se preferir.</p><p>💾 Salve · 📤 Mande para um amigo · @promptslucrativos</p>"
  }
 ]

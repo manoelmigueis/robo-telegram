@@ -2125,7 +2125,8 @@
     "pc:cmye2y8c10001q802au45o5fj",
     "pc:cmye2xh600009nw029w1du53v",
     "pp:split-background-woman-editorial-portrait",
-    "pc:cmye2wt1z0005nw02670ej941"
+    "pc:cmye2wt1z0005nw02670ej941",
+    "pp:thoughtful-man-portrait"
   ],
   "imagens": {
     "dia": "2026-11-25",
@@ -2141,7 +2142,7 @@
     "inicio": "2027-01-02T11:40:36+00:00",
     "fim": null,
     "fase": "escrevendo",
-    "feitos": 6,
+    "feitos": 7,
     "meta": 12,
     "achados": 29,
     "msg": ""
