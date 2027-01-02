@@ -2155,11 +2155,11 @@
   ],
   "garimpo": {
     "inicio": "2027-01-02T17:32:24+00:00",
-    "fim": null,
-    "fase": "escrevendo",
+    "fim": "2027-01-02T17:32:58+00:00",
+    "fase": "pronto",
     "feitos": 0,
     "meta": 12,
     "achados": 24,
-    "msg": ""
+    "msg": "Nenhum prompt novo nas fontes agora. Tente mais tarde."
   }
 }
