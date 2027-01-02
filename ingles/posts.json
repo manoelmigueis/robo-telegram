@@ -2424,5 +2424,20 @@
     "imagens": [
       "img/159.png"
     ]
+  },
+  {
+    "id": "160-pharmacy-vocabulario-farmacia",
+    "tipo": "lista",
+    "titulo": "💊 Pharmacy: vocabulário de farmácia em inglês",
+    "corpo": "<p>Precisou comprar remédio em uma viagem internacional? Salve este post para encontrar o que precisa sem confusão no balcão 📌</p><table><tr><th>🇺🇸 Inglês</th><th>🇧🇷 Português</th></tr><tr><td>Painkiller</td><td>Analgésico</td></tr><tr><td>Prescription</td><td>Receita médica</td></tr><tr><td>Pills</td><td>Pílulas / Comprimidos</td></tr><tr><td>Cough syrup</td><td>Xarope para tosse</td></tr><tr><td>Band-aid</td><td>Curativo adesivo</td></tr><tr><td>Eye drops</td><td>Colírio</td></tr><tr><td>Sunscreen</td><td>Protetor solar</td></tr><tr><td>Vitamin C</td><td>Vitamina C</td></tr></table><details><summary>👀 Como pedir um remédio para dor de cabeça?</summary><p>Para pedir um remédio simples, diga <b>Do you have anything for a headache?</b> no balcão da farmácia.</p></details><p>🔁 Mande para aquele amigo que viaja com uma farmácia na mala.</p>",
+    "tags": [
+      "ingles",
+      "aprenderingles",
+      "vocabulario",
+      "viagem"
+    ],
+    "imagens": [
+      "img/160.png"
+    ]
   }
 ]
