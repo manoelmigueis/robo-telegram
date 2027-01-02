@@ -151,10 +151,11 @@
     "149-supermarket-vocabulario-supermercado",
     "150-mini-aula-say",
     "151-office-vocabulario-escritorio",
-    "152-hotel-stay-vocabulario"
+    "152-hotel-stay-vocabulario",
+    "153-fast-food-vocabulario"
   ],
-  "contador": 152,
-  "ultimo": "2027-01-01T23:01:15+00:00",
+  "contador": 153,
+  "ultimo": "2027-01-02T13:01:07+00:00",
   "pulados": [],
   "frente": [],
   "apagados": [],
@@ -310,7 +311,8 @@
     "149-supermarket-vocabulario-supermercado": "2026-12-31T23:01:04+00:00",
     "150-mini-aula-say": "2027-01-01T13:01:12+00:00",
     "151-office-vocabulario-escritorio": "2027-01-01T17:01:03+00:00",
-    "152-hotel-stay-vocabulario": "2027-01-01T23:01:15+00:00"
+    "152-hotel-stay-vocabulario": "2027-01-01T23:01:15+00:00",
+    "153-fast-food-vocabulario": "2027-01-02T13:01:07+00:00"
   },
   "mensagens": {
     "008-phone-conversation": [
@@ -762,6 +764,9 @@
     ],
     "152-hotel-stay-vocabulario": [
       8905
+    ],
+    "153-fast-food-vocabulario": [
+      8908
     ]
   }
 }
